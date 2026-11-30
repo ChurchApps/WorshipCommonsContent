@@ -2,29 +2,43 @@
   "id": "RjRsvsCBUiM",
   "title": "Once in Royal David's City",
   "writer": "Cecil Frances Alexander & Henry Gauntlett",
-  "writerRef": "cecil-frances-alexander",
   "year": 1848,
-  "language": "English",
   "themes": "Christmas",
   "key": "F",
   "bpm": 84,
   "timeSignature": "4/4",
   "meter": "8.7.8.7.7.7",
+  "language": "English",
   "scripture": "Luke 2:4-7",
   "license": "PD",
+  "licenseVersion": "CC0",
+  "status": "approved",
+  "submittedBy": null,
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
   "rights": {
     "text": {
+      "holder": "Cecil Frances Alexander & Henry Gauntlett",
       "license": "PD",
       "basis": "published 1848",
       "source": "wc-seed"
     },
+    "translation": null,
     "tune": {
+      "holder": "Cecil Frances Alexander & Henry Gauntlett",
       "license": "PD",
       "basis": "hymnsite"
     },
-    "arrangement": null,
+    "arrangement": {
+      "license": "PD",
+      "holder": "Cecil Frances Alexander & Henry Gauntlett"
+    },
     "recording": null,
-    "artwork": null
+    "artwork": {
+      "license": "PD",
+      "holder": "Cecil Frances Alexander & Henry Gauntlett"
+    }
   },
   "form": {
     "status": "draft",
@@ -32,10 +46,28 @@
       {
         "label": "Verse 1",
         "lyric": 1
+      },
+      {
+        "label": "Verse 2",
+        "lyric": 2
+      },
+      {
+        "label": "Verse 3",
+        "lyric": 3
+      },
+      {
+        "label": "Verse 4",
+        "lyric": 4
       }
     ],
     "defaultOrder": [
-      "Verse 1"
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Verse 4"
     ]
-  }
+  },
+  "publishedKeys": [
+    "F"
+  ]
 }
