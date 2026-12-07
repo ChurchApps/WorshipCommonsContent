@@ -1,0 +1,84 @@
+{
+  "id": "zdWS2xPUJJz",
+  "title": "In All Our Dreams",
+  "writer": "Elton Smith and Lorraine Gordon",
+  "year": 1998,
+  "themes": "Praise, Prayer",
+  "key": "A",
+  "bpm": null,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": "Acts 2:17",
+  "license": "larry-holder",
+  "licenseVersion": "permissions",
+  "licenseUrl": "https://larryholdermusic.org/copyright.html",
+  "ccli": "2558600",
+  "status": "approved",
+  "submittedBy": "squlbh74qTW",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Lorraine Gordon"
+    },
+    "translation": null,
+    "tune": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Lorraine Gordon"
+    },
+    "arrangement": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Lorraine Gordon"
+    },
+    "recording": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Lorraine Gordon"
+    },
+    "artwork": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Lorraine Gordon"
+    }
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Introduction",
+        "lyric": 1
+      },
+      {
+        "label": "VERSE 1",
+        "lyric": 2
+      },
+      {
+        "label": "CHORUS",
+        "lyric": 3
+      },
+      {
+        "label": "VERSE 2",
+        "lyric": 4
+      },
+      {
+        "label": "CHORUS AND ENDING",
+        "lyric": 5
+      }
+    ],
+    "defaultOrder": [
+      "Introduction",
+      "VERSE 1",
+      "CHORUS",
+      "VERSE 2",
+      "CHORUS AND ENDING"
+    ]
+  },
+  "publishedKeys": [
+    "A"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}
