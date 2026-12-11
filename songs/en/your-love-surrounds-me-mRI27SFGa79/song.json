@@ -1,0 +1,84 @@
+{
+  "id": "mRI27SFGa79",
+  "title": "Your Love Surrounds Me",
+  "writer": "Elton Smith and Larry Holder",
+  "year": 2004,
+  "themes": "Providence, Lament",
+  "key": "Am",
+  "bpm": null,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": null,
+  "license": "larry-holder",
+  "licenseVersion": "permissions",
+  "licenseUrl": "https://larryholdermusic.org/copyright.html",
+  "ccli": "4319524",
+  "status": "approved",
+  "submittedBy": "squlbh74qTW",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    },
+    "translation": null,
+    "tune": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    },
+    "arrangement": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    },
+    "recording": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    },
+    "artwork": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    }
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "VERSE 1",
+        "lyric": 1
+      },
+      {
+        "label": "CHORUS",
+        "lyric": 2
+      },
+      {
+        "label": "VERSE 2",
+        "lyric": 3
+      },
+      {
+        "label": "REPEAT CHORUS",
+        "lyric": 4
+      },
+      {
+        "label": "REPEAT VERSE 1",
+        "lyric": 5
+      }
+    ],
+    "defaultOrder": [
+      "VERSE 1",
+      "CHORUS",
+      "VERSE 2",
+      "REPEAT CHORUS",
+      "REPEAT VERSE 1"
+    ]
+  },
+  "publishedKeys": [
+    "Am"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}
