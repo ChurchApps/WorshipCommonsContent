@@ -1,0 +1,104 @@
+{
+  "id": "YCfUbqdO51J",
+  "title": "I Lay It Down",
+  "writer": "Elton Smith and Larry Holder",
+  "year": 1998,
+  "themes": "Easter, Cross",
+  "key": "Em",
+  "bpm": null,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": null,
+  "license": "larry-holder",
+  "licenseVersion": "permissions",
+  "licenseUrl": "https://larryholdermusic.org/copyright.html",
+  "ccli": "2558851",
+  "status": "approved",
+  "submittedBy": "squlbh74qTW",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    },
+    "translation": null,
+    "tune": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    },
+    "arrangement": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    },
+    "recording": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    },
+    "artwork": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Larry Holder"
+    }
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Introduction",
+        "lyric": 1
+      },
+      {
+        "label": "Verse 1",
+        "lyric": 2
+      },
+      {
+        "label": "Verse 2",
+        "lyric": 3
+      },
+      {
+        "label": "Chorus 1",
+        "lyric": 4
+      },
+      {
+        "label": "Bridge",
+        "lyric": 5
+      },
+      {
+        "label": "Verse 3",
+        "lyric": 6
+      },
+      {
+        "label": "Verse 4",
+        "lyric": 7
+      },
+      {
+        "label": "Chorus 2",
+        "lyric": 8
+      },
+      {
+        "label": "Ending",
+        "lyric": 9
+      }
+    ],
+    "defaultOrder": [
+      "Introduction",
+      "Verse 1",
+      "Verse 2",
+      "Chorus 1",
+      "Bridge",
+      "Verse 3",
+      "Verse 4",
+      "Chorus 2",
+      "Ending"
+    ]
+  },
+  "publishedKeys": [
+    "Em"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}
