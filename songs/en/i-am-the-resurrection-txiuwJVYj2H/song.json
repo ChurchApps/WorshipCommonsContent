@@ -1,0 +1,84 @@
+{
+  "id": "txiuwJVYj2H",
+  "title": "I Am The Resurrection",
+  "writer": "Elton Smith and Dan Zigler",
+  "year": 2000,
+  "themes": "Comfort, Holy Spirit, Easter",
+  "key": "B",
+  "bpm": null,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": "John 11:25–26",
+  "license": "larry-holder",
+  "licenseVersion": "permissions",
+  "licenseUrl": "https://larryholdermusic.org/copyright.html",
+  "ccli": "2943019",
+  "status": "approved",
+  "submittedBy": "squlbh74qTW",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Dan Zigler"
+    },
+    "translation": null,
+    "tune": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Dan Zigler"
+    },
+    "arrangement": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Dan Zigler"
+    },
+    "recording": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Dan Zigler"
+    },
+    "artwork": {
+      "license": "larry-holder",
+      "holder": "Elton Smith and Dan Zigler"
+    }
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Verse 1",
+        "lyric": 1
+      },
+      {
+        "label": "Chorus",
+        "lyric": 2
+      },
+      {
+        "label": "Verse 2",
+        "lyric": 3
+      },
+      {
+        "label": "Repeat Chorus",
+        "lyric": 4
+      },
+      {
+        "label": "Ending",
+        "lyric": 5
+      }
+    ],
+    "defaultOrder": [
+      "Verse 1",
+      "Chorus",
+      "Verse 2",
+      "Repeat Chorus",
+      "Ending"
+    ]
+  },
+  "publishedKeys": [
+    "B"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "Mwrlycv0kgT",
+  "title": "Sweet Lord Jesus",
+  "writer": "Russell Adams and Ronnie Winstead",
+  "year": 1999,
+  "themes": "Cross, Praise",
+  "key": "D",
+  "bpm": null,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": null,
+  "license": "larry-holder",
+  "licenseVersion": "permissions",
+  "licenseUrl": "https://larryholdermusic.org/copyright.html",
+  "status": "approved",
+  "submittedBy": "squlbh74qTW",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "license": "larry-holder",
+      "holder": "Russell Adams and Ronnie Winstead"
+    },
+    "translation": null,
+    "tune": {
+      "license": "larry-holder",
+      "holder": "Russell Adams and Ronnie Winstead"
+    },
+    "arrangement": {
+      "license": "larry-holder",
+      "holder": "Russell Adams and Ronnie Winstead"
+    },
+    "recording": {
+      "license": "larry-holder",
+      "holder": "Russell Adams and Ronnie Winstead"
+    },
+    "artwork": {
+      "license": "larry-holder",
+      "holder": "Russell Adams and Ronnie Winstead"
+    }
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "VERSE 1",
+        "lyric": 1
+      },
+      {
+        "label": "CHORUS",
+        "lyric": 2
+      },
+      {
+        "label": "VERSE 2",
+        "lyric": 3
+      },
+      {
+        "label": "CHORUS",
+        "lyric": 4
+      },
+      {
+        "label": "ENDING",
+        "lyric": 5
+      }
+    ],
+    "defaultOrder": [
+      "VERSE 1",
+      "CHORUS",
+      "VERSE 2",
+      "CHORUS",
+      "ENDING"
+    ]
+  },
+  "publishedKeys": [
+    "D"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3"
+  }
+}
