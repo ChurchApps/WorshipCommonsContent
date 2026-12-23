@@ -18,8 +18,7 @@ for (const [language, headings] of Object.entries(EXAMPLES.headings)) {
 }
 
 test("a lyric that starts with or resembles a section name stays a lyric", () => {
-  for (const [language, lines] of Object.entries(EXAMPLES.lyrics)) for (const line of lines) assert.ok(!isSectionName(line), `${language}: ${line}`);
-  for (const line of ["Coro de ángeles cantó", "Strophen singen wir", "Coro celestial"]) assert.equal(sectionLabelOf(line), null, line);
+  for (const [language, lines] of Object.entries(EXAMPLES.lyrics)) for (const line of lines) assert.equal(sectionLabelOf(line), null, `${language}: ${line}`);
 });
 
 test("a chart keeps its writer's labels, in the form and in its stanzas", () => {
