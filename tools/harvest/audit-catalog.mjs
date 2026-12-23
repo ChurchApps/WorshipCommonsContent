@@ -15,7 +15,7 @@ import { spawnSync } from "node:child_process";
 import {
   songDirs, readJson, writeJson, readSong, readSongRaw, songJsonPath, lyricsPath,
   videoPath, analyticsPath, parseChordproStanzas, splitChordpro, stripChords,
-  SECTION_LABEL, orderSong, writeManifest, idFromFolder, parentOf
+  isSectionLabel, orderSong, writeManifest, idFromFolder, parentOf
 } from "../lib.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -121,7 +121,7 @@ function chordIssues(body, song) {
 function isChromeLine(line, title) {
   const plain = stripChords(line);
   if (!plain) return false;
-  if (SECTION_LABEL.test(plain)) return false;
+  if (isSectionLabel(plain)) return false;
   if (CHROME_LINE.test(plain)) return true;
   if (/^(?:line|verse)\s*\d+\s*:?$/i.test(plain)) return true;
   const a = alnum(plain), b = alnum(title);
@@ -143,11 +143,11 @@ function stripChrome(body, title) {
   for (const st of stanzas) {
     const lines = st.filter(l => l.trim() && !isChromeLine(l, title));
     if (!lines.length) { dropped++; continue; }
-    if (lines.every(l => { const p = stripChords(l); return SECTION_LABEL.test(p) || !p; })) {
+    if (lines.every(l => { const p = stripChords(l); return isSectionLabel(p) || !p; })) {
       dropped++;
       continue;
     }
-    kept.push(st.filter(l => !isChromeLine(l, title) || SECTION_LABEL.test(stripChords(l))));
+    kept.push(st.filter(l => !isChromeLine(l, title) || isSectionLabel(stripChords(l))));
   }
   return { body: kept.map(st => st.join("\n")).join("\n\n"), dropped };
 }
