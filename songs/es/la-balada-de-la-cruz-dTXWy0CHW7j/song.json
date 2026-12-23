@@ -46,7 +46,43 @@
       "holder": "Elton Smith, Larry Holder and David Surpless"
     }
   },
-  "form": null,
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Introducción",
+        "lyric": 1
+      },
+      {
+        "label": "Verso 1",
+        "lyric": 2
+      },
+      {
+        "label": "Verso 2",
+        "lyric": 3
+      },
+      {
+        "label": "Estribillo 1",
+        "lyric": 4
+      },
+      {
+        "label": "Verso 3",
+        "lyric": 5
+      },
+      {
+        "label": "Estribillo 2",
+        "lyric": 6
+      }
+    ],
+    "defaultOrder": [
+      "Introducción",
+      "Verso 1",
+      "Verso 2",
+      "Estribillo 1",
+      "Verso 3",
+      "Estribillo 2"
+    ]
+  },
   "publishedKeys": [
     "Dm"
   ],

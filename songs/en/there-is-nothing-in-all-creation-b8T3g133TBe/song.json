@@ -50,12 +50,22 @@
         "lyric": 1
       },
       {
-        "label": "Bridge",
+        "label": "Part 1",
         "lyric": 2
+      },
+      {
+        "label": "Part 2",
+        "lyric": 3
+      },
+      {
+        "label": "Bridge",
+        "lyric": 4
       }
     ],
     "defaultOrder": [
       "Introduction",
+      "Part 1",
+      "Part 2",
       "Bridge"
     ]
   },
