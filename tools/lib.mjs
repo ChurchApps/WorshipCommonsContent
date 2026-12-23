@@ -29,7 +29,8 @@ export const LANG_CODES = {
   Maltese: "mt",
   Romanian: "ro",
   Slovak: "sk",
-  Finnish: "fi"
+  Finnish: "fi",
+  Hebrew: "he"
 };
 
 // folder name from a title: lowercase, apostrophes dropped, other punctuation/space
