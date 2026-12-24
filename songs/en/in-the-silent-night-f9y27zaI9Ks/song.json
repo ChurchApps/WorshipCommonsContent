@@ -1,0 +1,74 @@
+{
+  "id": "f9y27zaI9Ks",
+  "title": "In the Silent Night",
+  "writer": "Ron Friesen",
+  "year": 2019,
+  "themes": "Christmas",
+  "key": "D",
+  "bpm": 70,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": null,
+  "license": "WC",
+  "licenseVersion": "1.0",
+  "status": "approved",
+  "submittedBy": "uSJcLxU4GcI",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "license": "WC",
+      "holder": "Ron Friesen"
+    },
+    "translation": null,
+    "tune": {
+      "license": "WC",
+      "holder": "Ron Friesen"
+    },
+    "arrangement": {
+      "license": "WC",
+      "holder": "Ron Friesen"
+    },
+    "recording": {
+      "license": "WC",
+      "holder": "Ron Friesen"
+    },
+    "artwork": null
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Verse 1",
+        "lyric": 1
+      },
+      {
+        "label": "Chorus",
+        "lyric": 2
+      },
+      {
+        "label": "Verse 2",
+        "lyric": 3
+      },
+      {
+        "label": "Ending",
+        "lyric": 4
+      }
+    ],
+    "defaultOrder": [
+      "Verse 1",
+      "Chorus",
+      "Verse 2",
+      "Ending"
+    ]
+  },
+  "publishedKeys": [
+    "D"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}

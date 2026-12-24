@@ -1,0 +1,74 @@
+{
+  "id": "3zqI9wwPXfh",
+  "title": "Jesus Prayer",
+  "writer": "Ron Friesen",
+  "year": 2025,
+  "themes": "Communion, Confession, Trust",
+  "key": "Dm",
+  "bpm": 120,
+  "timeSignature": "6/4",
+  "meter": null,
+  "language": "English",
+  "scripture": "Mark 10:47",
+  "license": "WC",
+  "licenseVersion": "1.0",
+  "status": "approved",
+  "submittedBy": "uSJcLxU4GcI",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "holder": "Ron Friesen",
+      "license": "WC"
+    },
+    "translation": null,
+    "tune": {
+      "holder": "Ron Friesen",
+      "license": "WC"
+    },
+    "arrangement": {
+      "holder": "Ron Friesen",
+      "license": "WC"
+    },
+    "recording": {
+      "holder": "Ron Friesen",
+      "license": "WC"
+    },
+    "artwork": null
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Verse 1",
+        "lyric": 1
+      },
+      {
+        "label": "Verse 2",
+        "lyric": 2
+      },
+      {
+        "label": "Verse 3",
+        "lyric": 3
+      },
+      {
+        "label": "Ending",
+        "lyric": 4
+      }
+    ],
+    "defaultOrder": [
+      "Verse 1",
+      "Verse 2",
+      "Verse 3",
+      "Ending"
+    ]
+  },
+  "publishedKeys": [
+    "Dm"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}
