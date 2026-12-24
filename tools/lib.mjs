@@ -2,6 +2,7 @@
 import * as crypto from "node:crypto";
 import * as fs from "node:fs";
 import * as path from "node:path";
+import { isSectionName } from "./section-names.mjs";
 
 // deterministic char(11) id in UniqueIdHelper.shortId's base64url format — must
 // match idFor in WorshipCommonsApi/src/seed-data/catalog.ts. Ids are frozen in
@@ -135,7 +136,9 @@ export function writeHarvested(dir, harvested) {
 // a bare "PRE" (or "Pre 2:") shortens the pre-chorus; only alone, so "Precious" or "Pre-ordained" stay lyrics
 // "Repeat Chorus" / "REPEAT CHORUS 1" head a repeated section the same way "(Repeat Chorus)" does
 // "intro(duction)?" matches both; the site's chordpro.ts already did, this rule had drifted out of sync with it
-export const SECTION_LABEL = /^(?:repeat\s+)?(?:verse|chorus|refrain|bridge|coda|tag|intro(?:duction)?|outro|ending|pre-?chorus|pre(?=\s*\d*\s*:?\s*$)|interlude|instrumental|turnaround|estrofa|coro|estribillo|strophe|kehrvers)(?:\b|(?=\d))/i;
+const SECTION_LABEL = /^(?:repeat\s+)?(?:verse|chorus|refrain|bridge|coda|tag|intro(?:duction)?|outro|ending|pre-?chorus|pre(?=\s*\d*\s*:?\s*$)|interlude|instrumental|turnaround)(?:\b|(?=\d))/i;
+// or a heading in any other language songs are shared in ("Einleitung", "Verso 1"): the whole line, never a lyric that starts with one
+export const isSectionLabel = plain => SECTION_LABEL.test(plain) || isSectionName(plain);
 const COMMENT_DIRECTIVE = /^\s*\{\s*(?:c|ci|comment|comment_italic)\s*:\s*(.+?)\s*\}\s*$/i;
 // "Verse 1:", "Verse 1," and "CHORUS: (2x)" name the same sections as "Verse 1" and "CHORUS (2x)"
 const tidyLabel = label => label.replace(/:(?=\s|$)|,\s*$/g, "").replace(/\s+/g, " ").trim();
@@ -150,7 +153,7 @@ export function sectionLabelOf(line) {
   const plain = line.replace(/\[[^\]]*\]/g, "").trim();
   const paren = !/\[[^\]]+\]/.test(line) && plain.match(/^\((.+)\)$/);
   if (paren) return tidyLabel(paren[1]);
-  return SECTION_LABEL.test(plain) ? tidyLabel(plain) : null;
+  return isSectionLabel(plain) ? tidyLabel(plain) : null;
 }
 
 // The copyright notice the writer publishes, verbatim (song.json `copyright`, one line per notice —

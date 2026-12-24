@@ -46,27 +46,32 @@
     "status": "draft",
     "sections": [
       {
-        "label": "Verse 1",
+        "label": "Introduction",
         "lyric": 1
       },
       {
-        "label": "Chorus",
+        "label": "Verse 1",
         "lyric": 2
       },
       {
-        "label": "Bridge",
+        "label": "Chorus",
         "lyric": 3
       },
       {
-        "label": "Verse 2",
+        "label": "Bridge",
         "lyric": 4
       },
       {
-        "label": "Chorus",
+        "label": "Verse 2",
         "lyric": 5
+      },
+      {
+        "label": "Chorus",
+        "lyric": 6
       }
     ],
     "defaultOrder": [
+      "Introduction",
       "Verse 1",
       "Chorus",
       "Bridge",

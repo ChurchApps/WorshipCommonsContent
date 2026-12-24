@@ -6,9 +6,8 @@
 // demo) is a whole performance and is timed as it stands.
 import * as fs from "node:fs";
 import * as path from "node:path";
+import { sectionKind } from "../section-names.mjs";
 
-const CHORUS = /^(?:chorus|refrain|refrein|refrão|coro|estribillo|kehrvers|ref\b)/i;
-const VERSE = /^(?:verse|vers|verso|estrofa|strophe|couplet|stanza)/i;
 const ASSUMED_BPM = 100; // a hymn's usual pace, when nothing gives a tempo
 const PERFORMANCE = 1.6; // a MIDI this many times the notated tune's length plays more than one pass
 const LINE_BEATS = 6; // quarter notes a sung line needs, at least, when the notes are the whole song
@@ -138,7 +137,10 @@ export function estimateFromNotes(dir, song, stanzas) {
   // notes (a hymn), a pass is what the first lyric line runs through: verse 1 and any refrain printed with it.
   // Otherwise a tune long enough for every line (LINE_BEATS a line), or with verse 2 in its words, is the whole
   // song; else a pass is verse 1 and a hymn's refrain. A hymn prints its chorus once and sings it after every verse.
-  const kind = s => CHORUS.test(s.label || "") ? "chorus" : !s.label || VERSE.test(s.label) ? "verse" : "other";
+  const kind = s => {
+    const named = sectionKind(s.label);
+    return named === "chorus" || /^ref\b/i.test(s.label || "") ? "chorus" : !s.label || named === "verse" ? "verse" : "other";
+  };
   const verses = sung.filter(s => kind(s) === "verse"), choruses = sung.filter(s => kind(s) === "chorus");
   const hymn = choruses.length === 1 && verses.length > 1 && sung.every(s => kind(s) !== "other" || /^(?:ending|coda|tag|fin|slot)/i.test(s.label));
   const total = lineCount + (hymn ? (verses.length - 1) * choruses[0].lines.length : 0);
