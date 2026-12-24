@@ -1,0 +1,74 @@
+{
+  "id": "06RbeeJAnGc",
+  "title": "In the Stillness",
+  "writer": "Ron Friesen",
+  "year": 2025,
+  "themes": "Hope, Trust, Faith, Peace",
+  "key": "C",
+  "bpm": 82,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": "Psalm 46:10",
+  "license": "WC",
+  "licenseVersion": "1.0",
+  "status": "approved",
+  "submittedBy": "uSJcLxU4GcI",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "lyrics-only",
+  "rights": {
+    "text": {
+      "holder": "Ron Friesen",
+      "license": "WC"
+    },
+    "translation": null,
+    "tune": {
+      "holder": "Ron Friesen",
+      "license": "WC"
+    },
+    "arrangement": {
+      "holder": "Ron Friesen",
+      "license": "WC"
+    },
+    "recording": {
+      "holder": "Ron Friesen",
+      "license": "WC"
+    },
+    "artwork": null
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Chorus",
+        "lyric": 1
+      },
+      {
+        "label": "Verse 1",
+        "lyric": 2
+      },
+      {
+        "label": "Verse 2",
+        "lyric": 3
+      },
+      {
+        "label": "Ending",
+        "lyric": 4
+      }
+    ],
+    "defaultOrder": [
+      "Chorus",
+      "Verse 1",
+      "Verse 2",
+      "Ending"
+    ]
+  },
+  "publishedKeys": [
+    "C"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}
