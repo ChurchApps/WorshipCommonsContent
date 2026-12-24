@@ -211,6 +211,24 @@ def link_or_copy(src: Path, dest: Path) -> None:
         shutil.copy2(src, dest)
 
 
+def bounce_is_stale(bounce: Path, stamp: Path, master: Path, bpm: float) -> bool:
+    """The click is cached with the stems. It is wrong once the recording or the song's tempo changes."""
+    if not bounce.exists() or mtime(bounce) < mtime(master) or not stamp.exists():
+        return True
+    return stamp.read_text(encoding="utf-8").strip() != f"{bpm:g}"
+
+
+def check_click(pack_dir: Path, bpm: float) -> None:
+    """Refuse a pack whose click does not run at the song's tempo."""
+    import click_check  # numpy: only the machine that builds packs needs it
+    click = next((p for p in sorted((pack_dir / "Stems").iterdir()) if "click" in p.name.lower()), None)
+    if click is None:
+        raise RuntimeError("the pack has no click track")
+    problem = click_check.check(bpm, click_check.decode(click))
+    if problem:
+        raise RuntimeError(problem)
+
+
 def build(pkg: Path, song: dict, master: Path, force: bool = False, fmt: str = "ogg") -> str:
     out = pkg / "output" / "audio"
     inputs = [master, pkg / "song.json", pkg / "sources" / "manifest.json", *TOOL_FILES]
@@ -289,9 +307,12 @@ def build(pkg: Path, song: dict, master: Path, force: bool = False, fmt: str = "
         stub_score(work / "masters" / "score.musicxml", song, duration_seconds(master))
 
     bounce = stems_dir / f"{master.stem}_bounce.m4a"
-    if not bounce.exists() or mtime(bounce) < mtime(master):
+    stamp = stems_dir / f"{master.stem}_bounce.bpm"
+    bpm = float(song["bpm"])
+    if bounce_is_stale(bounce, stamp, master, bpm):
         print("  bounce (click + callouts)", flush=True)
-        run([sys.executable, str(HERE / "make_bounce.py"), str(work / master.name)], env)
+        run([sys.executable, str(HERE / "make_bounce.py"), str(work / master.name), "--bpm", f"{bpm:g}"], env)
+        stamp.write_text(f"{bpm:g}\n", encoding="utf-8")
 
     staging = work / "pack"
     if staging.exists():
@@ -302,6 +323,7 @@ def build(pkg: Path, song: dict, master: Path, force: bool = False, fmt: str = "
     pack_dir = next((p for p in staging.iterdir() if p.is_dir()), None)
     if pack_dir is None:
         raise RuntimeError("generator produced no pack folder")
+    check_click(pack_dir, bpm)
     licence = pkg / "output" / "composition" / "LICENSE.txt"
     if not licence.exists():
         raise RuntimeError("output/composition/LICENSE.txt is missing; run node tools/generate.mjs first")
