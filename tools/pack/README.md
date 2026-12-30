@@ -51,6 +51,7 @@ whole library and it costs nothing when nothing changed.
 | transcribe | `stems_to_score.py` | Mix stems → multi-instrument MIDI (Basic Pitch on pitched stems — `pip install --no-deps basic-pitch mir_eval`, the pins fight Python 3.13; pyin fallback is monophonic and wrong for piano — plus onset drums) + melody MusicXML (pyin) + lyrics underlay. MIDI preserves detected performance timing; only notation snaps to the tracked beat grid. Same-pitch overlaps are resolved before MIDI export to prevent premature note-offs. `--check score.mid stems_dir --seconds 8` checks the opening: chroma / onset match, same-pitch overlaps, and notes shorter than 30 ms. Chroma is octave-blind and does not establish listening quality. Skipped when `sources/score.musicxml` already exists |
 | click | `make_bounce.py` | Click on every beat plus spoken two-bar section callouts. Section times come from the package's `score.musicxml` rehearsal marks; without a score it is click only. No song audio in this file |
 | pack | `generate_multitracks.py --from-stems --real-only` | `Session.als`, `Stems/*.m4a`, `Full Mix.m4a`, `Album.jpg`, `-preview.m4a`, `-fullmix.m4a` — into the cache |
+| check | `click_check.py` | Fails the pack when the click does not run at `bpm`. The click is cached beside the stems with the tempo it was made at, and made again when `bpm` or the recording changes |
 | zip | `build.py` | Adds `LICENSE.txt`, zips into `output/audio/`, moves the two mixes beside it |
 
 Track map, only for stems that survived the presence check: Click Track ← bounce ·
