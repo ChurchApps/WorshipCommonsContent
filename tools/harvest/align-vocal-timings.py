@@ -30,6 +30,9 @@ import sys
 from datetime import date
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from section_names import is_section_name  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 SECTION_HEADING = re.compile(
     r"^(verse\s*\d*|chorus\s*\d*|bridge\s*\d*|refrain|pre[- ]?chorus|"
@@ -69,7 +72,7 @@ def label_of(line: str) -> str | None:
         m = re.fullmatch(r"\((.+)\)", plain)
         if m:
             return tidy_label(m.group(1))
-    return tidy_label(plain) if LABEL_START.match(plain) else None
+    return tidy_label(plain) if LABEL_START.match(plain) or is_section_name(plain) else None
 
 
 def parse_stanzas(chordpro: str) -> list[dict]:

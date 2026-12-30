@@ -42,23 +42,6 @@
       "holder": "Linda Edge and Elton Smith"
     }
   },
-  "form": {
-    "status": "draft",
-    "sections": [
-      {
-        "label": "Verse",
-        "lyric": 1
-      },
-      {
-        "label": "Repeat Verse",
-        "lyric": 2
-      }
-    ],
-    "defaultOrder": [
-      "Verse",
-      "Repeat Verse"
-    ]
-  },
   "publishedKeys": [
     "A"
   ],

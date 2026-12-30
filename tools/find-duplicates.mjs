@@ -15,7 +15,7 @@
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
-import { splitChordpro, songDirs, writeJson, readSongRaw, readHarvested, lyricsPath, songJsonPath, SHARED_RELS, songIndex, orderSong } from "./lib.mjs";
+import { splitChordpro, songDirs, isSectionLabel, writeJson, readSongRaw, readHarvested, lyricsPath, songJsonPath, SHARED_RELS, songIndex, orderSong } from "./lib.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const APPLY = process.argv.includes("--apply");
@@ -31,14 +31,12 @@ const norm = s =>
     .replace(ARTICLE, "")
     .trim();
 
-const SECTION_LABEL = /^(?:verse|chorus|refrain|bridge|coda|tag|intro|outro|ending|pre-?chorus|estrofa|coro|estribillo|strophe|kehrvers)\b/i;
-
 // first sung line of the body: chords and directives stripped, section labels skipped
 function firstLyricLine(dir) {
   const { body } = splitChordpro(fs.readFileSync(lyricsPath(dir), "utf8"));
   for (const line of body.split("\n")) {
     const text = line.replace(/\[[^\]]*\]/g, "").trim();
-    if (!text || text.startsWith("{") || text.startsWith("#") || SECTION_LABEL.test(text)) continue;
+    if (!text || text.startsWith("{") || text.startsWith("#") || isSectionLabel(text)) continue;
     return text;
   }
   return "";

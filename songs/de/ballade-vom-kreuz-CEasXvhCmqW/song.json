@@ -50,16 +50,36 @@
     "status": "draft",
     "sections": [
       {
-        "label": "Refrain 1",
+        "label": "Einleitung",
         "lyric": 1
       },
       {
-        "label": "Refrain 2",
+        "label": "Strophe 1",
         "lyric": 2
+      },
+      {
+        "label": "Strophe 2",
+        "lyric": 3
+      },
+      {
+        "label": "Refrain 1",
+        "lyric": 4
+      },
+      {
+        "label": "Strophe 3",
+        "lyric": 5
+      },
+      {
+        "label": "Refrain 2",
+        "lyric": 6
       }
     ],
     "defaultOrder": [
+      "Einleitung",
+      "Strophe 1",
+      "Strophe 2",
       "Refrain 1",
+      "Strophe 3",
       "Refrain 2"
     ]
   },
