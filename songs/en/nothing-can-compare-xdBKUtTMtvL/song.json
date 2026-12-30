@@ -1,0 +1,84 @@
+{
+  "id": "xdBKUtTMtvL",
+  "title": "Nothing Can Compare",
+  "writer": "Rick Founds and Elton Smith",
+  "year": 2002,
+  "themes": "Praise, Comfort, Hope",
+  "key": "G",
+  "bpm": null,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": "Isaiah 40:10-18",
+  "license": "larry-holder",
+  "licenseVersion": "permissions",
+  "licenseUrl": "https://larryholdermusic.org/copyright.html",
+  "ccli": "3900350",
+  "status": "approved",
+  "submittedBy": "squlbh74qTW",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "license": "larry-holder",
+      "holder": "Rick Founds and Elton Smith"
+    },
+    "translation": null,
+    "tune": {
+      "license": "larry-holder",
+      "holder": "Rick Founds and Elton Smith"
+    },
+    "arrangement": {
+      "license": "larry-holder",
+      "holder": "Rick Founds and Elton Smith"
+    },
+    "recording": {
+      "license": "larry-holder",
+      "holder": "Rick Founds and Elton Smith"
+    },
+    "artwork": {
+      "license": "larry-holder",
+      "holder": "Rick Founds and Elton Smith"
+    }
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Verse 1",
+        "lyric": 1
+      },
+      {
+        "label": "Chorus",
+        "lyric": 2
+      },
+      {
+        "label": "Verse 2",
+        "lyric": 3
+      },
+      {
+        "label": "Repeat Chorus",
+        "lyric": 4
+      },
+      {
+        "label": "Ending",
+        "lyric": 5
+      }
+    ],
+    "defaultOrder": [
+      "Verse 1",
+      "Chorus",
+      "Verse 2",
+      "Repeat Chorus",
+      "Ending"
+    ]
+  },
+  "publishedKeys": [
+    "G"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}
