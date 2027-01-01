@@ -32,6 +32,18 @@
       "layer": "text"
     },
     {
+      "file": "tune.abc",
+      "url": null,
+      "acquired": null,
+      "sha256": "9afd5d0c20f1c94f9d96f98351fa6d536df248e798fcec1b713efd3b40e7f0c9",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Software draft from tune.mid and the lyrics (tools/draft_score.py); not yet checked by a musician",
+      "layer": "tune",
+      "obtainedVia": "generated"
+    },
+    {
       "file": "video.json",
       "url": null,
       "acquired": null,

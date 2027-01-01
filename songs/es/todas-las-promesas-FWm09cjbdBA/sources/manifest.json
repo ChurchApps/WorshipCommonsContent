@@ -61,6 +61,18 @@
       "evidence": "grants/hymnary-public-domain.txt"
     },
     {
+      "file": "tune.abc",
+      "url": null,
+      "acquired": null,
+      "sha256": "dfac1853bcbdeb41d9799e4cd863bab96d390abfeb1bcb29a68e6cd55ed3e0c6",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Software draft from tune.mid and the lyrics (tools/draft_score.py); not yet checked by a musician",
+      "layer": "tune",
+      "obtainedVia": "generated"
+    },
+    {
       "file": "tune.mid",
       "url": null,
       "acquired": null,

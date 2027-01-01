@@ -15,6 +15,10 @@ mark a pickup, so the bar lines can be shifted. We write a draft only when nothi
   meter/key  the MIDI states one time signature, and the last bass note is the tonic of its key
   barlines   the bar-line model is at least 80% sure of the pickup
   rhythm     every note sits on a sixteenth-note grid
+  ending     the last note falls on a strong beat
+
+When only count, verse2 or lineend fails, the draft is the melody alone with the verses printed below it, as long
+as the tune has .95 to 1.5 notes per syllable ("length"; more means the MIDI repeats, fewer means it lacks a part).
 
 tools/draft_score_eval.py measures both guesses against the hymns that already have a written score.
 Do not loosen a check to get more hymns through: run the eval first.
@@ -36,6 +40,7 @@ SUBTITLE = "Software draft from a MIDI file, not yet checked by a musician"
 # Passed the checks, but a person looked at the draft and was not convinced.
 HELD = {
     "ei7J7ohyB8-": "German word stress fits bar lines without the pickup the model chose",
+    "P-ZOLvCPy-W": "the long notes tie across every other bar line",
 }
 
 # ---------------------------------------------------------------- syllables
@@ -446,10 +451,11 @@ def syllables(lines, lang):
     return out
 
 
-def write_abc(song, mel, pickup, num, den, key, speller, verses, placed, lang):
-    """ABC text, or None. Verse 1 and every verse with its pattern go under the notes; the rest print below."""
-    under, below = [], []
-    for i, v in enumerate(verses):
+def write_abc(song, mel, pickup, num, den, key, speller, verses, choruses, placed, lang):
+    """ABC text, or None. Verse 1 and every verse with its pattern go under the notes; the rest print below.
+    Without a placement, all the words print below."""
+    under, below = [], [] if placed else verses[:1] + choruses[:1] + verses[1:]
+    for i, v in enumerate(verses if placed else []):
         if i == 0:
             toks = syllables(placed["sung"], lang)
             if toks is None:
@@ -461,7 +467,7 @@ def write_abc(song, mel, pickup, num, den, key, speller, verses, placed, lang):
         else:
             toks[0] = f"{i + 1}.~{toks[0]}"
             under.append(toks)
-    assert len(under[0]) == len(mel)
+    assert not placed or len(under[0]) == len(mel)
 
     bar, lead = round(num * 16 / den), round(pickup * 4)
     beam = 3 * 16 // den if num in (6, 9, 12) else 16 // den
@@ -521,7 +527,7 @@ def write_abc(song, mel, pickup, num, den, key, speller, verses, placed, lang):
     out[end] = out[end].rstrip(" |") + " |]"
 
     head = ["X: 1", f"T: {song['title']}", f"T: {SUBTITLE}", f"C: {song['writer']}", "S: tune.mid, The Cyber Hymnal (hymntime.com)",
-            "% Melody from the MIDI file. Word placement and bar lines worked out by tools/draft_score.py.",
+            "% Melody from the MIDI file. " + ("Word placement and bar" if placed else "Bar") + " lines worked out by tools/draft_score.py.",
             f"M: {num}/{den}", "L: 1/16"]
     if song.get("bpm"):
         head.append(f"Q: 1/4={song['bpm']}")
@@ -569,12 +575,18 @@ def draft(song_dir):
     verses, choruses = read_sections(song_dir)
     failed, placed = place_words(verses, choruses, mel, lang)
     if failed:
-        return None, failed
+        # The words cannot be placed, but the tune may still be safe to print with the verses below it.
+        if not verses:
+            return None, failed
+        sung = sum(sum(counts(x, lang)[1]) for x in verses[0][1] + (choruses[0][1] if choruses else []))
+        if not .95 <= len(mel) / sung <= 1.5:
+            return None, ["length"]
+        placed = None
     if len(meters) != 1:
         return None, ["meter"]
     (num, den), = meters
     bar = 4 * num / den
-    pickup, sure = find_pickup(mel, parts, bar, num, placed["ends"])
+    pickup, sure = find_pickup(mel, parts, bar, num, placed and placed["ends"])
     if sure < SURE:
         return None, ["barlines"]
 
@@ -588,12 +600,15 @@ def draft(song_dir):
         return None, ["key"]
 
     # the MIDI program lets the last note ring on: write it to the end of the last bar, less the pickup
-    left = bar - (mel[-1][0] - pickup) % bar - pickup
+    at = (mel[-1][0] - pickup) % bar
+    if at > .01 and not (num in (4, 6, 12) and abs(at - bar / 2) < .01):
+        return None, ["ending"]
+    left = bar - at - pickup
     mel[-1][1] = left if left > 0 else left + bar
     if any(abs(x * 4 - round(x * 4)) > .01 for s, d, _ in mel for x in (s, d)):
         return None, ["rhythm"]
     abc = write_abc(song, mel, pickup, num, den, (MINOR if minor else MAJOR)[fifths + 7],
-                    Speller(fifths, root, minor), verses, placed, lang)
+                    Speller(fifths, root, minor), verses, choruses, placed, lang)
     return (abc, []) if abc else (None, ["hyphenation"])
 
 

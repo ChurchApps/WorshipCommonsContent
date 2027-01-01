@@ -1,6 +1,7 @@
 """Measure tools/draft_score.py against the public domain hymns that already have a written score.
 
   python tools/draft_score_eval.py          # words: verse 1 and later verses; bar lines: 10-fold cross-validation
+  python tools/draft_score_eval.py --no-words   # bar lines without knowing where the lyric lines end
   python tools/draft_score_eval.py --fit    # also print WEIGHTS fitted on all of them
 
 Takes the melody from each tune.abc, hides its words and bar lines, lets the drafting code place them again, and
@@ -114,7 +115,7 @@ def main():
         (num, den), = meters
         bar = 4 * num / den
         (pickup, n), = collections.Counter(round(b % bar * 48) / 48 for b in bars).most_common(1)
-        rows = ds.bar_features([x[:3] for x in mel], [[x[:3] for x in p] for p in parts if p], bar, num, ends)
+        rows = ds.bar_features([x[:3] for x in mel], [[x[:3] for x in p] for p in parts if p], bar, num, None if "--no-words" in sys.argv else ends)
         if n >= .9 * len(bars) and pickup in [p for p, _ in rows]:
             data.append((np.array([f for _, f in rows]), [p for p, _ in rows].index(pickup), d.name))
     later = [r for r in later if r]

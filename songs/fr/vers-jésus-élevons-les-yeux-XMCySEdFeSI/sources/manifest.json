@@ -50,7 +50,7 @@
       "file": "lyrics.chordpro",
       "url": "http://web.archive.org/web/20191103064019/http://www.hymntime.com:80/tch/non/fr/v/e/r/j/verjesus.htm",
       "acquired": null,
-      "sha256": "e717832c13f871f73228a740cb3a13aebd3813aaf06cfaf69ca317b6634f8317",
+      "sha256": "d7bfcc7093119e3ab86b88037c1060e632508a25b9c9b41539423cb4db88773e",
       "licenseBasis": "cyber-hymnal",
       "original": false,
       "submittedBy": null,
@@ -59,6 +59,18 @@
       "license": "PD",
       "obtainedVia": "harvest",
       "evidence": "grants/cyber-hymnal-dedication.txt"
+    },
+    {
+      "file": "tune.abc",
+      "url": null,
+      "acquired": null,
+      "sha256": "1e11feba7e7f094d1e115839ad66dfb0221523aab0f69df16c1b1ecf7187e20f",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Software draft from tune.mid and the lyrics (tools/draft_score.py); not yet checked by a musician",
+      "layer": "tune",
+      "obtainedVia": "generated"
     },
     {
       "file": "tune.mid",

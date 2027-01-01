@@ -1,0 +1,16 @@
+X: 1
+T: When I Can Read My Title Clear
+T: Software draft from a MIDI file, not yet checked by a musician
+C: Isaac Watts
+S: tune.mid, The Cyber Hymnal (hymntime.com)
+% Melody from the MIDI file. Bar lines worked out by tools/draft_score.py.
+M: 4/4
+L: 1/16
+Q: 1/4=80
+K: G
+D4 | G4 G4 G2A2 B2G2 | E4 E4 E2D2 B,2D2 | G4 G4 B2A2 G2B2 |
+A12 B2c2 | d4 d4 d4 e2d2 | B4 B4 A4 G2A2 | B4 A2G2 D4 F4 |
+G12 |]
+W: Verse 1:
+W: When I can read my title clear to mansions in the skies,
+W: I bid farewell to every fear, and wipe my weeping eyes.

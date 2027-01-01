@@ -1,0 +1,29 @@
+X: 1
+T: Great Is Thy Faithfulness
+T: Software draft from a MIDI file, not yet checked by a musician
+C: Thomas Chisholm & William Runyan
+S: tune.mid, The Cyber Hymnal (hymntime.com)
+% Melody from the MIDI file. Bar lines worked out by tools/draft_score.py.
+M: 3/4
+L: 1/16
+Q: 1/4=72
+K: D
+F4 F4 F4 | F6 E2 E4 | G4 G4 G4 | G4 F8 |
+B4 c4 B4 | A6 G2 F4 | E4 F4 ^G4 | A12 |
+A4 B4 c4 | d6 c2 B4 | A4 G4 F4 | F4 E8 |
+B4 c4 d4 | d6 A2 A4 | F4 F4 E4 | D12 |
+A4 A4 E4 | G3F F8 | B4 B4 F4 | A3G G8 |
+A4 B4 c4 | d4 A4 B4 | c4 d4 B4 | A12 |
+A4 B4 c4 | d6 c2 B4 | A4 G4 F4 | F4 E8 |
+B4 c4 d4 | d6 A2 A4 | F4 G4 C4 | D12 |]
+W: Verse 1:
+W: Great is thy faithfulness, O God my Father —
+W: there is no shadow of turning with thee;
+W: thou changest not, thy compassions, they fail not:
+W: as thou hast been thou forever wilt be.
+W:
+W: Chorus:
+W: Great is thy faithfulness! Great is thy faithfulness!
+W: Morning by morning new mercies I see;
+W: all I have needed thy hand hath provided —
+W: great is thy faithfulness, Lord, unto me!

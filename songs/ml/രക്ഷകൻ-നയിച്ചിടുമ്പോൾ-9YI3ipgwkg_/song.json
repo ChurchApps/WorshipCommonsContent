@@ -48,5 +48,8 @@
   "parent": {
     "id": "QHAD_7fPvc8"
   },
-  "relationLabel": "Malayalam translation · tr. സൈമണ്‍ സഖറിയ, 2017"
+  "relationLabel": "Malayalam translation · tr. സൈമണ്‍ സഖറിയ, 2017",
+  "noInherit": [
+    "sources/tune.abc"
+  ]
 }

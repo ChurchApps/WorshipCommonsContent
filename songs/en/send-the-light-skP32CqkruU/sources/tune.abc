@@ -1,0 +1,26 @@
+X: 1
+T: Send the Light
+T: Software draft from a MIDI file, not yet checked by a musician
+C: Charles Gabriel
+S: tune.mid, The Cyber Hymnal (hymntime.com)
+% Melody from the MIDI file. Bar lines worked out by tools/draft_score.py.
+M: 4/4
+L: 1/16
+Q: 1/4=108
+K: G
+D3D | G4 G4 G3D G3A | B4 B4 B4 c3B | A12 B3A |
+G12 D3D | G4 G4 G3D G3A | B4 B4 B4 c3B | A12 B3A |
+G12 B3c | d8- d3e d3c | B4 B4 B4 c3B | A8- A3c B3A |
+B12 B3c | d8- d3e d3c | B4 B4 B4 c3B | A8- A3c B3A |
+G12 |]
+W: Verse 1:
+W: There's a call comes ringing o'er the restless wave:
+W: "Send the light! Send the light!"
+W: There are souls to rescue, there are souls to save:
+W: send the light! Send the light!
+W:
+W: Chorus:
+W: Send the light, the blessed gospel light —
+W: let it shine from shore to shore!
+W: Send the light, and let its radiant beams
+W: light the world forevermore.

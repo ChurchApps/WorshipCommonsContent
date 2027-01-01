@@ -50,7 +50,7 @@
       "file": "lyrics.chordpro",
       "url": "http://web.archive.org/web/20190917082705/http://www.hymntime.com/tch/non/es/o/h/e/r/ohermano.htm",
       "acquired": null,
-      "sha256": "abd513e4d18f1a8352b701f1da0875f60548c88119c9da8dbc8bd85039f7f0c0",
+      "sha256": "cd0cebb670fb0dbf640777f2542f386cc970f61723e4986868591c6387129c51",
       "licenseBasis": "cyber-hymnal",
       "original": false,
       "submittedBy": null,
@@ -59,6 +59,18 @@
       "license": "PD",
       "obtainedVia": "harvest",
       "evidence": "grants/cyber-hymnal-dedication.txt"
+    },
+    {
+      "file": "tune.abc",
+      "url": null,
+      "acquired": null,
+      "sha256": "f490fba3e440daf15c6706acadb27120e3c10dbb9e1bdc1cc1c648d083a9269d",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Software draft from tune.mid and the lyrics (tools/draft_score.py); not yet checked by a musician",
+      "layer": "tune",
+      "obtainedVia": "generated"
     },
     {
       "file": "tune.mid",
