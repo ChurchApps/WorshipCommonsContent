@@ -18,7 +18,7 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BUCKET = (process.env.WC_CONTENT_BUCKET || "s3://churchapps-content/commons").replace(/\/$/, "");
 const DIRS = ["songs", "writers", "licenses", "assets"];
 const FILES = ["catalog.json", "sources.json", "themes.json"];
-const EXCLUDE = ["*/.abc2xml-*", "*/.abc2xml-*/*", "*.log"];
+const EXCLUDE = ["*/.abc2xml-*", "*/.abc2xml-*/*", "*/.xml2abc-*", "*/.xml2abc-*/*", "*.log"];
 
 const [mode, ...flags] = process.argv.slice(2);
 if (!["pull", "push"].includes(mode)) {

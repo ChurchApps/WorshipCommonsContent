@@ -6,7 +6,8 @@
 //   node tools/generate.mjs songs/en                every English song
 //
 // Writes: output/composition/score.musicxml from sources/tune.abc (needs python — skipped
-// with a warning when absent; a score in sources/ wins and is left alone), sources.txt, attribution.txt,
+// with a warning when absent; a score in sources/ wins and is left alone), tune.abc from an uploaded
+// MusicXML score when the conversion matches it note for note, sources.txt, attribution.txt,
 // LICENSE.txt, slides.json, duration.json, chart.chordpro (a byte copy of the lyrics master until
 // the score-driven chart generator exists — files.md §3.2), chart.pdf (when the text
 // encodes), cover-thumb.webp. Leaves timing.json in place (needs the score pipeline).
@@ -23,7 +24,7 @@ import {
 } from "./lib.mjs";
 import { chartPdf } from "./generate/pdf.mjs";
 import { writeThumb, writeCover } from "./generate/thumb.mjs";
-import { scoreFor, midiFor, pythonAvailable } from "./generate/score.mjs";
+import { scoreFor, sheetFor, midiFor, pythonAvailable } from "./generate/score.mjs";
 import { estimateFromNotes } from "./generate/duration.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -94,6 +95,7 @@ export function generateSong(dir, { sources }) {
   const wrote = {};
 
   wrote.score = scoreFor(dir);
+  wrote.sheet = sheetFor(dir);
   wrote.midi = midiFor(dir);
   wrote.sources = writeIfChanged(out("sources.txt"), renderSourcesTxt(dir, song, sources));
   wrote.license = writeIfChanged(out("LICENSE.txt"), renderLicenseTxt(dir, song, sources));
@@ -196,10 +198,12 @@ export function generate(root = ROOT, arg) {
     err.code = "NOT_FOUND";
     throw err;
   }
-  const stats = { songs: 0, pdf: 0, skipPdf: 0, thumbs: 0, scores: 0, midis: 0, scoresFailed: 0, python: pythonAvailable() };
+  const stats = { songs: 0, pdf: 0, skipPdf: 0, thumbs: 0, scores: 0, sheets: 0, midis: 0, scoresFailed: 0, python: pythonAvailable() };
   const tally = r => {
     if (r.wrote.thumb) stats.thumbs++;
     if (["written", "unchanged", "source"].includes(r.wrote.score)) stats.scores++;
+    // a MusicXML upload that did not convert warns and goes without: it must not stop the other songs' publish
+    if (["written", "unchanged"].includes(r.wrote.sheet)) stats.sheets++;
     if (["written", "unchanged"].includes(r.wrote.midi)) stats.midis++;
     if (r.wrote.midi === "failed") stats.scoresFailed++;
     if (r.wrote.score === "failed") stats.scoresFailed++;
@@ -233,7 +237,7 @@ export function run(argv = process.argv.slice(2)) {
   const arg = argv.find(a => !a.startsWith("-"));
   try {
     const stats = generate(ROOT, arg);
-    console.log(`generate: ${stats.songs} songs, ${stats.pdf} chart.pdf, ${stats.skipPdf} pdf skipped (script not in the chart fonts), ${stats.thumbs} thumbs, ${stats.scores} scores, ${stats.midis} score.mid${stats.scoresFailed ? `, ${stats.scoresFailed} FAILED` : ""}`);
+    console.log(`generate: ${stats.songs} songs, ${stats.pdf} chart.pdf, ${stats.skipPdf} pdf skipped (script not in the chart fonts), ${stats.thumbs} thumbs, ${stats.scores} scores, ${stats.sheets} drawn from MusicXML, ${stats.midis} score.mid${stats.scoresFailed ? `, ${stats.scoresFailed} FAILED` : ""}`);
     if (!stats.python) console.warn("generate: python not found — new ABC files will not convert; existing conversions are still promoted (set PYTHON=...)");
     if (arg) console.log("next: python tools/pack/build.py " + arg + "  (required when sources/master/ has a granted mix)");
     return stats.scoresFailed ? 1 : 0;

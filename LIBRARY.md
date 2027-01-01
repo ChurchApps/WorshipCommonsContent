@@ -126,7 +126,7 @@ does not exist as far as the tools are concerned.
 | `lyrics.chordpro` | The **words**. Always present. Nothing in this repo rebuilds them |
 | `tune.abc` | A written score: an Open Hymnal SATB, or a hand transcription of the writer's `sheetPdf.pdf` (melody, chords, every verse) checked with `tools/check-abc-midi.py`. A parent's copy is shared by its translations |
 | `tune.mid` | Cyber Hymnal / HymnSite MIDI (pitch sketch, not a distributed score) |
-| `score.musicxml` | The notes, when someone gave them to us. Optional — `output/` holds the ABC conversion instead |
+| `score.musicxml` | The notes, when someone gave them to us. Also accepted as `score.xml`, `score.mxl` or `sheetPdf.*` with those endings (`UPLOADED_SCORES` in `tools/lib.mjs`). Optional — `output/` holds the ABC conversion instead. `score.mscz` and `score.ly` are kept and served, but nothing reads them |
 | `sheetPdf.pdf`, `*.ly` | Scanned or engraved sheet, plus LilyPond source when we have it. Served as-is, never re-engraved. To give the song a score, transcribe it into `tune.abc` |
 | `cover.webp` | The package image. Generated once (for an upload, from `art.*` by generate.mjs); kept, never regenerated |
 | `timing.json` | Lyric timings for karaoke. Hymns: `tools/harvest/generate-lyric-timings.py` (ABC+MIDI). Writer recordings: `tools/harvest/align-vocal-timings.py` (MP3 vocal) |
@@ -181,6 +181,7 @@ gitignored. Delete the folder and you lose nothing.
 | File | From |
 |---|---|
 | `composition/score.musicxml` | `sources/tune.abc`, via the vendored abc2xml. A score in `sources/` wins and this one is removed |
+| `composition/tune.abc` | An uploaded MusicXML score, redrawn as the ABC the site engraves (`tools/generate/xml2abc.py`). The ABC is converted back and compared with the upload: notes, lyrics, chord symbols, repeats and signatures. Any difference and it is not written. `sources/tune.abc` wins when there is one. The same step unpacks an `.mxl`, or a score under another name, into `composition/score.musicxml` |
 | `composition/chart.chordpro` | Copy of the lyrics, until a score-driven chart generator exists |
 | `composition/score.mid` | A copy of `sources/tune.mid` when the package has one. Otherwise music21 plays the score. A stem-sketch MIDI is left alone when the package has neither `tune.mid` nor `tune.abc` |
 | `composition/chart.pdf` | Chord chart in the original key: Courier when the text encodes as WinAnsi, else embedded Noto Sans Mono (Cyrillic, Latin Extended), else Malayalam shaped with HarfBuzz in Noto Sans Malayalam, chords placed over the shaped syllable. Other keys are transposed on demand. Chinese is skipped (no CJK font vendored) |
@@ -287,7 +288,7 @@ Run from the repo root. Run `validate` before every commit. There is no `require
 | Command | What it does | Installed software |
 |---|---|---|
 | `node tools/validate.mjs` | Schema and consistency checks. Exit 1 on errors | Node.js 18 or newer. No `npm install` in this repo |
-| `node tools/generate.mjs [folder]` | Rebuild `output/composition/` for one package, a language folder, a slug, or the whole library | Node.js 18+. Python 3 on PATH (`python`, or `PYTHON=`) for ABC → MusicXML; the step is skipped with a warning when Python is missing. The converter is vendored at `tools/vendor/abc2xml.py`. `pip install music21` to write `score.mid` when the package has no `sources/tune.mid`. `pip install uharfbuzz` for Malayalam `chart.pdf` (shaped by `tools/generate/shape.py`; skipped with a warning without it). `ffprobe` on PATH to take a length from `sources/master/` |
+| `node tools/generate.mjs [folder]` | Rebuild `output/composition/` for one package, a language folder, a slug, or the whole library | Node.js 18+. Python 3 on PATH (`python`, or `PYTHON=`) for ABC → MusicXML; the step is skipped with a warning when Python is missing. The converters are vendored at `tools/vendor/abc2xml.py` and `tools/vendor/xml2abc.py`. `pip install music21` to write `score.mid` when the package has no `sources/tune.mid`. `pip install uharfbuzz` for Malayalam `chart.pdf` (shaped by `tools/generate/shape.py`; skipped with a warning without it). `ffprobe` on PATH to take a length from `sources/master/` |
 | `node tools/generate-scores.mjs [folder]` | Score step only: `output/composition/score.musicxml` from this package's `sources/tune.abc` | Same Python and vendored abc2xml as `generate.mjs` |
 | `python tools/check-abc-midi.py <folder> [--track N]` | Proofread a hand-transcribed `tune.abc` against the melody track of `sources/tune.mid`: prints every pitch stretch where they differ. Unfolds `:\|` repeats, not D.C./D.S. | Python 3 with `mido` and `music21` |
 | `node tools/build-catalog.mjs` | Regenerate `catalog.json` from the folders. Follows a translation's `parent` link | Node.js 18+ |
