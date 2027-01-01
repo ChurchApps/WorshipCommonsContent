@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "textHash": "2d1399806e119676be5eca54afa3e518",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus of Nazareth is near to heal and free; welcome him before it is too late.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans son amour, Dieu vous réclame"
+      ],
+      "why": "God claims the broken in his love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Est-ce un Dieu visitant la terre?",
+        "C’est Celui qui vint partager"
+      ],
+      "why": "Suggests God visiting earth and sharing human misery.",
+      "otherReading": "Posed as a question and never directly answered."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Notre misère, et soulager",
+        "Il apporte la délivrance"
+      ],
+      "why": "People in misery need his deliverance.",
+      "otherReading": "Misery may mean suffering only, not sin."
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Il frappe, Il franchit notre seuil",
+        "De notre cœur, ouvrons la porte",
+        "Pour ceux qui refusent d’entendre"
+      ],
+      "why": "Jesus knocks first; people may open or refuse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Les cœurs meurtris par la souffrance",
+        "Recevez la paix de votre âme"
+      ],
+      "why": "Jesus shares misery and relieves suffering hearts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "L’aveugle aime entendre le cri"
+      ],
+      "why": "Alludes to Jesus healing the blind.",
+      "otherReading": "Refers to the Gospel story or spiritual blindness, not healing today."
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mais nul vos larmes n’essuiera",
+        "\"Trop tard, trop tard!\" sera le cri"
+      ],
+      "why": "Those who refuse will find it too late.",
+      "otherReading": "May warn of a lost opportunity, not final ruin."
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Sin, the cross and forgiveness",
+      "why": "Invites a response to Jesus without saying how he saves."
+    }
+  ],
+  "unlisted": []
+}

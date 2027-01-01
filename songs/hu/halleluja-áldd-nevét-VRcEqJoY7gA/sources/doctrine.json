@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "2f7c06dda7bf947060792097ec147dfc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers praise the Lord who died to save them, keeps them and gives undying life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mert méltó rá Urunk",
+        "Hogy nem hagy el!"
+      ],
+      "why": "The Lord is worthy and never abandons His own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Istennek zengjetek",
+        "Meghalt, hogy megmentsen"
+      ],
+      "why": "The Lord God praised is the one who died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Meghalt, hogy megmentsen",
+        "Hogy életünk legyen"
+      ],
+      "why": "He died to save us and give life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ő nyerte meg üdvünk",
+        "Ő a mi győzelmünk"
+      ],
+      "why": "He won our salvation and is our victory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ő nyerte meg üdvünk",
+        "Ki Benne hisz"
+      ],
+      "why": "He won salvation; whoever believes does not die.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ha Övé vagy, ne félj!",
+        "Ő Megtartód!"
+      ],
+      "why": "Those who are His need not fear; He keeps them.",
+      "otherReading": "Those who are His will certainly be kept."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ha rád tör nagy veszély",
+        "Hogy nem hagy el!"
+      ],
+      "why": "In danger, trust that He does not leave.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Testvérek, jöjjetek!"
+      ],
+      "why": "Brothers and sisters are called together to praise God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "És soha meg nem hal"
+      ],
+      "why": "Whoever believes in Him never dies.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

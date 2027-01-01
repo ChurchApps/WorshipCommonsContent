@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "a19fde496e56d6e7f731e9e5112c4ad2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ is the divine and only true Light who dispels sin, grief and unbelief in the soul.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christ, whose glory fills the skies",
+        "Till Thy mercy’s beams I see"
+      ],
+      "why": "Praises Christ's glory and mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christ, whose glory fills the skies",
+        "Fill me, Radiancy divine"
+      ],
+      "why": "Gives Christ divine glory and calls him divine radiance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Christ, the true, the only Light"
+      ],
+      "why": "Christ alone is the true Light.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pierce the gloom of sin and grief",
+        "Scatter all my unbelief"
+      ],
+      "why": "The soul sits in sin's gloom until Christ visits.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Till Thy mercy’s beams I see",
+        "Scatter all my unbelief"
+      ],
+      "why": "Christ's mercy gives light and removes unbelief.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "More and more Thyself display",
+        "Shining to the perfect day"
+      ],
+      "why": "Asks for Christ's increasing display in the soul.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

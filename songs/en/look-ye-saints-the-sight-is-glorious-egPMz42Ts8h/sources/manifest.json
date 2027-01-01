@@ -11,6 +11,16 @@
       "note": "Catalog audit notes and judgments; not a citable source"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "a384d21cb33d1e110bd1362174b14bb78e8772b0b29ab9f4ab877e69234c9d77",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "hymnary.json",
       "url": null,
       "acquired": null,
@@ -30,6 +40,16 @@
       "submittedBy": null,
       "note": "The words. Nothing in this repo rebuilds them",
       "layer": "text"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "44e03db1cab824b4d553e07fc5616bc754c1c85713d4241e9e384149a613d39a",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "tune.abc",

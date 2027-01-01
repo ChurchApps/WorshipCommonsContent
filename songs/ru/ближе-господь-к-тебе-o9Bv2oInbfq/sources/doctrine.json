@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "a20b3e943991bfebfdf7faf905b041e7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to be drawn nearer to the Lord through hardship, song and finally glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Твоей хвалой, Христос, плач заменю",
+        "Ближе, Господь, к Тебе"
+      ],
+      "why": "Christ is praised and addressed as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ближе, Господь, к Тебе, ближе к Тебе",
+        "Хотя б крестом пришлось подняться мне"
+      ],
+      "why": "Longing for closeness to God even at cost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "В пустыне странник я, и ночь темна",
+        "В скорби отрада мне"
+      ],
+      "why": "Comfort is found near God amid sorrow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Когда во славу Ты введешь меня"
+      ],
+      "why": "The singer expects to be brought into glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Когда во славу Ты введешь меня",
+        "Вечная радость мне"
+      ],
+      "why": "Eternal joy near the Lord after earthly life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Когда земную жизнь окончу я",
+        "Когда во славу Ты введешь меня"
+      ],
+      "why": "Glory appears to follow directly upon death.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

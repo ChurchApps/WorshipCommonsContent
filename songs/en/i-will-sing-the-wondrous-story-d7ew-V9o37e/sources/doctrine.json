@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "b4c05afb5dbf7908b963a0f04741389d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer celebrates Christ leaving glory to die on the cross, and singing with the saints in glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "how he left his home in glory"
+      ],
+      "why": "Christ existed in glory before coming to earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "the Christ who died for me",
+        "for the cross of Calvary"
+      ],
+      "why": "Christ's death is for the singer; sin is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "sing it with the saints in glory"
+      ],
+      "why": "Pictures the gathered communion of saints.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "with the saints in glory, gathered by the crystal sea"
+      ],
+      "why": "Expects to join the saints in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I will sing the wondrous story of the Christ"
+      ],
+      "why": "Singer commits to telling Christ's story.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

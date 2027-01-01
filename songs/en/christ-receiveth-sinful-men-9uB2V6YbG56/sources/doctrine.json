@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "8c4ed4abc9a1cc0df032b077c7f2171b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus receives sinners by grace, and this message should be made plain to everyone.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Sinners Jesus will receive",
+        "sound this word of grace to all"
+      ],
+      "why": "Christ is gracious and welcoming to sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christ receiveth sinful men",
+        "all who linger, all who fall"
+      ],
+      "why": "People are sinners needing to be received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "sound this word of grace to all",
+        "Christ receiveth sinful men"
+      ],
+      "why": "Acceptance of sinners is a matter of grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "who the heavenly pathway leave, all who linger, all who fall"
+      ],
+      "why": "Those who strayed are welcomed back; turning is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "sound this word of grace to all",
+        "make the message clear and plain"
+      ],
+      "why": "Commands telling the message to all.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

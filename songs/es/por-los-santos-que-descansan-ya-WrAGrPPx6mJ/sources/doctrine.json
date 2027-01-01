@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "b874fa16220b7923297d8f8bdd6291a2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Thanks Christ for departed saints, one in communion with believers still struggling and bound for eternal glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Cantando alegres a la Trinidad"
+      ],
+      "why": "Worship is addressed to the Trinity by name.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tú fuiste amparo, roca y defensor"
+      ],
+      "why": "Christ is refuge, rock and defender.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tu nombre, oh Cristo, hemos de alabar"
+      ],
+      "why": "Christ receives worship and is called King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Las huestes fieles llegarán al Rey"
+      ],
+      "why": "Christ reigns as King whom the faithful reach.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "La aurora eterna ya despuntará"
+      ],
+      "why": "Coming eternal dawn suggests the last day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "En la batalla, recio Capitán",
+        "Y cuando ruda la batalla es"
+      ],
+      "why": "Christ leads and strengthens believers in hard struggle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Oh bendecida y santa comunión",
+        "Un solo cuerpo, porque tuyos son"
+      ],
+      "why": "One body of saints belonging to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "La aurora eterna ya despuntará",
+        "Las huestes fieles llegarán al Rey"
+      ],
+      "why": "The faithful reach the King in an eternal dawn.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De los que aún luchan o en la gloria están",
+        "Hoy, por los santos que descansan ya"
+      ],
+      "why": "Departed saints are already in glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

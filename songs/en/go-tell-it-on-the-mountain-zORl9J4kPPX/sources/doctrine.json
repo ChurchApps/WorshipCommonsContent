@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "5ff63bde5a2ea3088b6faa3933d6908c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Tell everyone everywhere that Jesus Christ has been born.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "that Jesus Christ is born"
+      ],
+      "why": "States Christ's real birth; deity is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Go, tell it on the mountain",
+        "over the hills and everywhere"
+      ],
+      "why": "Commands telling the news of Christ everywhere.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

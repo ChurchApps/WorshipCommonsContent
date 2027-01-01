@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "textHash": "a0c9f1535ce543b1221b0d9a69f5a217",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's love is measureless and everlasting, giving his Son to reconcile and pardon sinners.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The love of God is greater far",
+        "How measureless and strong",
+        "God's love, so sure, shall still endure"
+      ],
+      "why": "The whole text praises God's boundless enduring love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "God gave His Son to win"
+      ],
+      "why": "Names Christ only as God's given Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "God gave His Son to win",
+        "And pardoned from his sin"
+      ],
+      "why": "God's gift of his Son brings reconciliation and pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When hoary time shall pass away",
+        "On rocks and hills and mountains call"
+      ],
+      "why": "Pictures the end, with prayerless people calling on the rocks.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The guilty pair, bowed down with care",
+        "Redeeming grace to Adam's race"
+      ],
+      "why": "Humanity is guilty and needs redeeming grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The guilty pair",
+        "Redeeming grace to Adam's race"
+      ],
+      "why": "Links human need to Adam's race and the guilty pair.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Redeeming grace to Adam's race",
+        "His erring child, He reconciled"
+      ],
+      "why": "Rescue comes from God's redeeming grace and initiative.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "His erring child, He reconciled"
+      ],
+      "why": "The pardoned person is called God's reconciled child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "His erring child, He reconciled",
+        "And pardoned from his sin"
+      ],
+      "why": "God pardons the erring, though turning is not described.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Redeeming grace to Adam's race"
+      ],
+      "why": "Redeeming grace is directed to Adam's race.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "It shall forevermore endure, The saints' and angels' song"
+      ],
+      "why": "Saints sing of God's love for evermore.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "men who here refuse to pray, On rocks and hills and mountains call"
+      ],
+      "why": "Those refusing to pray face dread at the end.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

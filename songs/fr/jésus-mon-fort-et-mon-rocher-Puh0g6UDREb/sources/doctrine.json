@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "textHash": "97f52bb2c5dd24999ff91cd83a73a4cb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is a mighty, loving Saviour whose grace forgives and whom the believer follows.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De ta puissance environné",
+        "Ta charité, Prince éternel",
+        "Ta douceur, ton amour"
+      ],
+      "why": "Power and unending love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ta grâce, ô Dieu, m’a pardonné",
+        "Ta parole O Saint d’Israël",
+        "Ta charité, Prince éternel"
+      ],
+      "why": "Jesus is addressed with titles of God",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ta grâce, ô Dieu, m’a pardonné",
+        "Je puis tout par la foi"
+      ],
+      "why": "Grace pardons; faith receives power",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ta grâce, ô Dieu, m’a pardonné"
+      ],
+      "why": "God forgives; repentance is not mentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et ton ciel est à moi",
+        "toujours tu seras"
+      ],
+      "why": "Confident heaven is already theirs",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Quel ennemi peut m’approcher"
+      ],
+      "why": "Unnamed enemy is powerless against Jesus",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O que je te suive pas à pas",
+        "Comme un docile agneau!"
+      ],
+      "why": "Prays to follow obediently",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jésus, notre consolation!",
+        "Sous ton bras protecteur"
+      ],
+      "why": "Jesus consoles and protects",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ta parole O Saint d’Israël",
+        "Jamais ne passera"
+      ],
+      "why": "God's word never passes away",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A ton heureux troupeau"
+      ],
+      "why": "Believers are Christ's flock",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Et ton ciel est à moi"
+      ],
+      "why": "Heaven belongs to the believer",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

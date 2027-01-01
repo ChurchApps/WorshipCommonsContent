@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "c4570990f734fa6140ad2f33537f2f48",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to become like the loving God who rejects no one and cares for the suffering.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hű és szent, jó Istenem",
+        "Jézus senkit el nem vet— Határtalan szeretet!"
+      ],
+      "why": "God is faithful, holy, good and boundlessly loving.",
+      "otherReading": "Rejecting no one could suggest all are finally saved."
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jézus senkit el nem vet"
+      ],
+      "why": "Jesus' welcome is praised within prayer to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Megmented a megtérőt",
+        "Szeretet ad életet"
+      ],
+      "why": "God's love saves and gives life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jöjj, tedd újjá a szívem.",
+        "Krisztusban a gyermeked!"
+      ],
+      "why": "Asks for a new heart and to be God's child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Megmented a megtérőt"
+      ],
+      "why": "God saves the one who turns to him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jézus senkit el nem vet"
+      ],
+      "why": "Jesus turns no one away; his death is unmentioned.",
+      "otherReading": "Jesus rejects none who come, without saying for whom he died."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Légy Te bennem látható, Lényem hozzád hasonló!",
+        "Szívem töltse szeretet!"
+      ],
+      "why": "Prays to grow into God's likeness and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Szenvedőknek vígasza, Szegényeknek oltalma.",
+        "Árvák sorsát ismered, Bajainkat megérted"
+      ],
+      "why": "God comforts and understands sufferers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Életen át jó utat Szent igéd fénye mutat."
+      ],
+      "why": "God's holy word guides through life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nézzem, hogy Te mit teszel, Általam is érd azt el!",
+        "Szenvedőknek vígasza, Szegényeknek oltalma"
+      ],
+      "why": "Asks to do God's work, which includes care for the poor.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A halálból kiragad, És örökre megmarad."
+      ],
+      "why": "God's love rescues from death and lasts for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

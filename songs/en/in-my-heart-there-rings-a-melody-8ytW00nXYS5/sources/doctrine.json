@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "textHash": "471e141a6c93b6e7b63465041ef5a620",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus gives the singer a heavenly song of love in the heart.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I have a song that Jesus gave me",
+        "'tis a melody of love"
+      ],
+      "why": "Jesus gives a song of love.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

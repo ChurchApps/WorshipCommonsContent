@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "textHash": "118e3e6045d8e592b72f40a9ed911ef3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Like Jacob, the singer wrestles with the crucified God-Man until learning that His name is Love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A szeretet lényeged, Neved",
+        "Szereteted határtalan!"
+      ],
+      "why": "Love is His very essence and name.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Az Isten-Emberrel győzök én",
+        "Szegek helye ott kezeden"
+      ],
+      "why": "Calls Him God-Man, with nail marks in His hand.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Éretted adtam éltemet!",
+        "Te vagy, ki haltál érettem?"
+      ],
+      "why": "The sinners' friend gave His life for me.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Szegek helye ott kezeden"
+      ],
+      "why": "The one who died is present with nail-marked hands.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A mennyből küldöd Lelkedet"
+      ],
+      "why": "The Redeemer sends His Spirit from heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "A mennyből küldöd Lelkedet"
+      ],
+      "why": "The Spirit is sent as strength fails.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A bűnösök barátja",
+        "Magamban én nem bízhatok!"
+      ],
+      "why": "Jesus is the friend of sinners; self cannot be trusted.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Kimondhatatlan kegyelem!",
+        "Hit által immár lát szemem"
+      ],
+      "why": "Sight and life come by grace through faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Alélt szívem életre kel!"
+      ],
+      "why": "The fainting heart comes alive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Hit által állok, s el nem engedlek",
+        "Ha elesek, Ő fölemel!"
+      ],
+      "why": "Own strength fails, yet the singer clings by faith.",
+      "otherReading": "Human strength contributes nothing at all."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "És biztonságban tart karod",
+        "A szívem el nem engeded"
+      ],
+      "why": "His arm holds securely and will not let go.",
+      "otherReading": "Believers will certainly be kept to the end."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A szenvedés rejt új reményt",
+        "Rád támaszkodva járhatok"
+      ],
+      "why": "Suffering hides hope; weakness is the secret of strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "És gyógyulást hoz sugara"
+      ],
+      "why": "The sun's rays bring healing, likely spiritual.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "S lesz boldog célba érkezés",
+        "Hol zeng feléd örök dicséret"
+      ],
+      "why": "A happy arrival where eternal praise sounds.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

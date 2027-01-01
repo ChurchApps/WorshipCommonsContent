@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "textHash": "5220a35d7c38b09149100968c91b0439",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Do not put off accepting salvation from Jesus, because death and judgment may come today.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Keserves lesz az ítélet",
+        "hogy Jézus hív!"
+      ],
+      "why": "Christ both judges and calls.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Keserves lesz az ítélet",
+        "Ha így szól majd: \"Nem ismerlek!\""
+      ],
+      "why": "Future judgment by Jesus; return itself not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hogy Krisztustól íly távol élj!",
+        "Elhárítod az életet?"
+      ],
+      "why": "Living far from Christ means refusing life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Megváltódnak így válaszolsz?",
+        "Siess, fogadd el üdvödet!"
+      ],
+      "why": "Hearers need a Redeemer and salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Siess, fogadd el üdvödet!"
+      ],
+      "why": "Salvation is something to accept.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Még ma jöjj! Ne halogasd"
+      ],
+      "why": "Urges coming to Jesus today; confession not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Halld végre meg, hogy Jézus hív!",
+        "Döntésed ne váltogasd!",
+        "Elhárítod az életet?"
+      ],
+      "why": "Jesus calls first; hearer can accept or refuse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A kárhozat örökre kár!",
+        "A kegyidő hamar lejár"
+      ],
+      "why": "Damnation is everlasting loss once grace time ends.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

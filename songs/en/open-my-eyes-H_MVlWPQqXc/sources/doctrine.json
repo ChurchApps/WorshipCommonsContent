@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "cb60b5b7ece5e1dd35bad63d391f0d46",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks someone for sight, love, closeness and guidance for a good future.",
+  "warnings": [
+    "Unclear who this is about. Never names God, Christ or Scripture."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I wanna feel your love surround"
+      ],
+      "why": "Loving presence desired",
+      "otherReading": "May address a human partner"
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Gonna need you to guide me",
+        "Pure innocence, calm gentleness like the beautiful dove"
+      ],
+      "why": "Guidance and dove lean toward the Spirit",
+      "otherReading": "Dove may be ordinary imagery"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I wanna hold your hand through the up and downs"
+      ],
+      "why": "Companionship through hardship",
+      "otherReading": "May address a human partner"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

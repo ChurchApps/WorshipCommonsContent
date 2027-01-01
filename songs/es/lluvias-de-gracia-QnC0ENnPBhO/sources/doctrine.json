@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "textHash": "d7ddc157df195f18f5abdc457d8d793d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Asks God to send the promised showers of grace, the Spirit with His gifts, peace and strength.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Cristo nos dio la promesa",
+        "Muestra, oh Dios, al creyente",
+        "lluvias del Consolador"
+      ],
+      "why": "God, Christ and the Comforter are named together.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "todo tu amor y poder",
+        "eres de gracia la fuente"
+      ],
+      "why": "God is loving, powerful and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "lluvias del Consolador",
+        "dones que os den fortaleza",
+        "dones del Consolador"
+      ],
+      "why": "The Comforter gives strength, peace and gifts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "dándonos pas y pureza",
+        "Obra en tus siervos piadosos"
+      ],
+      "why": "God works purity and virtue in His servants.",
+      "otherReading": ""
+    },
+    {
+      "claim": "spirit/continue",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "dándonos dones preciosos",
+        "dones del Consolador"
+      ],
+      "why": "Asks for the Spirit's gifts now.",
+      "otherReading": "Gifts may be zeal, virtue and courage, not tongues or prophecy."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "175b2905af5777dbd5f34c07cdeaa4fe",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Church adores Jesus, the eternal Son and God our Saviour, enthroned at the Father's right hand.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tu sièges, ô Jésus, à la droite du Père",
+        "De la Divinité plénitude ineffable!"
+      ],
+      "why": "The Son is fully divine yet distinct from the Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De puissance et d’amour trésor inépuisable!"
+      ],
+      "why": "Describes inexhaustible power and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De la Divinité plénitude ineffable!",
+        "Fils éternel! Fils éternel!",
+        "Ô Dieu Sauveur! Ô Dieu Sauveur!"
+      ],
+      "why": "Jesus is eternal Son, fullness of deity and God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu sièges, ô Jésus, à la droite du Père",
+        "Revêtu de pouvoir, de gloire et de lumière"
+      ],
+      "why": "Jesus sits at the Father's right hand.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ô Jésus, dans ta paix, ton Église chérie"
+      ],
+      "why": "The Church is Christ's own and beloved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Prosterné devant toi, te rend obéissance"
+      ],
+      "why": "Hearts offer Christ obedience.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

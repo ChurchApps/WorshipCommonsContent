@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "b5823a8894c24b802305b685fdd94f06",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer crowns Jesus as King and asks to keep remembering His suffering and love at Calvary.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "lest I forget thy love for me"
+      ],
+      "why": "Christ's love for the singer is remembered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "King of my life, I crown thee now — thine shall the glory be",
+        "lest I forget Gethsemane, lest I forget thine agony"
+      ],
+      "why": "Gives Him glory as King and recalls real human agony.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "lest I forget thy love for me, lead me to Calvary"
+      ],
+      "why": "Calvary shows love for me; sin is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "King of my life, I crown thee now"
+      ],
+      "why": "Addresses Christ as present King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "King of my life, I crown thee now"
+      ],
+      "why": "Yields one's life to Christ's rule.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

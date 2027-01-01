@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "textHash": "3d303304655499c50127add5f9f11881",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "With the angels, people offer their God-given art, voices and hearts to the Trinity who delights in His works.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Father, Son, and Holy Spirit, blessed Trinity"
+      ],
+      "why": "Names the three persons as Trinity",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "and confess Thee Lord of might",
+        "Lord, we know Thy love rejoices o'er each work of Thine"
+      ],
+      "why": "God is mighty and loving",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thou didst ears and hands and voices for Thy praise combine",
+        "Thy love rejoices o'er each work of Thine"
+      ],
+      "why": "God made people and their abilities",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Can it be that Thou regardest songs of sinful man"
+      ],
+      "why": "Humanity is called sinful",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hearts and minds, and hands and voices, in our choicest melody"
+      ],
+      "why": "Worshippers offer their whole selves",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Craftsman's art and music's measure for Thy pleasure didst design",
+      "note": "Art and music are designed by God for worship"
+    }
+  ]
+}

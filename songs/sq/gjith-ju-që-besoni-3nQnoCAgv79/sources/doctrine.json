@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "textHash": "a6cfaae9065c8818464e854aa7013511",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A call to adore Jesus, true God and incarnate Word, born of a virgin at Bethlehem for sinners.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Fjala e Atit sot ësht’ mishëruar",
+        "Vërtet Perëndia"
+      ],
+      "why": "The Father's Word is truly God; the Spirit is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ty që kaq na deshe",
+        "Lavdi në qiell i qoftë Perëndisë"
+      ],
+      "why": "Christ loved us greatly; God is glorified.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vërtet Perëndia",
+        "Prej një virgj’reshe k’tu në botë erdhi",
+        "Fjala e Atit sot ësht’ mishëruar"
+      ],
+      "why": "True God became flesh, born of a virgin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Që t’shkojnë ta kërkojnë shpëtimtarin tonë"
+      ],
+      "why": "Jesus is our Saviour; exclusivity is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Për ne, mëkatarët, ke lindur ti"
+      ],
+      "why": "We are sinners for whom Christ was born.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Prej një virgj’reshe k’tu në botë erdhi"
+      ],
+      "why": "Jesus' mother is a virgin; she is unnamed.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Porsi një njeri pa mëkat e pa faj",
+      "note": "Christ is a human without sin or guilt."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "textHash": "c96638781c7bbe79f00092b3533922b8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In trouble, remembering the Lord's mercies drives away doubt and brings comfort and praise.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Вспомни, сколько милости Господь явил",
+        "Вспомни, как Он щедро наделил"
+      ],
+      "why": "The Lord is merciful and generous",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "на Христа взирай",
+        "В памяти все милости Его храни"
+      ],
+      "why": "Calls believers to look to Christ and remember",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Если в бурях жизни дух твой удручён",
+        "Силою Его все скорби побеждай",
+        "Всякую нужду восполнит Сам Господь"
+      ],
+      "why": "Believers face sorrow and God's power sustains",
+      "otherReading": "Could promise that every want is met"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Вспомни: есть сокровище на небеси!"
+      ],
+      "why": "Treasure awaits in heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

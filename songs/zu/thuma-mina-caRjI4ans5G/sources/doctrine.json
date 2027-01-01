@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "34023c758c5cc020207dfcc835ee4dc5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer asking Jesus to send and lead the singer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "thuma mina, thuma mina, Somandla"
+      ],
+      "why": "Somandla addresses the Lord as Almighty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "thuma mina, thuma mina, Somandla",
+        "Send me, Jesus, send me, Jesus"
+      ],
+      "why": "The same prayer addresses the Almighty and Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lead me, Jesus, lead me, Jesus"
+      ],
+      "why": "Offers a life led by Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Send me, Jesus, send me, Jesus"
+      ],
+      "why": "Asks to be sent by Jesus.",
+      "otherReading": "Sending may be for service in general."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

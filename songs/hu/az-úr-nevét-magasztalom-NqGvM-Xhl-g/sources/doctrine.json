@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "textHash": "2dd7eedf2e48c8a47dddc00e13f41a89",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The one glorious God is praised; His word upholds weak faith and His grace finishes its work.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Az Úr felséges és dicső",
+        "Jobbjában van mentő erő!"
+      ],
+      "why": "God is majestic, glorious, wise and saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mit elkezdett a kegyelem"
+      ],
+      "why": "Grace begins and completes the work.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bevégzi Ő, vallom, hiszem",
+        "Kegyelme soha nem feled!"
+      ],
+      "why": "What grace began, He will finish.",
+      "otherReading": "May only express trust in God's faithfulness."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "A gőgös szívet megveti",
+        "Alázatost fölemeli"
+      ],
+      "why": "God rejects pride and lifts the humble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ha tenger bajjal küszködök",
+        "Igéd oly hűen bátorít"
+      ],
+      "why": "God's word encourages amid seas of trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mit ígéd Rólad megmutat",
+        "Az minden múlót meghalad"
+      ],
+      "why": "God's word reveals Him and surpasses all that passes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Szent háza vonzza szívemet"
+      ],
+      "why": "God's holy house draws the singer and gives His message.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Más Isten nincs, ezt jól tudom",
+      "note": "States there is only one God, without naming the Trinity."
+    },
+    {
+      "quote": "Dicséri Őt angyalsereg",
+      "note": "Angels praise God."
+    }
+  ]
+}

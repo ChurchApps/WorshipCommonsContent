@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "1009d3aec32c3e94d2c3bdf0bc1fdd59",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Those who patiently sow kindness will one day rejoice in a harvest.",
+  "warnings": [
+    "Unclear who this is about. God is never named or addressed; the imagery is biblical."
+  ],
+  "claims": [
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "waiting for the harvest and the time of reaping"
+      ],
+      "why": "Harvest is a biblical picture of the last day.",
+      "otherReading": "May mean only visible results of present work."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sowing in the morning, sowing seeds of kindness"
+      ],
+      "why": "Commends steady, loving conduct.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "we shall come rejoicing, bringing in the sheaves"
+      ],
+      "why": "Sheaves commonly picture people gathered to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "sowing seeds of kindness"
+      ],
+      "why": "Commends persistent kindness to others.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "we shall come rejoicing, bringing in the sheaves"
+      ],
+      "why": "Future joyful homecoming leans toward heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

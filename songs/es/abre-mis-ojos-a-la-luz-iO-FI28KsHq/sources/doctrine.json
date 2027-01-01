@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "textHash": "864e2657d0de6f7cd7566049d75e84aa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to Jesus and the Spirit for light, holiness, courage and strength to proclaim the Saviour to the world.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tu rostro quiero ver, Jesús",
+        "Llena mi ser, Espíritu Consolador"
+      ],
+      "why": "Jesus and the Spirit are both prayed to; no Father named.",
+      "otherReading": "Jesus and the Spirit are addressed without clear distinction."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Más de tu amor y gran poder",
+        "Pon en mi corazón tu bondad"
+      ],
+      "why": "God's love, goodness and power are named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Que tú viniste a rescatar",
+        "Oh, mi bendito Salvador"
+      ],
+      "why": "Jesus came to rescue and is prayed to as Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mi guía sé, Espíritu Consolador",
+        "Llena mi ser, Espíritu Consolador",
+        "Mi mano ten, Espíritu Consolador"
+      ],
+      "why": "The Spirit guides, fills, comforts and holds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Que tú viniste a rescatar",
+        "Oh, mi bendito Salvador"
+      ],
+      "why": "Jesus is the rescuer proclaimed to all the world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Al más perdido pecador"
+      ],
+      "why": "Sinners are lost and need rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Y a todo el mundo proclamar",
+        "Al más perdido pecador"
+      ],
+      "why": "Rescue for the worst sinner is proclaimed to everyone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Y hazme en la lucha, vencedor"
+      ],
+      "why": "Mentions a struggle to win, without naming an enemy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Y dame paz y santidad",
+        "Consagro a ti mi frágil ser",
+        "Tu voluntad yo quiero hacer"
+      ],
+      "why": "Asks for holiness and offers obedience.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sé tú mi escondedero fiel",
+        "Dame tu gracia para triunfar"
+      ],
+      "why": "God is refuge and strength in struggle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Abre mi oído a tu verdad"
+      ],
+      "why": "Seeks to hear God's truth; Scripture is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Y a todo el mundo proclamar",
+        "La mies es mucha, ¡oh Señor!"
+      ],
+      "why": "The singer offers to proclaim Christ to all the world.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

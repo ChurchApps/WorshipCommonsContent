@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "textHash": "ef0812897815f574ddb180f2119fb92f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An evening prayer asking the Father and Jesus for protection, forgiveness, growth in goodness and heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Oh, how good Thou art to me!",
+        "Thou wilt love me to the end"
+      ],
+      "why": "God is good and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, Savior, wash away All that has been wrong today"
+      ],
+      "why": "Jesus is prayed to as the forgiving Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thou didst die that I might live"
+      ],
+      "why": "His death gives life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "wash away All that has been wrong today"
+      ],
+      "why": "The singer does wrong and needs cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jesus, Savior, wash away All that has been wrong today"
+      ],
+      "why": "Admits wrong and asks forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thou wilt love me to the end"
+      ],
+      "why": "Confidence in Christ's lasting love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Help me every day to be Good and gentle, more like Thee",
+        "Let me love Thee more and more"
+      ],
+      "why": "Asks help to become like Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Help me every day to be Good and gentle",
+        "Let my near and dear ones be Always near and dear to Thee"
+      ],
+      "why": "Gentleness and prayer for loved ones.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Oh, bring me and all I love To Thy happy home above"
+      ],
+      "why": "Hopes for God's home above.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

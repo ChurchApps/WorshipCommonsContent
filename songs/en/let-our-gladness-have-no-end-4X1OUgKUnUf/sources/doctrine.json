@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "85d0f643d348343a629fb3357f1637a2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians rejoice without end because God's Son became flesh to save us.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Into flesh is made the Word",
+        "For to earth did Christ descend",
+        "He, our refuge and our Lord"
+      ],
+      "why": "The Word, God's Son, came down and became flesh.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "gave us Christ, His Son, to save us"
+      ],
+      "why": "People needed saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "gave us Christ, His Son, to save us"
+      ],
+      "why": "Salvation comes as God's gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He, our refuge and our Lord"
+      ],
+      "why": "Christ is a refuge for His people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "From the branch of Jesse grows"
+      ],
+      "why": "Christ comes from Israel's royal line.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

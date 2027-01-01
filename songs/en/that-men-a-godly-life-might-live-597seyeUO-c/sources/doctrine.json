@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "63c86aae6ae40545f6fa66ad9ef8f27c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Ten Commandments were given by God so people would live godly lives, trusting His mercy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "On My great mercy venture thee",
+        "Have mercy, Lord"
+      ],
+      "why": "God is described as merciful and worth trusting.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Have mercy, Lord"
+      ],
+      "why": "A plea for mercy suggests need of grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "On My great mercy venture thee"
+      ],
+      "why": "Calls for reliance on God's mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That man a godly life might live, God did these ten commandments",
+        "Keep hand and heart from labor free, That God may so work in thee"
+      ],
+      "why": "Commands are given for godly living, with God working within.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "God did these ten commandments give By His true servant Moses",
+        "praise not aught as good and true But what God doth say and do"
+      ],
+      "why": "God's commands come from God and define what is true.",
+      "otherReading": ""
+    },
+    {
+      "claim": "day/sunday",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Hallow the day which God hath blest"
+      ],
+      "why": "A weekly rest day is kept holy; no day is named.",
+      "otherReading": "Could mean the seventh-day Sabbath still binds."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Give to thy parents honor due",
+        "help them when their strength decays"
+      ],
+      "why": "Care for ageing parents is commanded.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

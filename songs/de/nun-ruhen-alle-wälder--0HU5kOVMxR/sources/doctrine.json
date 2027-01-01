@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "868cbe2946983fb9f19c5bf43df46fba",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An evening hymn entrusting the sleeper to Jesus, hoping for heavenly glory and protection from Satan.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Gott lass’ euch ruhig schlafen",
+        "Stell’ euch die güldnen Waffen"
+      ],
+      "why": "God is trusted as a caring, powerful protector.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Was eurem Schöpfer wohlgefällt"
+      ],
+      "why": "God is called the Creator of those who sing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O Jesu, meine Freude",
+        "Mein Jesus, meine Wonne"
+      ],
+      "why": "Jesus is prayed to for protection, as God is.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Will Satan mich verschlingen",
+        "Dies Kind soll unverletzet sein"
+      ],
+      "why": "Satan threatens, but Jesus' protection is stronger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Auf, auf, ihr sollt beginnen",
+        "Was eurem Schöpfer wohlgefällt"
+      ],
+      "why": "Singers should do what pleases the Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mein Gott aus diesem Jammertal"
+      ],
+      "why": "Life is a vale of sorrow from which God calls.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wird Christus mir anlegen",
+        "Den Rock der Ehr’ und Herrlichkeit"
+      ],
+      "why": "Christ will clothe the believer with glory after mortality.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

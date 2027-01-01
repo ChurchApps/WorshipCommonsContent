@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "textHash": "b24577703a34c3aadec8157b3b5c5727",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Father's word is delight, guide, truth and support that brings peace and enables obedience through His grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "En tu gracia fuerza hallé",
+        "Tu verdad es mi sostén"
+      ],
+      "why": "God is gracious and true.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Padre, tu palabra es",
+        "Con filial solicitud"
+      ],
+      "why": "The singer relates to God as a child to Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Prendas fieles de salud"
+      ],
+      "why": "God's sayings are faithful pledges of salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Si obediente oí tu voz",
+        "En tu gracia fuerza hallé",
+        "Por tus sendas caminé"
+      ],
+      "why": "Obedience is made possible by God's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Y destila calma y bien",
+        "Cuando asalta la aflicción"
+      ],
+      "why": "God's truth gives calm when affliction strikes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Padre, tu palabra es",
+        "Norte y guía da al mortal",
+        "Tu verdad es mi sostén"
+      ],
+      "why": "God's word is His true, guiding voice.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

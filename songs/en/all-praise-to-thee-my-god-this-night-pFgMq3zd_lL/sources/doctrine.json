@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "textHash": "b18339ff7814e30df8a4ff7a6471d0de",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An evening prayer for protection, forgiveness through God's Son, and readiness for death and judgment.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Keep me, O keep me, King of kings",
+        "Beneath Thine own almighty wings"
+      ],
+      "why": "God is almighty king and protector.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Forgive me, Lord, for Thy dear Son"
+      ],
+      "why": "Forgiveness is for the Son's sake; death not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Rise glorious at the judgment day"
+      ],
+      "why": "Expects resurrection and judgment; Christ's coming unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The ill that I this day have done"
+      ],
+      "why": "The singer admits daily wrongs needing forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Forgive me, Lord, for Thy dear Son"
+      ],
+      "why": "Pleads the Son, not personal merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Forgive me, Lord, for Thy dear Son, The ill that I this day have done"
+      ],
+      "why": "Confesses the day's sins and asks forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "No pow'rs of darkness me molest"
+      ],
+      "why": "Asks God's protection from dark powers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To serve my God when I awake",
+        "Teach me to live, that I may dread"
+      ],
+      "why": "Asks help to live rightly and serve God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "That with the world, myself, and Thee, I, ere I sleep, at peace may be"
+      ],
+      "why": "Seeks peace with others as well as God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rise glorious at the judgment day"
+      ],
+      "why": "Hopes for a glorious resurrection life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

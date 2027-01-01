@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "d495739e4ad30377ebc92ebc86fb8e28",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God the Son became man, descended as Servant and died for a lost world.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dieu se fait homme: ô saint mystère!",
+        "Le Fils de Dieu, le Créateur,"
+      ],
+      "why": "States the incarnation of God the Son directly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Le Fils de Dieu, le Créateur,"
+      ],
+      "why": "The Son is named as Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Le Fils de l’homme offre sa vie",
+        "Et meurt pour un monde perdu!"
+      ],
+      "why": "He offers his life for the lost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Et meurt pour un monde perdu!"
+      ],
+      "why": "The death is for a lost world.",
+      "otherReading": "World may mean people of every kind."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Amour impossible à comprendre,",
+        "Ce grand amour qui s’humilie,"
+      ],
+      "why": "Christ's coming shows immeasurable love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vers nous, pécheurs, voulut descendre",
+        "Et meurt pour un monde perdu!"
+      ],
+      "why": "We are sinners and the world is lost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Le Fils de Dieu, le Créateur,"
+      ],
+      "why": "The Son of God is himself Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Que son peuple adore à genoux!"
+      ],
+      "why": "Worshippers are called his people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

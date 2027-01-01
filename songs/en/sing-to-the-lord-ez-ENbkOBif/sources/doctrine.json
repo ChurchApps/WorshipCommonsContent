@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "textHash": "541f5839462f62a792fc137852ff93e3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers are united in one faith and Lord, praising Jesus who lives in them and following his will.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "One God we’re thinking of"
+      ],
+      "why": "Affirms one God, without naming the persons.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Praise the Lord for His mighty deeds!"
+      ],
+      "why": "God acts with might.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Praise the Lord! Jesus is His Name"
+      ],
+      "why": "The Lord being praised is Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Praise the Lord that He lives in me!"
+      ],
+      "why": "God dwells within the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Praise the Lord that He lives in me!"
+      ],
+      "why": "Christ lives in the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "So we’ll follow all our days",
+        "Oh Lord to us impart"
+      ],
+      "why": "Asks for God's will in order to follow it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "One faith, One love",
+        "We lift our voices in one accord"
+      ],
+      "why": "Believers are united in one faith and Lord.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "969efeaf25b85de84b3f6ee35a789572",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's love and promises remain sure even when he cannot be seen, heard or felt.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Your love remains the same",
+        "You're boundless love endures!"
+      ],
+      "why": "God's love is constant and boundless.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And struggling to tune my heart to Yours"
+      ],
+      "why": "Singer seeks a heart aligned with God's.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "But I know You're listening to me"
+      ],
+      "why": "Confident of God's attention despite feelings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The world around me crumbles",
+        "You are there to dust me off again"
+      ],
+      "why": "God upholds the singer in trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Standing on Your Word, standing on Your Word",
+        "And on Your promises"
+      ],
+      "why": "God's Word is a trustworthy foundation.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "4f8abfef64be8c1f0d5fb700a73af233",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's city is glorious, its people are born in her, and all joy springs from God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "City, O City, O City of God",
+        "glorious things are spoken of you"
+      ],
+      "why": "Psalm 87's Zion, God's own city and people.",
+      "otherReading": "May refer only to historic Jerusalem."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "This one and that one were born in her"
+      ],
+      "why": "Birth in God's city suggests belonging to God's people.",
+      "otherReading": "May mean only citizenship in Zion."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All my springs of joy are in You"
+      ],
+      "why": "God is the source of all joy.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

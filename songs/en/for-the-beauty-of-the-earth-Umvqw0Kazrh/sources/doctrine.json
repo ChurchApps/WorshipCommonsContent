@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "25295ad320fdc6e44c5ad54a8f87f3eb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Thanks are given to the Lord of all for creation, human love and the church.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "for the love which from our birth over and around us lies"
+      ],
+      "why": "God's love surrounds us from birth",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "For the beauty of the earth, for the glory of the skies",
+        "Lord of all, to thee we raise"
+      ],
+      "why": "Thanks God for the natural world as His gift",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For Thy Church, that evermore Lifteth holy hands above,"
+      ],
+      "why": "The church belongs to God and worships Him",
+      "otherReading": "\"Pure sacrifice of love\" could be heard as the Eucharist"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Friends on earth and friends above"
+      ],
+      "why": "Friends who have died are in heaven",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "friends above, For"
+      ],
+      "why": "Speaks of departed friends as above now",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

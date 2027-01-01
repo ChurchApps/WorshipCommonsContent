@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "635b6d41b6968c5c906b2960f875a19b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God comforts His people with pardon and calls everyone to repent and prepare for His coming reign.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "As befits His holy reign",
+        "Comfort those who sit in darkness"
+      ],
+      "why": "God reigns in holiness and comforts mourners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/never-judges",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "All that well deserved His anger"
+      ],
+      "why": "Sin truly deserves God's anger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Bidding all men to repentance",
+        "Blotting out each dark misdeed"
+      ],
+      "why": "All are called to repent and need pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bidding all men to repentance, Since the kingdom now is here",
+        "Yea, her sins our God will pardon"
+      ],
+      "why": "God calls for repentance and pardons sins.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Let your hearts be true and humble",
+        "O that warning cry obey!"
+      ],
+      "why": "Calls for obedience and humble hearts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "She has suffered many a day, Now her griefs have passed away",
+        "Mourning 'neath their sorrow's load"
+      ],
+      "why": "God comforts His suffering people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That His Word is never broken"
+      ],
+      "why": "God's Word is wholly reliable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Comfort, comfort ye My people"
+      ],
+      "why": "God calls a people His own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Comfort, comfort ye My people",
+        "Speak ye to Jerusalem Of the peace that waits for them"
+      ],
+      "why": "God addresses Jerusalem as His people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

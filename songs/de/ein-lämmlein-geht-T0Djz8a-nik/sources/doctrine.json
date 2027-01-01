@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "textHash": "3d7a1eded94b0d2dc6bf9cbffccc1b62",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the Lamb willingly bears the world's sin and God's wrath, and his blood brings believers to glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ja, Vater, ja, von Herzensgrund",
+        "Gott seinen Sohn abzwingen"
+      ],
+      "why": "Father and Son are distinct; Spirit not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Wunderlieb’, o Liebesmacht",
+        "Die Straf’ ist schwer, der Zorn ist gross"
+      ],
+      "why": "God's love and wrath against sin both appear.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Gott seinen Sohn abzwingen",
+        "Vor dem die Felsen springen",
+        "Angst, Wunden, Striemen"
+      ],
+      "why": "God's mighty Son truly suffers and dies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ein Lämmlein geht und trägt die Schuld",
+        "Die Sünden aller Sünder",
+        "Durch Sterben und durch Bluten"
+      ],
+      "why": "The Lamb carries sin and frees by dying.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Zur Straf’ und Zornesruten",
+        "Die Straf’ ist schwer, der Zorn ist gross",
+        "Leg’ auf, ich will dir’s tragen"
+      ],
+      "why": "The Son takes the punishment and wrath sinners faced.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Was schadet mir des Todes Gift?"
+      ],
+      "why": "Death's poison can no longer harm.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "trägt die Schuld\nDer Welt und ihrer Kinder",
+        "Die Sünden aller Sünder"
+      ],
+      "why": "The whole world carries guilt needing removal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Und was du mir zugut getan",
+        "So soll dies Blut mein Purpur sein"
+      ],
+      "why": "Christ's blood, not merit, clothes the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dein Blut, das ist mein Leben",
+        "Als eine wohlgeschmückte Braut"
+      ],
+      "why": "Life comes from Christ; believer is his bride.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "trägt die Schuld\nDer Welt und ihrer Kinder",
+        "Die Sünden aller Sünder"
+      ],
+      "why": "Bears the sins of all sinners and the world.",
+      "otherReading": "World and sinners could be general, not a scope claim."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Und Heiland meiner Seelen",
+        "So bist du dann mein Anker"
+      ],
+      "why": "Confident that Christ is personal Saviour and anchor.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mich selbst auch dir zu aller Zeit\nZum Freudenopfer bringen"
+      ],
+      "why": "Believer offers whole life in thankful devotion.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "So find’ ich bei dir meine Ruh’",
+        "So bist du dann mein Anker"
+      ],
+      "why": "Christ gives rest and holds firm in pain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In deines Reiches Freuden",
+        "An deiner Seite stehen"
+      ],
+      "why": "Believer will enter the kingdom beside Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

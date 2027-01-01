@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "e3918ca2ad1db2b291db8f44933a70a2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ's suffering and death were for sinners, bearing the pain and wrath the singer deserved.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Look on me with Thy favor, vouchsafe to me Thy grace",
+        "Have mercy, I implore Thee"
+      ],
+      "why": "The Lord is sought for favor, grace and mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "mighty worlds shall fear Thee and flee before",
+        "hath robbed Thee of Thy life",
+        "o sacred head, what glory, what bliss till now was thine"
+      ],
+      "why": "Glorious Lord truly suffers and dies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "What Thou, my Lord, hast suffered, was all for sinners' gain",
+        "My burden in Thy Passion, Lord, Thou hast borne for me"
+      ],
+      "why": "His suffering bears sinners' burden.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Mine, mine was the transgression, but Thine the deadly pain",
+        "'Tis I deserve Thy place",
+        "wrath were my rightful lot"
+      ],
+      "why": "He takes the place and penalty the singer deserved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "mighty worlds shall fear Thee and flee before Thy glance"
+      ],
+      "why": "Worlds will one day flee before Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mine, mine was the transgression",
+        "it was my transgression which brought this woe"
+      ],
+      "why": "The singer owns personal guilt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Look on me with Thy favor, vouchsafe to me Thy grace"
+      ],
+      "why": "Grace is asked for, not earned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "it was my transgression which brought this woe",
+        "Have mercy, I implore Thee; Redeemer, spurn me not"
+      ],
+      "why": "Confesses transgression and pleads for mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I joy to call thee mine"
+      ],
+      "why": "Claims Christ as own.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

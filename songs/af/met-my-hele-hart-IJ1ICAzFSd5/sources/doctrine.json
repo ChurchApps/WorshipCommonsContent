@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "textHash": "5c0ccd6e773302b48fd95f323357e90c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer praises God, Redeemer and Father, for grace, atonement at the cross, freedom and eternal life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "My Verlosser en Vader wat ek ken"
+      ],
+      "why": "Names God as Father and Redeemer.",
+      "otherReading": "Could blur the Father and the Son into one person."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "U Heer my God is oral oor",
+        "Omring deur U liefde weet ek U is daar"
+      ],
+      "why": "God is loving and present everywhere.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Versoening vir sonde alleen op die kruis"
+      ],
+      "why": "Atonement for sin is at the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Versoening vir sonde alleen op die kruis"
+      ],
+      "why": "Atonement is found only at the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vry van my sonde, vry om U te dien"
+      ],
+      "why": "The singer needed freeing from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gered deur U guns leef ek vir altyd"
+      ],
+      "why": "Saved by God's favour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ek loof U Naam my liewe Vader"
+      ],
+      "why": "Addresses God as dear Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Want ek het die ew’ge lewe gekry"
+      ],
+      "why": "Claims eternal life as already received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vry om te leef net soos U behaag",
+        "My ganse lewe bring ek na U troon"
+      ],
+      "why": "Freed to live as God pleases.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Al van my dae is ek in U sorg"
+      ],
+      "why": "In God's care every day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gered deur U guns leef ek vir altyd"
+      ],
+      "why": "The saved live for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

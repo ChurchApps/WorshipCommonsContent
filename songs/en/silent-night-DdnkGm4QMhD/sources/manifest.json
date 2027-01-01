@@ -33,6 +33,16 @@
       "obtainedVia": "generated"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "7a36db43c7651bf99a47d6b67b9d326bba1076fc0cb26cc7e367e96fb43c4fdf",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "hymnary.json",
       "url": null,
       "acquired": null,
@@ -62,6 +72,16 @@
       "original": false,
       "submittedBy": null,
       "note": "Existing catalog copy"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "777849ab54fffca2890aeb0c22537dd52514500df9c2c7f898a224ede5fa43b4",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "stille_nacht.ly",

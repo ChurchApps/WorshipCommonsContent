@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "67d9f6cc0a4a4c9514c075dee1df2c7a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer loves Jesus, who loved first and won redemption at Calvary, in life, in death and for ever in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "എൻ കാരുണ്യ രക്ഷനായകനേ",
+        "ഞാൻ സ്നേഹിക്കുന്നു നീ മുൻ സ്നേഹിച്ചെന്നെ"
+      ],
+      "why": "The Saviour is gracious and loved first.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "എൻ യേശു എൻ പ്രിയൻ എൻ പ്രാണനാഥാ",
+        "ഞാൻ വാനിൽ വണങ്ങി നിന്നെ ക്കൊണ്ടാടും"
+      ],
+      "why": "Jesus is Lord and is worshipped in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നീ കാൽവറിയിൽ വാങ്ങി മോചനത്തെ",
+        "ഹാ മുൾമുടിയാൽ മുറിവേറ്റവനെ"
+      ],
+      "why": "He purchased redemption at Calvary.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ഞാൻ സ്നേഹിക്കുന്നു നീ മുൻ സ്നേഹിച്ചെന്നെ"
+      ],
+      "why": "Christ's love comes before the singer's response.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "എൻ പാപയിമ്പം ഞാൻ വെടിയുന്നിതാ"
+      ],
+      "why": "The singer gives up the pleasures of sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "എൻ പാപയിമ്പം ഞാൻ വെടിയുന്നിതാ",
+        "ഞാൻ ജീവമരണത്തിലും സ്നേഹിക്കും"
+      ],
+      "why": "Renounces sin and loves Christ throughout life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "അനന്ത പ്രമോദമോടെ എന്നെന്നും ഞാൻ വാനിൽ വണങ്ങി നിന്നെ ക്കൊണ്ടാടും"
+      ],
+      "why": "Will worship Christ for ever in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

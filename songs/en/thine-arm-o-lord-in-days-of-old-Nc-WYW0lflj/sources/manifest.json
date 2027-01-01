@@ -23,6 +23,16 @@
       "obtainedVia": "generated"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "1f97285e20f6e2345144dcb835722d5364df1164bba2b21d056a918622ea9e00",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "grants/hymnary-public-domain.txt",
       "url": "https://hymnary.org/text/thine_arm_o_lord_in_days_of_old",
       "acquired": "2026-09-17",
@@ -59,6 +69,16 @@
       "license": "PD",
       "obtainedVia": "public-domain",
       "evidence": "grants/hymnary-public-domain.txt"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "092f7a0c5dcdc82546d4deca5ec04f8d5da72ca3a339ec85933ed6702e7b8bda",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "timing.json",

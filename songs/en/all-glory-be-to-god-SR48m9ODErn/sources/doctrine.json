@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "textHash": "0152173a000b6a5a63b4a711e79a4603",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A Christmas hymn worshipping the infant Jesus as God made man and praising God for Joseph and Mary.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "true light from light",
+        "With thy blest Spirit be adored",
+        "All glory be to God on high!"
+      ],
+      "why": "Son and Spirit are adored in God's own glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "tender his love and great his might",
+        "Lord Jesus Christ, most holy Lord"
+      ],
+      "why": "States love, might and holiness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus the infant God the same",
+        "Protector of the God-made-man",
+        "High Priest most holy Great I AM"
+      ],
+      "why": "Plainly calls the infant Jesus God made man.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Son of blest Mary, spotless Lamb"
+      ],
+      "why": "Lamb and priest titles allude to sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "High Priest most holy Great I AM"
+      ],
+      "why": "High Priest title suggests interceding for his people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "With thy blest Spirit be adored",
+        "In God's own glory here out-poured"
+      ],
+      "why": "Spirit adored alongside glory poured out here.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Receive our lives into thy hand"
+      ],
+      "why": "Offers lives to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Praise God for Mary Mother true, Faithful to Jesus her life through",
+        "Mother of God, our Mother too"
+      ],
+      "why": "Praises God for Mary as Mother of God.",
+      "otherReading": "\"Our Mother too\" may imply Mary's spiritual motherhood of believers."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Mother of God, our Mother too",
+      "note": "Mary's spiritual motherhood of all believers."
+    }
+  ]
+}

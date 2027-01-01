@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "textHash": "0c3c9d036d6bf4a7786472c7d22af7ea",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God gave His Son as atonement so every believer, even the vilest, is pardoned at once.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "so loved he the world that he gave us his Son",
+        "great things he hath done"
+      ],
+      "why": "God loves the world and acts greatly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "he gave us his Son, who yielded his life",
+        "And give Him the glory",
+        "through Jesus the Son"
+      ],
+      "why": "Jesus is God's Son who died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "who yielded his life an atonement for sin",
+        "O perfect redemption, the purchase of blood"
+      ],
+      "why": "Christ's death atones for sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O come to the Father through Jesus the Son"
+      ],
+      "why": "The way to the Father is through Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The vilest offender who truly believes"
+      ],
+      "why": "Offenders need pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To every believer the promise of God",
+        "That moment from Jesus a pardon receives"
+      ],
+      "why": "Pardon is promised and received by believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The vilest offender who truly believes, That moment from Jesus a pardon receives",
+        "O come to the Father"
+      ],
+      "why": "God forgives those who come.",
+      "otherReading": "Repentance itself is not mentioned."
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "opened the life-gate that all may go in",
+        "O come to the Father through Jesus the Son"
+      ],
+      "why": "God opens the way and all are invited.",
+      "otherReading": "An open invitation need not explain how people respond."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "so loved he the world that he gave us his Son",
+        "opened the life-gate that all may go in"
+      ],
+      "why": "Atonement is linked to the world and 'all'.",
+      "otherReading": "Sufficient for all but intended for believers."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That moment from Jesus a pardon receives",
+        "To every believer the promise of God"
+      ],
+      "why": "Pardon is present and certain for believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "let the earth hear his voice",
+        "Praise the Lord, let the people rejoice"
+      ],
+      "why": "The whole earth should hear.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "greater will be Our wonder, our transport, when Jesus we see"
+      ],
+      "why": "Believers will see Jesus with greater joy.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

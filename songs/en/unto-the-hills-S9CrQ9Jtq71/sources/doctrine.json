@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "ae4e3a68e43eea4ec6ad24886e1768ed",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Help and salvation come from the Lord God who made heaven and earth.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "From God the Lord doth come my certain aid"
+      ],
+      "why": "God's help is certain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "from God the Lord, who heaven and earth hath made"
+      ],
+      "why": "God made heaven and earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O whence for me shall my salvation come",
+        "From God the Lord doth come my certain aid"
+      ],
+      "why": "Salvation comes from God, not self.",
+      "otherReading": "Salvation here may mean help in trouble."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "From God the Lord doth come my certain aid"
+      ],
+      "why": "God aids the one in need.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

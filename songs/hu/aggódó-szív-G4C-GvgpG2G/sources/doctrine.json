@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "textHash": "bb6603b7ec11320b36840bf92deee0cb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Anxious believers should trust the faithful God who gave his Son and helps them through trials to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Miénk hűsége, ereje, Bölcsessége, szeretete."
+      ],
+      "why": "God's faithfulness, power, wisdom and love are named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Fiának Ő nem kedvezett"
+      ],
+      "why": "Christ is called God's Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Fiának Ő nem kedvezett, Értünk mindent latba vetett."
+      ],
+      "why": "God gave up his Son for us; sin is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A kegyelem trónusánál",
+        "Jutalmát nem veszti a hit."
+      ],
+      "why": "Believers approach a throne of grace by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ő kérni felhatalmazott, Hűségéről biztosított.",
+        "És nem hiú e reménység!"
+      ],
+      "why": "Those who gave God their lives have sure hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ki azon jár, a mennybe jut.",
+        "Jutalmát nem veszti a hit."
+      ],
+      "why": "Faith does not lose its reward.",
+      "otherReading": "Could make reaching heaven depend on holding on."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Legyőzetik az ellenség",
+        "Nem győzi le az ég Urát!"
+      ],
+      "why": "The enemy will be beaten by heaven's Lord.",
+      "otherReading": "Enemy may mean troubles generally, not the devil."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Csak tarts ki, mert Ő megsegít"
+      ],
+      "why": "Calls for perseverance on the narrow road with God's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Rám vesd gondodat, Jól értem én bajaidat!",
+        "Még mindeddig jött segítség"
+      ],
+      "why": "Troubles are real and God helps in them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hidd bátran el, mit megígért"
+      ],
+      "why": "God's promises are to be believed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Mit hirdetsz így Isten felől?"
+      ],
+      "why": "A believer's anxiety or peace testifies about God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "És mennyben vár a dicsőség!"
+      ],
+      "why": "Glory awaits in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

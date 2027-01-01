@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "b880f2ad3158c8e2c937f56046ec746b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer belongs to Jesus, has assurance and a foretaste of heaven, and gladly lives devoted to Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sel’ge Gewissheit, Jesus ist mein!",
+        "Glücklich, wer dessen sicher darf sein"
+      ],
+      "why": "Joyful certainty of belonging to Jesus now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Erbe des Himmels, ewig beglückt"
+      ],
+      "why": "Believer is heir of heaven, blessed for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesu gehör’ ich, Jesus ist mein!",
+        "Erbe des Himmels, ewig beglückt"
+      ],
+      "why": "Mutual belonging with Christ and heirship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ist man dem Heilande völlig geweiht",
+        "Seine Gebote sind meine Lust"
+      ],
+      "why": "Full devotion and delight in His commands.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus bewahrt mich und trägt meine Last"
+      ],
+      "why": "Jesus keeps the believer and carries burdens.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

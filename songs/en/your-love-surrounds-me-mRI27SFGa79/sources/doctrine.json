@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "textHash": "305bdaa38069dcfc5ec47068bc236238",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's surrounding love protects, strengthens and guides the believer amid enemies and danger.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yet You're the faithful Giver",
+        "Though mountains fall Your love is strong",
+        "By Your mighty hand"
+      ],
+      "why": "God is faithful, mighty and loving",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Grace and peace I've found"
+      ],
+      "why": "Grace is found, though not explained",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I'm ever in Your care",
+        "My soul is safe because"
+      ],
+      "why": "Singer is confident of being safe in God's care",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The foe encamps around me",
+        "And evil seeks to bind me",
+        "So able to deliver"
+      ],
+      "why": "Evil opposes the singer and God delivers",
+      "otherReading": "The foe may be human enemies"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Amid the daily trials",
+        "Renew my strength and guide me",
+        "Though battles rage all fear is gone"
+      ],
+      "why": "God sustains through trials and danger",
+      "otherReading": "\"You keep me safe from harm\" could promise a trouble-free life"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

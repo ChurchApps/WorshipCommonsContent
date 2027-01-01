@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "textHash": "4e64363d7fc379f621f1f3274e3d4c29",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises the Father who gives grace now and destines His elect for glory with the Lamb.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Objets de ton amour, possédant ton Esprit,",
+        "Nous venons t’adorer au nom de Jésus-Christ,",
+        "Notre Père en Jésus!"
+      ],
+      "why": "Father, Son and Spirit are named together in worship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dieu de la grâce et de la gloire!",
+        "Objets de ton amour, possédant ton Esprit,"
+      ],
+      "why": "God is gracious, glorious and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Qui couronne l’Agneau dans la sainte cité:"
+      ],
+      "why": "The Lamb is crowned with divine glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Fruit de son œuvre expiatoire.",
+        "Notre saint propitiatoire."
+      ],
+      "why": "Christ's work atones for sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Notre saint propitiatoire."
+      ],
+      "why": "Propitiation language may suggest turning aside wrath.",
+      "otherReading": "\"Propitiatoire\" is the mercy seat, possibly only atonement generally."
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Qui couronne l’Agneau dans la sainte cité:"
+      ],
+      "why": "The Lamb is crowned in the holy city.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Objets de ton amour, possédant ton Esprit,"
+      ],
+      "why": "Believers possess God's Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nous venons t’adorer au nom de Jésus-Christ,",
+        "Notre Père en Jésus!"
+      ],
+      "why": "God is approached and is Father through Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu nous as fait don de ta grâce,",
+        "Dont le bonheur est de te croire,"
+      ],
+      "why": "Grace is a gift to those who believe.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Notre Père en Jésus!"
+      ],
+      "why": "God is believers' Father in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Que ton nom soit béni parmi tous tes élus,",
+        "Tu nous destines à la gloire"
+      ],
+      "why": "God's elect are destined for glory; no basis stated.",
+      "otherReading": "Election could be of those foreknown to believe; text gives no ground."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Heureux dès ici-bas, nous avons libre accès",
+        "Nous serons avec Lui dans la félicité,"
+      ],
+      "why": "Believers have access now and certain future bliss.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tu nous destines à la gloire",
+        "Nous serons avec Lui dans la félicité,"
+      ],
+      "why": "Destined glory leans toward certain final keeping.",
+      "otherReading": "May express present hope without addressing whether one could fall."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Que ton nom soit béni parmi tous tes élus,"
+      ],
+      "why": "Worshippers are God's chosen people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nous serons avec Lui dans la félicité,"
+      ],
+      "why": "Believers will be with the Lamb in bliss.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

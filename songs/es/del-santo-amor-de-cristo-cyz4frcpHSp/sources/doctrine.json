@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "textHash": "4b422b3374870792c000e93e8114603f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ's love is beyond compare; he healed, gives light and grace and the Spirit, and brings peace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Del santo amor de Cristo que no tendrá igual",
+        "De su misericordia, inmensa como el mar"
+      ],
+      "why": "Praises Christ's holy love and vast mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De su divina gracia, sublime y eternal",
+        "Cuando él vivió en el mundo la gente lo siguió"
+      ],
+      "why": "Divine, eternal grace belongs to one who lived on earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "La eterna luz de vida que brilla en la cruz"
+      ],
+      "why": "The cross shines eternal life, without mentioning sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Al impartir su gracia, su Espíritu y poder"
+      ],
+      "why": "Christ gives people his Spirit and power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Al impartir su gracia, su Espíritu y poder"
+      ],
+      "why": "Grace is given by Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Y dio a las almas todas la gloria de su ser"
+      ],
+      "why": "Christ shares his glory with souls by his Spirit.",
+      "otherReading": "Could suggest every soul already shares divine glory."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Y dio a las almas todas la gloria de su ser"
+      ],
+      "why": "Christ's gift goes to all souls; his death is only nearby.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Que marca esplendoroso la senda del ideal"
+      ],
+      "why": "Christ's love lights the right path to follow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Y todas sus angustias en él depositó",
+        "Precioso al dar al alma su incomparable paz"
+      ],
+      "why": "Troubled people bring anguish to him and receive peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Incontenible, inmenso, sanando todo mal",
+        "El puso en los ojos del ciego nueva luz"
+      ],
+      "why": "Describes Jesus' healings on earth, not healing today.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "textHash": "bf8ccd148437bae358b0a3c867755379",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus left His glory, willingly suffered and died to pay our debt, rose victorious and gives salvation by grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mas seu amor o prendeu ali"
+      ],
+      "why": "Christ's love kept Him on the cross",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ele deixou o seu trono e a glória que tinha",
+        "suportou dor e vergonha",
+        "Podia chamar milhões de anjos ao seu lado"
+      ],
+      "why": "Left heavenly throne and suffered as man",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pagou a nossa dívida por nós",
+        "com sua vida nos resgatar"
+      ],
+      "why": "His death ransoms and pays our debt",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Levou a culpa e vergonha",
+        "Pagou a nossa dívida por nós"
+      ],
+      "why": "He bore guilt and debt in our place",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A morte e as trevas não venceram seu poder",
+        "Derrubou os portões do inferno"
+      ],
+      "why": "Christ overcame death, darkness and hell",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A morte e as trevas não venceram seu poder Vitorioso, ressuscitou"
+      ],
+      "why": "States that He rose victorious",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Veio a este mundo perdido",
+        "Conhecia o coração mau de cada um"
+      ],
+      "why": "World is lost and every heart evil",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Conhecia o coração mau de cada um"
+      ],
+      "why": "Each person's heart is evil",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pela graça Ele deu, salvação aos que clamam o Seu Nome"
+      ],
+      "why": "Salvation given by grace to those who call",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Pela graça Ele deu, salvação aos que clamam o Seu Nome"
+      ],
+      "why": "Grace given, people call on Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus deu a vida por mim e por ti"
+      ],
+      "why": "Given for me and for you",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Derrubou os portões do inferno"
+      ],
+      "why": "Hell's gates are overthrown",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Agora vivemos na luz"
+      ],
+      "why": "Believers now live in the light",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pelos profetas Deus falou, da vinda do Senhor"
+      ],
+      "why": "God spoke through the prophets",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

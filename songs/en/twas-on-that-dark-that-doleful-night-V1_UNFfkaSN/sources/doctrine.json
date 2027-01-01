@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "f79613eb95d0995100c10f49072c128a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Recounts the Last Supper and Christ's death in our place to buy pardon for guilt.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "What love through all His actions ran!",
+        "And justice poured upon on His head"
+      ],
+      "why": "Shows both love and justice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Against the Son of God's delight",
+        "For us His flesh with nails was torn"
+      ],
+      "why": "Son of God with real torn flesh.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To buy the pardon of our guilt",
+        "He gave His soul a sacrifice"
+      ],
+      "why": "Blood buys pardon as sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And justice poured upon on His head Its heavy vengeance in our stead"
+      ],
+      "why": "Justice's vengeance falls on Him in our place.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To buy the pardon of our guilt",
+        "for black crimes of biggest size"
+      ],
+      "why": "We are guilty and need pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "What wondrous words of grace He spake",
+        "To buy the pardon of our guilt"
+      ],
+      "why": "Pardon is bought by Christ, a grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "pow'rs of earth and hell arose Against the Son of God's delight"
+      ],
+      "why": "Hell's powers oppose Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Before the mournful scene began, He took the bread, and blessed, and brake",
+        "the new cov'nant in My blood"
+      ],
+      "why": "Retells the Supper to proclaim His death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/truly-present",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "This is My body, broke for sin; Receive and eat the living food"
+      ],
+      "why": "Quotes the words of institution.",
+      "otherReading": "Quotation alone fits every view of presence."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

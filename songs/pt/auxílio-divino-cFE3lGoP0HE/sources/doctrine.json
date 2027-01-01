@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "7e53de3efd2fa4200b511a57037faed9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The song asks the holy God to kindle hearts, remove darkness and imperfection, and direct worship.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Santo Deus, vem inflamar"
+      ],
+      "why": "God is addressed as holy",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Santo Deus, vem inflamar",
+        "Vem as trevas dissipar"
+      ],
+      "why": "Kindling and enlightening hearts suggests the Spirit's work",
+      "otherReading": "Spirit is not named"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nossos débeis corações",
+        "Livra-nos de imperfeições"
+      ],
+      "why": "Worshippers are weak and need deliverance from imperfections",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Livra-nos de imperfeições"
+      ],
+      "why": "Asks God to remove imperfections",
+      "otherReading": "Could suggest complete freedom from sin"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

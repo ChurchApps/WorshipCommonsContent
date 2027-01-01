@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "textHash": "da6a1263df6d3253931bc0735b1355cb",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A helpless sinner who can offer no works trusts Christ alone and His shed blood for cleansing and rescue.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Can fulfill Thy law's demands",
+        "See Thee on Thy judgment throne",
+        "save from wrath and make me pure"
+      ],
+      "why": "God's law makes demands and He judges.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "from thy wounded side which flowed",
+        "See Thee on Thy judgment throne",
+        "Thou must save, and Thou alone"
+      ],
+      "why": "The wounded Saviour is also divine judge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "let the water and the blood, from thy wounded side which flowed",
+        "be of sin the double cure"
+      ],
+      "why": "Christ's blood cures sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "save from wrath and make me pure"
+      ],
+      "why": "His blood saves from wrath.",
+      "otherReading": "Rescue from wrath without saying Christ bore it."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "See Thee on Thy judgment throne"
+      ],
+      "why": "Expects to see Christ as judge; return unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thou must save, and Thou alone"
+      ],
+      "why": "Only Christ can save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "All for sin could not atone",
+        "Foul, I to the fountain fly; Wash me, Savior, or I die"
+      ],
+      "why": "Singer is unclean and cannot atone for sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nothing in my hand I bring, Simply to the cross I cling",
+        "Helpless look to Thee for grace",
+        "Not the labor of my hands Can fulfill Thy law's demands"
+      ],
+      "why": "Salvation is received with empty hands.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Not the labor of my hands Can fulfill Thy law's demands",
+        "Nothing in my hand I bring, Simply to the cross I cling"
+      ],
+      "why": "Labour, zeal and tears contribute nothing.",
+      "otherReading": "Works cannot earn salvation, without excluding every role."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Foul, I to the fountain fly; Wash me, Savior, or I die"
+      ],
+      "why": "Owns uncleanness and seeks washing from Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Helpless look to Thee for grace",
+        "Thou must save, and Thou alone"
+      ],
+      "why": "Singer is helpless and Christ alone saves.",
+      "otherReading": "Helpless to earn, yet still choosing to come."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "save from wrath and make me pure"
+      ],
+      "why": "The cure includes being made pure.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "When I soar to worlds unknown"
+      ],
+      "why": "Looks beyond death to another world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "When mine eyes shall close in",
+        "When I soar to worlds unknown, See Thee on Thy judgment"
+      ],
+      "why": "Death seems followed directly by seeing Christ.",
+      "otherReading": "May compress death and final judgment poetically."
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "See Thee on Thy judgment throne"
+      ],
+      "why": "Christ is enthroned.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "textHash": "6c6d495ab83c6be1a6091c328e388d10",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A harvest thanksgiving to God the Maker, who provides for our needs.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "doth provide for our wants to be supplied"
+      ],
+      "why": "God is good and provides.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God, our Maker, doth provide"
+      ],
+      "why": "God is called our Maker.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "come to God's own temple, come"
+      ],
+      "why": "People gather in God's own house.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

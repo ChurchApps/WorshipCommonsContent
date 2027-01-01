@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "72ee9fc78bebc6837d4fdd676288f63b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Calls Israel to praise God because His goodness and mercy last for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Car il est benign et clement",
+        "Que sa grande Misericorde"
+      ],
+      "why": "God is kind, good and lastingly merciful",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Qu’Israel ores se recordes"
+      ],
+      "why": "Israel is addressed as the people who praise God",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

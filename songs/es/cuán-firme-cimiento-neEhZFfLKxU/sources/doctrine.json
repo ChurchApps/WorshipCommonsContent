@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "cdee37b257683ca7038097965aee8f78",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's eternal word in His book is a firm and sufficient foundation for faith.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "de Dios en su eterna palabra de amor!"
+      ],
+      "why": "God's word is a word of love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "si todo a sus hijos lo ha dicho el Señor?"
+      ],
+      "why": "Believers are called God's children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¡Cuán firme cimiento se ha dado a la fe",
+        "de Dios en su eterna palabra de amor!",
+        "a sus hijos lo ha dicho el Señor"
+      ],
+      "why": "Scripture is God's own word and faith's foundation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "authority/scripture-final",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "¿Qué más él pudiera en su libro añadir",
+        "si todo a sus hijos lo ha dicho el Señor?"
+      ],
+      "why": "God's book already says everything needed.",
+      "otherReading": "May praise Scripture's promises without addressing tradition."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

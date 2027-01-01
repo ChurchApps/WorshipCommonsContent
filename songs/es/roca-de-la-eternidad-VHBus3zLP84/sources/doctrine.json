@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "1cb223dfffce13c01548c287fd8a36c7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the Rock was opened for me, giving refuge, peace and cleansing.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Roca de la eternidad",
+        "sé mi escondedero fiel"
+      ],
+      "why": "The eternal Rock is a faithful refuge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "fuiste abierta para mí",
+        "en el cual lavado fui"
+      ],
+      "why": "The opened Rock is a cleansing fountain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "sólo encuentro paz en ti"
+      ],
+      "why": "Peace is found only in Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "en el cual lavado fui"
+      ],
+      "why": "The singer needed washing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "sólo encuentro paz en ti",
+        "fuiste abierta para mí"
+      ],
+      "why": "Trusts Christ alone for refuge and cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "en el cual lavado fui"
+      ],
+      "why": "Speaks of cleansing as already received.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

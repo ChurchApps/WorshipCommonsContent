@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "ea48f880fb6e4d84ec26f74984703368",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's law is perfect, true and sweet; it converts sinners, gives wisdom and brings joy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Son justos, son verdad"
+      ],
+      "why": "God's judgments are just and true",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Convierte al pecador"
+      ],
+      "why": "Sinners need converting",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Convierte al pecador"
+      ],
+      "why": "God's law turns the sinner",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Dan gozo al corazón",
+        "Deseables más que el oro son"
+      ],
+      "why": "God's commands are to be desired",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "La ley de Dios perfecta es",
+        "Su testimonio es tan fiel"
+      ],
+      "why": "God's word is perfect and trustworthy",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inerrant",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "La ley de Dios perfecta es",
+        "Son justos, son verdad"
+      ],
+      "why": "Calls God's law perfect and true",
+      "otherReading": "Praises reliability without claiming total inerrancy"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

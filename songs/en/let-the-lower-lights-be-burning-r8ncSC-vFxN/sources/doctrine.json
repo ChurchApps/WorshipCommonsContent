@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "4ecb412882dd5673052db1e7555570e5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's mercy shines always, and believers must keep their own lights burning to help rescue others.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Brightly beams our Father's mercy from his lighthouse evermore"
+      ],
+      "why": "The Father's mercy shines without ceasing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Let the lower lights be burning! Send a gleam across the wave!",
+        "you may rescue, you may save",
+        "to us he gives the keeping of the lights along the shore"
+      ],
+      "why": "Believers' witness guides the lost to rescue.",
+      "otherReading": "\"You may save\" could sound as if people do the saving."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Some poor fainting, struggling seaman"
+      ],
+      "why": "The struggling sailor pictures people needing rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Some poor fainting, struggling seaman you may rescue, you may save"
+      ],
+      "why": "Calls for action to help someone perishing.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

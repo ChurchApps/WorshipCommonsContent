@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "textHash": "3ec944a98d999a41b8d735e580f7be9f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The scorned man of Nazareth is the mighty Lord who still heals, gives victory and will come again.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The Lord of life, the Lord of death",
+        "And wrought with toil of hand and brain"
+      ],
+      "why": "Working man of Nazareth is Lord of life and death",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Through warring ages walks serene"
+      ],
+      "why": "Christ remains Lord through history",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Until the day He come again"
+      ],
+      "why": "Christ will come again",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Alone gives victory"
+      ],
+      "why": "Christ alone gives victory",
+      "otherReading": "Victory may mean triumph in life, not salvation"
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Alone gives victory",
+        "y to faith Until the day"
+      ],
+      "why": "Christ gives victory to faith",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Before Him yet the demons cringe"
+      ],
+      "why": "Demons still cringe before Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He gives the wine of joy for tears"
+      ],
+      "why": "Christ brings joy to those who weep",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "One touch upon His garment's fringe Still heals the hurt of bitter years"
+      ],
+      "why": "Christ's touch still heals",
+      "otherReading": "Healing may be emotional: the hurt of bitter years"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

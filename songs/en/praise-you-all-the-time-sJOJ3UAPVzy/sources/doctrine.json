@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "915c277236aac8301ccf8b7127d4b02a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God, creator, king and author of salvation, deserves praise at all times.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You're the Ruler of every nation",
+        "You're the Knowledge of all that's hidden",
+        "Praise to the Lord, the Almighty"
+      ],
+      "why": "God is almighty, all-knowing and sovereign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You're the Artist of everything",
+        "The King of creation"
+      ],
+      "why": "God made and rules everything.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You're the Author of my salvation, and I will praise You"
+      ],
+      "why": "Salvation originates with God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You're the Calm when the seas get violent",
+        "You're the Light in the darkest places"
+      ],
+      "why": "God steadies people in trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "For He is thy health and salvation!"
+      ],
+      "why": "God is called the soul's health.",
+      "otherReading": "May mean spiritual wellbeing only."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

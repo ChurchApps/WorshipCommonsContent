@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "textHash": "2032a8672a03dcba51173e1cfff5e8af",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The cross of Christ is the believer's glory and the centre of the sacred story.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "In the cross of Christ I glory"
+      ],
+      "why": "Glories in the cross without saying what it achieves",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "all the light of sacred story gathers round its head sublime"
+      ],
+      "why": "Sacred story gives light, centred on the cross",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

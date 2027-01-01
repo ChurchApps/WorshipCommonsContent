@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "1585f8e82ae2bccd76582ed0dee85e78",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus alone can help the believer bear trials and burdens, so bring them to Him in prayer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "he ever loves and cares for his own"
+      ],
+      "why": "Jesus is always loving and caring",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I must tell Jesus all of my trials"
+      ],
+      "why": "Jesus hears prayer, as God does",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus can help me, Jesus alone"
+      ],
+      "why": "Jesus alone helps, though about burdens",
+      "otherReading": "About help in trouble, not salvation"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I cannot bear these burdens alone",
+        "in my distress he kindly will help me"
+      ],
+      "why": "Believers have burdens and Jesus helps",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus can help me, Jesus alone"
+      ],
+      "why": "Troubles are taken to Jesus alone",
+      "otherReading": "May contrast Jesus with self-reliance, not with saints"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

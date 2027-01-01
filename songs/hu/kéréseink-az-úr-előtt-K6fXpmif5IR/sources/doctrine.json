@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "textHash": "cc095a5efa3d030a71a88c8ebecefcc5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Prayer must be matched by practical compassion, following Jesus' example, and by sowing good seed.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A Mindenható joggal vár",
+        "Hogy dicsőítsék szent nevét"
+      ],
+      "why": "God is almighty and holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Az Úr Jézus e földön járt"
+      ],
+      "why": "Jesus is Lord and walked the earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ha hittel bárki hozzá jött, Hiába az nem volt."
+      ],
+      "why": "Coming to Jesus in faith was never in vain.",
+      "otherReading": "May refer to healing and help rather than salvation."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De példát hagyott minekünk, Szeressünk, mint Urunk.",
+        "Hogy utain járjunk"
+      ],
+      "why": "Believers must follow God's ways and love like Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De legfőbb dolgunk ez legyen: Vessük a jó magot"
+      ],
+      "why": "Sowing good seed and teaching is the chief task.",
+      "otherReading": ""
+    },
+    {
+      "claim": "spirit/ceased",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Csodát úgy tenni nem tudunk, Mint egykor Jézusunk"
+      ],
+      "why": "Says we cannot work miracles as Jesus did.",
+      "otherReading": "Simply humility before Jesus, not a claim that gifts ended."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ki látja társa nyomorát, De rá se hederít.",
+        "Mit Véle tennénk szívesen, Mással is úgy bánjunk."
+      ],
+      "why": "Caring for the needy is the main message.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Ne várja balgán, könnyelműn Az ég áldásait",
+      "note": "Those ignoring others' misery should not expect God's blessings."
+    }
+  ]
+}

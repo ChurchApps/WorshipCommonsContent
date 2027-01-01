@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "f9885ece0baa90554bbb94c65afe4620",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers sing of Jesus's love and serve faithfully, looking forward to seeing Him together in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "യേ-ശു-വിന്റെ സ്നേഹത്തിനെ പാടി",
+        "തൻ കൃ-പ-കളെ വാഴ്ത്തീടാം"
+      ],
+      "why": "Praises the love and mercies of Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "സ്ഥ-ല-മേകും നമുക്കായ്!",
+        "തൻ മഹത്വം ഒന്നു കണ്ടാൽ"
+      ],
+      "why": "Jesus is in heavenly glory providing a place for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നാം ആർപ്പിടും വൻ വി-ജയം!",
+        "മു-ന്നി-ലുണ്ട് പ്രതിഫലം അന്നു"
+      ],
+      "why": "Speaks confidently of reaching heaven and sharing the victory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വി-ശ്വ-സ്തരായ് ഭൂവിലിനി പാർക്കാം",
+        "സേ-വി-ച്ചീടാം എന്നാളും"
+      ],
+      "why": "Calls believers to live faithfully and serve every day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പ-ര-ദേശി പോലലഞ്ഞു വാടി",
+        "ക്ഷീ-ണം എല്ലാം മാറിപ്പോം!"
+      ],
+      "why": "Pilgrims grow weary, but sight of His glory ends it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സ്വർഗ്ഗത്തിൽ എത്രയെത്ര സന്തോഷം!",
+        "യേശുവെ ദർശ്ശിക്കുമ്പോൾ"
+      ],
+      "why": "Believers will rejoice in heaven and see Jesus.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

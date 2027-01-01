@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "textHash": "c6b5631c6ece0e9b11dd47733fa3bcce",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Saviour gave Himself and lovingly protects, guides and strengthens the singer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/modalism",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To my Savior on high I could not praise you enough",
+        "You are my Father, my friend"
+      ],
+      "why": "Self-giving Saviour addressed as Father",
+      "otherReading": "Probably loose devotional address to God's fatherly care, not modalism"
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You’ve been faithful all along",
+        "I do rejoice in your grace"
+      ],
+      "why": "God faithful, loving and gracious",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You’ve given yourself for me"
+      ],
+      "why": "The Saviour's self-giving, sin not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To my Savior on high"
+      ],
+      "why": "Saviour is on high",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "For you are close, for you are here",
+        "I see you leading my way"
+      ],
+      "why": "God present and guiding; Spirit unnamed",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I do rejoice in your grace"
+      ],
+      "why": "Grace celebrated",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You are my Father, my friend"
+      ],
+      "why": "Singer is God's child",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You are my Father, my friend",
+        "For we will see face to face"
+      ],
+      "why": "Confident of belonging to God",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "As I learn each day to abide"
+      ],
+      "why": "Daily growth in abiding",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When pain was all that I knew",
+        "When I’m weak, you are strong"
+      ],
+      "why": "God sustains in pain and weakness",
+      "otherReading": "Protection from harm could suggest trouble-free life"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For we will see face to face"
+      ],
+      "why": "Hope of seeing God face to face",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

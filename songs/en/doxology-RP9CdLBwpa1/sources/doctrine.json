@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "textHash": "eac88b6c7287a4387319a3fae0ce6d8e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All creation should praise the Triune God for creation, heaven and new life through Christ's death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Praise Father, Son and Holy Ghost"
+      ],
+      "why": "One God is praised as Father, Son and Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Praise God from whom all bless-ings flow"
+      ],
+      "why": "God is the generous source of every blessing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Praise God who made the earth and sky"
+      ],
+      "why": "States God made earth and sky.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Praise Him for He has come and died",
+        "Praise Father, Son and Holy Ghost"
+      ],
+      "why": "The Son is praised with the Father and came to die.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christ has bought you with a price"
+      ],
+      "why": "Christ's death is a ransom price.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To resurrect and bring new life"
+      ],
+      "why": "His dying leads to resurrection and life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Praise Him for He has come and died To resurrect and bring new life"
+      ],
+      "why": "Christ died and rose, bringing life.",
+      "otherReading": "'Resurrect' could mean raising believers rather than His own rising."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To resurrect and bring new life"
+      ],
+      "why": "Christ brings new life to people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Arise oh sleeper oh arise"
+      ],
+      "why": "A call to awaken leans toward turning to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Praise Him for our heavenly home"
+      ],
+      "why": "Believers have a heavenly home.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

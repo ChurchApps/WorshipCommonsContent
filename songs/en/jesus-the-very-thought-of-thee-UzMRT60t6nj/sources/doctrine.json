@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "2fa20eb86aa8a3d2c12eb7bf87eb7e57",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Thinking of Jesus is sweet, but seeing Him and resting with Him is sweeter.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "with sweetness fills my breast"
+      ],
+      "why": "Jesus is good and delightful",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, the very thought of thee"
+      ],
+      "why": "Jesus is the object of devotion",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "but sweeter far thy face to see, and in thy presence rest"
+      ],
+      "why": "Hopes to see Jesus and rest with Him",
+      "otherReading": "May mean present closeness in prayer"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

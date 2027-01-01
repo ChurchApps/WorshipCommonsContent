@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "390df1dcfccfd7cf907a4385606834e1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks that God's Word, will, promises and providence govern and support life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thy providence my guard",
+        "Thine arm my strong support"
+      ],
+      "why": "God is faithful, holy and strong to protect",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thy glory be my aim, Thy holy will my choice"
+      ],
+      "why": "Commits to live by God's will",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Thine arm my strong support"
+      ],
+      "why": "God upholds the believer",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lord, be Thy Word my rule"
+      ],
+      "why": "God's Word is the rule of life",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

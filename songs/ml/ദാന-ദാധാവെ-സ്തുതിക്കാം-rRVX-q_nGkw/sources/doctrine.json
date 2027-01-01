@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "956c157350d0e3b9b8b0c9e8a5f77fd1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All creation and heaven should praise the giving God, Father, Son and Spirit.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "താത സുതാത്മനു സ്തോത്രം!"
+      ],
+      "why": "Praise offered together to Father, Son and Spirit",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ദാന ദാധാവെ സ്തു-തി-ക്കാം,"
+      ],
+      "why": "God is praised as giver of gifts",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "സർവ്വ സൃഷ്ടിയും പാ-ട-ട്ടെ,"
+      ],
+      "why": "All creation is called to praise Him",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

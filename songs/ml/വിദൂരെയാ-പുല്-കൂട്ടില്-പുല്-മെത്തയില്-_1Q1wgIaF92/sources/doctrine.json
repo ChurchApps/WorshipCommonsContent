@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "textHash": "75ffcac552bc068707dcf72e06171672",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A child's lullaby to the baby Jesus that asks Him to stay near, bless children and bring them to live with Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ഞാന്‍ സ്നേഹിച്ചിടുന്നു കനിവേകണേ",
+        "അനുഗ്രഹിച്ചീടണേ പൈതങ്ങളെ"
+      ],
+      "why": "Asks Jesus for compassion and blessing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "കിടന്നോരാ പൈതലാം ഉണ്ണിയേശു",
+        "പിരിഞ്ഞകന്നീടല്ലേ എന്‍ യേശുവേ",
+        "ഓ യേശുവാം പൈതല്‍ കരഞ്ഞില്ലൊട്ടും"
+      ],
+      "why": "A real baby who is also prayed to.",
+      "otherReading": "A baby who never cries could seem not fully human."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "രാ പോകുവോളം കൂടെ പാര്‍ത്തീടണേ",
+        "സമീപത്തു നിന്നൊട്ടും പോയീടല്ലേ"
+      ],
+      "why": "Asks Jesus to stay close through the night.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നീയൊത്തു വാണീടുവാന്‍ ചേര്‍ത്തീടണേ"
+      ],
+      "why": "Asks to be gathered to live with Jesus.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

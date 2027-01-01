@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "401360f71556ecb84e18f6fc7eab13ed",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Celebrates the birth of Jesus, Son of God and Saviour, from the virgin mother.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "round yon virgin mother and child",
+        "Jesus, Lord, at Thy birth"
+      ],
+      "why": "The born child is Lord and Son of God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Radiant beams from Thy holy face",
+        "of God, love's pure light"
+      ],
+      "why": "The Son shows God's holiness and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "dawn of redeeming grace"
+      ],
+      "why": "Redemption comes by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "dawn of redeeming grace",
+        "Savior is born"
+      ],
+      "why": "A Saviour implies need of rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Alleluia to our King"
+      ],
+      "why": "Christ is hailed as King.",
+      "otherReading": "Kingship at birth, not ascended reign."
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "round yon virgin mother and child"
+      ],
+      "why": "Names the virgin mother.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "1fc9f0e1bc11ae7317d8ab568d3a6cf6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "After earthly trials the singer expects, by grace, to see Christ's face and be near Him for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "just to be near the dear Lord I adore"
+      ],
+      "why": "The Lord is adored and has a face to be seen",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "when by his grace I shall look on his face"
+      ],
+      "why": "Seeing the Lord is credited to grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "that will be glory, be glory for me",
+        "I am safe on that beautiful shore"
+      ],
+      "why": "Speaks of future glory with confidence",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "When all my labors and trials are o'er"
+      ],
+      "why": "Believer's life includes trials until heaven",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "just to be near the dear Lord I adore will through the ages be glory for me"
+      ],
+      "why": "Being near the Lord through the ages",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

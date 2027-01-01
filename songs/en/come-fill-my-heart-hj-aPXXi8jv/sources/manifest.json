@@ -1,6 +1,16 @@
 {
   "files": [
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "6ede4fa43aa6d26ec8f6d9ccd8a8d6584d8ba9d090a387ff620b26a68d0777d9",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "extra/ComeFillMyHeart2026.mp3",
       "url": "https://songsofpraise.org/mp3/ComeFillMyHeart2026.mp3",
       "acquired": "2026-09-22",
@@ -95,6 +105,16 @@
       "layer": "arrangement",
       "obtainedVia": "harvest",
       "evidence": "grants/larry-holder-permissions.txt"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "2fdf58a33474c5958be5c78c4617c598b0cb522dc7a7b949c59eef6eb5c14286",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "timing.json",

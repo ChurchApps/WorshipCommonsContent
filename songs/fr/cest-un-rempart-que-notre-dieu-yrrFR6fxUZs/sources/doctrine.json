@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "textHash": "99e0b1f21a88bfaa21bd8b7710f51bbf",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God, in the divine Saviour, defends His church against Satan and every loss.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "C’est un rempart que notre Dieu",
+        "Une aide prompte et sûre",
+        "Ta grâce est la plus forte"
+      ],
+      "why": "God is strong, reliable and gracious",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "C’est toi, divin Sauveur",
+        "Dieu des armées!"
+      ],
+      "why": "The Saviour is called God of hosts",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Et ton royaume est pour les tiens",
+        "du haut des cieux"
+      ],
+      "why": "The Saviour has a kingdom and helps from heaven",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Seuls, nous bronchons à chaque pas"
+      ],
+      "why": "Alone we stumble and need the Saviour",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que les démons, forgeant des fers",
+        "Satan conspire",
+        "Il suffit d’un mot du Dieu fort"
+      ],
+      "why": "Satan is real and defeated by God's word",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et nous soutient sans cesse",
+        "Dans toutes nos détresses",
+        "Qu’on nous ôte nos biens"
+      ],
+      "why": "God sustains amid distress and loss",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Menacent ton Eglise",
+        "Ta Sion brave les enfers"
+      ],
+      "why": "The church belongs to Christ and stands",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Et ton royaume est pour les tiens"
+      ],
+      "why": "The kingdom belongs to His people",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

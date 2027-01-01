@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "textHash": "a1996ebb27f42fe1d3030bdd87732222",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The birth of the divine Child, promised by prophets, is celebrated and His reign welcomed.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Jésus, Roi tout puissant",
+        "Ah! que Ses grâces sont parfaites!"
+      ],
+      "why": "Almighty King with perfect graces",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Il est né, le divin Enfant",
+        "O Jésus, Roi tout puissant",
+        "Si petit Enfant que Vous êtes"
+      ],
+      "why": "Divine, almighty, yet born a child",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "O Jésus, Roi tout puissant",
+        "Régnez sur nous entièrement"
+      ],
+      "why": "Jesus is King; ascension not mentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Régnez sur nous entièrement"
+      ],
+      "why": "Asks for Christ's complete rule",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nous le promettaient les prophètes"
+      ],
+      "why": "Prophets promised Christ; Israel not named",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Depuis plus de quatre mille ans",
+      "note": "Traditional four-thousand-year span awaiting Christ"
+    }
+  ]
+}

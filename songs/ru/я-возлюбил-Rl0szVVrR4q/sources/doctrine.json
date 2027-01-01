@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "textHash": "45c5b0db4fdf2fb41bed389fb1cd7c88",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer worships the Father, who took away their sin, and expects to live in Christ for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Слава Тебе, о Отец мой",
+        "Жить во Христе буду вечно"
+      ],
+      "why": "Names the Father and Christ in worship.",
+      "otherReading": "Crediting the Father with taking sin may blur the persons."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Милость Его безгранична",
+        "Ты Велик Бог всего, мой Отец"
+      ],
+      "why": "God is great, loving and boundlessly merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ты взял мой грех я свободен"
+      ],
+      "why": "God took the singer's sin and freed them.",
+      "otherReading": "Addressed to the Father, as though He bore sin."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ты взял мой грех я свободен"
+      ],
+      "why": "The singer had sin and needed freeing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Чтобы служить в жизни новой",
+        "Слава Тебе, о Отец мой"
+      ],
+      "why": "New life, with God as Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Знаю, что Он возьмет меня к Себе"
+      ],
+      "why": "Knows God will take the singer to Himself.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Вся моя жизнь принадлежит Тебе!",
+        "Чтобы служить в жизни новой"
+      ],
+      "why": "Freed in order to serve; whole life given.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Бог богов, мой Защитник"
+      ],
+      "why": "God is the singer's protector.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Жить во Христе буду вечно"
+      ],
+      "why": "Will live in Christ for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ты Один Кого зову"
+      ],
+      "why": "God alone is the one called upon.",
+      "otherReading": "May be devotion, not a statement about saints."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

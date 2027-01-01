@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "92fef60d495e23a9ec7ee54424a6e118",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All the earth should joyfully worship the Lord, who made us and is good and faithful.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For the Lord is good and his love endures forever",
+        "His faithfulness continues through all generations"
+      ],
+      "why": "God is good, loving and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "It is he who made us, and we are his"
+      ],
+      "why": "God made us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "We are his people, the sheep of his pasture"
+      ],
+      "why": "Worshippers are God's own people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Shout for joy to the Lord, all the earth"
+      ],
+      "why": "All the earth is summoned to worship.",
+      "otherReading": "A call to praise, not a command to evangelise."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

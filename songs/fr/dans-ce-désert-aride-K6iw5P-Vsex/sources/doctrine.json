@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "textHash": "3385fcbad86a5e061c1d05bc9d706904",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The pilgrim follows Christ through life's desert, sustained by grace until seeing and resembling Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sa puissance infinie",
+        "Non, ta grâce parfaite"
+      ],
+      "why": "Infinite power and perfect grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mon Sauveur a passé.",
+        "Sa puissance infinie",
+        "Et je t’adorerai!"
+      ],
+      "why": "Christ walked here, has infinite power and is worshipped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Dans ta gloire ineffable,"
+      ],
+      "why": "Christ is now in glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bientôt je te verrai"
+      ],
+      "why": "Seeing Christ soon may refer to His coming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Par lui je viens au Père;",
+        "Il est tout mon bonheur;"
+      ],
+      "why": "Access to the Father is through Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sur lui ma foi repose.",
+        "Non, ta grâce parfaite"
+      ],
+      "why": "Faith rests on Christ and relies on grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Heureux, l’âme affranchie,",
+        "Avançant vers le ciel,"
+      ],
+      "why": "Singer is confidently freed and heaven-bound.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mon modèle et mon guide,",
+        "Me les fait rejeter.",
+        "Mon âme à chaque pas."
+      ],
+      "why": "Follows Christ's model and rejects worldliness by His power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Douleurs, fatigue ou peine,",
+        "L’épreuve est toute pleine",
+        "Me consolent toujours."
+      ],
+      "why": "Trials bear fruit and Christ consoles.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/spiritually-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ô Jésus, pain de vie",
+        "Que je goûte ici-bas,"
+      ],
+      "why": "Feeding on Christ, though communion is not named.",
+      "otherReading": "Probably a general metaphor for fellowship with Christ."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pour t’être enfin semblable,",
+        "Dans ta gloire ineffable,",
+        "Avançant vers le ciel,"
+      ],
+      "why": "Singer will see, resemble and adore Christ in glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

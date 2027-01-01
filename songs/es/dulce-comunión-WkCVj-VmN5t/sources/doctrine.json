@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "79ec3f921db4b0197bb375cd1c749388",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer rests safely in the Saviour's arms, saved from sin and fear.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Siendo objeto de su tierno amor",
+        "Por su gran poder él me guardará"
+      ],
+      "why": "The Saviour is loving and powerful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Libre, salvo del pecado y del temor"
+      ],
+      "why": "The singer needed saving from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Dulce comunión la que gozo ya"
+      ],
+      "why": "Present fellowship with the Saviour suggests union.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Libre, salvo del pecado y del temor",
+        "No hay de temer ni que desconfiar",
+        "Por su gran poder él me guardará"
+      ],
+      "why": "Confident of being saved and kept.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De los lazos del engañador",
+        "Por su gran poder él me guardará"
+      ],
+      "why": "The deceiver sets snares; Christ is stronger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "¡Qué gran bendición en su paz me da!",
+        "No hay de temer ni que desconfiar"
+      ],
+      "why": "The Saviour gives peace against fear.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Allí quiero ir y con él morar"
+      ],
+      "why": "Desire to dwell with Him leans toward heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

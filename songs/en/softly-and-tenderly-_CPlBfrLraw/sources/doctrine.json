@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "textHash": "417c3ab3982fa90ded4bfedb88380916",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus tenderly calls weary sinners to come home to Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Softly and tenderly Jesus is calling"
+      ],
+      "why": "Jesus is tender toward sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O sinner, come home",
+        "calling for you and for me"
+      ],
+      "why": "Everyone addressed is a sinner called back.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ye who are weary, come home"
+      ],
+      "why": "A free invitation to come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "calling, O sinner, come home"
+      ],
+      "why": "Sinners are called to return.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "earnestly, tenderly, Jesus is calling",
+        "waiting and watching, watching for you and for me"
+      ],
+      "why": "Jesus calls first and awaits response.",
+      "otherReading": "An outward call only, silent on how one responds."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "on the portals he's waiting and watching"
+      ],
+      "why": "Portals suggest heaven's gates.",
+      "otherReading": "Home may mean return to Christ now."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

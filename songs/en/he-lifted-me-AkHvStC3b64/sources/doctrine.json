@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "textHash": "1d8a8d47b33c11d6afabbac840e3d2e1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus came in mercy and by grace lifted the singer out of sin.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In loving-kindness Jesus came",
+        "my soul in mercy to reclaim"
+      ],
+      "why": "Jesus is loving and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "In loving-kindness Jesus came"
+      ],
+      "why": "Jesus came to save and is praised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "from the depths of sin and shame"
+      ],
+      "why": "The singer needed rescue from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "through grace he lifted me"
+      ],
+      "why": "Rescue is by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "from shades of night to planes of light"
+      ],
+      "why": "Moved from darkness into light.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "From sinking sand he lifted me"
+      ],
+      "why": "Jesus alone acts in the rescue.",
+      "otherReading": "Simple gratitude, not a denial of human response."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O praise his name, he lifted me"
+      ],
+      "why": "Speaks of rescue as accomplished.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

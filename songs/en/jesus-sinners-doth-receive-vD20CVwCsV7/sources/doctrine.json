@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "d093ff1ebfdecd5645aa939d99dec0a2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus welcomes guilty sinners who trust Him, pardoning them, making them God's children and taking them to glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yet His words, rich grace revealing",
+        "Fain He'd have each wand'rer live"
+      ],
+      "why": "Christ is gracious and seeks the lost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Pardon, peace, and life proclaim"
+      ],
+      "why": "Christ gives pardon, though His death is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And for its salvation prayeth"
+      ],
+      "why": "Christ intercedes for souls.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We deserve but grief and shame",
+        "Great my sins, a weary burden"
+      ],
+      "why": "All singers are undeserving sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We deserve but grief and shame",
+        "Who with humble hearts believe"
+      ],
+      "why": "Undeserved pardon received by believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God's own children, pure and blest"
+      ],
+      "why": "Jesus makes sinners God's children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Come, then, all by guilt oppressed",
+        "Savior, now I come to Thee"
+      ],
+      "why": "Sinners are called to come and seek pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus calls, and He would make you",
+        "I will trust: my soul relieve"
+      ],
+      "why": "Christ seeks first, and the sinner responds.",
+      "otherReading": "Compatible with God giving the faith."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "So hath Christ each soul in mind",
+        "Fain He'd have each wand'rer live"
+      ],
+      "why": "Christ desires every wanderer's salvation.",
+      "otherReading": "Speaks of His desire, not His death."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "And to glory He would take you"
+      ],
+      "why": "Jesus takes believers to glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

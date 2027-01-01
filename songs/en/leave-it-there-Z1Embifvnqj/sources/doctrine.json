@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "b6637368a83cb4d82af654c3cf187672",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Those in want should bring their burdens to the Lord, trusting Him to provide and bring them through.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "how he feeds the little bird",
+        "he will surely bring you out"
+      ],
+      "why": "God is caring and dependable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "you have to get along with meager fare",
+        "take your burden to the Lord and leave it there",
+        "if you trust and never doubt, he will surely bring you out"
+      ],
+      "why": "Believers may be poor, and God carries their burdens.",
+      "otherReading": "Could imply that doubt-free faith guarantees rescue from hardship."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "just remember, in his word, how he feeds the little bird"
+      ],
+      "why": "Treats Scripture as God's word to rely on.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

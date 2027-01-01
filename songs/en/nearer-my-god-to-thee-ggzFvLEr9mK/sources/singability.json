@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "scorer": "singability 2",
+  "melodySha256": "a01cf37582dd41351ee4ba58e82ce70908935dfbf5939ce6afc1ca7664fa9f75",
+  "score": 67.2,
+  "label": "moderate",
+  "hardestPart": "rhythm surprise",
+  "percentiles": {
+    "range": 71,
+    "movement": 11,
+    "melodySurprise": 63,
+    "rhythmSurprise": 98
+  },
+  "lowest": "D4",
+  "highest": "E5",
+  "rangeSemitones": 14,
+  "key": "G",
+  "suggestedKey": "Eb",
+  "reliability": "normal"
+}

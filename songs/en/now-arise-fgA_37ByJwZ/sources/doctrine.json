@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "textHash": "002ba0d428b9ec875ce95803a66dca24",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, who gave his all, calls people to come to him now and receive freedom, peace and a new life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He gave his all with love untold",
+        "With arms outstretched"
+      ],
+      "why": "Describes the Lord's immense, welcoming love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Creator, Lord, and King"
+      ],
+      "why": "Names Jesus as Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Arise and come to Jesus",
+        "Creator, Lord, and King"
+      ],
+      "why": "Calling Jesus Creator and Lord implies deity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "He paid the price to set us free",
+        "He gave his all with love untold"
+      ],
+      "why": "Ransom language, though cross and sin are not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He paid the price to set us free",
+        "To know the peace, the joy"
+      ],
+      "why": "Freedom and victory follow from the price paid.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Creator, Lord, and King"
+      ],
+      "why": "Calls Jesus King, without mentioning ascension.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Though we can give him nothing",
+        "He gives us everything"
+      ],
+      "why": "Salvation is given to those with nothing to offer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Arise and come to Jesus",
+        "Don't wait until tomorrow"
+      ],
+      "why": "Urgent call to come, without naming sin or confession.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "As He calls to your soul",
+        "Let His love take control",
+        "Don't wait until tomorrow"
+      ],
+      "why": "Christ calls first; hearers are urged to respond.",
+      "otherReading": "A general gospel call that leaves open who enables the response."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To follow where He leads you",
+        "To become all we are meant to be"
+      ],
+      "why": "Coming to Jesus means following and being changed.",
+      "otherReading": "Could be heard as self-fulfilment."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

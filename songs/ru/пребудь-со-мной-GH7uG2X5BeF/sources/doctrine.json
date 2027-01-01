@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "textHash": "9a4729a32411b48f58932fa12175abc3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer that the unchanging Lord will stay near through life, temptation, sorrow and death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Друг неизменный, о, пребудь со мной",
+        "Но с состраданьем нежным и любви"
+      ],
+      "why": "The Lord is unchanging, compassionate and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "В Тебе нуждаюсь каждый час, мой Бог",
+        "В предсмертный час на крест Свой укажи"
+      ],
+      "why": "The one with the cross is called God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "В предсмертный час на крест Свой укажи"
+      ],
+      "why": "The cross is hope in death; sin is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Где смерти жало? Ад, где ужас твой?",
+        "В предсмертный час на крест Свой укажи"
+      ],
+      "why": "Death and hell have lost their power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Руководя, храня, пребудь со мной"
+      ],
+      "why": "God's indwelling guidance; the Spirit is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Чтоб искусителя Ты превозмог",
+        "Не страшен враг, коль Ты, Господь вблизи"
+      ],
+      "why": "The tempter is real and God overcomes him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Чтоб искусителя Ты превозмог",
+        "Руководя, храня, пребудь со мной"
+      ],
+      "why": "Seeks God's help against temptation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Когда лишусь опоры я земной",
+        "И в светлый час и облачной порой"
+      ],
+      "why": "God is asked to sustain through loss and trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ты исцеление неси с Собой"
+      ],
+      "why": "Asks the Lord to bring healing, perhaps spiritual.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Светлеет небо новою зарей",
+        "И в жизни, в смерти Сам пребудь со мной"
+      ],
+      "why": "A new dawn and God's presence follow death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "И в жизни, в смерти Сам пребудь со мной"
+      ],
+      "why": "Christ's presence is sought in death itself.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

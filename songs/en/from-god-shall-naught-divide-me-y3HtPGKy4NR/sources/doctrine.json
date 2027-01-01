@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "84087096c2c0b0170aa6f9ba73b8987a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is faithful and good in every circumstance, gave His Son to save, and will raise His people from death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For He is true and just",
+        "How good His will toward us",
+        "Whate'er shall be His pleasure Is surely best for me"
+      ],
+      "why": "God is called true, just, good and wise in His rule.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My life and soul I owe them"
+      ],
+      "why": "Life and soul are bestowed by God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And in His Son He gave us"
+      ],
+      "why": "Jesus is called God's Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He gave His dearest treasure"
+      ],
+      "why": "The giving of the Son may allude to the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To wake us from the dead"
+      ],
+      "why": "God will wake the sleeping dead.",
+      "otherReading": "Sleeping in the grave could suggest unconsciousness until the resurrection."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Who else should often stray",
+        "That our weak hearts might see"
+      ],
+      "why": "People stray without God's guidance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And in His Son He gave us",
+        "Whate'er could bless and save us"
+      ],
+      "why": "Salvation is given by God in His Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "From God shall naught divide me",
+        "God hath us in His keeping"
+      ],
+      "why": "Confident nothing will separate the believer from God.",
+      "otherReading": "Could be read as saying the saved can never be lost."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "If sorrow comes, He sent it In Him I put my trust",
+        "And on my path will guide me"
+      ],
+      "why": "God guides and provides through sorrow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The joy that hath no end"
+      ],
+      "why": "Joy in God is endless, beyond the passing world.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

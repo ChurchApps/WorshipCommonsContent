@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "textHash": "5e8c6287a1a7047802cbd65eebc22a82",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ died to save us, rose victorious over death and hell, and believers will rise with Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Love's redeeming work is done"
+      ],
+      "why": "Redemption is the work of divine love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christ, the Lord, is risen today",
+        "Lives again our glorious King"
+      ],
+      "why": "Christ is Lord and King, and truly died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Once He died our souls to save",
+        "Love's redeeming work is done"
+      ],
+      "why": "His death redeems and saves souls.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Fought the fight, the battle won",
+        "Christ hath burst the gates of hell",
+        "Where, O death, is now thy sting?"
+      ],
+      "why": "Christ defeats death and hell.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christ, the Lord, is risen today",
+        "Vain the stone, the watch, the seal"
+      ],
+      "why": "Christ rose from a sealed, guarded tomb.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Following our exalted Head",
+        "Lives again our glorious King"
+      ],
+      "why": "Christ is exalted Head and King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Made like Him, like Him we rise"
+      ],
+      "why": "Believers' resurrection is affirmed; His return is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Made like Him, like Him we rise",
+        "Ours the cross, the grave, the skies"
+      ],
+      "why": "Believers share in Christ's death and rising.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Following our exalted Head"
+      ],
+      "why": "Christ is Head of His people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christ hath opened paradise",
+        "Soar we now where Christ hath led"
+      ],
+      "why": "Believers follow Christ to paradise.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "970ecef59983c3849cfebca2d1b61b6a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer dwells above strife, sin and doubt, continually fed by God's bountiful supply.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "none of these shall move me from Beulah Land",
+        "for I am dwelling in Beulah Land!"
+      ],
+      "why": "Confident of a present settled place with God",
+      "otherReading": "Could be heard as claiming one can never fall away"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Doubt and fear and things of earth in vain to me are calling"
+      ],
+      "why": "Singer resists earthly pulls",
+      "otherReading": "Could suggest a higher state beyond sin's reach"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "low",
+      "quotes": [
+        "the sins of earth beset on every hand",
+        "I'm feasting on the manna from a bountiful supply"
+      ],
+      "why": "Surrounded by trouble yet sustained",
+      "otherReading": "Cloudless sky and bountiful supply could suggest a trouble-free life"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "textHash": "2793175d9beec4bcaf47d810429aae91",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks the Father and Jesus for guidance in God's will, truth and way.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For Thine alone is the Word of Truth"
+      ],
+      "why": "God alone is the source of truth",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "For Thou alone art the Bread of Life"
+      ],
+      "why": "Jesus is addressed in prayer as unique life-giver",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For Thou alone art the Bread of Life"
+      ],
+      "why": "Jesus alone is the Bread of Life",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thy Truth has come; He abideth still"
+      ],
+      "why": "Abiding Truth may be the Spirit of truth",
+      "otherReading": "May refer to Christ rather than the Spirit"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Father, let me know Your will",
+        "Jesus, guide me in Your Way"
+      ],
+      "why": "Seeks to follow God's will and way",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "For Thine alone is the Word of Truth"
+      ],
+      "why": "God's word is called truth",
+      "otherReading": "May mean Christ as the Word"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

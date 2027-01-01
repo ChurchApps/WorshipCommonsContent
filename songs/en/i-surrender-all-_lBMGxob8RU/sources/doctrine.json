@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "8c07c75382da3f715a9277aa21bd030e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer gives everything to Jesus in love, trust and daily life with Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I will ever love and trust him",
+        "all to thee, my blessed Savior"
+      ],
+      "why": "Trusts Jesus as Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "in his presence daily live"
+      ],
+      "why": "Daily life in Christ's presence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "all to him I freely give"
+      ],
+      "why": "The singer gives freely in response to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "All to Jesus I surrender",
+        "I surrender all"
+      ],
+      "why": "Commits the whole life to Jesus.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "textHash": "b2553b0b83c3f8489690c2593c962193",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The ascended Christ builds His church through preaching, and is asked to send faithful, sound ministers.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Such das verirrte selbst",
+        "Bind das verwund’te zu"
+      ],
+      "why": "Christ cares for lost and wounded sheep.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Herr Jesu, der du selbst",
+        "Und, was du aus dem Schoss"
+      ],
+      "why": "Lord Jesus came from the Father's bosom to teach.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Du bist zwar in die Höh’",
+        "Zum Vater aufgefahren"
+      ],
+      "why": "Christ ascended to the Father and still builds His church.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Leg deinen Geist ins Herz"
+      ],
+      "why": "Christ's Spirit equips preachers inwardly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Den rechten Weg zu Gott"
+      ],
+      "why": "Christ taught the right way to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und die Versöhnung lehret",
+        "Such das verirrte selbst"
+      ],
+      "why": "People need reconciliation and are found straying.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Im Glauben, Herr, an dich",
+        "Zusammen selig werd’"
+      ],
+      "why": "Flock is saved together through faith in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Und einem heil’gen Leben"
+      ],
+      "why": "Asks that ministers be kept in holy living.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dring durch mit deinem Wort",
+        "Ach segne all dein Wort"
+      ],
+      "why": "The word is Christ's own and powerful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "authority/scripture-final",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Vor Menschenlehr’ und Dünkel",
+        "Dein Wort und Sakrament"
+      ],
+      "why": "Christ's word is set against human teachings.",
+      "otherReading": "May reject only false teaching, not church tradition as such."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Die Kirche, deinen Leib",
+        "Berufet, sammelt, stärkt"
+      ],
+      "why": "The church is Christ's body, gathered by the gospel.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Send selbst Arbeiter aus",
+        "Bring, was noch draussen ist",
+        "Bis an das End’ der Erden"
+      ],
+      "why": "Workers are to go out and gather outsiders.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Zusammen selig werd’"
+      ],
+      "why": "Shepherd and flock will finally be blessed together.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Durch das man dich selbst höret",
+      "note": "Christ Himself is heard through the preaching ministry."
+    },
+    {
+      "quote": "Im Tempel, nicht im Winkel",
+      "note": "Favours public church teaching over private, hidden teaching."
+    },
+    {
+      "quote": "Dein Wort und Sakrament",
+      "note": "Asks that word and sacrament be kept pure and whole."
+    }
+  ]
+}

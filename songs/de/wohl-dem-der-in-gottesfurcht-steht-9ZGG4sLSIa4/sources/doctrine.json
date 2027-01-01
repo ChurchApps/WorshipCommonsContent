@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "ecc358f3ec3a561631efdf656ab2e5cb",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Those who fear God and walk in His ways are blessed in work, family and long life, as Psalm 128 says.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und mit Güte stets bei dir sein",
+        "Aus Zion wird Gott segnen dich",
+        "Für Gott in Gnaden angenehm"
+      ],
+      "why": "God is good and blesses.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Von ihm lässt der alt’ Fluch und Zorn, Den Menschenkindern angebor’n"
+      ],
+      "why": "The old curse is inborn in humans.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-guilty",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Von ihm lässt der alt’ Fluch und Zorn, Den Menschenkindern angebor’n"
+      ],
+      "why": "Wrath itself is inborn, suggesting inherited guilt.",
+      "otherReading": "May mean only an inherited fallen condition."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wohl dem, der in Gottesfurcht steht, Und der auf seinem Wege geht"
+      ],
+      "why": "Commends fearing God and walking in His way.",
+      "otherReading": "Could suggest wrath is removed by one's own godly living."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und mit Güte stets bei dir sein",
+        "So lebst du recht und geht dir wohl"
+      ],
+      "why": "God stays with the godly; suffering is not mentioned.",
+      "otherReading": "Could be heard as guaranteeing prosperity to the godly."
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Das Glück der Stadt Jerusalem, Für Gott in Gnaden angenehm",
+        "Und dass Israel Friede findt",
+        "Aus Zion wird Gott segnen dich"
+      ],
+      "why": "Jerusalem is pleasing to God; peace for Israel.",
+      "otherReading": ""
+    },
+    {
+      "claim": "marriage/man-woman",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dein Weib wird in dei’m Hause sein"
+      ],
+      "why": "Pictures husband, wife and children without defining marriage.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "bc44354ba9f53c39888c6743eba86a0d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer worships the merciful Father who freed them from sin, gave eternal life and keeps them in His grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "hniena u grazzja, lili llum urejt",
+        "Kull tifhir, Alla Kbir"
+      ],
+      "why": "God is great and shows mercy and grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "hieles mid-dnub, ghal l-qadi tieghek"
+      ],
+      "why": "Singer needed freeing from sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jien ircevejt, il-hajja eterna",
+        "Dejjem inkun fil-grazzja Tieghek"
+      ],
+      "why": "Eternal life is received, within God's grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nibda mill-gdid, nghix fl-ghozza tieghek"
+      ],
+      "why": "Singer begins anew in God's care",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "hieles mid-dnub, ghal l-qadi tieghek"
+      ],
+      "why": "Release from sin suggests forgiveness",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dejjem inkun fil-grazzja Tieghek",
+        "Jien ircevejt, il-hajja eterna"
+      ],
+      "why": "Confident of present and lasting grace",
+      "otherReading": "Could mean a believer can never be lost"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "hieles mid-dnub, ghal l-qadi tieghek",
+        "jien lest li nghix ghalik"
+      ],
+      "why": "Freed from sin to serve and live for God",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jien ircevejt, il-hajja eterna"
+      ],
+      "why": "Eternal life has been received",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

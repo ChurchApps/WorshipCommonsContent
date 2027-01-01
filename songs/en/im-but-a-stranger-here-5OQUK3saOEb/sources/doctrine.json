@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "e782bf13dc1dc219ed6d800ce3dd8c10",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer is a pilgrim on a troubled earth whose true home is heaven at the Savior's side.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "There at my Savior's side",
+        "there at my Lord's right hand"
+      ],
+      "why": "Calls Him Savior and Lord without naming Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And I shall surely stand there at my Lord's right hand",
+        "I shall reach home at last"
+      ],
+      "why": "Singer is sure of reaching heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And I shall surely stand there"
+      ],
+      "why": "Final arrival is treated as certain.",
+      "otherReading": "May be personal confidence, not a claim that none can fall."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Therefore I murmur not"
+      ],
+      "why": "Hope produces patient contentment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Danger and sorrow stand round me on every hand",
+        "What though the tempest rage"
+      ],
+      "why": "Believers suffer now, sustained by hope of heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "There at my Savior's side",
+        "I shall be glorified, Heav'n is my home"
+      ],
+      "why": "Heaven with the Savior is the believer's home.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There are the good and blest, those I loved most and best",
+        "There, too, I soon shall rest"
+      ],
+      "why": "Departed loved ones are already there; the singer soon joins them.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

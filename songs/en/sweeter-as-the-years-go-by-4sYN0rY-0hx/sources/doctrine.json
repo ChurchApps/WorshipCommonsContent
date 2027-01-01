@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "68459b54f0c0910855d82749bb4a38dc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus' love sought the lost singer and grows sweeter with the years.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "heights and depths of mercy far deeper than the sea",
+        "Jesus' love is sweeter"
+      ],
+      "why": "Jesus is loving and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "when I was lost in sin"
+      ],
+      "why": "The singer was lost and needed rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "wondrous grace that brought me back, his fold to enter in"
+      ],
+      "why": "Grace brought the singer in.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "wondrous grace that brought me back, his fold to enter in"
+      ],
+      "why": "The singer speaks as already in the fold.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "his fold to enter in"
+      ],
+      "why": "Christ's people are His fold.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

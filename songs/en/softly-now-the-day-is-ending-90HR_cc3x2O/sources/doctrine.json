@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "d7933e1c48de34765985b21f306d553a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An evening prayer thanks Jesus for mercy and asks Him for peace, guidance and protection.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I will kneel before Thee, Lord.",
+        "Guide our leaders by Thy Spirit;"
+      ],
+      "why": "Lord, Spirit and Jesus appear; the Father is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "That Thou didst, in mercy tender Life and peace to me accord.",
+        "Shield me, Master, in Thy might,"
+      ],
+      "why": "The Lord is merciful and mighty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Keep me, Jesus, while I slumber,",
+        "I will kneel before Thee, Lord."
+      ],
+      "why": "Jesus receives prayer and worship as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Guide our leaders by Thy Spirit;"
+      ],
+      "why": "The Spirit is asked to guide.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To the sinner, sad and dreary,",
+        "That, released from sin and sorrow,"
+      ],
+      "why": "Sinners need comfort and release from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "That, released from sin and sorrow,"
+      ],
+      "why": "Release from sin suggests forgiveness; confession is absent.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "To each Christian, faint or weary, Give Thou solace and surcease.",
+        "Keep me, Jesus, while I slumber, From my perils without number;"
+      ],
+      "why": "Weary Christians in danger seek Christ's comfort and shield.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "May Thy church Thy peace inherit;"
+      ],
+      "why": "The church belongs to the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Give our country strength and peace.",
+        "To the sinner, sad and dreary,"
+      ],
+      "why": "The singer prays for peace and the sorrowful.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

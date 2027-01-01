@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "textHash": "0aad438ac54b176ccf8573b672323e71",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's law reveals His will, exposes sin, guides the saved and restrains the wicked, but cannot justify.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The law of God is good and wise",
+        "Its light of holiness imparts",
+        "eousness, And dooms to death when we transgress"
+      ],
+      "why": "God's law shows His goodness and holiness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/never-judges",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "dooms to death when we transgress",
+        "It dooms us for our sin to die"
+      ],
+      "why": "God's law judges sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To those who help in Christ have found",
+        "has no pow'r to justify"
+      ],
+      "why": "Help is in Christ; the law cannot save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "condemns us all",
+        "It dooms us for our sin to die",
+        "That we may see our lost estate",
+        "And seek deliv'rance ere too late",
+        "ledge of our sinful hearts"
+      ],
+      "why": "All are condemned by the law.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "since the fall",
+        "The know ledge of our sinful hearts"
+      ],
+      "why": "Since the fall human hearts are sinful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And has no pow'r to justify",
+        "To those who help in Christ have found"
+      ],
+      "why": "Justification comes from Christ, not law.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "And has no pow'r to justify"
+      ],
+      "why": "Keeping the law cannot justify.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That we may see our lost estate And seek deliv'rance ere too late"
+      ],
+      "why": "The law drives sinners to seek deliverance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When men the offered help disdain",
+        "fully in sin remain"
+      ],
+      "why": "Offered help can be refused.",
+      "otherReading": "Refusal does not show that acceptance is a human decision."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "would in works of love abound",
+        "what deeds are His delight And should be done as good and right"
+      ],
+      "why": "The law guides believers in good works.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/no-matter",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "should be done as good and right"
+      ],
+      "why": "Obedience still matters after salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "would in works of love abound"
+      ],
+      "why": "Believers want to do works of love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "seek deliv'rance ere too late",
+        "Its terror in their ear resounds",
+        "eousness, And dooms to death when we transgress"
+      ],
+      "why": "There is a point when it is too late.",
+      "otherReading": "Terror may mean only the law's threats in this life."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

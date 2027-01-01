@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "ae1def28d56aba0182160fdec618165d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for peace in dangerous days, trusting God alone as defender and Savior.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lord, peace in mercy send us",
+        "No God but Thee can fight for us"
+      ],
+      "why": "God is merciful and mighty to defend.",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thou our only God and Savior"
+      ],
+      "why": "Confesses one God only.",
+      "otherReading": "Monotheism alone; no persons are named."
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thou our only God and Savior"
+      ],
+      "why": "Only this Lord saves.",
+      "otherReading": "Christ is not named; may be simple monotheism."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In these our days so perilous",
+        "No God but Thee defend us"
+      ],
+      "why": "God defends His people in perilous times.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

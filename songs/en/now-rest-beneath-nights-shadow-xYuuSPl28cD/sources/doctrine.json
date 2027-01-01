@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "e2dbf9f4c42a7f2f816e5ab36b667270",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An evening hymn trusting Christ's protection through the night and hoping for a robe of glory in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thy mercy will not fail me",
+        "Lord Jesus, who dost love me"
+      ],
+      "why": "The Lord is loving and unfailingly merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Let praise to thy Creator rise"
+      ],
+      "why": "God is named as Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "But Christ, the Sun of gladness",
+        "Lord Jesus, who dost love me, Oh, spread Thy wings above me"
+      ],
+      "why": "Jesus is prayed to as Lord and divine protector.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "How Christ will give me yonder A robe of glorious majesty",
+        "Where crowns of gold are given To all who faithful prove and true"
+      ],
+      "why": "Glory is given by Christ.",
+      "otherReading": "Crowns for the faithful could sound like heaven earned by faithfulness."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thus I shall shine in heaven"
+      ],
+      "why": "Speaks confidently of own place in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Though evil would assail me"
+      ],
+      "why": "Evil attacks but the Lord shields.",
+      "otherReading": "Evil may mean general harm, not the devil."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To all who faithful prove and true"
+      ],
+      "why": "Faithfulness is commended.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dispelling all my sadness",
+        "And shield me from alarm! Though evil would assail me"
+      ],
+      "why": "Christ sustains amid sadness and danger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thus I shall shine in heaven",
+        "How Christ will give me yonder A robe of glorious majesty"
+      ],
+      "why": "Expects heaven and glory after mortality.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

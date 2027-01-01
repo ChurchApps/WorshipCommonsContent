@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "textHash": "33327fa23b239a9764ec12532b99fcce",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "When the last trumpet sounds and the dead in Christ rise, the singer will be counted among the saved.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "വാര്‍ത്ത ഞാന്‍ ചൊല്ലീടട്ടെ തന്‍ സ്നേഹത്തില്‍"
+      ],
+      "why": "The Lord's love is the message to tell.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "കര്‍ത്തൃകാഹളം യുഗാന്ത്യ കാലത്തില്‍ ധ്വനി-ക്കുമ്പോള്‍",
+        "ക്രിസ്തനില്‍ നിദ്ര കൊണ്ടോരീ-ശോഭിത പ്രഭാതത്തില്‍",
+        "ക്രിസ്തുശോഭ ധരി-പ്പാനുയിര്‍ത്തു താന്‍"
+      ],
+      "why": "The Lord's trumpet sounds and those asleep in Christ rise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "പേര്‍ വിളിക്കും നേരം കാണും എന്‍ പേരും"
+      ],
+      "why": "Certain that the singer's own name will be there.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "കര്‍ത്തന്‍ പേര്‍ക്കു രാപ്പകല്‍ അദ്ധ്വാ-നം ഞാന്‍ ചെയ്തിങ്ങനെ"
+      ],
+      "why": "Resolves to labour day and night for the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "വാര്‍ത്ത ഞാന്‍ ചൊല്ലീടട്ടെ തന്‍ സ്നേഹത്തില്‍"
+      ],
+      "why": "Resolves to tell the news of His love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നിത്യമാം പ്രഭാത ശോഭി-തത്തിന്‍ നാള്‍",
+        "ഭക്തര്‍ ഭ-വനെ ആകാശ-മപ്പുറം കൂടീടുമ്പോള്‍"
+      ],
+      "why": "The saved gather beyond the sky on an eternal morning.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/sleep",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ക്രിസ്തനില്‍ നിദ്ര കൊണ്ടോരീ-ശോഭിത പ്രഭാതത്തില്‍"
+      ],
+      "why": "The dead are described as asleep in Christ.",
+      "otherReading": "Sleep is the common biblical idiom for death."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

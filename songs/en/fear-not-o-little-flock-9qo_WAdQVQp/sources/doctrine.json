@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "f8030b9fefd0bd9eecaf01933bad32e4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's people need not fear their enemies, because God is with them and will give victory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "As true as God's own word is true",
+        "your cause belongs To Him who can"
+      ],
+      "why": "God is faithful, just and able to avenge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Amen, Lord Jesus, grant our prayer!"
+      ],
+      "why": "Prays to Jesus as Lord and praises him forever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Great Captain, now",
+        "Fight for us once again"
+      ],
+      "why": "Jesus presently commands and defends his people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "are His own, Our vict'ry cannot fail"
+      ],
+      "why": "Believers confidently claim to belong to God.",
+      "otherReading": "Could suggest believers can never be lost."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Not earth nor hell",
+        "with all their crew Against us shall prevail"
+      ],
+      "why": "Hell's forces oppose the church but cannot win.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "What though your courage sometimes faints",
+        "God is with us, we"
+      ],
+      "why": "Believers are attacked yet God is with them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "As true as God's own word is true"
+      ],
+      "why": "Treats God's word as the standard of truth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Fear not, O little flock",
+        "So shall thy saints and martyrs raise"
+      ],
+      "why": "The church is God's flock, his own saints.",
+      "otherReading": ""
+    },
+    {
+      "claim": "peace/may-serve",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He sees the Gideon",
+        "Fight for us once again"
+      ],
+      "why": "Battle imagery hopes for a God-sent military deliverer.",
+      "otherReading": "The fighting may be wholly spiritual and God's own."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

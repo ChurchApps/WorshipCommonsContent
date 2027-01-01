@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "textHash": "51fd0d6b04ebbc21cfe974622d7d7b49",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer marvels that Jesus the Nazarene loved a sinner, suffered in the garden and died alone at Calvary.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ര-ക്ഷകൻ സ്നേ-ഹമഹാശ്ചര്യം",
+        "താൻ എത്ര-യോ സ്നേഹിച്ച-ല്ലോ"
+      ],
+      "why": "The Saviour's love is wonderfully great.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "തേ-ജസ്സിന്റെ നാഥനെ",
+        "വി-യർപ്പെല്ലാം ചോരയായ്",
+        "എൻ നസ്രായ-നേശു മുൻ"
+      ],
+      "why": "Lord of glory, yet a Nazarene who sweated blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "താൻ എല്ലാം തൻ പേർ-ക്കാക്കി",
+        "കാൽ-വ-രിയിൽ കൊണ്ടുപോ-യി",
+        "ഏ-ക-നായി മ-രി-ച്ചു"
+      ],
+      "why": "Took the sinner's burden to Calvary and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "താൻ എല്ലാം തൻ പേർ-ക്കാക്കി"
+      ],
+      "why": "Made everything His own, suggesting substitution; punishment is unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഈ പാപിയാ-മെന്നെയും"
+      ],
+      "why": "Singer confesses to being a sinner loved by Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർഗേ ഞാ-നും വാണിടു-മ്പോൾ",
+        "തൻ മു-ഖത്തെ ദർശ്ശിക്കും"
+      ],
+      "why": "Expects confidently to reign in heaven and see Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സ്വർഗേ ഞാ-നും വാണിടു-മ്പോൾ",
+        "തൻ മു-ഖത്തെ ദർശ്ശിക്കും",
+        "തൻ സ്നേ-ഹത്തെ പാടും ഞാൻ"
+      ],
+      "why": "Will see Christ's face and sing for eternity.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

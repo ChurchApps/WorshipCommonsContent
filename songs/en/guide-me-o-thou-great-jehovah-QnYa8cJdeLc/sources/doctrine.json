@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "textHash": "916390e3f22fb5a314eaedf0314d7807",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A weak pilgrim asks the mighty God to guide, feed and bring them safely home to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I am weak, but thou art mighty",
+        "Lord, I trust Thy mighty power, Wondrous are Thy works"
+      ],
+      "why": "God is mighty and trustworthy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come, my Jesus, quickly come"
+      ],
+      "why": "Jesus is addressed in prayer alongside Jehovah and Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sin, and Satan and the grave",
+        "Death of deaths, and hell's destruction"
+      ],
+      "why": "God conquered sin, Satan and the grave.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Come, my Jesus, quickly come"
+      ],
+      "why": "Prays for Jesus to come soon.",
+      "otherReading": "Could be a wish to be taken to Jesus at death."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thou deliver'st Thine from thralldom, Who for naught themselves had sold"
+      ],
+      "why": "People sold themselves into bondage and need deliverance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Thou deliver'st Thine from thralldom, Who for naught themselves had sold"
+      ],
+      "why": "Rescue is God's act for the helpless.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Land me safe on Canaan's"
+      ],
+      "why": "Singer looks to God for safe arrival.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Sin, and Satan and the grave"
+      ],
+      "why": "Satan is a real foe God conquered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "pilgrim through this barren land",
+        "Be Thou still my Strength and Shield"
+      ],
+      "why": "God sustains pilgrims through hardship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bread of heaven, bread of heaven"
+      ],
+      "why": "Bread imagery may allude to communion.",
+      "otherReading": "Likely only manna or spiritual nourishment."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Musing on my habitation, Musing on my heav'nly home",
+        "Lord, I long to be with Thee!"
+      ],
+      "why": "Hopes for a heavenly home with the Lord.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

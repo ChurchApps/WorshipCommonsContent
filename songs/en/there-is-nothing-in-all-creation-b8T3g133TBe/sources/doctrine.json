@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "8e95ac2e3f641f198f630b73583d64e8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Nothing in creation, no suffering or power, can separate believers from Christ's love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That can separate us from His love"
+      ],
+      "why": "God's love is unfailing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And gave himself for us"
+      ],
+      "why": "Christ gave Himself for us; sin not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ours is the victory",
+        "Through Christ who loved us"
+      ],
+      "why": "Victory comes through Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We have this assurance",
+        "There is nothing in all creation"
+      ],
+      "why": "States assurance of Christ's love now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nor anything in all creation",
+        "That can separate us from His love"
+      ],
+      "why": "Nothing can ever separate believers from His love.",
+      "otherReading": "May speak of outside threats, not a believer's turning away."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Neither angels nor demons",
+        "Nor any powers"
+      ],
+      "why": "Demons and powers exist but cannot prevail.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In the midst of trials",
+        "Neither trouble nor hardship"
+      ],
+      "why": "Trials come, yet God's love holds.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

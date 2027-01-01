@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "textHash": "861267eb963ad93d1afa56ca97406a42",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Children's hands can do much good in kindness, following Jesus, who sees it, and their hearts can be His.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jót tehettek szorgosan,",
+        "Együttérző, kedves, jó szót,"
+      ],
+      "why": "Children are urged to unselfish good and kind words.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jézus erre példát nyújtott:",
+        "Önzetlenül amit tesztek,"
+      ],
+      "why": "Living in love after Jesus' example.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Látja Jézus pontosan.",
+        "Bőven ad a szeretet!"
+      ],
+      "why": "Jesus sees every deed and gives love abundantly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Kis szíved, kis szíved",
+        "Övé lehet"
+      ],
+      "why": "A child's heart can belong to Jesus.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Hidd, hogy nem lesz elveszett!",
+      "note": "Good deeds are remembered by Jesus and never lost."
+    }
+  ]
+}

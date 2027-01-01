@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "scorer": "singability 2",
+  "melodySha256": "f5896961a1db13cb773a77ffac45d9ebcbc5add1adaa13fcc1176004ac6b65d6",
+  "score": 0.5,
+  "label": "challenging",
+  "hardestPart": "range",
+  "percentiles": {
+    "range": 100,
+    "movement": 14,
+    "melodySurprise": 64,
+    "rhythmSurprise": 100
+  },
+  "lowest": "Ab3",
+  "highest": "E5",
+  "rangeSemitones": 20,
+  "key": "C#m",
+  "suggestedKey": null,
+  "reliability": "low",
+  "reliabilityNote": "modern style; the scorer had no modern songs to compare with"
+}

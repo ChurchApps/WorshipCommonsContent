@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "textHash": "b28c61177361bcf5677b9d042336db64",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A helpless sinner begs God to grant repentance, faith, pardon through Christ's merit, and a holy new nature.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hogy szűnjék haragod!",
+        "Kegyelmed énnekem, Erőtlennek, elég!"
+      ],
+      "why": "God is both wrathful at sin and sufficient in grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Légy Úr a szívemben, Békefejedelem!"
+      ],
+      "why": "The Prince of Peace is addressed as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ez Jézus Krisztus érdeme:",
+        "És hogy Te rólam elveszed"
+      ],
+      "why": "Sin's burden is removed through Christ's merit; cross unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vedd el, mi átkozott, Hogy szűnjék haragod! Ez Jézus Krisztus érdeme:"
+      ],
+      "why": "God's wrath ends because of Christ's merit.",
+      "otherReading": "Does not say how Christ's merit ends wrath."
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lelked feléleszt holtakat!"
+      ],
+      "why": "The Spirit brings the dead to life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vedd le a bűnnek láncait!",
+        "Ó, add, hogy érezzem Bűnterhemnek súlyát!"
+      ],
+      "why": "The singer is bound by sin and needs pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Oly nagy veszély óemberem, Oly ingatag természetem"
+      ],
+      "why": "The old self and nature are unstable and dangerous.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ez Jézus Krisztus érdeme:",
+        "Kegyelmed énnekem, Erőtlennek, elég!"
+      ],
+      "why": "Acceptance rests on Christ's merit and sufficient grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mit Isten nékem ád: Isteni természet! Új élet útját járhatom"
+      ],
+      "why": "God gives a divine nature and new life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ó, bár megtérhetnék!",
+        "Megterhelt szívemet, Mindent eléd hozok!"
+      ],
+      "why": "Longs to repent and brings everything to God for forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ó, bár megtérhetnék! Bárcsak hinni tudnék!",
+        "Lelked feléleszt holtakat!"
+      ],
+      "why": "Cannot repent or believe unless the Spirit raises the dead.",
+      "otherReading": "Could be grace coming first and enabling a free response."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nem kárhoztat már semmi se’, Isten elfogadott!"
+      ],
+      "why": "Declares no condemnation and present acceptance.",
+      "otherReading": "Could be an assurance still being prayed for."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Add, hogy szentté legyek!",
+        "Ha életemben megterem Kedves gyümölcs"
+      ],
+      "why": "Prays to become holy and bear fruit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Próbák óráiban Erősítsd lelkemet!"
+      ],
+      "why": "Asks God for strength in trials.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Kétélű kard igéd, Sziklazúzó pöröly!"
+      ],
+      "why": "God's word is powerful, a sword and hammer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

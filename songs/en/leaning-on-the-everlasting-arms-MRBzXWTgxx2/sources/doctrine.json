@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "4baa8c0026075726616af00c530fbf04",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Leaning on God's everlasting arms brings fellowship, peace and safety.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "leaning on the everlasting arms"
+      ],
+      "why": "God is strong, eternal and dependable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "safe and secure from all alarms",
+        "what a peace is mine"
+      ],
+      "why": "The believer feels safe in God now.",
+      "otherReading": "Could be heard as teaching salvation cannot be lost."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "safe and secure from all alarms",
+        "leaning on the everlasting arms"
+      ],
+      "why": "God holds the believer amid alarms.",
+      "otherReading": "Could be heard as promising freedom from all trouble."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

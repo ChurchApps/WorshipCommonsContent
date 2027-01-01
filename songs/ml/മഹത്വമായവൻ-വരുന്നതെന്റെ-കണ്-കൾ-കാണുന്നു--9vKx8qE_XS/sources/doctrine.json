@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "textHash": "49a5dbe670f18f53042041bd36c1c9b1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The glorious Lord is coming to judge and defeat evil; Christ was born and died to set people free.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ദുഷ്ട-തയെ നീക്കം ചെയ്യാൻ അവൻ ശീഘ്രം വരുന്നു",
+        "എൻ ദൈവം വാഴുന്നു"
+      ],
+      "why": "God reigns in truth and removes wickedness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ലില്ലി പുഷ്പം തുല്യം ഇന്നു ക്രിസ്തു ജാതനായിതാ",
+        "മഹത്വമായവൻ വരുന്നതെന്റെ കണ്‍കൾ കാണുന്നു"
+      ],
+      "why": "Christ was born, within a song praising the reigning God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "തൻ മരണത്താൽ മനുജരെ സ്വതന്ത്രരാക്കിടാൻ"
+      ],
+      "why": "His death sets people free; sin is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "വൻ സർപ്പത്തിൻ തല ചതച്ചീടാൻ ശക്തനാണവൻ",
+        "തൻ മരണത്താൽ മനുജരെ സ്വതന്ത്രരാക്കിടാൻ"
+      ],
+      "why": "He crushes the serpent and frees people by His death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഭൂമി തന്റെ പാദപീഠം അന്നു ശത്രു തോല്ക്കുന്നു",
+        "തൻ സത്യം വാഴുന്നു"
+      ],
+      "why": "The coming Lord reigns, with earth as His footstool.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മഹത്വമായവൻ വരുന്നതെന്റെ കണ്‍കൾ കാണുന്നു",
+        "അന്നു വേർതിരിക്കും മർത്യരെ തൻ ന്യായവിധിയിൽ",
+        "അന്ത്യ നാൾ വന്നീടുന്നു"
+      ],
+      "why": "He comes, the last day nears, and He judges mortals.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "തൻ മരണത്താൽ മനുജരെ സ്വതന്ത്രരാക്കിടാൻ"
+      ],
+      "why": "Death frees people generally, without stating its extent.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "വൻ സർപ്പത്തിൻ തല ചതച്ചീടാൻ ശക്തനാണവൻ",
+        "തൻ കൃപ മതിയെനിക്കു നിത്യം ശത്രുവെ വെല്ലാൻ"
+      ],
+      "why": "The serpent and enemy are real, and God is stronger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "നൽ മറുപടി നല്കാനോരുങ്ങുകെന്നാത്മാവേ നീ",
+        "തൻ കൃപ മതിയെനിക്കു നിത്യം ശത്രുവെ വെല്ലാൻ"
+      ],
+      "why": "Soul must be ready to answer God, helped by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "മായ-മില്ലാ സുവിശേഷം ഇന്നു ഞാനറിയുന്നു"
+      ],
+      "why": "Calls the gospel free of deceit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "peace/may-serve",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "പോർക്കളത്തിൽ തീ നാളത്തിൽ അന്നു തന്നെ കാണുന്നു"
+      ],
+      "why": "God is seen and worshipped on the battlefield.",
+      "otherReading": "Battle language may be purely spiritual."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ഇന്നു നിന്നെയുംമെന്നെയും തന്റെ ചാരെ ചേർത്തിടാൻ"
+      ],
+      "why": "Christ came to gather people to His side.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

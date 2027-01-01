@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "textHash": "89d9a9e7317398fbfed0f3949988d00c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The risen Jesus speaks, offering comfort, salvation and a home in heaven, and sends people to tell the world.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I know the very nature",
+        "I go to meet my Father"
+      ],
+      "why": "Jesus knows all creation and calls God His Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The chains of death are broken"
+      ],
+      "why": "Jesus' rising breaks death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Reach out your hand and touch me",
+        "I rose up in the morning",
+        "I am alive!"
+      ],
+      "why": "The risen Jesus is alive and touchable.",
+      "otherReading": "Rising as a reach through darkness could be taken as symbolic."
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I go to meet my Father"
+      ],
+      "why": "Jesus goes to the Father after rising.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And I can save you"
+      ],
+      "why": "Jesus Himself does the saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Please come and join me"
+      ],
+      "why": "Jesus invites a response.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I come to give you comfort"
+      ],
+      "why": "Jesus comforts His people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Go tell the world the news"
+      ],
+      "why": "Hearers are sent to tell the world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A home for you in heaven"
+      ],
+      "why": "Jesus prepares a heavenly home.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

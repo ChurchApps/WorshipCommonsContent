@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "textHash": "eea6938af1f1affb6eb60ddc5b813fab",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus bore God's wrath in our place and feeds needy, trusting sinners in the Lord's Supper.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "This great Love on us bestowed",
+        "Do you long for pard'ning grace?",
+        "To avert from men God's wrath"
+      ],
+      "why": "Speaks of divine love and pardoning grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "By an ignominious death He a full atonement made",
+        "And by His most precious blood, Brought us, sinners, nigh to God"
+      ],
+      "why": "Death and blood make full atonement.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To avert from men God's wrath Jesus suffered in our stead"
+      ],
+      "why": "Jesus suffers in our place to avert wrath.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Is your only hope His death?"
+      ],
+      "why": "Only hope rests in Christ's death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Brought us, sinners, nigh to God",
+        "To the sick, not to the whole, the Physician brings relief",
+        "Do you long for pard'ning grace?"
+      ],
+      "why": "People are sinners needing a physician.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He who in self-righteousness Fixes any hope or stay",
+        "But examine first your case, Whether you be in the faith",
+        "Is your only hope His death?",
+        "Do you long for pard'ning grace?"
+      ],
+      "why": "Rejects self-righteousness; hope is Christ's death by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He who in self-righteousness Fixes any hope or stay",
+        "And with shame is sent away"
+      ],
+      "why": "Those trusting self-righteousness are turned away.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Do you long for pard'ning grace?",
+        "But examine first your case"
+      ],
+      "why": "Self-examination and desire for pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Hither each afflicted soul May repair, though filled with grief",
+        "To the hungry, weary heart, He will food and rest impart"
+      ],
+      "why": "Christ relieves afflicted and weary people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That we never should forget This great Love on us bestowed"
+      ],
+      "why": "Supper given so Christ's love is not forgotten.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/truly-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He gave us His flesh to eat, and to drink His precious blood",
+        "May receive in Him a share"
+      ],
+      "why": "Says His flesh and blood are given to eat and drink.",
+      "otherReading": "Could mean spiritual feeding by faith."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come, you are a worthy guest",
+        "Fear not, therefore, but draw nigh"
+      ],
+      "why": "Trusting sinners are told they are welcome.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "But examine first your case, Whether you be in the faith",
+      "note": "Self-examination before communion."
+    }
+  ]
+}

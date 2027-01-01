@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "textHash": "3f51a6526f79fcfb574920c528f96e74",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ alone is the foundation of the church, and God is asked for grace until the saints' endless rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He's the Rock of our Salvation",
+        "Precious stone at God's right hand"
+      ],
+      "why": "Christ given divine titles and worship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "the gates of Hell won't stand"
+      ],
+      "why": "Christ's triumph over hell, though not tied to the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Precious stone at God's right hand"
+      ],
+      "why": "Places Jesus at God's right hand.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "On His great love, our hopes we place",
+        "Here gracious God draw near"
+      ],
+      "why": "God is gracious and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "On Him alone we build",
+        "He's the Rock of our Salvation"
+      ],
+      "why": "Salvation and hope built on Christ alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "On His great love, our hopes we place",
+        "The grace which we implore"
+      ],
+      "why": "Hope rests on Christ's love and given grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "With His true saints alone",
+        "Christ is our cornerstone"
+      ],
+      "why": "The church is built on Christ and made of His saints.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the gates of Hell won't stand"
+      ],
+      "why": "Hell opposes but is defeated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Accept each faithful vow",
+        "may that grace once giv'n"
+      ],
+      "why": "Worshippers vow faithfulness and seek lasting grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Are called away to endless rest",
+        "Until that day when all the blessed"
+      ],
+      "why": "The blessed are called to endless rest.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

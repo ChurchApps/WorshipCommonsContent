@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "206725db57cae8fef86e5567379e4bd7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's worldwide church praises Him unceasingly, and His kingdom will never pass away.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "So be it, Lord; Thy throne shall never,",
+        "Thy kingdom stands, and grows forever,"
+      ],
+      "why": "God is sovereign and His rule is permanent",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The day Thou gavest, Lord, is ended,",
+        "Till all Thy creatures own Thy sway."
+      ],
+      "why": "God gives the day; all are His creatures",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Till all Thy creatures own Thy sway."
+      ],
+      "why": "Looks to a final acknowledgement of God's rule",
+      "otherReading": "Could suggest that everyone is finally saved"
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We thank Thee that Thy church, unsleeping,"
+      ],
+      "why": "The church is God's own, spread worldwide",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And hour by hour fresh lips are making",
+        "Thy wondrous doings heard on high."
+      ],
+      "why": "Worldwide praise; directed to God rather than outreach",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

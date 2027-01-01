@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "9a66668cc2183a90285dc8245280f73d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises the Father for His perfect love and asks Him to keep making hearts new.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Your perfect love, casting out fear, keeping us close to Your heart",
+        "Father of mercy, Father of Love"
+      ],
+      "why": "God is loving, merciful, wise and worthy",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Old man is slowly dying a new man is rising"
+      ],
+      "why": "God brings a new self to life",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We welcome all the changes",
+        "Old man is slowly dying a new man is rising",
+        "Do a new work in our hearts"
+      ],
+      "why": "Gradual change worked by God in the heart",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

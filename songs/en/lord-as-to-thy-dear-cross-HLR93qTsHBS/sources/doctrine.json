@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "6535385db66cf5b2573c8f951dfbe3f0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Forgiven at the cross, believers ask to be shaped by Christ's life and follow Him to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Like Thee, to do our Father's will",
+        "Lord, as to Thy dear cross we flee"
+      ],
+      "why": "Christ is prayed to as Lord and lived a human life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "as to Thy dear cross we flee, And plead to be forgiv'n"
+      ],
+      "why": "Forgiveness is sought at the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "plead to be forgiv'n",
+        "Let grace our selfishness expel"
+      ],
+      "why": "Singers need forgiveness and grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "as to Thy dear cross we flee, And plead to be forgiv'n"
+      ],
+      "why": "Forgiveness is asked for, not earned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "to do our Father's will"
+      ],
+      "why": "Believers call God Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "plead to be forgiv'n"
+      ],
+      "why": "Believers ask God for forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "So let Thy life our pattern be, And form our souls for heav'n",
+        "Let grace our selfishness expel, Our earthliness refine"
+      ],
+      "why": "Asks for grace to become like Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "grief's dark day come on, We in our turn would meekly cry",
+        "Kept peaceful in the midst of strife"
+      ],
+      "why": "Grief and strife come; believers are kept peaceful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Our brethren's grief to share",
+        "kindness in our bosoms dwell, As free and true as Thine"
+      ],
+      "why": "Kindness and shared grief are sought.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "follow Thee to heav'n",
+        "form our souls for heav'n"
+      ],
+      "why": "Heaven is the destination with Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

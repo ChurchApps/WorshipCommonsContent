@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "textHash": "b49f58a07cc92cefb655f08e1e06f8cd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Longs for the heavenly Jerusalem, where the redeemed feast with their conquering Leader in endless life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Who art, with God the Father, and Spirit, ever blessed"
+      ],
+      "why": "Jesus is blessed together with Father and Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, in mercy bring us to that dear land of rest"
+      ],
+      "why": "Appeals to Jesus' mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who art, with God the Father, and Spirit, ever blessed"
+      ],
+      "why": "Jesus shares eternal blessedness with the Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And won for them forever their gleaming robes of white"
+      ],
+      "why": "White robes won by Christ suggest cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "their Leader, who conquered in the fight"
+      ],
+      "why": "Christ conquered on behalf of his people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There is the throne of David",
+        "The Prince is ever in them"
+      ],
+      "why": "The Prince is enthroned in the heavenly city.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "For mortals and for sinners, a mansion with the blest"
+      ],
+      "why": "Those brought to heaven are sinners needing mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, in mercy bring us to that dear land of rest",
+        "For mortals and for sinners, a mansion with the blest"
+      ],
+      "why": "Sinners receive heaven through Jesus' mercy.",
+      "otherReading": "\"Happy retribution\" for short toil could suggest heaven is earned."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Brief life is here our portion, brief sorrow, short lived care"
+      ],
+      "why": "Believers have sorrow now, outweighed by coming rest.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the home of God's elect"
+      ],
+      "why": "The redeemed are God's chosen people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The life that knows no ending, the tearless life, is there",
+        "And they are with their Leader"
+      ],
+      "why": "The blessed live endlessly with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And bright with many'an angel, and all the martyr throng",
+        "The Prince is ever in them"
+      ],
+      "why": "Martyrs are pictured already rejoicing with Christ.",
+      "otherReading": "May picture the final new Jerusalem after the resurrection."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "the home of God's elect",
+      "note": "Mentions election without saying its basis."
+    }
+  ]
+}

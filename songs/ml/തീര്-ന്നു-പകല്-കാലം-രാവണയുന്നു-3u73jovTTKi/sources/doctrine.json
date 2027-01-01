@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "textHash": "02585d59ec36a3deb70bb31f50bd8b92",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An evening prayer asking Jesus for rest, comfort for others, angelic protection and purity, closing with praise to the Trinity.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "താതനു മഹത്വം സുതനുമെന്നും",
+        "ആത്മന്നും അവ്വണ്ണം ഉണ്ടാകട്ടെന്നും"
+      ],
+      "why": "Equal, everlasting glory given to Father, Son and Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ക്ഷീണിച്ചോനു യേശു സ്വസ്ഥം നല്‍കുക",
+        "ആഴെ താഴുന്നോര്‍ക്ക് രക്ഷ നല്‍കുക"
+      ],
+      "why": "Prays to Jesus as one who gives rest and rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "സൃഷ്ടി ഗണമാകെ ഉറക്കത്തിലായ്"
+      ],
+      "why": "Calls living things creation, without naming the Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ക്ഷീണിച്ചോനു യേശു സ്വസ്ഥം നല്‍കുക",
+        "താതനു മഹത്വം സുതനുമെന്നും"
+      ],
+      "why": "Jesus receives prayer, and the Son shares the Father's glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ദോഷം ചിന്തിപ്പോരെ പിന്തിരിപ്പിക്ക"
+      ],
+      "why": "Asks that those intending evil be turned back.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നിന്റെ ദൃഷ്ടിയില്‍ ഞാന്‍ ശുദ്ധനാകട്ടെ"
+      ],
+      "why": "Prays to be pure in God's sight.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "കഷ്ടപ്പെടുന്നോര്‍ക്കു ആശ്വാസം നല്‍ക"
+      ],
+      "why": "Asks Jesus to comfort those who suffer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "രാമുഴുവനും നിന്‍ ദൂതര്‍ കാക്കട്ടെ",
+      "note": "Angels guard believers through the night."
+    }
+  ]
+}

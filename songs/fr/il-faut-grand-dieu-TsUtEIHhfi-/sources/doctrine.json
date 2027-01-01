@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "textHash": "c18a971ae1223b84919b44365dd03310",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A Psalm 138 paraphrase praising the faithful God who hears, sustains, saves and will be worshipped by all kings.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et ta bonté toujours fidèle",
+        "En ces bas lieux vois toute chose"
+      ],
+      "why": "God is good, faithful and all-seeing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ce qu’il t’a plu de commencer",
+        "Sans se lasser ta main l’achève"
+      ],
+      "why": "God finishes what he begins.",
+      "otherReading": "May mean God's purposes in life, not final salvation."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Si mon cœur, dans l’adversité",
+        "Est agité, ta main m’appuie",
+        "C’est ta vertu qui me relève"
+      ],
+      "why": "God upholds in adversity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Par les effets de tes paroles"
+      ],
+      "why": "God's words prove effective.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tous les rois viendront à tes pieds",
+        "Devant les rois je psalmodie"
+      ],
+      "why": "God is praised before kings, who will worship.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

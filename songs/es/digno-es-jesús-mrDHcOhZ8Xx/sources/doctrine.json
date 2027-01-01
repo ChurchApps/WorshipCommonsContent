@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "111d32ce83ddca2660ce17fc05ae533f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is worthy of glory because He gave His life for me.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Digno es Jesús",
+        "De recibir la gloria"
+      ],
+      "why": "Jesus receives the glory due to God, and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Su vida dio, por mí murió"
+      ],
+      "why": "He gave His life for the singer; sin is unnamed.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

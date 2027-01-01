@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "textHash": "a5b9e5c6b1a95a486ed68c7ac135fcd7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus calls Christians through every circumstance to leave idols, follow him and love him most.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By Thy mercies"
+      ],
+      "why": "Appeals to the Saviour's mercies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Serve and love Thee best of all",
+        "Savior may we hear Thy call"
+      ],
+      "why": "Jesus is Saviour owed obedience and highest love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "From each idol that would keep us"
+      ],
+      "why": "Idols hold people, who need the Saviour's mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "From each idol that would keep us",
+        "Turned from home and toil and kindred"
+      ],
+      "why": "Jesus calls people away from idols.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "may we hear Thy call",
+        "Give our hearts to Thine obedience"
+      ],
+      "why": "Mercy helps us hear, and we give our hearts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christian, follow Me",
+        "Give our hearts to Thine obedience",
+        "Christian, love Me more"
+      ],
+      "why": "Calls Christians to follow, obey, serve and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In our joys and in our sorrows",
+        "Still He calls, in cares and pleasures"
+      ],
+      "why": "Jesus' call continues through sorrows and cares.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

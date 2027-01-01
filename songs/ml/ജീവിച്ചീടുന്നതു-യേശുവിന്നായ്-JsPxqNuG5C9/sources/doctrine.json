@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "e94107cfbcd73d3484b1077f74af49de",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Dedicates all of life to Jesus, who gave himself as a sacrifice on the cross.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "എൻ രക്ഷകാ നാഥാ",
+        "നീ മാത്രമെൻ നാഥൻ"
+      ],
+      "why": "Jesus alone is addressed as Saviour and Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നീ നിന്നെ തന്നെ ഏകി ക്രൂശിങ്കൽ യാഗത്താൽ",
+        "എൻ പേർ-ക്കായ് മൃത്യു-വെ താൻ വ-രിച്ചു"
+      ],
+      "why": "Jesus gave himself as a sacrifice, dying for the singer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "എൻ ഹൃത്തിൽ വാഴ്ക എന്നും"
+      ],
+      "why": "Asks Christ to reign in the heart always.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "എന്നിൽ താൻ എന്നാ-ളും ആന-ന്ദിക്കും"
+      ],
+      "why": "Hints at a close bond between Christ and the believer.",
+      "otherReading": "May only mean Christ is pleased with the singer."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "തന്നി-ഷ്ടം ചെയ്തെ-ന്നും സന്തോ-ഷിക്കും",
+        "എല്ലാം ത്യജിച്ചും ഞാൻ പിൻഗ-മിക്കും"
+      ],
+      "why": "Commits to doing his will and leaving all to follow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "കഷ്ട-മോ നഷ്ട-മോ വന്നീടിലും",
+        "ക്രൂശി-ന്റെ പേരിൽ ഞാൻ ചുമ-ന്നീടും"
+      ],
+      "why": "Expects trouble and loss, borne for the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "അല-ഞ്ഞു പോയോ-രെ തേടും എന്നും",
+        "വിശ്രാ-മം നൽകീ-ടും തൻ പാ-ദത്തിൽ"
+      ],
+      "why": "Seeks those who strayed so they find rest in Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

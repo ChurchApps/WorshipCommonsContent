@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "daadb0b61bfbe31cbadcea3c5d256a91",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An unworthy sinner asks the holy Lord and Savior to enter and heal the heart, and thanks Him for the gift.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Lord, Thou art all holy, The angels Thee adore"
+      ],
+      "why": "Directly calls the Lord all holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Lord, Thou art all holy, The angels Thee adore",
+        "For Thou my Savior art"
+      ],
+      "why": "The Savior is the holy Lord angels adore.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "My wrongs and sins deplore",
+        "My heart, my sinful heart"
+      ],
+      "why": "Singer confesses a sinful heart; personal, not universal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Lord, I am not worthy That Thou should'st come to me",
+        "how can I thank Thee For such a gift as this"
+      ],
+      "why": "Christ's coming is an undeserved gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "How, then, ought I sincerely My wrongs and sins deplore!"
+      ],
+      "why": "Sins ought to be sincerely mourned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/spiritually-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "But when Thou soon wilt enter My heart, my sinful heart",
+        "For such a gift as this"
+      ],
+      "why": "Soon receiving Christ leans toward communion, which is never named.",
+      "otherReading": "Bodily presence in the elements, or simply prayer."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Till once in joy and glory, In heav'n I Thee admire"
+      ],
+      "why": "Hopes to behold the Lord in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

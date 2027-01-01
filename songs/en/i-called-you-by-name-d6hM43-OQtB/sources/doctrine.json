@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "5325b36d2eff0b83943b3223d9b1fe71",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God promises that his people belong to him, are never forsaken, and have endless life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Be assured you're not forsaken, lost in time",
+        "I am here to calm the sea"
+      ],
+      "why": "God is faithful and powerful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I am here the lost and wandering soul to find"
+      ],
+      "why": "People are lost and need God to find them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I have given you a promise",
+        "I am here the lost and wandering soul to find"
+      ],
+      "why": "Life is given and God seeks the lost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Child, I did not leave you here",
+        "I called you by name"
+      ],
+      "why": "Addressed as God's own child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Be assured that I am near",
+        "Be assured you're not forsaken, lost in time",
+        "And you are mine"
+      ],
+      "why": "Believers may be certain they belong to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In this world there's times of trouble",
+        "When your faith is really tried",
+        "In the darkest night, my light will surely shine"
+      ],
+      "why": "Trouble comes and God stays near.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And a life that has no end"
+      ],
+      "why": "God gives life without end.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

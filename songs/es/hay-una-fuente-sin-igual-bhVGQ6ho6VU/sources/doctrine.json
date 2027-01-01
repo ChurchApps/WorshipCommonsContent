@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "a9f7c64cda75d6e018b680cd096f3c8b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Emmanuel's blood is a fountain that washes away sin for all who believe, like the thief on the cross.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "¡Raudal de puro amor!",
+        "La gloria de su gran poder"
+      ],
+      "why": "God's pure love and great power are praised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De sangre de Emanuel"
+      ],
+      "why": "God-with-us shed real blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De sangre de Emanuel",
+        "En donde lava cada cual",
+        "Las manchas que hay en él"
+      ],
+      "why": "His blood cleanses the stains of sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hay una fuente sin igual"
+      ],
+      "why": "The cleansing fountain has no equal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "En donde lava cada cual",
+        "Las manchas que hay en él"
+      ],
+      "why": "Each person has stains that need washing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "El vio la fuente y se lavó",
+        "Creyendo en Jesús"
+      ],
+      "why": "The thief was cleansed by believing in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "El malhechor se convirtió"
+      ],
+      "why": "A criminal converted and was cleansed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "En donde lava cada cual"
+      ],
+      "why": "Each one washes there, leaning toward open to all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Y yo también mi pobre ser",
+        "Allí logré lavar"
+      ],
+      "why": "The singer states cleansing as already received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "El pueblo del Señor"
+      ],
+      "why": "The cleansed are the Lord's people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

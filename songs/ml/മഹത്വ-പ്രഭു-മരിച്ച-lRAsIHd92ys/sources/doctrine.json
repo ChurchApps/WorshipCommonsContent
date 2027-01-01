@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "textHash": "650d6c4d2ed71246bfd8aeec38a6c3e9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The death of the Lord of glory won salvation for sinners and calls for the surrender of one's whole self.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ഈ ദിവ്യ സ്നേഹത്തിനു ഞാൻ",
+        "ന്നൊഴുകുന്നേ സ്നേഹം ദുഃഖം"
+      ],
+      "why": "Divine love is shown at the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "മഹത്വ പ്രഭു മരിച്ച ആശ്ചര്യ ക്രൂശെ നോക്കി ഞാൻ"
+      ],
+      "why": "The Lord of glory truly died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "പാപിക്കു രക്ഷ നേടീടാൻ പീഠകളേറ്റം താനേറ്റു"
+      ],
+      "why": "He suffered to win salvation for the sinner.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "പ്രശംസ ഒന്നു മാത്രമേ ക്രിസ്തേശുവിൻ മൃത്യു തന്നെ"
+      ],
+      "why": "The only boast is Christ's death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "പാപിക്കു രക്ഷ നേടീടാൻ"
+      ],
+      "why": "The sinner needs salvation won for them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പ്രശംസ ഒന്നു മാത്രമേ ക്രിസ്തേശുവിൻ മൃത്യു തന്നെ",
+        "പാപിക്കു രക്ഷ നേടീടാൻ"
+      ],
+      "why": "Boasts only in what Christ did, not self.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ലൗകീക മോഹം വിട്ടോടി",
+        "എന്നെ മുറ്റും നൽകീടേണം"
+      ],
+      "why": "Abandons worldly desire and gives the whole self.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

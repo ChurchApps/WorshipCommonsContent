@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "textHash": "8183542cb10c2f77c5dc3398ebb996d1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A weak child asks God to take their hands and lead them through darkness to a blessed end and for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In deine Gnade hülle mein schwaches Herz",
+        "Du bringst mich doch zum Ziele"
+      ],
+      "why": "The one addressed is gracious, powerful and reliable",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Du bringst mich doch zum Ziele auch durch die Nacht",
+        "Und mach es endlich stille in Freud und Schmerz"
+      ],
+      "why": "God leads through night and pain",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ich kann allein nicht gehen, nicht einen Schritt",
+        "In deine Gnade hülle mein schwaches Herz"
+      ],
+      "why": "Confesses helplessness and need of grace, without naming sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "In deine Gnade hülle mein schwaches Herz"
+      ],
+      "why": "Relies on grace rather than own strength",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ich kann allein nicht gehen, nicht einen Schritt"
+      ],
+      "why": "Cannot take a single step alone",
+      "otherReading": "Describes daily dependence, not conversion"
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lass ruhn zu deinen Füssen dein schwaches Kind"
+      ],
+      "why": "The singer calls themselves God's child",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Du bringst mich doch zum Ziele auch durch die Nacht"
+      ],
+      "why": "Confident of arriving even without feeling",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Du bringst mich doch zum Ziele"
+      ],
+      "why": "God will surely bring the singer to the goal",
+      "otherReading": "Trust in God's faithfulness, not a claim about perseverance"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Es will die Augen schliessen und folgen blind"
+      ],
+      "why": "Resolves to follow trustingly",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bis an mein selig Ende und ewiglich!"
+      ],
+      "why": "Hopes for a blessed end and eternal leading",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

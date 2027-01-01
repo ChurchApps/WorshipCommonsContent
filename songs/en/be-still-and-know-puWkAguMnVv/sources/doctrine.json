@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "07fc4adb26fe76b2a6c53544ee4f5074",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God ends wars, speaks to the quiet soul, and is Lord of all and Redeemer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He breaks the mighty bow",
+        "That truly He is LORD of All"
+      ],
+      "why": "God is sovereign over wars and over all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "truly He is LORD of All",
+        "Beginning and the End"
+      ],
+      "why": "Titles Scripture gives Christ, applied here to God.",
+      "otherReading": "May speak of God generally, not Jesus."
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Redeemer of the soul of man"
+      ],
+      "why": "Redeemer language leans toward ransom; cross not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To speak a Word to me",
+        "To draw me closer to His side"
+      ],
+      "why": "God guides inwardly, though the Spirit is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And my Eternal Friend"
+      ],
+      "why": "Lasting personal bond with God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

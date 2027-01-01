@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "c51b7217ff335aa10f5cd93cbb6fce63",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, Son of Man and God, is more beautiful than all creation and worthy of endless praise.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മാനുഷ സൂനു നീ, ദേവൻ നീ"
+      ],
+      "why": "Calls Jesus both Son of Man and God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സുന്ദരനേശു, നിർമ്മലനേശു",
+        "സുന്ദരനേശു, യോഗ്യനാം യേശു"
+      ],
+      "why": "Jesus is pure, worthy and beautiful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "സുന്ദരനേശു, ഈ പ്രപഞ്ചനാഥൻ",
+        "വാനഭൂവിങ്കൽ, തുല്ല്യമൊട്ടുമില്ല"
+      ],
+      "why": "He is Lord over the universe and unequalled in it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സുന്ദരനേശു, ഈ പ്രപഞ്ചനാഥൻ",
+        "മാനം മഹത്വം, സ്തോത്രം സ്തുതികൾ"
+      ],
+      "why": "Jesus is Lord of the universe, given endless honour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഹാ! രക്ഷകാ നീ എൻ സ്വന്തം"
+      ],
+      "why": "The Saviour is called my own.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

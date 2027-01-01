@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "b148f747490b6da0dde836150653b95e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer submits to Jesus' will in poverty, tears and death, trusting Him not to let them perish.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Dein Wille werd’ erfüllt",
+        "So nehm’ ich’s auf dein Wort"
+      ],
+      "why": "Jesus' will and word are trusted in everything.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hast du doch selbst geweint",
+        "Ich leb’ und sterbe dir"
+      ],
+      "why": "Jesus truly wept, yet is obeyed as sovereign Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In deine Wunden hüllt"
+      ],
+      "why": "Christ's wounds shelter the dying soul from ruin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Wenn meine Seele sich",
+        "In deine Wunden hüllt"
+      ],
+      "why": "Safety rests in trusting refuge in Christ's wounds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ich weiß, du läßt mich auch",
+        "Im Sterben nicht verderben"
+      ],
+      "why": "The singer knows Jesus will not let them perish.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "So laß mich allzeit wollen",
+        "Ich leb’ und sterbe dir"
+      ],
+      "why": "Asks for a will conformed to Christ's.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wenn Trübsal, Angst und Leid",
+        "Soll ich in Tränen schwimmen",
+        "So laß mein Fünkeln Trost"
+      ],
+      "why": "Believers meet sorrow and ask Christ for comfort.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Gib, daß dein Wort mir nur"
+      ],
+      "why": "Christ's word alone satisfies the soul's hunger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Im Sterben nicht verderben"
+      ],
+      "why": "Hopes not to perish in death.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

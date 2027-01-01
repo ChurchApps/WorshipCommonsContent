@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "2f2f95b65a0910dad3afbc4adfd2732f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus tenderly invites all weary sinners to come home now for forgiveness and eternal rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "തന്‍ കരുണയെ നീ പാഴാക്കീടല്ലേ",
+        "വാഗ്ദത്ത സ്നേഹമോ അത്ഭുതമത്രെ"
+      ],
+      "why": "Jesus' mercy and wonderful love are praised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപികളെങ്കിലും ക്ഷമ നല്കുമേ"
+      ],
+      "why": "Singer and hearer alike are sinners needing pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപികളെങ്കിലും ക്ഷമ നല്കുമേ",
+        "വാഗ്ദത്ത സ്നേഹമോ അത്ഭുതമത്രെ"
+      ],
+      "why": "Pardon is given to sinners through promised love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "യേശു യാചിക്കുന്നു, വൈകീടരുതെ",
+        "പാപികളെങ്കിലും ക്ഷമ നല്കുമേ"
+      ],
+      "why": "Jesus calls sinners to come, and He forgives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "തന്‍ കരുണയെ നീ പാഴാക്കീടല്ലേ",
+        "സൌമ്യമായ് യേശു ക്ഷണിക്കുന്നിന്നെന്നെ\nക്ഷണിക്കുന്നേവരെയും"
+      ],
+      "why": "Jesus calls everyone first; hearers may waste His mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "വരൂ, വരൂ, ക്ഷീണിതരായവരെ"
+      ],
+      "why": "The weary are invited to rest with Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "യേശു വിളിക്കുന്നു വീട്ടില്‍ ചേര്‍പ്പാനായ്\nവിശ്രമിപ്പാന്‍ എന്നേക്കും"
+      ],
+      "why": "Jesus calls people home to rest forever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

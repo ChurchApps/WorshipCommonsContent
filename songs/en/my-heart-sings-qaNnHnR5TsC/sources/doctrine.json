@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "552c15f681934040bd437d68dc9078e6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Responds to God's love, mercy and daily grace by offering one's whole life to Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Knowing the love that you've given me",
+        "Your mercies made new every morning"
+      ],
+      "why": "Names God's love, mercy, power and provision",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When your creation shouts to me",
+        "The heavens whisper of your wonder"
+      ],
+      "why": "Creation belongs to God and shows His power",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Your voice is thundering in me"
+      ],
+      "why": "God's inward voice; the Spirit is not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Your grace brings to me"
+      ],
+      "why": "Grace gives peace, though salvation is not discussed",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Take my heart, show me the way",
+        "Take my life and let it be, Consecrated, Lord, to thee"
+      ],
+      "why": "Consecration and daily following with God's guidance",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

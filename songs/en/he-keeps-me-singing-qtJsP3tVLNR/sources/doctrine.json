@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "038bf667ae6d91c27f00093f3e26e7c9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus rescued the singer from a life wrecked by sin, stays close through trials, and will return to take them home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Feasting on the riches of His grace",
+        "Always looking on His smiling face"
+      ],
+      "why": "Christ is gracious and kind.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I shall reign with Him on high"
+      ],
+      "why": "Christ reigns on high.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Soon He's coming back to welcome me"
+      ],
+      "why": "States Christ is coming back.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "All my life was wrecked by sin and strife"
+      ],
+      "why": "Personal testimony of sin needing rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Feasting on the riches of His grace"
+      ],
+      "why": "Lives on Christ's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "All my life was wrecked by sin and strife",
+        "Stirred the slumb'ring chords again"
+      ],
+      "why": "Jesus restores a wrecked life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Soon He's coming back to welcome me",
+        "I shall reign with Him on high"
+      ],
+      "why": "Confident of being welcomed by Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Though sometimes He leads through waters deep",
+        "Fear not, I am with thee; peace, be still",
+        "See His footprints all the way"
+      ],
+      "why": "Trials come and Jesus remains present.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Far beyond the starry sky",
+        "I shall reign with Him on high"
+      ],
+      "why": "Hopes to reign with Christ in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "end-times/rapture",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Soon He's coming back to welcome me, Far beyond the starry sky"
+      ],
+      "why": "Taken up to heaven at Christ's coming.",
+      "otherReading": "General hope of heaven, with no tribulation mentioned."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

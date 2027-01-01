@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "textHash": "02096e308b8b3c9a942f613cebcc97b4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "By faith believers look ahead to a heavenly home the Father is preparing, where they will meet again.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "for the Father waits over the way"
+      ],
+      "why": "The Father lovingly waits and prepares a home.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "and by faith we can see it afar",
+        "to prepare us a dwelling place there"
+      ],
+      "why": "Faith sees heaven; the place is God's provision.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "we shall meet on that beautiful shore"
+      ],
+      "why": "Confident that we shall arrive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "There's a land that is fairer than day",
+        "to prepare us a dwelling place there"
+      ],
+      "why": "Describes the heavenly dwelling with the Father.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Christ as the way to heaven",
+      "why": "Promises heaven to \"we\" without naming Jesus."
+    }
+  ],
+  "unlisted": []
+}

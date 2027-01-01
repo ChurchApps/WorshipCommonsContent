@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "textHash": "9f5010ff427b48a52bdaaaa445492da1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The weary are invited to the crucified King, who gives rest, calls to costly discipleship, and never rejects those who come.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Értünk hordott koszorút a Golgotán.",
+        "Lábán, kezén lásd szenvedése nyomát!"
+      ],
+      "why": "He wore the crown for us on Golgotha.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lábán, kezén lásd szenvedése nyomát!",
+        "Trónját osztja majd meg véled a Király!"
+      ],
+      "why": "A King with wounded hands and feet.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Trónját osztja majd meg véled a Király!"
+      ],
+      "why": "Christ is King with a throne to share.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Annak, aki hozzá fordul, Mondhat-e nemet?",
+        "Semmiképpen nem vet ő ki tégedet!"
+      ],
+      "why": "He rejects no one who turns to Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jézus hív, nála nyugalmad megleled!"
+      ],
+      "why": "Jesus welcomes and gives rest.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Annak, aki hozzá fordul, Mondhat-e nemet?"
+      ],
+      "why": "Turning to Him is always received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Fáradságos, bajjal teljes útra hív.",
+        "Biztos-e, hogy jóban-rosszban Áldását nyerem?"
+      ],
+      "why": "The path is toilsome, with blessing in good and bad.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ha követem bátran, híven, Mi a földi díj?"
+      ],
+      "why": "Calls for bold, faithful following.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Semmiképpen nem vet ő ki tégedet!",
+        "Próféta, apostol, mártír szól: \"Igen!\"."
+      ],
+      "why": "Blessing and welcome are certain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ha mellette hűn megállok, A célnál mi vár?"
+      ],
+      "why": "Reward is tied to standing faithfully.",
+      "otherReading": "Simply encourages perseverance, without saying one may be lost."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Trónját osztja majd meg véled a Király!"
+      ],
+      "why": "Sharing the King's throne at the goal.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

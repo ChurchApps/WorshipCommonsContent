@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "textHash": "ff100e157dc043481b0913cb76e1fb0e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Walking with Jesus in trust and obedience brings his presence and joy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "When we walk with the Lord in the light of his word"
+      ],
+      "why": "Jesus appears to be the Lord who abides.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-and-works",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "for there's no other way",
+        "While we do his good will, he abides with us still"
+      ],
+      "why": "Joins obedience to trust as the only way.",
+      "otherReading": "Probably about a believer's happiness, not about being saved."
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "While we do his good will, he abides with us still"
+      ],
+      "why": "His abiding sounds tied to continued obedience.",
+      "otherReading": "May describe enjoyed fellowship, not losing salvation."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "but to trust and obey",
+        "While we do his good will"
+      ],
+      "why": "Calls believers to trusting obedience.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "he abides with us still"
+      ],
+      "why": "The Lord stays with his people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "walk with the Lord in the light of his word"
+      ],
+      "why": "God's word lights and directs the believer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

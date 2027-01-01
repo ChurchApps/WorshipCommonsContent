@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "4f4c8e9819d162cc1e0d26fb967984d7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God made everything great and small, and gave us eyes and mouths to praise Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "T’rrëffejm’ sa ësht’ i madh ai"
+      ],
+      "why": "Declares how great the Creator is.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "E bëri Perëndia",
+        "Që t’gjitha k’to krijoi"
+      ],
+      "why": "States that God made all these things.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

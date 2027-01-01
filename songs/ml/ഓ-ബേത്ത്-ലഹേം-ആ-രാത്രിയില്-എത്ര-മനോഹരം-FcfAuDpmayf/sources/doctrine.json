@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "2cd9b919973fad40742c19dd22a04d80",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Celebrates Christ's birth at Bethlehem as God's gift and asks Him to be born in our hearts and remove sins.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "മാനവ ഹൃത്തിന്നാമോദം ദൈവത്തിന്‍ ദാനമാം"
+      ],
+      "why": "God generously gives joy to human hearts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ക്രിസ്തു ഭൂ-ജാതനായ്",
+        "പൈതങ്ങള്‍ മോദാല്‍ വാഴ്ത്തുന്നു ദിവ്യമാം പൈതലെ",
+        "രാജന്‍ ഇമ്മാനുവേലനെ, ആവസിക്കെങ്ങളില്‍"
+      ],
+      "why": "The divine child Immanuel is born on earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപികള്‍ അറിഞ്ഞീടാ തന്‍ ആഗമനത്തെ",
+        "ജനിക്കെങ്ങള്‍ ഹൃദയത്തില്‍, മോചിക്ക പാപങ്ങള്‍"
+      ],
+      "why": "We ask to be freed from our sins.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "എത്ര എത്ര രഹസ്യമായ് ഈ ദാനം ലഭ്യമായ്",
+        "താഴ്മയുള്ളോര്‍ എതിരേല്‍ക്കും ക്രിസ്തു വന്നീടുമ്പോള്‍"
+      ],
+      "why": "Christ is a gift, welcomed by the humble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ജനിക്കെങ്ങള്‍ ഹൃദയത്തില്‍, മോചിക്ക പാപങ്ങള്‍",
+        "രാജന്‍ ഇമ്മാനുവേലനെ, ആവസിക്കെങ്ങളില്‍"
+      ],
+      "why": "Asks Christ to be born in and dwell within us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ജനിക്കെങ്ങള്‍ ഹൃദയത്തില്‍, മോചിക്ക പാപങ്ങള്‍"
+      ],
+      "why": "A prayer for release from sins admits them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "താഴ്മയുള്ളോര്‍ എതിരേല്‍ക്കും ക്രിസ്തു വന്നീടുമ്പോള്‍"
+      ],
+      "why": "Christ comes first and the humble welcome Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "‘കഷ്ടത’ യാചിച്ചീടുന്നു, മേരിയിന്‍ സൂനുവെ"
+      ],
+      "why": "Names Jesus as Mary's son.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

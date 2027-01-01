@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "caa9a00c57bf0717737ef99ed9a786f8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus remains Lord of His church, whose only adornment and hope is His blood and righteousness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "So lange Jesus bleibt der Herr",
+        "Du bist und bleibest unser Herr"
+      ],
+      "why": "Jesus is abiding, present Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Du bist und bleibest unser Herr"
+      ],
+      "why": "Calls Jesus abiding Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christi Blut und Gerechtigkeit",
+        "Lamm Gottes, dass du warst geschlacht"
+      ],
+      "why": "The slain Lamb's blood brings His people through.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christi Blut und Gerechtigkeit",
+        "Bleibt der Gemeine Schmuck und Kleid",
+        "Bei seiner gläubigen Gemein"
+      ],
+      "why": "Believers are clothed in Christ's righteousness, not theirs.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Eines hat uns durchgebracht"
+      ],
+      "why": "One thing alone brought them through: the slain Lamb.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der Deinen teures Oberhaupt",
+        "Bei seiner gläubigen Gemein"
+      ],
+      "why": "The church is His, with Christ as head.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dem keiner Feinde Macht sie raubt"
+      ],
+      "why": "No enemy can snatch His own from Him.",
+      "otherReading": "May speak only of outside enemies, not of turning away."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dem keiner Feinde Macht sie raubt"
+      ],
+      "why": "Enemies oppose Christ's people but cannot prevail.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Das Psalmenlied am krystallnen Meer"
+      ],
+      "why": "Pictures the redeemed singing in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "aacda2ebe8cfebcfb5aaceba22b93e1e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sung creed confessing one God, Father, Son and Holy Spirit, who creates, redeems and comforts.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wir glauben all’ einen Gott",
+        "Vater, Sohn und Heil’gen Geist",
+        "Heilige Dreifaltigkeit"
+      ],
+      "why": "One God is confessed as Father, Son and Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "procession/father-and-son",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der von beiden gehet aus"
+      ],
+      "why": "The Spirit proceeds from both Father and Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der uns hilft in aller Not",
+        "Der durch seine grosse Kraft"
+      ],
+      "why": "God is helpful and powerful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Alles wirket, tut und schafft"
+      ],
+      "why": "God works and makes all things.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gottes und Marien Sohn",
+        "Der vom Himmel kommen ist"
+      ],
+      "why": "Jesus is Son of God and of Mary.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und uns durch sein Blut und Tod",
+        "Hat erlöst aus aller Not"
+      ],
+      "why": "Christ's blood and death redeem us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und uns führt in’s Himmels Thron"
+      ],
+      "why": "Christ leads us to heaven's throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der uns Trost und Beistand leist’t"
+      ],
+      "why": "The Spirit gives comfort and support.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Der uns hilft in aller Not",
+        "Wilder alle Furcht und Graus"
+      ],
+      "why": "God helps amid need, fear and horror.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Gottes und Marien Sohn"
+      ],
+      "why": "Mary is named as Jesus' mother.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Und uns führt in’s Himmels Thron"
+      ],
+      "why": "Christ brings believers to heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

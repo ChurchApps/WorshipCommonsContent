@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "6e387729091b2ec94bc2db00100cb516",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The mighty God rules the heavens and is asked to guide, protect, renew and strengthen His children.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Com braço forte, Deus de nossos pais",
+        "Quão poderosa é a tua mão!"
+      ],
+      "why": "God is mighty and sovereign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Reges os grandes mundos celestiais",
+        "E os conservas em evolução"
+      ],
+      "why": "God rules and sustains the heavenly worlds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "E gratidão terás dos filhos Teus!"
+      ],
+      "why": "Worshippers are called God's children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Queremos vida nova em tua lei"
+      ],
+      "why": "Desires new life lived in God's law.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "És nossa força para suportar",
+        "Todas as dores, sem capitular!"
+      ],
+      "why": "God gives strength to bear every pain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E, para sempre, a salvação fruir",
+        "Pois nada mais irá nos afligir"
+      ],
+      "why": "Salvation enjoyed for ever without affliction.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

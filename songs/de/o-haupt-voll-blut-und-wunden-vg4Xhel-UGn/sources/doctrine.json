@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "textHash": "d8745b6c96590156901ab23b4c6e33bb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Gazing on the suffering Christ, the sinner confesses that his own guilt caused it and seeks Christ's grace in life and death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ist alles meine Last",
+        "Ich hab’ es selbst verschuldet",
+        "Was du getragen hast"
+      ],
+      "why": "Christ bore the burden of the singer's guilt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Der Zorn verdienet hat",
+        "Was du getragen hast"
+      ],
+      "why": "The singer deserved wrath; Christ bore the load.",
+      "otherReading": "Says wrath was deserved, not plainly that Christ bore wrath."
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Davor sonst schrickt und scheut",
+        "Nun, was du, Herr, erduldet",
+        "Des blaßen Todes Macht"
+      ],
+      "why": "The Lord the world fears truly suffers and dies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Gib mir, o mein Erbarmer",
+        "Von dir, Quell’ aller Güter"
+      ],
+      "why": "The Lord is merciful and source of good.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ich hab’ es selbst verschuldet",
+        "Der Zorn verdienet hat"
+      ],
+      "why": "The singer is guilty and needs grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ich hab’ es selbst verschuldet",
+        "Den Anblick deiner Gnad’"
+      ],
+      "why": "Confesses guilt and asks for grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Den Anblick deiner Gnad’",
+        "Da will ich glaubensvoll"
+      ],
+      "why": "A guilty person looks in faith to grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Dein Geist hat mich begabet"
+      ],
+      "why": "Christ's Spirit gives heavenly joys.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "So reiß mich aus den Ängsten",
+        "Zum Trost in meinem Tod"
+      ],
+      "why": "Christ is asked to sustain in fear and death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ach gib, daß ich mich halte",
+        "Zu dir und deiner Treu’"
+      ],
+      "why": "Asks help to stay faithful to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Wer so stirbt, der stirbt wohl",
+        "In dir mein Ende sei"
+      ],
+      "why": "Dying in Christ is dying well.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "textHash": "f137c7fbbd8e98f70f96e56c62b0cf98",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God welcomes anyone who repents and believes, forgiving, cleansing and satisfying them in Christ.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Isten téged várva vár!",
+        "Megtérőket elfogad!"
+      ],
+      "why": "God eagerly and mercifully welcomes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Drága áron váltott meg",
+        "Nem veszendő holmikon"
+      ],
+      "why": "Costly ransom, echoing 1 Peter 1:18-19.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Krisztusban Ő megbocsát",
+        "Isten nem haragszik rád!"
+      ],
+      "why": "In Christ God's anger is gone.",
+      "otherReading": "Says nothing on how anger was removed."
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Krisztusban Ő megbocsát"
+      ],
+      "why": "Forgiveness is located in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bűneid ha bántanak",
+        "Megtisztítja lelkedet"
+      ],
+      "why": "The hearer has sins needing cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Higgy, és bátorságot végy!",
+        "Rád talált a kegyelem"
+      ],
+      "why": "Believe; grace has found you.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Újult életed lehet!"
+      ],
+      "why": "Renewed life is offered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Megtérőket elfogad!",
+        "Krisztusban Ő megbocsát"
+      ],
+      "why": "God accepts and forgives those who turn.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rád talált a kegyelem",
+        "Kelj fel, jöjj! mert hív téged!"
+      ],
+      "why": "Grace finds and calls, and the hearer comes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Isten nem haragszik rád!"
+      ],
+      "why": "The forgiven can know God is not angry.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mindazt, ami megterhelt",
+        "Jézusnál leteheted!"
+      ],
+      "why": "Burdens may be laid down with Jesus.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

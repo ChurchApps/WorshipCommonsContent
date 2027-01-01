@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "442da4214428cb4d33ef2f990b0d2cbb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises the triune God for the saints at rest, whose victory Christ won, and follows their example.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "praise we God the Father, and praise we God the Son",
+        "And God the Holy Spirit, eternal Three in One"
+      ],
+      "why": "Names three persons as eternal Three in One.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "praise we God the Son",
+        "Savior, we Thee adore"
+      ],
+      "why": "The Son is God and adored.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And honor, pow'r, and glory ascribe to God alone"
+      ],
+      "why": "God alone has power and glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Till all the ransomed number fall down before the throne"
+      ],
+      "why": "Ransomed implies redemption.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thou, Lord didst win the battle that they might conquerors be"
+      ],
+      "why": "Christ's victory makes saints conquerors.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "fall down before the throne"
+      ],
+      "why": "The Lord is enthroned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "walking in their footsteps, would serve Thee more and more"
+      ],
+      "why": "Seeks growing service.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "From all Thy saints in warfare, for all Thy saints at rest",
+        "and all the sacred throng"
+      ],
+      "why": "One communion of living and departed saints.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To Thee O blessed Jesus, all praises be addressed",
+        "ascribe to God alone"
+      ],
+      "why": "Saints remembered but praise goes to God.",
+      "otherReading": "About praise, not whether saints may be asked."
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Who wear the spotless raiment, who raise the ceaseless song",
+        "for all Thy saints at rest"
+      ],
+      "why": "Departed saints already sing in glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Their crowns of living glory are lit with rays from Thee",
+        "who raise the ceaseless song"
+      ],
+      "why": "Saints share glory with Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

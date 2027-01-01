@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "textHash": "58dbdcf9823a765f228eee5f5de62522",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Declares confident reliance on the promises of Christ the King and God the Savior.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "standing on the promises of God"
+      ],
+      "why": "God's promises are reliable",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Standing on the promises of Christ my King",
+        "standing on the promises of God my Savior"
+      ],
+      "why": "Christ's promises and God's promises are used interchangeably",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "promises of Christ my King",
+        "through eternal ages let his praises ring"
+      ],
+      "why": "Christ is King, praised for ever",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "standing on the promises of God my Savior"
+      ],
+      "why": "Relies on the saving God's promises",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I'm standing on the promises of God"
+      ],
+      "why": "Speaker stands confidently on God's promises",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Standing on the promises of Christ my King"
+      ],
+      "why": "God's promises are trusted as sure",
+      "otherReading": "Scripture itself is not named"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "through eternal ages let his praises ring"
+      ],
+      "why": "Praise continues through eternity",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

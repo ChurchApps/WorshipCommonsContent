@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "68f7044c7c0055972f77cbf79ae4f0af",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for a pure heart from Christ, the only hope, who gave his life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mert nincsen más remény!",
+        "Csak Tőled várhatok!"
+      ],
+      "why": "No other hope; salvation only from him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "életed adtad Te énértem!"
+      ],
+      "why": "Christ gave his life for the singer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ó, tiszta szívet adj",
+        "És üdvöt én mint földi lény"
+      ],
+      "why": "An earthly being needs cleansing and salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "mit sem hozhatok!",
+        "Csak Tőled várhatok!"
+      ],
+      "why": "Brings nothing; salvation comes only from Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Te élj bennem!",
+        "Tedd újjá szívemet"
+      ],
+      "why": "Asks Christ to live within and renew.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Ígéreted elég",
+        "És biztonságot ad"
+      ],
+      "why": "Christ's promise gives security.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ó, tiszta szívet adj",
+        "Tiéd az életem!"
+      ],
+      "why": "Seeks a pure heart and surrenders life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Míg teljesen betölt A szeretet!"
+      ],
+      "why": "Prays to be completely filled with love.",
+      "otherReading": "May simply be ongoing growth in love."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "És soha el ne hagyj!",
+        "Nincs igaz békesség"
+      ],
+      "why": "Seeks Christ's abiding presence and peace.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

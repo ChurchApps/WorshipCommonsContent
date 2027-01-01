@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "textHash": "83d99f1d13587358a54ae0fde5527e10",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer praises God through morning, work, noon and evening, asking for His grace and an eternal home with Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Isten nevét dicsérd, szívem,",
+        "Kegyelmeddel, ó, légy velem!"
+      ],
+      "why": "God is praised for blessing and grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ha szent törvényed megszegtem,",
+        "Vedd újra kézbe, s Te urald,"
+      ],
+      "why": "Admits possible law-breaking and asks God to take over.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ha szent törvényed megszegtem,"
+      ],
+      "why": "The singer may have broken God's law and needs grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hű szívvel néki áldozok.",
+        "hűen élj!"
+      ],
+      "why": "Work is offered to God; people should live faithfully.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A munka terhe bár nehéz:",
+        "Az Úrral minden hely lehet."
+      ],
+      "why": "Work is heavy; God's presence sanctifies every place.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ha szent törvényed megszegtem,"
+      ],
+      "why": "God's law is called holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "És nálad lesz örök honom."
+      ],
+      "why": "Hopes for an eternal home with God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "A munkahely így templomom,",
+      "note": "The workplace becomes a temple when work is offered to God."
+    }
+  ]
+}

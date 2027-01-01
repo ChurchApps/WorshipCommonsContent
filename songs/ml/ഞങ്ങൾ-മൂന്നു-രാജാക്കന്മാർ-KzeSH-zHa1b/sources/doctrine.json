@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "textHash": "12e870894bd8ec09b71fddd3c9ba8e30",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The magi bring gifts to the King born in Bethlehem, God's King who was sacrificed and rose.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ബേത്ലഹേമിൽ രാജാവായോൻ",
+        "ദൈവത്തിനു സുഗന്ധമായ്‌",
+        "ദൈവ രാജൻ യാ-ഗമായി"
+      ],
+      "why": "Born in Bethlehem, offered incense as God, and dies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ദൈവ രാജൻ യാ-ഗമായി",
+        "ദുഖം, മുറിവ്, രക്തം, മരണം"
+      ],
+      "why": "His bloody death is called a sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മഹത്വ-വാൻ ഉയിർത്തതു കാണ്‍",
+        "ശൈത്യമാം കല്ലറയിൽ"
+      ],
+      "why": "The glorious one rose after lying in the tomb.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "എന്നെന്നേയ്ക്കും രാജാവായി",
+        "നീണാൾ താൻ വാഴുമേ"
+      ],
+      "why": "He reigns as King for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -33,6 +33,16 @@
       "obtainedVia": "generated"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "84814a4109e71d131a54e3f97e804d3851ba7e14f22cb03fa1f29ba506b00e12",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "hymnary.json",
       "url": null,
       "acquired": null,
@@ -40,7 +50,7 @@
       "licenseBasis": "hymnary",
       "original": false,
       "submittedBy": null,
-      "note": "Harvested hymnal counts and churchCount snapshot \u2014 merged at catalog build"
+      "note": "Harvested hymnal counts and churchCount snapshot — merged at catalog build"
     },
     {
       "file": "lyrics.chordpro",
@@ -62,6 +72,16 @@
       "original": true,
       "submittedBy": null,
       "note": "Arranged by Patsy Stevens; permission to use relayed by her son Elton Smith via email, 2026-11-17."
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "8bf1d9143f7c8dfde02c7fadacdbb4a659339926c5bde463421d2cffd0ee2304",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "timing.json",

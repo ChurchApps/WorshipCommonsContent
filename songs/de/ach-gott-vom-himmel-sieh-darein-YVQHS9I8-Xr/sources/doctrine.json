@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "textHash": "02a7dfafb06a1d611cf2c4648b8046b4",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A lament that true faith and God's Word are abandoned to false teachers, trusting God to act and keep His Word pure.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Und lass’ dich des erbarmen",
+        "Ich hab’ ihr’ Klag’ erhöret"
+      ],
+      "why": "God is merciful and hears the poor",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Der Glaub’ ist auch verloschen gar",
+        "Bei allen Menschenkindern"
+      ],
+      "why": "Faith has failed among all people",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ihr Seufzen dringt zu mir herein",
+        "Und sein die Kraft der Armen",
+        "Es will durch’s Kreuz bewähret sein"
+      ],
+      "why": "God hears and strengthens His afflicted people",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dein Wort man lässt nicht haben wahr",
+        "Mein heilsam Wort soll auf dem Plan",
+        "Am Gottes Wort man warten soll"
+      ],
+      "why": "God's Word is true, saving and to be relied on",
+      "otherReading": ""
+    },
+    {
+      "claim": "authority/scripture-final",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Was eigen Witz erfindet",
+        "In Gottes Wort gegründet",
+        "Was wir setzen das gilt gemein",
+        "Am Gottes Wort man warten soll"
+      ],
+      "why": "Condemns teachers setting their own rulings above God's Word",
+      "otherReading": "May only condemn false teachers, not church tradition as such"
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Wie wenig sind der Heil’gen dein",
+        "In deinem Volk erhaben"
+      ],
+      "why": "The faithful are God's saints and people",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inerrant",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Das Silber durch’s Feuer siebenmal",
+        "Bewährt, wird lauter funden"
+      ],
+      "why": "God's Word is compared to fully purified silver.",
+      "otherReading": "Speaks of the Word's proven purity, not total inerrancy."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Gott woll’ ausrotten alle Lahr",
+      "note": "Prays that God will root out false teaching"
+    },
+    {
+      "quote": "Es will durch’s Kreuz bewähret sein",
+      "note": "God's Word is proved through suffering"
+    }
+  ]
+}

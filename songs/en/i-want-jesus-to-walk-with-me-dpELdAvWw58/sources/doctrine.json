@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "f72028ebc610ffbcdc631c14c7d38794",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Prays for Jesus to walk with the singer all through life's pilgrimage.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "all along my pilgrim journey",
+        "I want Jesus to walk with me"
+      ],
+      "why": "Seeks Jesus' company throughout life's journey.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lord, I want Jesus to walk with me"
+      ],
+      "why": "Prayer to the Lord for Jesus' presence.",
+      "otherReading": "Lord may address the Father."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "all along my pilgrim journey"
+      ],
+      "why": "Life is a pilgrimage walked with Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "all along my pilgrim journey"
+      ],
+      "why": "Pilgrimage implies a destination.",
+      "otherReading": "No destination is stated."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

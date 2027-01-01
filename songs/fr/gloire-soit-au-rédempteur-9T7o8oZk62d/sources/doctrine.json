@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "textHash": "f2fb6f9a00f7ac2add06457af1109347",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Son came down to save sinners, died as the Lamb and defeated hell and death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Au Fils unique du Père,",
+        "Par ta puissance éternelle,",
+        "Descendit sur cette terre!"
+      ],
+      "why": "The Father's only Son descended with eternal power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Au Fils unique du Père,"
+      ],
+      "why": "Distinguishes Father and the worshipped Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Qui, pour sauver le pécheur,",
+        "Tu vins, ô très saint Agneau!",
+        "Souffrir une mort cruelle;"
+      ],
+      "why": "The Lamb dies to save sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu détruisis tout l’effort",
+        "De l’enfer et de la mort.",
+        "Mais, triomphant du tombeau"
+      ],
+      "why": "He triumphed over tomb, hell and death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bus la coupe des souffrances,"
+      ],
+      "why": "The cup may allude to God's wrath.",
+      "otherReading": "The text calls it only a cup of sufferings."
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mais, triomphant du tombeau"
+      ],
+      "why": "Triumph over the tomb means he rose.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ô Jésus! sois exalté",
+        "Dans toute l’éternité!"
+      ],
+      "why": "Asks that Jesus be exalted for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tu détruisis tout l’effort",
+        "De l’enfer et de la mort."
+      ],
+      "why": "Hell's hostile effort was destroyed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Toi qui, pour nous plein d’amour,",
+        "Tu vins, ô très saint Agneau!"
+      ],
+      "why": "Christ is full of love and most holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Qui, pour sauver le pécheur,"
+      ],
+      "why": "Sinners needed saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Et nous donnas en retour",
+        "La coupe des délivrances,"
+      ],
+      "why": "Deliverance is given to us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "La coupe des délivrances,"
+      ],
+      "why": "The cup may allude to the Lord's Supper.",
+      "otherReading": "Probably only a metaphor for salvation."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

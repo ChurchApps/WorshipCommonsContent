@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "e8457fac0ec6c349f51234ff288695f3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to Christ for deeper love for Him above every earthly joy, until the last breath.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Give what is best"
+      ],
+      "why": "Trusts Christ to give what is good.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Hear thou the prayer I make on bended knee",
+        "More love to thee, O Christ"
+      ],
+      "why": "Christ receives prayer and worship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Once earthly joy I craved"
+      ],
+      "why": "Turns from earthly cravings to Christ; sin is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "this is my earnest plea: more love, O Christ, to thee"
+      ],
+      "why": "Asks Christ for growth in love.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

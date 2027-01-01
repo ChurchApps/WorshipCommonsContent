@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "textHash": "076e7b00164a8abd50d5fdd0f657503a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is praised as a mighty, majestic and beautiful King who rules wind, mountains and night.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You are a mighty King",
+        "At Your voice, the mountains tremble"
+      ],
+      "why": "Declares God's might and majesty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "You make darkness and its night",
+        "And you walk on the wings of the wind"
+      ],
+      "why": "God makes and commands nature.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

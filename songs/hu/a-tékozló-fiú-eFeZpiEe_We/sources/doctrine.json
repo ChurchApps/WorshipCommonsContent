@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "55d0cea37ec1cb8ae17b3f7c6a7c5db9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus tenderly calls weary prodigals home, and whoever believes in him will live.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Érzed, mekkora szeretet hatja át szívét"
+      ],
+      "why": "Jesus' heart is full of love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Míg a Lélek vonz, Őt keresd!"
+      ],
+      "why": "The Spirit draws people to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus régóta hív mint az elveszett fiút",
+        "te fáradt tékozló, jöjj!"
+      ],
+      "why": "Hearer is a lost prodigal needing return.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Élni fog, ki Jézusban hisz!"
+      ],
+      "why": "Whoever believes in Jesus will live.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus hazavár téged, megváltott gyermekét"
+      ],
+      "why": "Hearer is called his redeemed child.",
+      "otherReading": "Could suggest people are already redeemed before returning."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Messzi távolba szakadtnak van még visszaút",
+        "te fáradt tékozló, jöjj!"
+      ],
+      "why": "Prodigal is called to come back.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ó, hangját meg ne vesd!",
+        "Míg a Lélek vonz, Őt keresd!"
+      ],
+      "why": "Spirit draws first; the call can be despised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Élni fog, ki Jézusban hisz!",
+        "Táplál sokkal jobb kenyér, mint az, mi múlandó"
+      ],
+      "why": "Life and imperishable bread for believers.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

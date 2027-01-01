@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "d90ad8efaf50e04104017e14d154a59d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer praises the majestic Lord who reigns as King forever and strengthens His people.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The voice of the Lord is powerful and full of majesty.",
+        "The Lord sits as King forever"
+      ],
+      "why": "God is glorious, powerful and sovereign (Psalm 29).",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To His people He gives strength"
+      ],
+      "why": "Speaks of a people belonging to God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

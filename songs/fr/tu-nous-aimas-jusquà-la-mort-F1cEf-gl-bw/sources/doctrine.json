@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "textHash": "64c6feeb464dc6b0c1f161aec5243622",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Saviour loved us to death, bore our sins, defeated the strong man and now rests in finished work.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu nous aimas jusqu’à la mort,\nSauveur plein de tendresse"
+      ],
+      "why": "Saviour's love unto death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "L’abandon, l’angoisse et l’effroi",
+        "A fait place au divin repos"
+      ],
+      "why": "Real human anguish and divine rest.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "comme ils ont pesé sur toi",
+        "De nos péchés sans nombre"
+      ],
+      "why": "Our sins weighed on him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "L’abandon, l’angoisse et l’effroi\nDe nos péchés sans nombre"
+      ],
+      "why": "He bears the abandonment our sins brought.",
+      "otherReading": "Could mean bearing sin's burden, not punishment."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pour nous, tu vainquis l’homme fort\nJusqu’en sa forteresse"
+      ],
+      "why": "Christ defeats the strong man.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Et maintenant, le bruit des flots",
+        "A fait place au divin repos"
+      ],
+      "why": "Passes from death's floods to rest.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A fait place au divin repos\nDe ton œuvre parfaite"
+      ],
+      "why": "Christ now rests, his work complete.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De nos péchés sans nombre"
+      ],
+      "why": "We have countless sins.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "De ton œuvre parfaite"
+      ],
+      "why": "Salvation rests on Christ's perfect work.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "De la maison du Père"
+      ],
+      "why": "Redeemed are at home in the Father's house.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Encor sur cette terre,\nSavourent les félicités"
+      ],
+      "why": "Redeemed enjoy the Father's house already.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "tu vainquis l’homme fort\nJusqu’en sa forteresse"
+      ],
+      "why": "\"Strong man\" is the devil, overcome by Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Autour de toi, tes rachetés"
+      ],
+      "why": "Redeemed gather around Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Savourent les félicités\nDe la maison du Père"
+      ],
+      "why": "Foretaste of the Father's house.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

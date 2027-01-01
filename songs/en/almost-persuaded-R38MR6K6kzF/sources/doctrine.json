@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "textHash": "2217217b5df34431b62436168ba467ef",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A person close to believing puts off receiving Christ and sends the Spirit away.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Go, Spirit, go thy way"
+      ],
+      "why": "The Spirit is pictured drawing the person",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "now to believe",
+        "Christ to receive"
+      ],
+      "why": "Response sought is believing and receiving Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Go, Spirit, go thy way",
+        "some more convenient day on thee I'll call"
+      ],
+      "why": "The Spirit's approach can be put off or refused",
+      "otherReading": "The closing line could suggest people can come whenever they choose"
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Any warning or answer to the delay",
+      "why": "Text ends with the excuse unanswered"
+    }
+  ],
+  "unlisted": []
+}

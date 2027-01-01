@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "textHash": "24c363b6716ad5f1ca50446c063662cf",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praise to Jesus the Redeemer, Son of David and God, acclaimed in Jerusalem and now exalted in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ao Deus e Rei louvai"
+      ],
+      "why": "God is worthy King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "bendito Emanuel",
+        "Aceita nosso amor também tu, que és o nosso Deus"
+      ],
+      "why": "The Son of David is called our God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Que toda honra e glória receba o Redentor"
+      ],
+      "why": "Redeemer title suggests ransom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Agora, exaltado, no céu é teu lugar"
+      ],
+      "why": "Christ is exalted in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A quem seus filhos erguem hosanas e louvor"
+      ],
+      "why": "Worshippers are called His children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Teu povo reunido aqui, com hinos te louvou"
+      ],
+      "why": "The gathered worshippers are Christ's people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tu és o Filho de Davi, o Rei de Israel"
+      ],
+      "why": "Jesus comes as Israel's Davidic king.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

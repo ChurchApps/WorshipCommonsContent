@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "2af8a649a4efca594f3592d935e350f0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises God as glorious King and wonder-worker, picturing the crowned multitude worshipping at His throne.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Unser Herrscher, unser König",
+        "Herrlich ist dein großer Nahme",
+        "Weil er Wunderthaten thut"
+      ],
+      "why": "God is sovereign, glorious and mighty",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Was ist das für eine Schar"
+      ],
+      "why": "Pictures the multitude of saints worshipping God",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wer sind die vor Gottes Throne",
+        "Jeder träget eine Krone"
+      ],
+      "why": "Crowned people praise God before His throne",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

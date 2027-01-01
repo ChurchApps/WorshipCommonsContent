@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "textHash": "869db3ecaa06418069860fea4915dddc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus alone fully knows the singer's trouble, and the singer still praises God.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nobody knows the trouble I've seen, nobody knows but Jesus"
+      ],
+      "why": "Believers suffer, and Jesus knows their trouble.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,6 +1,16 @@
 {
   "files": [
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "824f90daf7a27e3100cd13eb4dba4fed4a97fd6400e64a35c374c8a967581008",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "extra/HeBringsTheSunshine.mp3",
       "url": "https://songsofpraise.org/mp3/HeBringsTheSunshine.mp3",
       "acquired": "2026-09-22",
@@ -179,6 +189,16 @@
       "layer": "arrangement",
       "obtainedVia": "harvest",
       "evidence": "grants/larry-holder-permissions.txt"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "3f8d8a5d28a6fe153200987c35023ab0b54bd7f12d66e91b26cc3bd5084d35c3",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "tune.abc",

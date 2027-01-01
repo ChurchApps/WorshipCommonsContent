@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "83eb3fec1d9c69d4d5dc16776e282261",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A weak pilgrim asks the redeeming Lord to guide, feed, protect and bring them safely to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dorën tënde t’fort’ ti vet",
+        "një dashuri të thell’"
+      ],
+      "why": "God's hand is strong and His love deep",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Eja merrna për në sht’pi"
+      ],
+      "why": "Waiting for the Lord to come take us home",
+      "otherReading": "May mean being taken home at death"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Zot shpërblyes udhëheqmë",
+        "Jam i dobët por më mban"
+      ],
+      "why": "Weak pilgrim depends on a redeeming Lord",
+      "otherReading": "Weakness need not mean sin"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Do t’këndoj për ty gjithmonë",
+        "Gjer në Kanaan mua më ço"
+      ],
+      "why": "Expects to reach Canaan and sing forever",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Më forco dhe mua më mbro"
+      ],
+      "why": "Asks for strength on the journey",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pelegrin në vend të shkretë",
+        "Jam i dobët por më mban"
+      ],
+      "why": "God holds the weak pilgrim in a wilderness",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ku përroi shërues rrjedh"
+      ],
+      "why": "A healing stream flows from God",
+      "otherReading": "Likely spiritual healing"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dhe t’banojm’ tek ti në qiell",
+        "Do t’këndoj për ty gjithmonë"
+      ],
+      "why": "Longs to dwell with God in heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "textHash": "09968423ba35d3260aa98c2e2a39a9c1",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Only the blood of Jesus washes guilt, heals, forgives and gives peace; personal merit and holiness cannot.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Что вину мне может смыть?",
+        "О, ничто, лишь кровь Иисуса!",
+        "Дар прощенья нахожу",
+        "От греха искупит дух"
+      ],
+      "why": "Jesus' blood washes guilt and brings forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "О, ничто, лишь кровь Иисуса!",
+        "Лишь на кровь одну Иисуса",
+        "Лишь в крови святой Иисуса"
+      ],
+      "why": "Nothing but Jesus' blood saves.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Что вину мне может смыть?",
+        "От греха искупит дух"
+      ],
+      "why": "Singer's guilt needs washing and redemption.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Дар прощенья нахожу",
+        "Ни добро моих заслуг",
+        "Моя святость мне не щит"
+      ],
+      "why": "Forgiveness is a gift, not merited.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ни добро моих заслуг",
+        "Моя святость мне не щит"
+      ],
+      "why": "Good deeds and holiness are excluded as grounds.",
+      "otherReading": "May simply deny earning, without excluding obedience."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Мир, надежду мне дарит",
+        "Дар прощенья нахожу"
+      ],
+      "why": "The blood gives peace and hope.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

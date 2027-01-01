@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "5aac02c526712c3ce68b190af9bdbb40",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A pilgrim asks the eternal God to guide, feed and save them, and to bring them safely through death to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നിത്യനായ യഹോവായെ! ലോക വൻ കാട്ടിൽ കൂടെ",
+        "ദൈവ ശക്തി എൻ ശരണം തൻ പ്രവർത്തി ആശ്ചര്യം"
+      ],
+      "why": "God is eternal, strong and a refuge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "മൃത്യുവിനെ ജയിച്ചോനെ കനാനിൽ കൈക്കൊള്ളുക",
+        "എന്നാത്മാവു വാഞ്ചിക്കുന്നു യേശുവേ വരേണമേ"
+      ],
+      "why": "Prayer to Jehovah moves into prayer to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സാത്താൻ ശക്തി, ശാപമൃത്യു, സർവ്വവും താൻ തോല്പിച്ചു",
+        "മൃത്യുവിനെ ജയിച്ചോനെ കനാനിൽ കൈക്കൊള്ളുക"
+      ],
+      "why": "He defeated Satan, curse and death; cross itself not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "എന്നാത്മാവു വാഞ്ചിക്കുന്നു യേശുവേ വരേണമേ"
+      ],
+      "why": "Longing plea for Jesus to come.",
+      "otherReading": "May only ask Jesus to take the singer home."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപത്തിന്നടിമപ്പെട്ട സ്വന്തത്തെ താൻ രക്ഷിക്കും"
+      ],
+      "why": "His own were enslaved to sin and need rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "പാപത്തിന്നടിമപ്പെട്ട സ്വന്തത്തെ താൻ രക്ഷിക്കും",
+        "ബലവാനെ ബലവാനെ രക്ഷ നീ ആകേണമേ"
+      ],
+      "why": "God Himself does the saving of sin's slaves.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സാത്താൻ ശക്തി, ശാപമൃത്യു, സർവ്വവും താൻ തോല്പിച്ചു"
+      ],
+      "why": "Satan's power is real and God has defeated it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ബലഹീനനായ എന്നെ നടത്തി താങ്ങേണമേ",
+        "യോർദ്ദാനെ ഞാൻ കടക്കുമ്പോൾ ഭയം എല്ലാം മാറ്റുകേ"
+      ],
+      "why": "Asks God to uphold the weak pilgrim through fear.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വിണ്ണിൻ വാസം ഓർക്കുന്തോറും മോദം ഉള്ളിൽ ഏറുന്നു",
+        "നിന്നെ മാത്രം നിന്നെ മാത്രം ഞാൻ എന്നേയ്ക്കും സ്തുതിക്കും"
+      ],
+      "why": "Looks to dwelling in heaven and praising forever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "9fb46a854f121f08b9b25f77dfe167bc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is a faithful friend who bears sins and sorrows, so believers should bring everything to God in prayer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "find a friend so faithful",
+        "Thou wilt all our burdens bear"
+      ],
+      "why": "Presents Jesus as faithful, caring and a refuge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Blessed Savior, Thou hast promised",
+        "take it to the Lord in prayer"
+      ],
+      "why": "Jesus is addressed in prayer as Lord and Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "all our sins and griefs to bear"
+      ],
+      "why": "Jesus bears our sins, though the cross is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "all our sins and griefs to bear"
+      ],
+      "why": "Assumes we have sins needing to be borne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Have we trials and temptations?",
+        "take and shield you",
+        "knows our every weakness"
+      ],
+      "why": "Believers face trials and find shelter and solace in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Soon in glory bright unclouded",
+        "praise and endless worship will be our sweet portion there"
+      ],
+      "why": "Looks forward to endless worship in glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

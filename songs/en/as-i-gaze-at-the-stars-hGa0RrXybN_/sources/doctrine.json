@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "textHash": "268d8dc88ebf0391641ea5b0526e697a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Creator of the stars loves each small person and gave His only Son for them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Really loves me",
+        "and a love that never dies."
+      ],
+      "why": "God's love is personal and unending",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The wonders He has made,",
+        "Who made the stars a-bove"
+      ],
+      "why": "God made the stars and all things",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Gave His only Son for me!"
+      ],
+      "why": "Jesus is God's only Son",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Gave His only Son for me!"
+      ],
+      "why": "Son given for me; death and sin unstated",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Really loves me",
+        "How can I be sure"
+      ],
+      "why": "Moves from doubt to confidence in God's love",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Then I look up at the stars,",
+      "note": "Creation is offered as evidence for God"
+    }
+  ]
+}

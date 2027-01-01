@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "textHash": "484dfb823658548dbb4555b9ba919e9a",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The church must urgently tell every nation that the God of love died to save them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Proclaim to every people, tongue, and nation",
+        "Make known to every heart His saving grace",
+        "Publish glad tidings, tidings of peace"
+      ],
+      "why": "Directly commands telling all people of Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That God, in whom they live and move, is love",
+        "To tell to all the world that God is light"
+      ],
+      "why": "God is light and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That He who made all nations",
+        "Tell how He stooped to save His lost creation"
+      ],
+      "why": "God made all nations and stoops to creation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Tell how He stooped to save His lost creation",
+        "And died on earth that we might live above"
+      ],
+      "why": "The Creator himself came and died on earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tidings of Jesus, redemption and release",
+        "The souls for whom the Lord His life laid down",
+        "And died on earth that we might live above"
+      ],
+      "why": "Christ's death redeems and saves souls.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "is not willing One soul should perish",
+        "Tell how He stooped to save His lost creation",
+        "Or of the life He died for them to win",
+        "Let none whom he Hath ransomed fail to greet Him"
+      ],
+      "why": "God wants none lost and saves his creation.",
+      "otherReading": "\"None whom he hath ransomed\" could suggest a limited group."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bound in the darksome prison house of sin",
+        "stooped to save His lost creation"
+      ],
+      "why": "People are captive to sin and need rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "With none to tell them of the Savior’s dying",
+        "Tidings of Jesus, redemption and release",
+        "Make known to every heart His saving grace"
+      ],
+      "why": "The lost need the news of Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/conscious-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Through thy neglect, unfit to see His face",
+        "Thou lose one jewel that should deck His crown",
+        "With none to tell them of the Savior’s dying"
+      ],
+      "why": "Souls may be lost if nobody tells them.",
+      "otherReading": "May be urging mission without deciding the fate of the unreached."
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "’Tis thine to save from peril of perdition",
+        "One soul should perish, lost in shades of night"
+      ],
+      "why": "Souls can perish and face perdition.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He comes again! O Zion, ere thou meet Him"
+      ],
+      "why": "Christ's return is announced.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And died on earth that we might live above"
+      ],
+      "why": "Christ died so people live in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Make known to every heart His saving grace"
+      ],
+      "why": "Salvation is by grace.",
+      "otherReading": "\"Tis thine to save\" could credit the church with saving."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Zion, haste, thy mission high fulfilling"
+      ],
+      "why": "The church is God's Zion with a God-given mission.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Let none whom he Hath ransomed fail to greet Him"
+      ],
+      "why": "Ransomed people might fail to greet Christ.",
+      "otherReading": "Refers to the unreached, not believers who turn away."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

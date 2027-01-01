@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "textHash": "07e10e0e4c0787c043a07327b08c2978",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers follow Christ the King in a spiritual battle against sin, won by love and mercy and not by swords.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Lead on, O God of might",
+        "Thy grace has made us strong"
+      ],
+      "why": "God is mighty and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thy cross is lifted over us",
+        "Lead on, O God of might"
+      ],
+      "why": "The one with the cross is called God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Thy cross is lifted over us",
+        "The crown awaits the conquest"
+      ],
+      "why": "Cross leads the conquest over sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Lead on, O King eternal"
+      ],
+      "why": "Christ is the eternal reigning King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Till sin’s fierce war shall cease",
+        "The heav’nly kingdom comes"
+      ],
+      "why": "Looks to an end of sin's war.",
+      "otherReading": "The kingdom comes gradually through loving deeds."
+    },
+    {
+      "claim": "saved-how/faith-and-works",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "With deeds of love and mercy",
+        "The crown awaits the conquest"
+      ],
+      "why": "The crown follows the conquest.",
+      "otherReading": "Describes serving and reward, not how one is saved."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Till sin’s fierce war shall cease"
+      ],
+      "why": "Spiritual warfare, though the devil is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And holiness shall whisper",
+        "Thy grace has made us strong",
+        "With deeds of love and mercy"
+      ],
+      "why": "Grace strengthens for holiness and loving deeds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "We follow, not with fears",
+        "Thy grace has made us strong"
+      ],
+      "why": "God leads and strengthens through battle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Henceforth in fields of conquest",
+        "The heav’nly kingdom comes"
+      ],
+      "why": "March outward to extend the kingdom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "With deeds of love and mercy"
+      ],
+      "why": "Kingdom comes through love and mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "peace/nonviolence",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "For not with swords’ loud clashing",
+        "Nor roll of stirring drums"
+      ],
+      "why": "Rejects swords as the kingdom's means.",
+      "otherReading": "Spiritual battle only; no ban on military service."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The crown awaits the conquest"
+      ],
+      "why": "A crown awaits at the end.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

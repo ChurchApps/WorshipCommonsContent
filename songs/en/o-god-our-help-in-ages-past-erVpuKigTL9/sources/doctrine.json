@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "5dbb731841d0ae4fd766592aa0cb6642",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God has been His people's help and shelter and is their hope and eternal home.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O God, our help in ages past, our hope for years to come"
+      ],
+      "why": "God is a faithful helper through all ages.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "our shelter from the stormy blast"
+      ],
+      "why": "God shelters His people in trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "and our eternal home"
+      ],
+      "why": "God Himself is the lasting home of His people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

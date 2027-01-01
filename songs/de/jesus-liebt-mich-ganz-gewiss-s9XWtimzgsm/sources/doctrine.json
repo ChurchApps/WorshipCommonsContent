@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "2f467072f7ec9282738cb861bb935fa2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus certainly loves me and welcomes weak little children, as the Bible says.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus liebt mich, ganz gewiss",
+        "Lad’t Er herzlich zu sich ein"
+      ],
+      "why": "Jesus loves and welcomes children",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus liebt mich, ganz gewiss"
+      ],
+      "why": "The singer is certain of Jesus' love",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Denn die Bibel sagt mir dies"
+      ],
+      "why": "The Bible is the trusted ground of certainty",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

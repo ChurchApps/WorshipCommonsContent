@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "textHash": "5a1ce4a572cecc0ad8b16d580654de68",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The lost are invited to come to the Saviour who took their place and receive eternal life by simple faith.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Il te fait connaître\nSon immense amour"
+      ],
+      "why": "States the Saviour's immense love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Viens, son sang expie\nToute iniquité"
+      ],
+      "why": "His blood atones for all iniquity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Il a pris ta place;\nIl mourut pour toi"
+      ],
+      "why": "Substitution in death.",
+      "otherReading": "Substitution without explicit punishment or wrath."
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ta seule espérance"
+      ],
+      "why": "The Saviour is the only hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Viens, âme perdue",
+        "son sang expie\nToute iniquité"
+      ],
+      "why": "The hearer is lost and needs atonement.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Accepte sa grâce\nPar la simple foi"
+      ],
+      "why": "Grace is accepted through simple faith.",
+      "otherReading": "\"Simple faith\" may lean toward faith alone."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Viens à ton Sauveur!"
+      ],
+      "why": "Calls the lost to come to the Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "C’est lui qui t’invite,\nRéponds à sa voix",
+        "Accepte sa grâce"
+      ],
+      "why": "Christ invites first; the hearer must respond.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Il mourut pour toi"
+      ],
+      "why": "Any lost hearer is told Christ died for them.",
+      "otherReading": "May be only a general gospel invitation."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Le Sauveur veut être\nÀ toi pour toujours"
+      ],
+      "why": "Saviour wants to be the believer's forever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Qu’il soit ton soutien"
+      ],
+      "why": "Christ offered as support.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu auras la vie\nPour l’éternité"
+      ],
+      "why": "Promises eternal life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

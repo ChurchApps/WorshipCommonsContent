@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "textHash": "ae1e4265f663c62b847e759c5a3e1441",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's grace rescued the singer from death and blindness, leads through trials and will bring them to eternal praise.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Он - верный щит, Он - часть моя"
+      ],
+      "why": "God is a faithful shield.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Но ты всегда была со мной"
+      ],
+      "why": "Grace accompanies and leads; the Spirit is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Спасен Тобой я из пучины бед",
+        "Был слеп и вижу свет"
+      ],
+      "why": "The singer was lost and needed rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Спасен Тобой я из пучины бед"
+      ],
+      "why": "Salvation is credited to grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Был мертв и чудом стал живой"
+      ],
+      "why": "From death to life by miracle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Сперва внушила сердцу страх",
+        "Я скорбь души излил в слезах"
+      ],
+      "why": "Fear and tears lead to peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Был мертв и чудом стал живой"
+      ],
+      "why": "The dead singer was made alive by miracle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Меня в небесном доме ждет",
+        "И радость, и венец"
+      ],
+      "why": "The singer is confident of a heavenly reward.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Но ты всегда была со мной",
+        "Ведёшь меня домой"
+      ],
+      "why": "Grace leads home; certain perseverance is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Прошел немало я скорбей",
+        "Но ты всегда была со мной"
+      ],
+      "why": "Grace sustained the singer through many sorrows.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Словам Господним верю я",
+        "Моя вся крепость в них"
+      ],
+      "why": "The Lord's words are trusted as one's strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Меня в небесном доме ждет",
+        "А Богу также будем петь"
+      ],
+      "why": "Endless praise to God in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Когда же плоть моя умрет",
+        "Меня в небесном доме ждет"
+      ],
+      "why": "Heaven seems to follow bodily death.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

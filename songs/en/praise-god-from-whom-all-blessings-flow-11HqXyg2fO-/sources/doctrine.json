@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "textHash": "0cf1b42af76dfaf26a67e1155de7a5a6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A doxology calling all creation to praise the Father, Son and Holy Ghost, source of every blessing.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Praise Father, Son, and Holy Ghost"
+      ],
+      "why": "One God is praised as Father, Son and Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Praise God, from Whom all blessings flow"
+      ],
+      "why": "God is the generous source of every blessing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Praise Him, all creatures here below"
+      ],
+      "why": "Creatures owe praise to God, distinct from them.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

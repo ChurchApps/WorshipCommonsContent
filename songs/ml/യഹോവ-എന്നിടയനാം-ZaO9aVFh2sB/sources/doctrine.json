@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "textHash": "51988f8bc2abbe727df8618d6a548b86",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A paraphrase of Psalm 23: the Lord shepherds, provides, guides and protects, and the singer will dwell in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "യഹോവ എന്നിടയനാം",
+        "നന്മ, കരുണ ഒക്കെയും"
+      ],
+      "why": "The Lord is a shepherd of goodness and mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സദാ കാലം ഞാൻ സ്വർഗ്ഗത്തിൽ",
+        "ഞാനൊട്ടും പേടിക്കാ"
+      ],
+      "why": "Confident of God's care and a lasting home.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നൽ നീതി പാതയിൽ",
+        "തൻ നാമം മൂലമായ് എന്നെ"
+      ],
+      "why": "God leads in paths of righteousness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മരണത്തിൻ ഇരുളതിൽ",
+        "നീ ചെങ്കോലാൽ നടത്തുന്നു",
+        "എൻ മേശ നീ ഒരുക്കുന്നു"
+      ],
+      "why": "God leads and comforts through death's darkness and among enemies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സദാ കാലം ഞാൻ സ്വർഗ്ഗത്തിൽ"
+      ],
+      "why": "Will dwell in heaven for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

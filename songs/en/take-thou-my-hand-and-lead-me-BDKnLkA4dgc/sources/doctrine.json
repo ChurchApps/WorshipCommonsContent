@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "1f4481a15f135456e6286d7e4090f88c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks the Lord for guidance, grace and faith through dark times until life ends.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "hide it in folds of grace",
+        "Though oft I think Thou hidest Thy wondrous might"
+      ],
+      "why": "God is gracious and mighty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lord who my life canst alter be Thou my guide"
+      ],
+      "why": "God guides and changes; Spirit unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Alone my footsteps falter and straggle wide",
+        "hide it in folds of grace"
+      ],
+      "why": "Left alone the singer strays.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And grant me faith's full measure though naught I see",
+        "hide it in folds of grace"
+      ],
+      "why": "Faith and grace are God's gifts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Thy child to Thee"
+      ],
+      "why": "Believer is God's child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Draw, Lord, of Thy good pleasure Thy child to Thee",
+        "And grant me faith's full measure"
+      ],
+      "why": "God draws and gives faith.",
+      "otherReading": "A believer asking for closeness and stronger faith."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Still to my goal Thou guidest me through dark night"
+      ],
+      "why": "Confident God is leading to the goal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lord who my life canst alter be Thou my guide"
+      ],
+      "why": "God can change the singer's life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Though pain or woe betide it",
+        "Thou guidest me through dark night"
+      ],
+      "why": "God guides through pain and darkness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "with Heav'nly Manna feed me from day to day"
+      ],
+      "why": "Manna may echo Communion.",
+      "otherReading": "General image of daily spiritual care."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "lead me till life is o'er",
+        "With heav'nly manna feed me forevermore"
+      ],
+      "why": "God's care continues forever after life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

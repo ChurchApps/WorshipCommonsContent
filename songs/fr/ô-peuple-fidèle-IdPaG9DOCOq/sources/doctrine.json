@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "5c1c325eba16c21d4e3bfd34f2629977",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The faithful are called to adore the newborn King, God in human flesh, who came to save sinners.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Splendeur pure et sans déclin\nDu père divin"
+      ],
+      "why": "The Son shares the Father's unfading splendour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Fléchir la colère\nDe Dieu, notre créateur",
+        "Sauver le pécheur"
+      ],
+      "why": "God is angry at sin yet saves.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De Dieu, notre créateur"
+      ],
+      "why": "God is named our Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Voilé sous un corps humain",
+        "C’est le roi des anges",
+        "Splendeur pure et sans déclin\nDu père divin"
+      ],
+      "why": "Divine King veiled in a human body.",
+      "otherReading": "\"Veiled\" could sound like only seeming human."
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sauver le pécheur",
+        "Votre puissant Rédempteur"
+      ],
+      "why": "Redeemer saves sinners; the cross is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Fléchir la colère\nDe Dieu, notre créateur"
+      ],
+      "why": "Christ comes to turn away God's wrath.",
+      "otherReading": "Could suggest a loving Son persuading an unwilling God."
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Son règne sans fin!",
+        "Venez voir le roi des cieux"
+      ],
+      "why": "Christ's endless reign as heavenly King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Sauver le pécheur"
+      ],
+      "why": "Sinners need saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ce don précieux!",
+        "Que votre foi l’adore"
+      ],
+      "why": "Christ is a precious gift met with faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ô peuple fidèle,\nJésus vous appelle"
+      ],
+      "why": "Jesus calls a faithful people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

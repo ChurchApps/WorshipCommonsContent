@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "f838446c793099c27ba5a45666d64933",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks the Lord's light to guide each step, trusting his power until the heavenly home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Guardou-me até aqui o Teu poder",
+        "Teu braço vai-me ainda defender"
+      ],
+      "why": "God is powerful and reliable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Na escuridão, oh! brilha, meiga Luz!"
+      ],
+      "why": "Divine light guides; the Spirit is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Não quis seguir o que me impõe a cruz"
+      ],
+      "why": "The singer admits past refusal and need of guidance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Não quis seguir o que me impõe a cruz",
+        "Sem luz eu não desejo mais andar"
+      ],
+      "why": "Confesses former self-will and turns to God's light.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Irei morar no lar celestial"
+      ],
+      "why": "Confident of a heavenly home.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sem luz eu não desejo mais andar",
+        "Oh! vem, Senhor; oh! vem meus pés guiar!"
+      ],
+      "why": "Wants to walk only under the Lord's guidance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Na negra noite brilha e me conduz",
+        "Guardou-me até aqui o Teu poder"
+      ],
+      "why": "God leads and keeps through darkness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Irei morar no lar celestial"
+      ],
+      "why": "Will live in the heavenly home after this life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "E, finda minha vida terreal",
+        "Irei morar no lar celestial"
+      ],
+      "why": "Heaven follows the end of earthly life; timing not stated.",
+      "otherReading": "General hope of heaven without an immediate timetable."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

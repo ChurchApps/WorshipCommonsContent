@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "d6709383d70ca849724545b4fc06f412",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God promises a new covenant written on His people's hearts after they broke the first.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Tho' to them I was a Husband,",
+        "Tho' I delivered them with a sure and mighty Hand."
+      ],
+      "why": "God is faithful and mighty toward a rebellious people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Has been broken by rebellion"
+      ],
+      "why": "God's people broke covenant and need renewal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I will bring a new covenant, says the Lord,",
+        "I shall write upon their hearts a brand new Promise."
+      ],
+      "why": "God freely initiates the new covenant; faith unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I shall write upon their hearts a brand new Promise."
+      ],
+      "why": "God inwardly renews His people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "This shall I do, this now I say:",
+        "I shall write upon their hearts a brand new Promise."
+      ],
+      "why": "God alone is the actor in the promise.",
+      "otherReading": "Divine initiative does not rule out a human response."
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "They shall abide in this new and glorious Way,"
+      ],
+      "why": "God says His people shall abide.",
+      "otherReading": "May promise a lasting covenant rather than each believer's perseverance."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I shall write upon their hearts a brand new Promise.",
+        "They shall abide in this new and glorious Way,"
+      ],
+      "why": "God's people will live in the new way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "With I their God, And they My people."
+      ],
+      "why": "God makes a people His own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "When I delivered them out of bondage, When I led My people to the Promised Land."
+      ],
+      "why": "God chose and delivered Israel as His people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

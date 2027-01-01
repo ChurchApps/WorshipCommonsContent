@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "33cddb0208869ff296dd65276457ab2f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks the Lord to feed them and seeks Christ, the living Word, through Scripture.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "as thou didst break the loaves beside the sea",
+        "my spirit pants for thee, O living Word"
+      ],
+      "why": "Jesus of the loaves is Lord and living Word",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "beyond the sacred page I seek thee, Lord"
+      ],
+      "why": "Scripture is sacred and leads to the Lord",
+      "otherReading": "\"Beyond the sacred page\" could mean seeking revelation outside Scripture"
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Break thou the bread of life, dear Lord, to me"
+      ],
+      "why": "Bread-breaking may echo the Lord's Supper",
+      "otherReading": "More likely feeding on God's word"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

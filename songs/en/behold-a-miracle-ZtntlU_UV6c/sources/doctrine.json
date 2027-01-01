@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "90c1f2c3565dab2f93e060dea35f1ced",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The birth of Christ the King in Bethlehem is a miracle to worship and announce.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Holy! Holy! Holy! Holy",
+        "and God smiling down on us"
+      ],
+      "why": "God is holy and kindly disposed to us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "as all creation sings"
+      ],
+      "why": "Creation joins in worship; its making is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Come and worship the newborn child",
+        "for unto you is born a King"
+      ],
+      "why": "A born child is worshipped as King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And you will find the Savior"
+      ],
+      "why": "A Savior implies people need saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "spread the news across the land"
+      ],
+      "why": "Calls for spreading news of Christ's birth.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

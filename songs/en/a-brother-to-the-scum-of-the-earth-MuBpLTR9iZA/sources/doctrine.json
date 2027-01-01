@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "textHash": "eee614936b50a513211f941b2638a3fa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus came as our brother, paid the price on the cross, rose, and now feeds and remakes His people.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You love us all",
+        "Your grace and mercy all around"
+      ],
+      "why": "States God's love, grace and mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Into our world You came by birth",
+        "To You, our Brother, Friend and King!"
+      ],
+      "why": "The King we worship was born into our world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And for our lives You hung in pain",
+        "To pay the price, then rise again!"
+      ],
+      "why": "Christ's death pays the price for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "To pay the price, then rise again!"
+      ],
+      "why": "States He rose after dying.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To You, our Brother, Friend and King!"
+      ],
+      "why": "Jesus is addressed as King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And what was lost has now been found"
+      ],
+      "why": "People were lost and needed finding.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "We are the souls You have made right",
+        "Your grace and mercy all around"
+      ],
+      "why": "God makes souls right by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "How can we ever be the same?",
+        "And by Your life our souls are fed"
+      ],
+      "why": "Believers are changed and live by His life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "We are the salt",
+        "How can we ever be the same?"
+      ],
+      "why": "Believers are salt, light and changed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Your Word is all we need to know"
+      ],
+      "why": "God's Word is treated as sufficient.",
+      "otherReading": "Word could mean Christ Himself."
+    },
+    {
+      "claim": "authority/scripture-final",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Your Word is all we need to know"
+      ],
+      "why": "Leans toward Scripture's sufficiency.",
+      "otherReading": "May be simple devotion to Christ's word."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "We are the souls You have made right"
+      ],
+      "why": "A people made right by God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "We are the salt",
+        "We are the light"
+      ],
+      "why": "Salt and light suggests witness to the world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To all who hunger, You are Bread",
+        "And by Your life our souls are fed"
+      ],
+      "why": "Bread imagery may allude to communion.",
+      "otherReading": "Likely just John 6 imagery."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "You love us all",
+        "And for our lives You hung in pain"
+      ],
+      "why": "Love for all beside death for us.",
+      "otherReading": "'Us' may mean the singers only."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

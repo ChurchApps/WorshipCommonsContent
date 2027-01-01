@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "816cfae32b7ada9fa857c3c23b83c2bb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians are soldiers of Christ who fight on prayerfully and will be crowned.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Debout, sainte cohorte, soldats du Roi des rois!",
+        "Bientôt jetant nos armes aux pieds du Roi des rois"
+      ],
+      "why": "Christ is King of kings with a throne",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Si l’ennemi fait rage, soyez fermes et forts",
+        "De l’armure invincible soldats, revêtez-vous"
+      ],
+      "why": "An enemy rages and can be overcome",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Redoublez de courage s’il redouble d’efforts",
+        "L’immortelle couronne est le prix des combats",
+        "Le triomphe est possible pour qui lutte à genoux"
+      ],
+      "why": "Calls believers to persevering struggle with Christ's help",
+      "otherReading": "\"Prize of the battles\" could suggest earning eternal life"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Si votre bras défaille regardez à Jésus!"
+      ],
+      "why": "Look to Jesus when strength fails",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "L’immortelle couronne est le prix des combats",
+        "Les chants après les armes, le trône après la croix"
+      ],
+      "why": "An immortal crown and throne follow",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Déjà brille l’aurore, à l’horizon lointain"
+      ],
+      "why": "Dawn approaches when soldiers meet the King",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

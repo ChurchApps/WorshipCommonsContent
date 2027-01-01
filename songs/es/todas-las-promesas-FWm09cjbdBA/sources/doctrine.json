@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "textHash": "3845444fa5fc8f505061815976475faf",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All of the Lord Jesus' promises are faithful and a sure support for faith, now and for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "las promesas que el Señor Jesús ha dado",
+        "el Señor en sus bondades cumplirá"
+      ],
+      "why": "The Lord is good and faithful to keep his promises.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Todas las promesas del Señor Jesús"
+      ],
+      "why": "Calls Jesus Lord and trusts him for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "mientras luche aquí buscando yo su luz",
+        "son apoyo poderoso de mi fe"
+      ],
+      "why": "Believers struggle here and his promises support them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Y confiando, sé que para siempre en Él"
+      ],
+      "why": "The singer speaks with confident trust in Christ for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "paz eterna el mundo gozará"
+      ],
+      "why": "Looks to eternal peace in him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/all-saved",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "paz eterna el mundo gozará"
+      ],
+      "why": "Says the world will enjoy eternal peace.",
+      "otherReading": "More likely the peace of Christ's coming kingdom, not every individual saved."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "442194ac1dc06840002216a7a3b4d686",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God leads His follower by the hand through every circumstance, including death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "still 'tis God's hand that leadeth me",
+        "by his own hand he leadeth me"
+      ],
+      "why": "God faithfully guides.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "by Thy grace the vict'ry's won"
+      ],
+      "why": "Victory comes by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E'en death's cold wave I will not flee"
+      ],
+      "why": "Confident of God's leading through death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "His faithful follow'r I would be",
+        "Nor ever murmur nor repine"
+      ],
+      "why": "Desires faithful, contented following.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sometimes mid scenes of deepest gloom",
+        "Content, whatever lot I see"
+      ],
+      "why": "God leads through gloom and trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Since God through Jordan leadeth me"
+      ],
+      "why": "Jordan pictures crossing death to heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

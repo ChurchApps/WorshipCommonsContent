@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "0aa63f9b5078c076375b926e79cbad41",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for the mighty Spirit of God to come and make the heart love Him rightly.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Spirit of God, descend upon my heart",
+        "make me love thee as I ought to love"
+      ],
+      "why": "The Spirit is addressed and loved as God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "stoop to my weakness, mighty as thou art"
+      ],
+      "why": "God is mighty and stoops in kindness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Spirit of God, descend upon my heart",
+        "stoop to my weakness, mighty as thou art"
+      ],
+      "why": "The Spirit works within the weak heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "make me love thee as I ought to love"
+      ],
+      "why": "Admits failing to love God as owed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "make me love thee as I ought to love"
+      ],
+      "why": "God must produce the love.",
+      "otherReading": "A prayer for sanctifying help, not about conversion."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "wean it from earth, through all its pulses move",
+        "make me love thee as I ought to love"
+      ],
+      "why": "Asks to be changed into fuller love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "through all its pulses move",
+        "love thee as I ought to love"
+      ],
+      "why": "Could seek perfect love now.",
+      "otherReading": "Ordinary prayer for growth in love."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

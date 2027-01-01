@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "48990434033d5380f7e995ec5cea2fe8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The glorious God cares equally for high and humble, and his mercy shapes the hearts of his people.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thou, in glory unconfined",
+        "Mercy, Lord, Thine own decree"
+      ],
+      "why": "God is glorious, loving and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "To the poor belongs the treasure Of the scattered ears behind",
+        "Mercy ev'ry sorrow sharing, Warms the heart resembling Thee"
+      ],
+      "why": "God's gleaning law and mercy call people to care.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To Thy chosen Israel sung"
+      ],
+      "why": "Calls Israel God's chosen.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Still we read Thy Word declaring",
+        "Warmed Thy faithful prophet's tongue"
+      ],
+      "why": "Scripture is God's own word through prophets.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "As Thy love, through all creation"
+      ],
+      "why": "Creation is filled with its Lord's love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/image",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "So the high and humble station Both are equal in Thy sight"
+      ],
+      "why": "Every person has equal worth before God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Warms the heart resembling Thee"
+      ],
+      "why": "Hearts are to grow like God in mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Screened by Thee in ev'ry danger",
+        "Still the orphan and the stranger"
+      ],
+      "why": "God sustains the needy in danger.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

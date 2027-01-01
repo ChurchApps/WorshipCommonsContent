@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "textHash": "4bfd7bb2e8103bd82ba5ce8ffeae4189",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The living church is God's temple, where people find Christ's love, prayer, mercy, peace and belonging.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "В ней милости Божьей престол",
+        "Христову любовь воспевая"
+      ],
+      "why": "Speaks of God's mercy and Christ's love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "В ней милости Божьей престол",
+        "Я был исцелен от неверья"
+      ],
+      "why": "Healed of unbelief where God's mercy is found.",
+      "otherReading": "Entering the church itself could seem to bring salvation."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Я был исцелен от неверья"
+      ],
+      "why": "Describes a conversion from unbelief.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Повергнись, и мир обретешь"
+      ],
+      "why": "Calls the hearer to fall before Jesus and find peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Храм Божий и ты в ней найдешь",
+        "Как в Церковь Христову вошел",
+        "Ведь Церковь есть неба преддверье"
+      ],
+      "why": "The church is God's temple and belongs to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "О друг, иди в Церковь живую!"
+      ],
+      "why": "Invites an outsider to come and meet Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Никто там не чувствует сирым"
+      ],
+      "why": "In the church nobody feels orphaned or forgotten.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ведь Церковь есть неба преддверье"
+      ],
+      "why": "The church is heaven's threshold, suggesting heaven ahead.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Ведь Церковь есть неба преддверье",
+      "note": "The church is the threshold of heaven."
+    }
+  ]
+}

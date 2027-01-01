@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "textHash": "8cbe1f100353254c2c1aff9500946d44",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer trusts only in Jesus' death for salvation and needs no other plea.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I trust the ever living One",
+        "The living Word of God"
+      ],
+      "why": "Ever living One and living Word suggest deity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Salvation through His blood",
+        "For me His precious blood He shed"
+      ],
+      "why": "Salvation comes through His shed blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I trust the ever living One"
+      ],
+      "why": "The One who died is ever living.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "His wounds for me shall plead"
+      ],
+      "why": "Christ's wounds intercede for the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "I need no other plea",
+        "Salvation by my Savior’s name"
+      ],
+      "why": "No plea but Christ's death is needed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "A sinful soul I come to Him",
+        "The lost He came to save"
+      ],
+      "why": "Singer is sinful and lost people need saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My faith has found a resting place",
+        "It is enough that Jesus died",
+        "Enough for me that Jesus saves"
+      ],
+      "why": "Faith rests in Christ's sufficient death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I need no other argument",
+        "I need no other plea",
+        "It is enough that Jesus died"
+      ],
+      "why": "Nothing besides Christ's death is pleaded.",
+      "otherReading": "May only stress Christ's sufficiency, not exclude works explicitly."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "This ends my fear and doubt",
+        "He’ll never cast me out"
+      ],
+      "why": "Trust in Jesus ends doubt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He’ll never cast me out"
+      ],
+      "why": "Never cast out leans toward being kept for ever.",
+      "otherReading": "May mean only that Christ welcomes all who come."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My heart is leaning on the Word"
+      ],
+      "why": "Relies on the Word of God.",
+      "otherReading": "The Word may mean Christ Himself."
+    },
+    {
+      "claim": "authority/scripture-final",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Not in device or creed",
+        "My heart is leaning on the Word"
+      ],
+      "why": "Rests on the Word rather than creeds.",
+      "otherReading": "Could be heard as dismissing creeds altogether."
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My great physician heals the sick"
+      ],
+      "why": "Christ is a physician who heals.",
+      "otherReading": "Sickness may picture sin, as in the Gospels."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

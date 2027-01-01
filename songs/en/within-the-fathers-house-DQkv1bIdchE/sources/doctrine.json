@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "textHash": "ac0274e7f4cfc4534a1c4f3566656705",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The child Jesus in the temple is God incarnate, whose veiled identity is revealed to faithful hearts by grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Incarnate God below",
+        "Within the Father's house The Son hath found His home"
+      ],
+      "why": "The child is God the Son incarnate.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Yet not to them is giv'n The mighty truth to know",
+        "teach us by Thy grace"
+      ],
+      "why": "Knowing the truth is given by God.",
+      "otherReading": "May concern gradual revelation, not inability to believe."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lord, visit Thou our souls, And teach us by Thy grace"
+      ],
+      "why": "Asks God to teach and form the soul.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "The secret of the Lord Escapes each human eye",
+      "note": "Christ's divinity is hidden until God reveals it."
+    }
+  ]
+}

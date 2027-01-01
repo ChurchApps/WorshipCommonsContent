@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "d477948ff61e48b70ff0954446c723e4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus hears blind Bartimaeus's cry, heals him, and calls all in darkness to the same faith.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Jesus, Jesus pity me!",
+        "Courage! arise! He calleth thee!"
+      ],
+      "why": "Jesus responds to a plea for pity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "It is Christ of Nazareth!",
+        "O Jesus, Jesus pity me!"
+      ],
+      "why": "Jesus of Nazareth is Christ with power to heal and save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ye that hath eyes and cannot see, In darkness and in misery,"
+      ],
+      "why": "Hearers are spiritually blind and need Christ's mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thy faith, thy faith hath savèd thee.",
+        "O Jesus, Jesus pity me!"
+      ],
+      "why": "Mercy is asked for and faith saves.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thy faith, thy faith hath savèd thee."
+      ],
+      "why": "Only faith is named as saving.",
+      "otherReading": "Quotes Jesus without excluding obedience or works."
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He calleth thee; Courage! arise!",
+        "Ye that hath eyes and cannot see,"
+      ],
+      "why": "Christ calls and the hearer is urged to rise.",
+      "otherReading": "The call alone does not settle how response happens."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "In darkness and in misery, Recall those mighty voices three-"
+      ],
+      "why": "Those in misery are pointed to Christ's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rabbi, restore the blind man's sight.",
+        "Thy faith, thy faith hath savèd thee."
+      ],
+      "why": "Jesus heals Bartimaeus; present healing is not directly claimed.",
+      "otherReading": "The closing verse applies the story to spiritual blindness."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

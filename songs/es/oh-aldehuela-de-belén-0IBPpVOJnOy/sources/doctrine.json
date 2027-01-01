@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "textHash": "0b866684c15c8f1401d6bd571b01c575",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The promised Saviour, Emmanuel, was born in Bethlehem and comes to dwell in humble hearts, cleansing evil.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pues hoy el cielo nos mostró",
+        "Su buena voluntad",
+        "Sus bendiciones hoy"
+      ],
+      "why": "Heaven shows goodwill and God gives blessings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Oh Cristo, Emanuel!",
+        "El Hijo tan deseado",
+        "La sempiterna luz"
+      ],
+      "why": "The born Son is Emmanuel and everlasting light.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Limpiando todo mal",
+        "Allá do el Redentor nació"
+      ],
+      "why": "Souls need a Redeemer and cleansing from evil.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Su incomparable don",
+        "Mas él de humilde corazón",
+        "Le habrá de recibir"
+      ],
+      "why": "Christ is God's gift, received by the humble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "En nuestras almas nace hoy",
+        "¡Ven con nosotros a morar"
+      ],
+      "why": "Christ is asked to be born and dwell within.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Calladamente Dios nos da",
+        "Le habrá de recibir"
+      ],
+      "why": "God gives first; the humble receive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Limpiando todo mal"
+      ],
+      "why": "Christ's presence cleanses the soul from evil.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "El anunciado Salvador",
+        "En ti, Belén, nació"
+      ],
+      "why": "The foretold Saviour comes from Bethlehem.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

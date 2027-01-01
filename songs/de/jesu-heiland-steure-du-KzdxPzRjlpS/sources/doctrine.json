@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "33ca02992461ad02f7c035dbf7f528df",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer that Jesus, Lord of wind and sea, will steer the singer safely through storms to the harbour.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Sprich ein Wort! Du bist ihr Herr",
+        "Hält das Steuer Deine Hand"
+      ],
+      "why": "Jesus is powerful and dependable",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Sprich ein Wort! Du bist ihr Herr"
+      ],
+      "why": "Jesus rules wind and sea as Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sicher komme ich an’s Land"
+      ],
+      "why": "Confident of arriving safely with Jesus steering",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Führe mich durch Sturmesnot",
+        "Fürchte nichts, ich steu’re dich"
+      ],
+      "why": "Jesus guides through life's storms",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nah’ ich endlich mich dem Land",
+        "Bist Du dann, mein Heiland, nah"
+      ],
+      "why": "Final shore pictures reaching heaven through death",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

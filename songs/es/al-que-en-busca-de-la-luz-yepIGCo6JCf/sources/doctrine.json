@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "4237ea338a0ced181394e1e798a5cff4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ welcomes sinners who come to him in faith and gives them forgiveness, peace and life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lo recibe el buen Jesús\nEn los brazos de su amor"
+      ],
+      "why": "Jesus is good and receives people in love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "En Jesús perdón hallé"
+      ],
+      "why": "Forgiveness is found in Jesus, though the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "De la pena yo escapé",
+        "Y la ley no exige más"
+      ],
+      "why": "Penalty escaped and law satisfied in Jesus, without naming the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Cristo acoge al pecador",
+        "Necesitas como yo"
+      ],
+      "why": "Hearer and singer alike are sinners needing life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ejercita en él la fe",
+        "En Jesús perdón hallé"
+      ],
+      "why": "Forgiveness and peace are received by faith in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Y la ley no exige más"
+      ],
+      "why": "The law demands nothing more of the forgiven.",
+      "otherReading": "May only mean the law's penalty is satisfied."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vida que él hará vivir"
+      ],
+      "why": "Jesus gives new life to those who come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Date prisa en acudir",
+        "En Jesús perdón hallé"
+      ],
+      "why": "Sinners are called to come and find forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Recibirte prometió",
+        "Date prisa en acudir"
+      ],
+      "why": "Christ's promise comes first and the hearer is urged to respond.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De la pena yo escapé",
+        "En Jesús perdón hallé"
+      ],
+      "why": "The believer can say forgiveness is already theirs.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Claro haced lo resonar"
+      ],
+      "why": "Calls for the message of welcome to be sounded clearly.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

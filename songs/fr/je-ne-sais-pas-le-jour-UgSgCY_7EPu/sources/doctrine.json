@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "6cf5ab78a05e82a5240134063794b073",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer does not know heaven's details but is sure of being welcomed there by Jesus.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mais je sais qu’Il me veut dans sa sainte demeure"
+      ],
+      "why": "The King lovingly wants the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Bientôt j’adorerai comme eux",
+        "Un regard de Jésus"
+      ],
+      "why": "Jesus is King amid heavenly worship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "le jour où je verrai mon Roi",
+        "Un regard de Jésus"
+      ],
+      "why": "Jesus is King in his heavenly dwelling.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Je ne sais pas le jour où je verrai mon Roi"
+      ],
+      "why": "Unknown day of seeing the King.",
+      "otherReading": "Could be the day of death."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mais je sais que ma place y est déjà connue",
+        "Mais je sais qu’Il me veut dans sa sainte demeure"
+      ],
+      "why": "Confident of a place in heaven.",
+      "otherReading": "\"Place already known\" may suggest certain final preservation."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pour moi, pour moi s’ouvre le ciel",
+        "Je ne sais quel sera le palais éternel"
+      ],
+      "why": "Heaven opens to the believer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

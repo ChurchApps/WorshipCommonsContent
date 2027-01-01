@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "textHash": "a233ec5d72707564f62b4910c10db8ca",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "As Jesus stilled the storm, He remains the caring Shepherd of troubled believers.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Tout miracle t’est possible",
+        "Comptons mieux sur sa tendresse",
+        "Son cœur ne saurait changer"
+      ],
+      "why": "Powerful, tender and unchanging",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sur eux tous, bien qu’endormi",
+        "Tout miracle t’est possible",
+        "Puis il dit au vent: \"Tais-toi!\""
+      ],
+      "why": "Sleeps as man, commands the wind",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bien que pour nous Jésus prie"
+      ],
+      "why": "Jesus intercedes for us",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "De ses brebis en détresse",
+        "Il est toujours le Berger"
+      ],
+      "why": "Believers are Christ's flock",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Comptons mieux sur sa tendresse"
+      ],
+      "why": "Calls believers to greater trust",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "L’orage assombrit nos cœurs",
+        "Prêt à calmer nos terreurs",
+        "De ses brebis en détresse"
+      ],
+      "why": "Jesus cares through life's storms",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

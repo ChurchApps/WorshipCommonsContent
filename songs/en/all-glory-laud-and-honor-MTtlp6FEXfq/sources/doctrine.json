@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "e1ef12e8e4ded2f519a6f502abec7d92",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The church joins the children, Hebrews and angels in praising Christ the Redeemer King, now exalted.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who in all good delightest, Thou good and gracious King"
+      ],
+      "why": "The King is good and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And mortal men and all things Created make reply"
+      ],
+      "why": "All things are described as created.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The company of angels Are praising Thee on High",
+        "Thou art the King of Israel, thou David's royal Son"
+      ],
+      "why": "David's human Son receives angels' worship and prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All glory, laud, and honor to thee, Redeemer, King",
+        "To Thee, before Thy passion"
+      ],
+      "why": "Redeemer title stands beside mention of the passion.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To Thee, now high exalted, Our melody we raise"
+      ],
+      "why": "Christ is now exalted as King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thou art the King of Israel, thou David's royal Son",
+        "The people of the Hebrews With palms before Thee went"
+      ],
+      "why": "Christ comes as Israel's king from David's line.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

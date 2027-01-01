@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "5e5a3ef890a4f91e10573282354c0ade",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Whoever trusts the all-knowing, gracious God and walks in His ways will be sustained through every trouble.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wer Gott, dem Allerhöchsten, traut",
+        "Wie sein Allwissenheit es fügt",
+        "Wie unsers Gottes Gnadenwille"
+      ],
+      "why": "God is highest, all-knowing, gracious and dependable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Gott, der uns ihm hat auserwählt"
+      ],
+      "why": "God chose us for Himself; no reason stated.",
+      "otherReading": "Could equally mean conditional or corporate election, since no basis is given."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Auf Gott setzt, den verlässt er nicht"
+      ],
+      "why": "One who trusts God is not forsaken.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Sing, bet und geh auf Gottes Wegen",
+        "Verricht das Deine nur getreu"
+      ],
+      "why": "Calls to prayer, obedience and faithful duty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Den wird er wunderbar erhalten",
+        "In aller Not und Traurigkeit"
+      ],
+      "why": "God sustains the trusting in need and sadness.",
+      "otherReading": "Good things coming once found faithful could sound like guaranteed reward."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

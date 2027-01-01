@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "textHash": "85edda7dc25881e7de86ea250b5a28e7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An evening prayer thanking the Father, asking forgiveness through Christ and entrusting the night to Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ഈ പകലില്‍ എന്നെ കാത്തതിന്നു ഞാന്‍",
+        "ദിവ്യ കൃപ മൂലം താങ്ങീടെണമേ"
+      ],
+      "why": "God protects and upholds by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ഇന്നു ചെയ്ത ദോഷം ക്രിസ്തു മൂലമായ്"
+      ],
+      "why": "Forgiveness comes through Christ, though the cross is unnamed",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ഇന്നു ചെയ്ത ദോഷം ക്രിസ്തു മൂലമായ്",
+        "എന്‍ മുറകള്‍ക്കായ് നിന്‍ മാപ്പു നല്‍കേണം"
+      ],
+      "why": "Singer sins daily and needs pardon",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "എന്‍ പിതാവേ നിന്നെ സ്തുതിച്ചീടുന്നേന്‍"
+      ],
+      "why": "Addresses God as my Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഇന്നു ചെയ്ത ദോഷം ക്രിസ്തു മൂലമായ്",
+        "എന്നോടശേഷവും ക്ഷമിച്ചീടണേ",
+        "എന്നുപേക്ഷയാല്‍ ഞാന്‍ വിട്ടുപോയതാം"
+      ],
+      "why": "Confesses wrongs and omissions and asks forgiveness",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "രോഗ ദുഖത്താലും വലയുന്നോരെ",
+        "ദിവ്യ കൃപ മൂലം താങ്ങീടെണമേ"
+      ],
+      "why": "Asks God to uphold those in sickness and sorrow",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "രോഗ ദുഖത്താലും വലയുന്നോരെ"
+      ],
+      "why": "Prays for others who suffer",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ഇന്നത്തെ രാവില്‍ നീ വിളിക്കിലെന്നെ",
+        "ഒരുക്കമോടപ്പോള്‍ ദേവാ കാക്കണേ"
+      ],
+      "why": "Asks to be ready if God calls tonight",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

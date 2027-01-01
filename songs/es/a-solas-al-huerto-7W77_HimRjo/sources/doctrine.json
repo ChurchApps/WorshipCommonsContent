@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "7d8601228269d97f5b8b7c50d16d6dba",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer meets Jesus alone in a quiet garden, hears His voice and is told they are His.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "oyendo absorto su voz",
+        "Él conmigo está, puedo oír su voz"
+      ],
+      "why": "Christ's felt presence in prayer; Spirit unnamed.",
+      "otherReading": "Hearing His voice could suggest private revelation."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "y que suyo, dice, seré"
+      ],
+      "why": "Jesus tells the singer they belong to Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Él conmigo está, puedo oír su voz"
+      ],
+      "why": "Christ is with the believer; suffering not mentioned.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

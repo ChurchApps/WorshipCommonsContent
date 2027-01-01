@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "textHash": "dbfd9cd8bdac85dc46d94e16f8ba4966",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ, the Prince of Life, showed boundless love by shedding His blood as our ransom.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Here is love, vast as the ocean, loving-kindness as the flood"
+      ],
+      "why": "Divine love is immense.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "when the Prince of Life, our ransom, shed for us his precious blood"
+      ],
+      "why": "An exalted title joined to real bloodshed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "the Prince of Life, our ransom, shed for us his precious blood"
+      ],
+      "why": "Christ's blood is a ransom for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He can never be forgotten throughout heaven's eternal days"
+      ],
+      "why": "Praise of Christ continues eternally in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

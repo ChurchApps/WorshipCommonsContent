@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "0fe5729e82eefad31866e9281d5a670a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Echoing Job, the singer confesses God's unfailing power and a living Redeemer who will stand on the earth again.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I know that you can do all things",
+        "and all your plans will never ever fail"
+      ],
+      "why": "God is all-powerful and His plans cannot fail.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I know that my Redeemer lives"
+      ],
+      "why": "The living Redeemer is commonly read as the risen Christ.",
+      "otherReading": "In Job it may mean only that God lives."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "and he will stand again upon the earth"
+      ],
+      "why": "\"Again\" points to the Redeemer's return.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I know that my Redeemer lives"
+      ],
+      "why": "Personal certainty about one's own Redeemer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "7f757bb2d41bba7efd3ce6fbe228a3df",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians are bound in love, share burdens and prayers, and hope to meet again.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Blest be the tie that binds our hearts in Christian love",
+        "the fellowship of kindred minds is like to that above"
+      ],
+      "why": "Believers share a holy communion mirroring heaven's.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Before our Father's throne We pour our ardent prayers"
+      ],
+      "why": "Believers approach God as their shared Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "binds our hearts in Christian love"
+      ],
+      "why": "Presents mutual love as the Christian way of life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "We share each other's woes, Our mutual burdens bear"
+      ],
+      "why": "Believers carry one another's burdens.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "We share each other's woes, Our mutual burdens bear",
+        "This glorious hope revives Our courage by the way"
+      ],
+      "why": "Believers suffer, and hope sustains them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "still be joined in heart, And hope to meet again",
+        "each in expectation lives, And longs to see the day"
+      ],
+      "why": "Glorious hope of reunion points to heaven.",
+      "otherReading": "Could mean only an earthly reunion."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

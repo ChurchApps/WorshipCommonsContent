@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "textHash": "3588d08c217e254f44f6ab20451d409d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Gabriel tells Mary that God's Son will take flesh as David's heir and bring grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "His Son who dwells in heaven high",
+        "The Holy Spirit shall to thee"
+      ],
+      "why": "God, Son and Spirit act distinctly",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "God has the earth befriended",
+        "His boundless power render"
+      ],
+      "why": "God is kind and powerful",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "His Son who dwells in heaven high",
+        "Will now your flesh and blood put on",
+        "This child is therefore from above"
+      ],
+      "why": "Heavenly Son takes flesh through the Spirit",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "His reign of grace, His kingdom, like a leaven"
+      ],
+      "why": "Christ's gracious reign, ascension not stated",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Give me Thy Holy Spirit"
+      ],
+      "why": "Asks for the Spirit to be given",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Your wretched state is ended"
+      ],
+      "why": "Humanity's state was wretched and needed rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Forever through Thy merit",
+        "His reign of grace"
+      ],
+      "why": "Blessing rests on Christ's merit",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He shall extend to ev'ry race"
+      ],
+      "why": "Kingdom spreads to all peoples",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Mary, hail, thou shalt not fear",
+        "To thee hath grace abounded",
+        "As mother kind and tender"
+      ],
+      "why": "Mary is greeted as graced mother of the Son",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who shall to David's throne be heir",
+        "And Jacob's house be given"
+      ],
+      "why": "Christ comes as Israel's promised king",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That I at last may dwell with Thee"
+      ],
+      "why": "Hopes to dwell with Christ finally",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

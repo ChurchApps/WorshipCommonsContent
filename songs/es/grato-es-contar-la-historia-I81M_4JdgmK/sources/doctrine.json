@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "textHash": "64ee1f85974b8787aa0a70f23d810eea",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer delights to tell others the true story of Christ, His love and His saving death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "de Cristo y de su amor",
+        "la historia del celestial favor"
+      ],
+      "why": "The story is of Christ's love and favour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "De Cristo y de su gloria"
+      ],
+      "why": "Christ's glory leans toward His deity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que para hacerle salvo el buen Jesús murió"
+      ],
+      "why": "Jesus died in order to save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Que para hacerle salvo el buen Jesús murió"
+      ],
+      "why": "People need to be saved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Y cuando el nuevo canto en gloria entonaré"
+      ],
+      "why": "The singer expects to sing in glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Por eso a ti deseo decírtela también",
+        "pues hay quien nunca oyó"
+      ],
+      "why": "Tells the gospel because some never heard.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Y cuando el nuevo canto en gloria entonaré"
+      ],
+      "why": "Looks forward to singing in glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

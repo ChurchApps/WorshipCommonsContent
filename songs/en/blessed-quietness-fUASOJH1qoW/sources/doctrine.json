@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "textHash": "083a90efe2f179b0ca3bcb7c2a6f848f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Comforter has come to live in trusting hearts, bringing joy, peace and assurance.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Joys are flowing like a river since the Comforter has come",
+        "makes the trusting heart his home"
+      ],
+      "why": "The Spirit indwells and comforts believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "what assurance in my soul"
+      ],
+      "why": "Names assurance as a present possession.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "he abides with us forever"
+      ],
+      "why": "Permanent indwelling leans toward being kept.",
+      "otherReading": "May only mean the Spirit's abiding presence with the church."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "makes the trusting heart his home"
+      ],
+      "why": "Trust is how the Spirit is received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "On the stormy sea he speaks peace to me"
+      ],
+      "why": "God gives peace amid storms.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "how the billows cease to roll"
+      ],
+      "why": "God has power over the storm.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

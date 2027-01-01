@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "textHash": "29d444d3ae66d85e918cfe781e23d9d6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Meditating on the suffering Christ, the singer confesses He bore their guilt, trusts His cross and asks forgiveness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¡Qué grande es tu bondad!",
+        "Con infinito amor"
+      ],
+      "why": "Praises Christ's goodness and infinite love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Al que la vida dio"
+      ],
+      "why": "Christ may be named as the giver of life.",
+      "otherReading": "Could mean He gave up His life."
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Otórgame, Dios mío",
+        "¡Oh rostro ensangrentado",
+        "La fría muerte toca"
+      ],
+      "why": "The bleeding, dying one is called my God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "La culpa que has cargado",
+        "En tu cruz y pasión"
+      ],
+      "why": "Christ bore guilt; pardon is sought through His cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Señor, tú has soportado",
+        "Lo que yo merecí",
+        "Cargarla yo debí"
+      ],
+      "why": "Christ endured what the sinner deserved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lo que yo merecí",
+        "Pues cuando errante andaba"
+      ],
+      "why": "The singer is guilty and had wandered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mas mírame: confío",
+        "La gracia del perdón"
+      ],
+      "why": "Trusts the cross and asks for pardon as grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Cargarla yo debí",
+        "La gracia del perdón"
+      ],
+      "why": "Admits guilt and asks forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "No dejaré tu cruz"
+      ],
+      "why": "Pledges to stay loyal to the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Me apacentaste siempre",
+        "Paciente cual pastor"
+      ],
+      "why": "Christ has always shepherded the singer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

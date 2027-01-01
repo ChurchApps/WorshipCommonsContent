@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "textHash": "2038f15faa63ada7ac79aae7191d6efd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers worship the Father who called, forgave, clothed and adopted them through Jesus' death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Abba Padre! Te adoramos en el nombre de Jesús"
+      ],
+      "why": "Father and Jesus are distinguished; the Spirit is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "disfrutamos de Tu amor",
+        "Que Tú encuentras complacencia en mostrarnos Tu favor"
+      ],
+      "why": "The Father delights to show love and favour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "por la muerte del Señor"
+      ],
+      "why": "Jesus is called Lord and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Redimidos y lavados, por la sangre de Jesús",
+        "Por Jesús nos perdonaste"
+      ],
+      "why": "Redeemed, washed and forgiven through Jesus' blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ya del juicio libertados, por la muerte del Señor"
+      ],
+      "why": "The Lord's death frees from judgment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pródigos un tiempo fuimos, y alejados del hogar"
+      ],
+      "why": "We were prodigals far from God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "por tal benevolencia, Te adoramos con fervor",
+        "Por Jesús nos perdonaste y nos allegaste a Ti"
+      ],
+      "why": "Salvation is the Father's kindness through Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "hechos hijos de la luz",
+        "Restaurados, bien amados, somos hijos de la luz"
+      ],
+      "why": "Believers are made God's children and call Him Abba.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mas Tu voz de amor oímos",
+        "Por Jesús nos perdonaste y nos allegaste a Ti"
+      ],
+      "why": "Prodigals hear God's call, return and are forgiven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Mas Tu voz de amor oímos, pues quisiístenos llamar"
+      ],
+      "why": "God's call comes first and is heard.",
+      "otherReading": "God's will to call could be read as God acting alone."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ya del juicio libertados",
+        "muy contentos de saber"
+      ],
+      "why": "Speaks of present, known freedom and sonship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "En Tu casa recogidos, por Tu gran solicitud"
+      ],
+      "why": "Believers are gathered together into God's house.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Por Tu mano revestidos del ropaje de salud",
+      "note": "God clothes believers in salvation; suggests given righteousness."
+    }
+  ]
+}

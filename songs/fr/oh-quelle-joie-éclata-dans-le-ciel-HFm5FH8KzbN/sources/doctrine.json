@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "7913eb53bd7a4582c6567ea160a40a32",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Heaven rejoices at creation, Christ's birth, a sinner's conversion and the saints' homecoming.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Quand de son bras il étendait les cieux",
+        "Sa main formait la terre!"
+      ],
+      "why": "God made light, heavens and earth",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Quand, déployant son pouvoir glorieux",
+        "Et chanteront son amour généreux"
+      ],
+      "why": "God is mighty, and Jesus' love generous",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Lorsqu’ici-bas, Jésus, Emmanuel",
+        "Naquit dans la faiblesse!"
+      ],
+      "why": "Jesus, \"God with us\", was born in weakness",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Lorsqu’un pécheur répondant à l’appel",
+        "Tous ses péchés sont ôtés pour jamais!"
+      ],
+      "why": "A sinner answers and sins are removed",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lorsqu’un pécheur répondant à l’appel",
+        "Du Sauveur qui l’invite"
+      ],
+      "why": "Christ invites first and the sinner responds",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jésus lui donne et la vie et la paix",
+        "Son ineffable grâce!"
+      ],
+      "why": "Life and peace are Jesus' gift",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jésus lui donne et la vie et la paix",
+        "Et dans son sein l’abrite"
+      ],
+      "why": "Jesus gives the sinner life and shelter",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tous ses péchés sont ôtés pour jamais!"
+      ],
+      "why": "Sins are gone for good",
+      "otherReading": "Could suggest salvation can never be lost"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lorsque les saints, fils du jour éternel",
+        "Près de Jésus, à jamais bienheureux"
+      ],
+      "why": "Saints will be with Jesus, blessed for ever",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

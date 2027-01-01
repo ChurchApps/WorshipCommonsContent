@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "textHash": "4353a21dc9a066df60c740e50077f344",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A Lord's Prayer paraphrase asking the Father for provision, forgiveness and rescue from evil.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Oh, Abba Father, High King of Heaven",
+        "caused Your Son to bleed"
+      ],
+      "why": "Names Father and Son; no Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy, holy, is Your Name",
+        "To You, who's able to do"
+      ],
+      "why": "God is holy and able.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "caused Your Son to bleed"
+      ],
+      "why": "God's Son truly suffered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who, like us, caused Your Son to bleed"
+      ],
+      "why": "Our sins caused the Son's bleeding.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "This bride keep spotless for Your Son"
+      ],
+      "why": "Bride awaits the Son.",
+      "otherReading": "May only describe the church's purity."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And please forgive us, as we forgive those",
+        "Who, like us, caused Your Son to bleed"
+      ],
+      "why": "Everyone shares guilt and needs forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Oh, Abba Father, High King of Heaven"
+      ],
+      "why": "Worshippers address God as Abba.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And please forgive us, as we forgive those"
+      ],
+      "why": "Asks God for forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Rescue us from the evil one"
+      ],
+      "why": "The evil one is real; God rescues.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "lead us far from every temptation",
+        "This bride keep spotless for Your Son"
+      ],
+      "why": "Seeks purity by God's keeping.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "This bride keep spotless for Your Son"
+      ],
+      "why": "The church is Christ's bride.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "as we forgive those"
+      ],
+      "why": "Worshippers forgive others.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

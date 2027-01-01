@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "textHash": "bd8e71aa5ba1083655f80086bbd87c9b",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In Communion Christ nourishes believers with His body and blood, given to pay for sin and win life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Let not Thy good Spirit forsake us",
+        "May God bestow on us His grace and favor"
+      ],
+      "why": "Names Lord, God and Spirit without defining relation",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "No greater love than this to Thee could bind us",
+        "Lord, Thy kindness did so constrain Thee"
+      ],
+      "why": "Praises the Lord's love and kindness",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O Lord, we praise Thee, bless Thee, and adore Thee",
+        "May Thy body, Lord, born of Mary"
+      ],
+      "why": "Adored Lord has a body born of Mary",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thy holy body into death was given",
+        "All our debt Thou hast paid",
+        "That our sins and sorrows did carry"
+      ],
+      "why": "Christ's death paid our debt",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And Thy blood for us plead"
+      ],
+      "why": "Christ's blood pleads for us",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Let not Thy good Spirit forsake us",
+        "Grant that heav'nly- minded He make us"
+      ],
+      "why": "Asks the Spirit to stay and help",
+      "otherReading": "Could suggest the Spirit may abandon believers"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "All our debt Thou hast paid",
+        "Our weak souls that they may flourish",
+        "That our sins and sorrows did carry",
+        "O Lord, have mercy"
+      ],
+      "why": "Sin left a debt and weakness",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "May God bestow on us His grace and favor",
+        "Peace with God once more is made",
+        "All our debt Thou hast paid"
+      ],
+      "why": "Grace and peace come as God's gift",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To please Him with",
+        "And live as brethren here in love and union"
+      ],
+      "why": "Asks for grace to please God in conduct",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In all trial, fear, and need",
+        "Our weak souls that they may flourish"
+      ],
+      "why": "Christ's blood helps through trial",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Give Thy Church, Lord, to see"
+      ],
+      "why": "The Church belongs to the Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "May this feast thereof remind us!"
+      ],
+      "why": "Feast reminds of Christ's death",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/truly-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thou with Thy body and Thy blood didst nourish",
+        "That Thy blood should bless and sustain me"
+      ],
+      "why": "Christ's body and blood nourish communicants",
+      "otherReading": "Could be read as spiritual feeding by faith"
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "May Thy body, Lord, born of Mary"
+      ],
+      "why": "Names Mary as Jesus' mother",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And live as brethren here in love and union",
+        "Days of peace and unity"
+      ],
+      "why": "Prays for loving unity and peace",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thy holy body into death was given, Life to win for"
+      ],
+      "why": "Christ's death wins life in heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

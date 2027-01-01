@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "af32f8fd7a79866ce0c66b476cf5944f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Penitents plead with the risen Savior, by His life, suffering and death, to hear their cry.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Turn, O turn a fav'ring eye",
+        "Mighty, reascended Lord"
+      ],
+      "why": "The Lord is mighty and can show favour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Held in vain the rising God",
+        "By Thy helpless infant years"
+      ],
+      "why": "Christ is God who lived a human life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O'er the dreadful sacrifice",
+        "Suffered once for man below"
+      ],
+      "why": "The cross is a sacrifice for man.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By the vault whose dark abode Held in vain the rising God"
+      ],
+      "why": "The grave could not hold Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Held in vain the rising God"
+      ],
+      "why": "Christ rose from the burial vault.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bending from Thy throne on high",
+        "Mighty, reascended Lord"
+      ],
+      "why": "Christ is ascended and enthroned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Scarce we lift our weeping eyes",
+        "Hear our penitential cry"
+      ],
+      "why": "Worshippers come as sinners needing mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When, repentant, to the skies Scarce we lift our weeping eyes",
+        "Hear our penitential cry"
+      ],
+      "why": "Penitent sinners cry to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Suffered once for man below"
+      ],
+      "why": "Christ suffered for mankind generally.",
+      "otherReading": "'Man' may not mean every individual."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By the dread mysterious hour Of th'insulting tempter's pow'r"
+      ],
+      "why": "The tempter truly assailed Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "ba7e40f455a5d314428eee1d881fb252",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer longs to know more of Jesus, His grace and His dying love, and to show it to others.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "more of his love who died for me"
+      ],
+      "why": "Jesus is loving and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "more of his saving fullness see, more of his love who died for me"
+      ],
+      "why": "Links Christ's death for me with saving; sin unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "more of his grace to others show",
+        "more of his saving fullness see"
+      ],
+      "why": "Saving fullness and grace belong to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "More about Jesus would I know, more of his grace to others show"
+      ],
+      "why": "Desires to grow in knowing and reflecting Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "more of his grace to others show"
+      ],
+      "why": "Wants to show Christ's grace to others.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

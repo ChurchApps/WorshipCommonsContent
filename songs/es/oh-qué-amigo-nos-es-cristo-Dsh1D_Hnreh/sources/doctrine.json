@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "d8cd57ebbc12c0341b76bcd3367697c7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is a friend who bore our sorrow and bids us bring everything to God in prayer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "¡Oh, qué amigo nos es Cristo!"
+      ],
+      "why": "Christ is a caring friend.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Él llevó nuestro dolor"
+      ],
+      "why": "Christ bearing our sorrow echoes Isaiah 53.",
+      "otherReading": "May mean only sympathy with our troubles."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Él llevó nuestro dolor",
+        "todo a Dios en oración"
+      ],
+      "why": "Christ shares sorrow and God hears our burdens.",
+      "otherReading": "Could imply lacking peace always comes from too little prayer."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

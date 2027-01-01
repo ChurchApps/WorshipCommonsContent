@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "textHash": "a97b3b381cf88f326a66f45ee49aaad3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's love is revealed in the Son, who bore our punishment on the cross and opened the way to God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Amour pur, insondable, Être du Dieu suprême",
+        "le Fils du Dieu saint, du Dieu fort"
+      ],
+      "why": "God is love, holy and strong",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "donna le Fils lui-même",
+        "L’homme parfait, le Fils du Dieu saint",
+        "Et ton cœur infini"
+      ],
+      "why": "Perfect man, infinite Son of God",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu souffris, ô Jésus, Sauveur, Agneau, Victime!",
+        "Lavés, justes, parfaits, nous entrons au saint lieu"
+      ],
+      "why": "Sacrifice cleanses and saves",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Porta l’éternité de notre châtiment",
+        "Traversa l’abandon, la colère et la mort"
+      ],
+      "why": "Christ bore our punishment and wrath",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ah! du céleste amour souveraine victoire!"
+      ],
+      "why": "Cross is called love's victory",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Dans ce monde, envahi par la nuit du péché",
+        "Porta l’éternité de notre châtiment"
+      ],
+      "why": "Sin fills the world; we deserved punishment",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Il dit: \"C’est accompli\"",
+        "Lavés, justes, parfaits, nous entrons au saint lieu"
+      ],
+      "why": "Right standing comes from Christ's finished work",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lavés, justes, parfaits, nous entrons au saint lieu"
+      ],
+      "why": "Confident present access to God",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Du cantique éternel des vrais adorateurs"
+      ],
+      "why": "Worship is eternal",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Dans la pleine clarté de la face de Dieu",
+      "note": "Torn veil gives believers direct access to God"
+    }
+  ]
+}

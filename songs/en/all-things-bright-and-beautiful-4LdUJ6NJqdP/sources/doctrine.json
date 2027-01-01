@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "textHash": "093cae9de54626197ed29f9a8df4b0e3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God made every creature, great and small, in all its beauty.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "the Lord God made them all",
+        "he made their glowing colors, he made their tiny wings"
+      ],
+      "why": "God made all things.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All things bright and beautiful",
+        "all things wise and wonderful, the Lord God made them all"
+      ],
+      "why": "Creation's goodness reflects a good, powerful Maker.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

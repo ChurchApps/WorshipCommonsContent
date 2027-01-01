@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "07f6cce396a0927627875f7f65eae609",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God wisely answers prayers, gives undeserved blessings, and His love leads the singer toward the heavenly home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que sábio é de Deus o querer",
+        "Deus conhece em mim cada oração",
+        "Que mais e mais o Seu amor"
+      ],
+      "why": "God is wise, all-knowing and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Por várias vezes meus pés desviei"
+      ],
+      "why": "Admits repeatedly straying.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Bênçãos imerecidas ganhei"
+      ],
+      "why": "Blessings are undeserved.",
+      "otherReading": "\"I found the door\" could stress own effort."
+    },
+    {
+      "claim": "who-acts/unaided",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O caminho eu acertei",
+        "Mas a porta eu achei"
+      ],
+      "why": "Singer says they found the way and door.",
+      "otherReading": "Ordinary testimony, with God's undeserved blessing mentioned first."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E faça em mim um manancial",
+        "Rumo ao Lar Celestial"
+      ],
+      "why": "God's love works change within.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Rumo ao Lar Celestial"
+      ],
+      "why": "Journey is toward a heavenly home.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

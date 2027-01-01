@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "f53f576c894f23de1c275e7aaceb5789",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Calls all people to praise the Lord, who made, keeps and redeemed them and is ever loving.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "താ-ത പുത്രത്മാ-ക്കൾ-ക്കു-മേ",
+        "എന്നും പാടും സ്തോത്രം സ്തു-തി"
+      ],
+      "why": "Father, Son and Spirit receive the same endless praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "തൻ സ്നേഹം നിത്യ-മു-ള്ളതു",
+        "തൻ വാഗ്ദത്തങ്ങൾ ഒ-ക്കെ-യും എ-പ്പോഴും താൻ നിവ-ർ-ത്തിക്കും"
+      ],
+      "why": "His love is eternal and he keeps every promise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നാം അല്ല അവൻ മാ-ത്ര-മേ ന-മ്മെ നിർമ്മിച്ചു പാ-ലി-ച്ചു"
+      ],
+      "why": "God alone made and sustains us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "തൻ ജനമായ്‌ വീണ്ടെ-ടു-ത്തു"
+      ],
+      "why": "God redeemed us as his own people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ഭൂ-വാസികൾ സർ-വ്വ-രുമേ"
+      ],
+      "why": "All earth's inhabitants are summoned to praise the Lord.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

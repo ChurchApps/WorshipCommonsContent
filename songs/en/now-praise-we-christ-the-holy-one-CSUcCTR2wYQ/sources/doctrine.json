@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "textHash": "7e07208741abfc8896ad58a7e8d949f9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Creator became a man, born of the virgin Mary, to save His creatures from sin.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He, who Himself all things did make, A servant's form vouchsafed to take",
+        "That He as man mankind might win",
+        "a virgin pure and undefiled In wondrous wise conceived a child"
+      ],
+      "why": "The Maker of all becomes man by virgin birth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The grace of God, th'Almighty Lord"
+      ],
+      "why": "God is almighty and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He, who Himself all things did make"
+      ],
+      "why": "Christ made all things.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "The spotless virgin Mary's Son",
+        "On the chaste mother was outpoured",
+        "The noble mother bare a Son"
+      ],
+      "why": "Mary is praised as the pure virgin mother of Christ.",
+      "otherReading": "\"Spotless\" and \"undefiled\" could mean Mary was without sin."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "And save His creatures from their sin"
+      ],
+      "why": "Christ's creatures need saving from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "That He as man mankind might win, And save His creatures from their sin"
+      ],
+      "why": "Salvation is Christ's own initiative and act.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "E'en to the world's remote confine"
+      ],
+      "why": "Christ's praise extends to the ends of the world.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Whom John confessed and leapt with joy",
+      "note": "Unborn John recognises Christ before His birth."
+    }
+  ]
+}

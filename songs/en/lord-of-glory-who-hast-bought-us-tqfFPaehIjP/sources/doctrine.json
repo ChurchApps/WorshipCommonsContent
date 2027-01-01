@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "606c86beb541d1fc56f155904bf8e29b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Because Christ bought us with His blood, we ask for hearts that give generously to the needy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "With the sunshine of Thy goodness melt",
+        "To th'unthankful and the evil with Thine own unsparing hand"
+      ],
+      "why": "The Lord is good and generous even to the evil.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Lord of Glory, who hast bought us with Thy lifeblood"
+      ],
+      "why": "The Lord of Glory shed His own blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "who hast bought us with Thy lifeblood as the price",
+        "Never grudging for the lost ones that tremendous sacrifice"
+      ],
+      "why": "His blood is the ransom price and sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "melt our thankless hearts of stone",
+        "Never grudging for the lost ones"
+      ],
+      "why": "People are lost and hard-hearted.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Till our cold and selfish natures, warmed by Thee"
+      ],
+      "why": "Human nature itself is called selfish.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Grant us hearts, dear Lord, to yield Thee gladly",
+        "give us Thine own charity"
+      ],
+      "why": "Asks God to change hearts into loving ones.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Saying by Thy poor and needy",
+        "Wondrous honor hast Thou given to our humblest charity"
+      ],
+      "why": "Giving to the poor is giving to Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

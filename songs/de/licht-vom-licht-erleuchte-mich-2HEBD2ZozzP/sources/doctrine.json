@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "textHash": "cc74ac4427e5deb36cbd16d839480a76",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A morning worship prayer asking the Lord for light, fruitful hearing of the word, pure worship and a foretaste of heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Licht vom Licht, erleuchte mich"
+      ],
+      "why": "Creed's title for the Son, addressed in prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Urquell aller Seligkeit",
+        "Deine Gnade zu genießen"
+      ],
+      "why": "God is gracious source of all blessedness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Streu das Wort mit Segen ein"
+      ],
+      "why": "The word is God's seed that bears fruit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mit des Geistes Flügeln schwingen"
+      ],
+      "why": "The Spirit lifts the worshipper toward eternity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Laß es reich an Früchten sein",
+        "Daß kein Irrtum mich verleitet",
+        "Mache selbst mein Herz bereit"
+      ],
+      "why": "Asks God for fruit, wisdom and a ready heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Neues Leben bringen mag"
+      ],
+      "why": "Asks the Lord for new life today.",
+      "otherReading": "May mean daily renewal rather than new birth."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nur von deiner Gnade singen"
+      ],
+      "why": "Grace alone is the singer's theme.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wie es wird im Himmel sein",
+        "Und mich in die Ewigkeit"
+      ],
+      "why": "Expects heaven and asks for a foretaste.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Und kein fremdes Feuer brennt",
+      "note": "Worship must be kindled by God, not foreign to His altar."
+    }
+  ]
+}

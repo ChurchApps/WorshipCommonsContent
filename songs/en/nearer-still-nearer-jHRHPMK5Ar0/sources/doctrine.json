@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "6b4c6fae6ac33ac122cfe7bfda31c8de",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to be drawn close to the Savior and sheltered by him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "fold me close to thy breast",
+        "shelter me safe in that haven of rest"
+      ],
+      "why": "The Savior is loving and protecting.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "draw me, my Savior, so precious thou art"
+      ],
+      "why": "Calling him Savior leans on a need for rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "shelter me safe in that haven of rest"
+      ],
+      "why": "Christ is a refuge, suggesting trouble.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

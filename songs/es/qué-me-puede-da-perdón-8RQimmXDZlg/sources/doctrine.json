@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "5c317e523785786807e422eb8b9981f1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Only the blood of Jesus gives forgiveness, a new heart, holiness and peace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¿Qué me puede dar perdón?",
+        "Que limpia todo mal",
+        "Fue el rescate eficaz"
+      ],
+      "why": "Blood gives pardon, cleansing and ransom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tiene de sanar virtud",
+        "Veo para mi salud"
+      ],
+      "why": "Healing language, most naturally about the soul.",
+      "otherReading": "Could suggest Christ's blood secures physical healing."
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Solo de Jesús la sangre",
+        "No hay otro manantial"
+      ],
+      "why": "No other source of cleansing exists.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "¿Qué me puede dar perdón?"
+      ],
+      "why": "The singer needs pardon from outside self.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "¿Qué me puede dar perdón?",
+        "Solo de Jesús la sangre"
+      ],
+      "why": "Pardon comes only from Christ's blood, not self.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "¿Y un nuevo corazón?"
+      ],
+      "why": "Christ's blood gives a new heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Trajo santidad y paz"
+      ],
+      "why": "The blood brings holiness.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

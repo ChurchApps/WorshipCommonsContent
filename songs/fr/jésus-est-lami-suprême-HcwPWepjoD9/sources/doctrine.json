@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "textHash": "40abffceaca089cf1274cb764824b62e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is supreme friend, light, refuge and Saviour who leads to God and will return.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jésus est l’Amour fidèle,"
+      ],
+      "why": "Jesus is faithful love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Il est la Vie éternelle",
+        "Jésus-Christ est la Lumière",
+        "Qu’ici je te glorifie"
+      ],
+      "why": "Jesus is eternal life and light, and is glorified.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bientôt il viendra du ciel",
+        "En attendant ton retour!"
+      ],
+      "why": "Christ's return from heaven is awaited.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Bientôt il viendra du ciel"
+      ],
+      "why": "Christ is presently in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Et me conduit jusqu’à Dieu.",
+        "Mon Refuge et mon Sauveur."
+      ],
+      "why": "Jesus is the Saviour who leads to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jésus est mon Espérance:",
+        "Me ravir en sa présence"
+      ],
+      "why": "Singer confidently expects to be with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Qui vient éclairer mes pas,",
+        "Mon pied ne s’égare pas."
+      ],
+      "why": "Christ's light keeps the believer from straying.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mon Repos en ce bas lieu;",
+        "Mon Refuge et mon Sauveur."
+      ],
+      "why": "Jesus is rest and refuge in this world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Me ravir en sa présence",
+        "Dans le repos éternel."
+      ],
+      "why": "Eternal rest in Christ's presence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "end-times/rapture",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bientôt il viendra du ciel",
+        "Me ravir en sa présence"
+      ],
+      "why": "\"Ravir\" suggests being caught up; no tribulation mentioned.",
+      "otherReading": "Simply being gathered to Christ at His return."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

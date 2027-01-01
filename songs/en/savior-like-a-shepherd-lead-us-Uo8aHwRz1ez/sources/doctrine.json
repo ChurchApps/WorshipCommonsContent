@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "textHash": "787f51318d2bf5e165e5f5cfde2d8384",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus the Shepherd has bought his people, receives sinners with mercy and leads them to do his will.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thou hast mercy to relieve us",
+        "Thou hast loved us, love us still"
+      ],
+      "why": "Names mercy and love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Blessèd Lord and only Savior",
+        "Hear, O hear us when we pray"
+      ],
+      "why": "Jesus is Lord and receives prayer",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "thou hast bought us, thine we are"
+      ],
+      "why": "Purchase language implies ransom",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Blessèd Lord and only Savior"
+      ],
+      "why": "Jesus is the only Savior",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "poor and sinful though we be"
+      ],
+      "why": "Calls us sinful",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thou hast promised to receive us, poor and sinful though we be",
+        "grace to cleanse and pow'r to free"
+      ],
+      "why": "Sinners are received by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We will early turn to Thee"
+      ],
+      "why": "Turning to Christ for cleansing",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thou hast promised to receive us",
+        "We will early turn to Thee"
+      ],
+      "why": "Christ's promise precedes our turning",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "thou hast bought us, thine we are"
+      ],
+      "why": "Confident of belonging to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "early let us do Thy will",
+        "from sin defend us"
+      ],
+      "why": "Seeks obedience and protection from sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "be the guardian of our way"
+      ],
+      "why": "Christ guards along the way",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Keep Thy flock, from sin defend us"
+      ],
+      "why": "Believers are Christ's flock",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

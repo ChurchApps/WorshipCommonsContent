@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "d3ac18280ec2470d9070dbb34406edc1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, born of the virgin Mary, is God with us and the promised King who brings freedom and joy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Prince of Peace, Mighty God, Holy One, Redeemer,",
+        "Caused to conceive by God alone."
+      ],
+      "why": "God is mighty, holy and keeps His long promise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The virgin girl Mary, Caused to conceive by God alone.",
+        "One Son of God. One true Messiah.",
+        "Emmanuel, God With Us, Living Word, Christ Jesus,"
+      ],
+      "why": "Virgin birth, Son of God and God With Us are stated.",
+      "otherReading": "'Everlasting Father' could blur Father and Son, but is Isaiah's title."
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Prince of Peace, Mighty God, Holy One, Redeemer,"
+      ],
+      "why": "Redeemer leans toward rescue from sin; no death mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "One King to reign forevermore!",
+        "King of Kings and Lord of Lords!"
+      ],
+      "why": "Christ reigns for ever as King of Kings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "One Son of God. One true Messiah.",
+        "Sorrow turns joy for all who receive Jesus the King."
+      ],
+      "why": "One true Messiah, whom people must receive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Humanity broken. Long had the world in darkness lain."
+      ],
+      "why": "Humanity is broken and in darkness before Christ comes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Humanity broken. Long had the world in darkness lain."
+      ],
+      "why": "Brokenness of all humanity leans toward fallenness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus is here and we can be free.",
+        "Sorrow turns joy for all who receive Jesus the King."
+      ],
+      "why": "Freedom and joy are received by receiving Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Sorrow turns joy for all who receive Jesus the King."
+      ],
+      "why": "Christ comes first, and people receive Him.",
+      "otherReading": "Receiving need not say how a person becomes able to."
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The virgin girl Mary, Caused to conceive by God alone."
+      ],
+      "why": "Mary is named as the virgin mother of Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Long-promised hope: the baby she'd carry One day would claim King David's throne."
+      ],
+      "why": "Jesus fulfils the promise made to David's line.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

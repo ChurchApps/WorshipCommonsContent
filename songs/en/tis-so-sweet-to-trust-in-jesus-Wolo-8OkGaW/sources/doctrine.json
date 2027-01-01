@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "textHash": "580380f7a156a9a989fb46d106899221",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Expresses the sweetness of trusting Jesus and His word, and asks for grace to trust Him more.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "How I've proved him o'er and o'er",
+        "just to rest upon his promise"
+      ],
+      "why": "Jesus has proved faithful repeatedly",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "just to know, \"Thus saith the Lord.\""
+      ],
+      "why": "Jesus' word is equated with the Lord's word",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "'Tis so sweet to trust in Jesus",
+        "O for grace to trust him more"
+      ],
+      "why": "Trust rests on His promise and needs grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O for grace to trust him more"
+      ],
+      "why": "Grace enables trust; refusal is not addressed",
+      "otherReading": "Could support faith being wholly God's gift"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "just to rest upon his promise"
+      ],
+      "why": "Rests confidently on Christ's promise",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "O for grace to trust him more"
+      ],
+      "why": "Seeks growth in trust by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "just to take him at his word",
+        "just to know, \"Thus saith the Lord.\""
+      ],
+      "why": "God's word is trusted as authoritative",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "textHash": "b38e931c62ef3da5f5588b39d491635a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Sinful people cannot save themselves, but Jesus died for their guilt and forgives all who believe.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "S mit érdemelsz, ne kapd meg, Megbocsáthassak neked"
+      ],
+      "why": "God mercifully withholds deserved punishment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Alkotónkhoz mi méltó."
+      ],
+      "why": "God is named as our Maker.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jézus meghalt éretted, Jóvá téve vétkedet",
+        "Drága lelkünk váltsága!"
+      ],
+      "why": "Jesus' death makes good our wrongs.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Állta adósságodat: Törli tartozásodat!",
+        "Bűnnek zsoldja a halál!"
+      ],
+      "why": "Jesus pays the debt of death sinners deserved.",
+      "otherReading": "Debt payment need not mean bearing God's wrath."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Győzött bűn és sír felett"
+      ],
+      "why": "Christ triumphed over sin and grave.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Győzött bűn és sír felett"
+      ],
+      "why": "Victory over the grave implies rising.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Egy segíthet itt: csak Egy!"
+      ],
+      "why": "Only one, Jesus, can help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bennünk nincsen semmi jó",
+        "Bűnnek zsoldja a halál! Érzed is: rászolgáltál."
+      ],
+      "why": "All lack good and deserve death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Önző, büszke természet, Az jellemzi éltünket."
+      ],
+      "why": "A selfish, proud nature marks human life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jóvá tenni bűnödet, Ember, néked nem lehet!",
+        "Higgyél Benne! — így öröm"
+      ],
+      "why": "Sin cannot be made good by us; believe in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mind hiába, mit te adsz, Mindaz, mit te áldozhatsz."
+      ],
+      "why": "Human gifts and sacrifices cannot win salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Megbocsáthassak neked: Megtisztítsam szívedet!",
+        "Magadtól életre kélj"
+      ],
+      "why": "Cleansed heart and new life must come from God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ismerjed be bűnödet",
+        "Megbocsáthassak neked: Megtisztítsam szívedet!"
+      ],
+      "why": "God calls for confession and offers forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/unaided",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Magadtól életre kélj, És többé ne vétkezzél?",
+        "Szó sincs róla!"
+      ],
+      "why": "Denies people can raise or renew themselves.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ember, halljad Istened",
+        "Jézus meghalt éretted"
+      ],
+      "why": "Any human hearer is told Jesus died for them.",
+      "otherReading": "May address only the one who comes to believe."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Béke részed örökkön!",
+        "Boldog vagy, ha Istened Nem ró fel már bűnt neked!"
+      ],
+      "why": "Believers have lasting peace and no sin counted.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

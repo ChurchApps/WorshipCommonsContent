@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "textHash": "56d9dcba1f28c892ec7a33b452525f2e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer asking Jesus the good Shepherd to guide, purify and strengthen those he received by grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bon Sauveur, Berger fidèle",
+        "Conduis-nous par ton amour"
+      ],
+      "why": "Saviour is good, faithful and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jésus, nous sommes à toi",
+        "Que sous tes divins ombrages"
+      ],
+      "why": "Jesus is prayed to and called divine.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Purifie encore nos coeurs"
+      ],
+      "why": "Cleansing from sin, though the cross is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Béni sois-tu, notre roi!"
+      ],
+      "why": "Jesus is addressed as present King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bien que faibles et pécheurs"
+      ],
+      "why": "Singers confess being weak sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Toi qui nous reçus par grâce",
+        "Que nous vivions par la foi!"
+      ],
+      "why": "Received by grace, living by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Enfants, nous voulons te plaire",
+        "de ta main paternelle"
+      ],
+      "why": "Singers are children under a fatherly hand.",
+      "otherReading": "May simply mean young singers."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bien que faibles et pécheurs",
+        "Purifie encore nos coeurs"
+      ],
+      "why": "Confesses sinfulness and asks for cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "T’obéir, garder ta loi",
+        "Pour que nous suivions tes pas"
+      ],
+      "why": "Asks God's help to obey and follow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jésus, nous sommes à toi",
+        "A toi seul nous voulons être"
+      ],
+      "why": "The people belong to Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

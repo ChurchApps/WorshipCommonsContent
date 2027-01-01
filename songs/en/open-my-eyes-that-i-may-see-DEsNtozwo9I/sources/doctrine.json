@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "0c8e4ce1977854ad2acd628fe26002ea",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer asking God's Spirit to reveal truth, give freedom and make His will known.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ready, my God, thy will to see",
+        "open my eyes, illumine me, Spirit divine!"
+      ],
+      "why": "The Spirit is called divine and addressed as God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "open my eyes, illumine me, Spirit divine!",
+        "Open my eyes, that I may see glimpses of truth"
+      ],
+      "why": "Asks the Spirit to illumine the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ready, my God, thy will to see"
+      ],
+      "why": "Readiness to see God's will leans toward obedience.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "glimpses of truth thou hast for me"
+      ],
+      "why": "God gives truth, though Scripture is not named.",
+      "otherReading": "Truth could mean private illumination apart from Scripture."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "textHash": "4e204f46bb88b847acaf8e442ae1d61b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Son of God left his throne and died for helpless sinners, freeing and forgiving them by mercy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "that thou, my God, shouldst die for me",
+        "He left His Father's throne above",
+        "'Tis mystery all: th'Immortal dies"
+      ],
+      "why": "God the Son came down and died.",
+      "otherReading": "\"Emptied Himself of all but love\" could suggest giving up divinity."
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Still the atoning blood is near",
+        "an interest in the Savior's blood"
+      ],
+      "why": "Christ's blood atones for sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That quenched the wrath of hostile Heav'n"
+      ],
+      "why": "Christ's blood satisfies divine wrath.",
+      "otherReading": "Hostile Heaven could wrongly set the Father against the Son."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To sound the depths of love divine",
+        "So free, so infinite His grace"
+      ],
+      "why": "God's love and grace are immeasurable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Long my imprisoned spirit lay, Fast bound in sin",
+        "And bled for Adam's helpless race"
+      ],
+      "why": "People are bound in sin and helpless.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "And bled for Adam's helpless race",
+        "Fast bound in sin and nature's night"
+      ],
+      "why": "Human nature itself is dark and helpless since Adam.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "'Tis mercy all, immense and free",
+        "So free, so infinite His grace"
+      ],
+      "why": "Salvation is entirely free mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "low",
+      "quotes": [
+        "Thine eye diffused a quick'ning ray",
+        "I rose, went forth, and followed Thee"
+      ],
+      "why": "God awakens first, then the person follows.",
+      "otherReading": "Could mean God alone gives life to a wholly passive sinner."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And bled for Adam's helpless race"
+      ],
+      "why": "Christ bled for the whole human race.",
+      "otherReading": "Race may be general without deciding the extent."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thine eye diffused a quick'ning ray",
+        "I feel the life His wounds impart",
+        "I feel the Savior in my heart"
+      ],
+      "why": "God gives life and Christ dwells within.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Still the small inward voice I hear, That whispers all my sins forgiv'n"
+      ],
+      "why": "The believer has inner assurance of forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Still the small inward voice I hear"
+      ],
+      "why": "The inward voice is likely the Spirit's witness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That whispers all my sins forgiv'n",
+        "I rose, went forth, and followed Thee"
+      ],
+      "why": "Sins are forgiven and a new path followed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I rose, went forth, and followed Thee"
+      ],
+      "why": "Freedom leads to following Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

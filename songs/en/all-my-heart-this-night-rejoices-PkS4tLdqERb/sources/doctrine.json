@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "eb809a816cd26396650243be41f8ed53",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God in grace took our form in His Son, the Lamb who bears our load and restores us to peace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yea, so truly for us careth",
+        "Love Him who with love is yearning"
+      ],
+      "why": "God cares for and loves people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God to wear our form descendeth",
+        "Here His Son He lendeth"
+      ],
+      "why": "God descends in human form as the Son.",
+      "otherReading": "'Wear our form' could sound like mere appearance, but birth is stated."
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "As our Lamb who, dying for us, Bears our load",
+        "And to God Doth in peace restore us"
+      ],
+      "why": "The Lamb's death bears sin and reconciles.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "who, dying for us, Bears our load"
+      ],
+      "why": "Bearing our load in our place leans toward substitution; punishment is unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "All we've done As our off'ring beareth"
+      ],
+      "why": "Our deeds need bearing away and peace restored.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Of His grace To our race",
+        "All you need I will surely give you"
+      ],
+      "why": "Salvation is God's gracious gift.",
+      "otherReading": "'All you need' could be heard as promising a trouble-free life."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Flee from woe and danger"
+      ],
+      "why": "Urges fleeing danger to Christ; sin is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Soft and sweet, Doth entreat",
+        "Come then, let us hasten yonder"
+      ],
+      "why": "Christ entreats and people are urged to come.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

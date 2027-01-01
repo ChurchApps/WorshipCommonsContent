@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "textHash": "b79fa98cef0810fc379f2487a6c29418",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians should stay awake and ready, because the glorious Saviour will soon return from heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jésus, que ton puissant secours"
+      ],
+      "why": "Jesus' help is powerful and orders our lives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Bientôt ce Sauveur glorieux",
+        "Apprends-nous à compter nos jours"
+      ],
+      "why": "A prayer addressed to God in Psalm 90 is made to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Redescendra du haut des cieux"
+      ],
+      "why": "Jesus is now in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Redescendra du haut des cieux",
+        "Chrétiens, le Sauveur va venir"
+      ],
+      "why": "Plainly announces Christ's coming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Soyons prêts, craignons de dormir"
+      ],
+      "why": "Christians are to fear being found unready.",
+      "otherReading": "May be only an exhortation to watchfulness, with no loss implied."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Que notre âme soit vigilante",
+        "Tiens-nous prêts, selon ton désir",
+        "Et remplis nos cœurs de sagesse"
+      ],
+      "why": "Calls for watchful, wise living by Christ's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "S’attendre à de nouveaux combats",
+        "Toi qui connais notre faiblesse"
+      ],
+      "why": "Believers face struggles and seek Jesus' help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Vers l’éternité nous conduit",
+        "S’uniront au concert des anges"
+      ],
+      "why": "Believers will join angelic praise in eternity.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

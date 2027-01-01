@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "d1ce6a2a12dfdb32e7bb9cdd41dcbc17",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers find rest, comfort and joy near God's heart through Jesus the Redeemer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There is a place of comfort sweet,",
+        "Near to the heart of God."
+      ],
+      "why": "God's heart is a place of comfort and peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "O Jesus, blest Redeemer, Sent from the heart of God,"
+      ],
+      "why": "Jesus is sent from God and addressed in prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O Jesus, blest Redeemer,"
+      ],
+      "why": "Redeemer leans toward deliverance from sin; the cross is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There is a place of comfort sweet,",
+        "Hold us who wait before Thee"
+      ],
+      "why": "Jesus holds and comforts those who wait on Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "A place where sin cannot molest,",
+        "A place where all is joy and peace,"
+      ],
+      "why": "Sinless joy near God may point to heaven.",
+      "otherReading": "May describe present prayer and communion with God only."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

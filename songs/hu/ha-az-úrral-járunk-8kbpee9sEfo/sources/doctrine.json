@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "textHash": "ae0bfdc4106c309220638e116ae32e86",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Joy and a happy life in Jesus come from trusting and obeying him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ha szavát megtesszük, Hűen megőrizzük",
+        "Őt követem, Bízva rendületlen"
+      ],
+      "why": "Trusting obedience to the Lord is the central theme.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vihar soká nem dúl, Vele az mindig bizton elül."
+      ],
+      "why": "Storms come, but with him they pass.",
+      "otherReading": "Could suggest obedience brings a largely trouble-free life."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Szól hozzánk ígéje",
+        "Ha szavát megtesszük"
+      ],
+      "why": "God speaks through his word, which is to be obeyed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Vőlegényének szívünk örül!"
+      ],
+      "why": "Believers rejoice in their Bridegroom, as Christ's bride.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Terjedjen Országa, Azt keresve a szívünk örül!"
+      ],
+      "why": "Believers seek the spread of God's kingdom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Betölt Önmagával, Örök gazdagsággal"
+      ],
+      "why": "The Lord fills yielded hearts with himself.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

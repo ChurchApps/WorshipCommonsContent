@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "4b32dff1e7c0492df8e7df2681e326d9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer depends on the Lord every hour for help, peace, strength and salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "И, как Ты обещал",
+        "Мой Царь, мой Бог"
+      ],
+      "why": "God is King, keeps promises and speaks tenderly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Приди, вселись и Сам"
+      ],
+      "why": "Asks the Lord to come and dwell within.",
+      "otherReading": "The Spirit is not named."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "В Тебе мое спасенье"
+      ],
+      "why": "Salvation is found in the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "И искушенья власть"
+      ],
+      "why": "Temptation has power that the Lord repels.",
+      "otherReading": "No devil or spirit is named."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "И искушенья власть",
+        "Чтоб силой я Твоей"
+      ],
+      "why": "Asks for victory over temptation by God's strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ты—помощь мне, Господь",
+        "Среди скорбей!",
+        "Чтоб силой я Твоей"
+      ],
+      "why": "The Lord helps and strengthens amid sorrows.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

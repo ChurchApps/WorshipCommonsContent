@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "ed837e55971ef638d11ff0b9a4e0de42",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The living God reigns for ever and rescues, as He rescued Daniel from the lions.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He is the living God And he endures forever",
+        "His dominion will never end"
+      ],
+      "why": "Close paraphrase of Daniel 6 on God's eternal sovereignty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He rescues and he saves",
+        "He has rescued Daniel From the lions"
+      ],
+      "why": "God delivers His servant in danger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "spirit/continue",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He performs signs and wonders"
+      ],
+      "why": "Present-tense miracles, but spiritual gifts are not mentioned.",
+      "otherReading": "Describes God's mighty acts, not gifts given to believers today."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

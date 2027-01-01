@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "textHash": "7afe5adf532a1b75091206ced413bfdb",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to come to Jesus as a child, meet him in the Sacrament and share the Trinity's life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "take me up into the Trinity of life",
+        "God the Father, strong and spacious, God the Spirit, swift and gracious"
+      ],
+      "why": "Names Father and Spirit as God with Jesus",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "look with pity on the sorrows of the world",
+        "God the Spirit, swift and gracious",
+        "bring your mercy to the sorrows of this world",
+        "God the Father, strong and spacious"
+      ],
+      "why": "Mercy and strength are ascribed to God",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jesus, Lord be with me",
+        "bring me home into your Trinity of life"
+      ],
+      "why": "Jesus is Lord within the Trinity",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Accept me as a child"
+      ],
+      "why": "Asks to be received as a child",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/truly-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "come to meet me in the Blessed Sacrament",
+        "hidden, lasting, priceless treasure"
+      ],
+      "why": "Jesus is met, hidden, in the Sacrament",
+      "otherReading": "Could be spiritual presence, or transubstantiation with devotion to the host"
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Let all evil circumvent me"
+      ],
+      "why": "Asks that evil pass by",
+      "otherReading": "Evil may be general, not personal"
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Let the poor be safe and sated, innocence be vindicated"
+      ],
+      "why": "Prays for the poor and for justice",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "bring me home into your Trinity of life"
+      ],
+      "why": "Hopes for a home in God's life",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Jesus, take me up into the Trinity of life",
+      "note": "Believers share in God's own triune life"
+    }
+  ]
+}

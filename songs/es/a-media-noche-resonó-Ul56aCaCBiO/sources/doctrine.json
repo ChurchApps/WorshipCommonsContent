@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "72b9e6220c6a2611131c3260daeea965",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Retells the angels' announcement to the shepherds that a Saviour, Christ, is born for all.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "¡En las alturas gloria a Dios",
+        "Al hombre buena voluntad"
+      ],
+      "why": "God is glorified and shows goodwill.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Os ha nacido hoy en Belén",
+        "Un Salvador y Redentor",
+        "Que es Cristo el adalid"
+      ],
+      "why": "The Saviour Christ is born; deity not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Un Salvador y Redentor",
+        "Y al mundo salvación"
+      ],
+      "why": "The world needs a Redeemer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Que es para todo ser",
+        "Y al mundo salvación"
+      ],
+      "why": "Salvation is announced for all; death not mentioned.",
+      "otherReading": "Could suggest the whole world will be saved."
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mensaje de gran gozo os doy",
+        "Que es para todo ser"
+      ],
+      "why": "The good news is for everyone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "El pueblo de David"
+      ],
+      "why": "The Saviour comes from David's town.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

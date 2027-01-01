@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "5113971b3b9488d8c55a626ef0941a65",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels and shepherds celebrate the birth of Israel's Deliverer, and we join their worship.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Gloria, in excelsis Deo,",
+        "Chanter avec eux vos bienfaits:"
+      ],
+      "why": "God is glorified for His kindnesses.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Pour vous louer, Dieu du monde,"
+      ],
+      "why": "God of the world suggests lordship over creation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Qui l’a vu naître sous ses toits,",
+        "Pour vous louer, Dieu du monde,",
+        "Dans l’humilité profonde"
+      ],
+      "why": "The child born in humility is addressed as God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Quel vainqueur, quelle conquête",
+        "Du Libérateur d’Israël,"
+      ],
+      "why": "The child is victor and liberator; cross not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dociles à leur exemple,"
+      ],
+      "why": "Worshippers follow the angels' example in praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Au milieu de votre temple,",
+        "Seigneur, nous viendrons désormais"
+      ],
+      "why": "Gathered worship in God's temple.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Du Libérateur d’Israël,"
+      ],
+      "why": "Christ comes as Israel's Deliverer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

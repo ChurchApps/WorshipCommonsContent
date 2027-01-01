@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "f73de5f8b05107072dff99eb3c6a5e6e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ is to be praised at all times, in work, sorrow, darkness and death, by all creation and heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർഗ്ഗീയ രാജനെ വാനിൽ പുകഴ്ത്തുന്നു: \"ക്രിസ്തേശു വാഴട്ടെ\"",
+        "ദൈവത്തിൻ സൃഷ്ടികൾ, എന്നും പാടീടട്ടെ: \"ക്രിസ്തേശു വാഴട്ടെ\""
+      ],
+      "why": "Christ receives the worship of heaven and all creation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർഗ്ഗീയ രാജനെ വാനിൽ പുകഴ്ത്തുന്നു"
+      ],
+      "why": "Christ is praised on high as the heavenly King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ദൈവത്തിൻ സൃഷ്ടികൾ, എന്നും പാടീടട്ടെ",
+        "ഭൂ, ആഴി, ആകാശം,ഉച്ചത്തിൽ പാടട്ടെ"
+      ],
+      "why": "Names earth, sea and sky as God's creatures called to praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ദുഖം അലട്ടുന്നോ? ആശ്വാസം തന്നീടും",
+        "ദുശ്ചിന്ത ഏറുമ്പോൾ, ഇതെൻ നൽ പരിച"
+      ],
+      "why": "Praise of Christ brings comfort and protection amid sorrow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ജോലി ജപം എല്ലാം യേശുവിൽ ആകട്ടെ",
+        "ഈ എൻ ആയുസ്സിലേ, എൻ ജീവിത മന്ത്രം"
+      ],
+      "why": "Work, prayer and all of life are devoted to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നിത്യമായ് പാടീടാം, എന്നാളും പാടീടാം"
+      ],
+      "why": "Singing to Christ eternally leans toward everlasting life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "textHash": "0d68d4b16f6a8920129249b8301f3766",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's love is poured out in Christ's birth, miracles, supper and death, and calls people today to turn to Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God's love outpoured at Bethlehem",
+        "God's care for us endureth still"
+      ],
+      "why": "God's love and lasting care are the refrain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "As He came down to live as men",
+        "The Son of God in agony"
+      ],
+      "why": "The Son of God came down, lived and suffered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "From fear of hell He ransomed me",
+        "God's love outpoured from Calvary"
+      ],
+      "why": "Ransom language joined with Calvary.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yet death gave way to victory"
+      ],
+      "why": "Christ's death leads to victory over death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Not long before the cross and tomb",
+        "Yet death gave way to victory"
+      ],
+      "why": "Death giving way after the tomb suggests resurrection.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And draw our sinful souls to Him"
+      ],
+      "why": "Human souls are sinful and need drawing to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "From fear of hell He ransomed me",
+        "So turn to Him, don't turn away"
+      ],
+      "why": "Christ rescues; people respond by turning to Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "So turn to Him, don't turn away"
+      ],
+      "why": "Calls hearers to turn to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And draw our sinful souls to Him",
+        "So turn to Him, don't turn away"
+      ],
+      "why": "God draws first, and hearers may turn or refuse.",
+      "otherReading": "A general gospel call need not settle human ability."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "His Word is clear to show the Way"
+      ],
+      "why": "God's Word reliably shows the way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "His Word is clear to show the Way"
+      ],
+      "why": "Capitalised Way echoes Christ as the Way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "To us the Bride, from Christ the Groom"
+      ],
+      "why": "The church is Christ's bride.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "God's love outpoured within a room",
+        "Not long before the cross and tomb"
+      ],
+      "why": "Recalls the Last Supper as Christ's gift of love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "God's care for us endureth still",
+        "To calm the storm, from fear to free"
+      ],
+      "why": "God continues to care amid fear and storm.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "From fear of hell He ransomed me"
+      ],
+      "why": "Hell is a real danger needing ransom; duration unstated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

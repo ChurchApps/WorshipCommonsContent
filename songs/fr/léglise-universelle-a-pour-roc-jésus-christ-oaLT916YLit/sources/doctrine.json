@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "textHash": "7d3d70aaa0fe4ac3588c387e777a5119",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The universal church is founded on Christ, saved by His death, and awaits eternal rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "L’église universelle a pour roc Jésus-Christ",
+        "Elle est l’oeuvre nouvelle que sa parole fit"
+      ],
+      "why": "Christ founded, made and claimed the church",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Habitant le ciel même, Il vint se l’attacher"
+      ],
+      "why": "He came from heaven and died",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Et, par un don suprême, mourut pour la sauver!"
+      ],
+      "why": "He died to save the church",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Et, par un don suprême, mourut pour la sauver!"
+      ],
+      "why": "Salvation comes by Christ's supreme gift",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Les peuples de la terre soumis au seul Seigneur"
+      ],
+      "why": "All peoples are joined to the only Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "C’est Son Nom qu’elle acclame, Son pain, qui la nourrit"
+      ],
+      "why": "Christ's bread feeds the church",
+      "otherReading": "Could mean Christ is truly received in the bread"
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Elle verse à toute âme l’espoir qui la guérit"
+      ],
+      "why": "The church offers healing hope to every soul",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Honnie et méconnue, menant de durs combats"
+      ],
+      "why": "The church is despised and struggles but has hope",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Elle attend la venue de la paix ici-bas",
+        "La grande délivrance, le repos permanent"
+      ],
+      "why": "The church awaits coming peace and deliverance",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Et, par un saint mystère, aux élus du saint lieu"
+      ],
+      "why": "Church on earth is united now with saints above",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rends-nous, comme eux, fidèles, et reçois-nous, Seigneur"
+      ],
+      "why": "Prays to be made faithful like the saints",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans la vie éternelle, dans l’éternel bonheur!"
+      ],
+      "why": "Asks to be received into eternal life",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

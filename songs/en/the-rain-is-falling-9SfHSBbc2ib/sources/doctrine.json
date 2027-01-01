@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "af6b0f1d7efcecd29c5e64d6494769b2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus the Savior lovingly calls and pleads with people to come to him for lasting bread and life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "His loving kindness",
+        "His tender mercy"
+      ],
+      "why": "Describes the Lord as kind and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The Lord is calling",
+        "Won't you hear the Savior's call?"
+      ],
+      "why": "Calls Jesus Lord and Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Is like a beacon in the night that shows The Way"
+      ],
+      "why": "Capitalised \"The Way\" leans toward Christ as the way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "His voice again and again and again is pleading with you",
+        "Won't you hear the Savior's call?"
+      ],
+      "why": "Christ calls first and the hearer is urged to respond.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come to Me, taste the neverending bread"
+      ],
+      "why": "Unending bread of life suggests eternal life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

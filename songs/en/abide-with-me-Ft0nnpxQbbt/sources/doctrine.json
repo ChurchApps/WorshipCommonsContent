@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "0fb13aef2c8219d43a207e9e14c58a02",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer that the unchanging Lord, friend of sinners, would stay near through loss, failure and life's close.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "But kind and good, with healing in Thy wings",
+        "O Thou who changest not, abide with me"
+      ],
+      "why": "The Lord is kind, good and unchanging.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thy disciples, Lord, Familiar, condescending, patient, free",
+        "O Thou who changest not, abide with me"
+      ],
+      "why": "The one who lived with disciples is the unchanging Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come not in terrors, as the King of"
+      ],
+      "why": "Christ is addressed as King of kings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And, though rebellious and perverse meanwhile",
+        "Come, Friend of sinners, and thus bide with me"
+      ],
+      "why": "The singer confesses rebellion and needs the sinners' Friend.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And, though rebellious and perverse meanwhile",
+        "Come, Friend of sinners, and thus bide with me"
+      ],
+      "why": "Admits rebellion and appeals to the Lord's mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "not left me, oft as I left Thee"
+      ],
+      "why": "The Lord has stayed despite the singer's wandering.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When other helpers fail and comforts flee",
+        "help of the helpless, O abide with me"
+      ],
+      "why": "God's presence sustains amid loss.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "But kind and good, with healing in Thy wings"
+      ],
+      "why": "Healing is ascribed to the Lord.",
+      "otherReading": "Healing is probably comfort of soul."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

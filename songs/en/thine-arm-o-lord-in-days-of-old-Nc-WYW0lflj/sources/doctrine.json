@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "textHash": "a35a2911e0dadc12233d08dca9792ebb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Lord who healed the sick in Galilee is still almighty and is asked to heal and deliver today.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Almighty as of yore",
+        "was strong to heal and save"
+      ],
+      "why": "The Lord is almighty and compassionate.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "as by Gennesaret's shore",
+        "Thou Lord of life and death",
+        "Almighty as of yore"
+      ],
+      "why": "The healer of Gennesaret is almighty Lord of life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "It triumphed o'er disease and death, o'er darkness and the grave"
+      ],
+      "why": "The Lord's arm triumphed over death and the grave.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Restore and quicken, soothe and bless, with Thine almighty breath"
+      ],
+      "why": "Divine breath that quickens may allude to the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "be near to bless",
+        "by restless couch"
+      ],
+      "why": "Asks the Lord to be near the suffering.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Be Thou our great Deliverer still",
+        "Restore and quicken, soothe and bless",
+        "Thy touch brought life and health"
+      ],
+      "why": "Prays for the Lord to restore the sick now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To hands that work and eyes that see, give wisdom's heavenly lore"
+      ],
+      "why": "Seeks wisdom for those working to care for others.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

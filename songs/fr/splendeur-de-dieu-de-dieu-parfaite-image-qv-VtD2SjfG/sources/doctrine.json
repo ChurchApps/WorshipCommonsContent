@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "textHash": "dd28c79ae98ce34f9f64977aed51127b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The eternal Son came from heaven, sacrificed himself, rose and is exalted, and will be praised for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Splendeur de Dieu, de Dieu parfaite image!",
+        "Fils éternel, des anges adoré!",
+        "Toi, Fils de l’homme, Homme ressuscité!"
+      ],
+      "why": "Eternal Son, God's image and risen man.",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Fils éternel, des anges adoré!",
+        "Et maintenant, exalté par Dieu même,"
+      ],
+      "why": "The eternal Son is distinct from God who exalts him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu vins du ciel t’offrir en sacrifice,"
+      ],
+      "why": "His death is a self-offered sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Sa sainteté, son amour, sa justice,",
+        "Ta croix, Jésus, a tout magnifié."
+      ],
+      "why": "The cross upholds God's justice.",
+      "otherReading": "Punishment or wrath is not stated."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sa sainteté, son amour, sa justice,"
+      ],
+      "why": "Lists God's holiness, love and justice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Toi, Fils de l’homme, Homme ressuscité!"
+      ],
+      "why": "Calls him the risen man.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans les hauts lieux, près de la Majesté,",
+        "Et maintenant, exalté par Dieu même,"
+      ],
+      "why": "Christ is exalted beside the Majesty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nous te louerons dans l’éternel accord."
+      ],
+      "why": "Believers will praise around the throne for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Et par toi seul Dieu fut glorifié:"
+      ],
+      "why": "Christ alone glorified God by his sacrifice.",
+      "otherReading": "Concerns God's glory, not exclusive salvation."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Seigneur Jésus! bientôt autour du trône,"
+      ],
+      "why": "Soon expects gathering at the throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nous te louerons dans l’éternel accord."
+      ],
+      "why": "Confident of future praise in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "1c11225528b99d557e20dbadb92b7117",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "When doubt, sin and trouble shake faith, Christ the Rock still stands firm.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Krisztus ez a Szikla, szilárdan áll"
+      ],
+      "why": "Christ is firm and dependable when faith wavers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Csak Rajta állj, és Ő megáll!"
+      ],
+      "why": "Stand on Him alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Elvonulnak magam előtt bűneim",
+        "Édent zárva látják lelki szemeim"
+      ],
+      "why": "The singer's sins pass by and Eden looks shut.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Csak Rajta állj, és Ő megáll!",
+        "Bár hited inoghat, ez a Szikla áll"
+      ],
+      "why": "Safety rests on Christ, not on strong faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Meg vagyok-e mentve, örök életre?",
+        "Hitem bár inoghat, ez a Szikla áll"
+      ],
+      "why": "Asks about being saved and answers with Christ's firmness.",
+      "otherReading": "Could mean salvation cannot be lost even if faith fails."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vihar tombol, halványul minden remény",
+        "Szívem mégis bízva emellett kiáll"
+      ],
+      "why": "Trust holds while storms rage and hope fades.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mit mond erről Isten örök igéje?"
+      ],
+      "why": "God's eternal word is consulted for the answer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Meg vagyok-e mentve, örök életre?"
+      ],
+      "why": "Salvation is for eternal life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

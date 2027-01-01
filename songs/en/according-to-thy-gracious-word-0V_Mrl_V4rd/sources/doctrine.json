@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "376a07d6c3cfe04a960ccc26b209b258",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer promises to obey Christ's word by remembering the dying Lord.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "this will I do, my dying Lord"
+      ],
+      "why": "Calls the one who died Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "According to thy gracious word"
+      ],
+      "why": "Christ's word is followed as authoritative",
+      "otherReading": "May mean only Christ's spoken command, not Scripture generally"
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "this will I do, my dying Lord: I will remember thee"
+      ],
+      "why": "Echoes the Supper command to do this in remembrance",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

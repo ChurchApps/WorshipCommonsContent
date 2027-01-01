@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "28b9b479c9a794a76bbe7674d98d1ace",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Earth and angels praise Jesus, who came down from heaven, suffered death and freed us from sin.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Canta su gran amor",
+        "Oh qué amor tan grande!"
+      ],
+      "why": "Praises Christ's great love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cuenta cómo él descendió del cielo",
+        "A nacer y en vida sufrir dolor"
+      ],
+      "why": "He came from heaven, was born and suffered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Por nosotros El con la cruz cargó",
+        "Del pecado Cristo nos libertó"
+      ],
+      "why": "Bore the cross for us and freed from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Por salvarnos él sufrió pena de muerte"
+      ],
+      "why": "He suffered the death penalty to save us.",
+      "otherReading": "May only mean execution, not bearing God's punishment."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Del pecado Cristo nos libertó"
+      ],
+      "why": "Liberation from sin leans toward victory language.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Del pecado Cristo nos libertó",
+        "Rindan loor al que nos rescató"
+      ],
+      "why": "We needed rescue from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Que nos brinda éste que él mostró"
+      ],
+      "why": "Saving love is offered to us.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

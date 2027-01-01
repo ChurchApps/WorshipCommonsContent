@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "textHash": "2664207226223701a412aa58df7c76fc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "At the Lord's trumpet the dead in Christ rise, and by God's mercy the singer will answer heaven's roll call.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Там по милости Господней буду я"
+      ],
+      "why": "The Lord is merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Всех святых, омытых кровию, пролитой на кресте"
+      ],
+      "why": "Saints are washed by blood shed on the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Водворенья их в обители Царя"
+      ],
+      "why": "The Lord is King with heavenly dwellings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "В час, когда труба Господня над землею прозвучит",
+        "В день блаженный воскресенья всех умерших во Христе"
+      ],
+      "why": "Trumpet sounds and the dead are raised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Там по милости Господней буду я"
+      ],
+      "why": "Being there depends on the Lord's mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Там по милости Господней буду я"
+      ],
+      "why": "Confident of being present.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Созовет Он, и на зов отвечу я"
+      ],
+      "why": "Certain of answering on that day.",
+      "otherReading": "May express confidence only, not inability to fall."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Дай трудиться для Тебя, Господь, любовью всем служить"
+      ],
+      "why": "Asks help to serve in love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Всех святых, омытых кровию, пролитой на кресте"
+      ],
+      "why": "All saints are gathered together as Christ's.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "любовью всем служить"
+      ],
+      "why": "Wants to serve everyone with love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "И настанет вечно светлая заря",
+        "Водворенья их в обители Царя"
+      ],
+      "why": "Eternal dawn and dwelling with the King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "А когда велишь работу мне земную Ты сложить",
+        "На небесный клич тогда предстану я"
+      ],
+      "why": "When earthly work ends, appears at heaven's call.",
+      "otherReading": "Likely the resurrection roll call, not immediately at death."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

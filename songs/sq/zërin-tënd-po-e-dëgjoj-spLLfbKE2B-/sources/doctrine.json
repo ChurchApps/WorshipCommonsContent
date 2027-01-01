@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "textHash": "274eb298171d11646781d581b6ec0cb3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer answers Christ's call to be cleansed by His blood shed at Golgotha and receives grace, power and assurance.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Duke m’treguar hir mbi hir"
+      ],
+      "why": "Christ shows grace upon grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Po vij tek ti, o Zot!"
+      ],
+      "why": "Jesus is addressed as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pastrim do t’gjesh në gjakun tim",
+        "Më pastro në gjakun tënd",
+        "E gjakun që pajton"
+      ],
+      "why": "Christ's blood cleanses and atones.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Më jep këtë dëshmim"
+      ],
+      "why": "Inner witness in the heart.",
+      "otherReading": "Text credits Jesus, not the Spirit, by name."
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I gjeta në Jezus Mesinë"
+      ],
+      "why": "Redeeming grace is found in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dhe shpirtin tim të ndytë e lan",
+        "Nga çdo padrejtësi"
+      ],
+      "why": "The soul is filthy and needs washing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ku mëkati mbretëroi"
+      ],
+      "why": "Sin once reigned within.",
+      "otherReading": "May describe past practice, not inherited nature."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Duke m’treguar hir mbi hir",
+        "Nga faji më liron"
+      ],
+      "why": "Grace frees from guilt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ku mëkati mbretëroi",
+        "Jezusi sot vepron"
+      ],
+      "why": "Jesus now works where sin reigned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Po vij tek ti, o Zot!",
+        "Më pastro në gjakun tënd"
+      ],
+      "why": "Comes to Christ asking cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Zërin tënd po e dëgjoj",
+        "Tek ti po vij unë sot"
+      ],
+      "why": "Christ calls first and the singer comes.",
+      "otherReading": "Could fit an effective call."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mua në zemrën time ai",
+        "Më jep këtë dëshmim"
+      ],
+      "why": "Christ gives inner witness of His promises.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mua Jezusi po më nxit",
+        "T’jetoj në dashuri",
+        "Që jetën ma drejton"
+      ],
+      "why": "Jesus urges and directs a life of love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "T’jetoj në dashuri",
+        "Nga çdo padrejtësi"
+      ],
+      "why": "Washed from every unrighteousness to live in love.",
+      "otherReading": "More naturally forgiveness and ordinary growth."
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Që çdo premtim unë do t’fitoj",
+        "N’u lutsha me besim"
+      ],
+      "why": "Every promise gained by praying with faith.",
+      "otherReading": "Fairly read as trust in God's promises, not wealth."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "ccec5e8bb1046095325784531878e014",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Like the wise men, believers should seek, worship and give to Christ, hoping for His eternal light.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "so, most gracious Lord, may we",
+        "Ever seek Thy mercy seat"
+      ],
+      "why": "The Lord is gracious and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "To that lowly manger bed",
+        "There to bend the knee before Him whom Heav'n and earth adore"
+      ],
+      "why": "The child in the manger is worshipped by heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Bring our ransomed souls at last"
+      ],
+      "why": "Souls are ransomed, though the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christ, to Thee, our heav'nly King"
+      ],
+      "why": "Christ is now King in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy Jesus, ev'ry day Keep us in the narrow way",
+        "Pure and free from sin's alloy"
+      ],
+      "why": "Prays for holy living by Christ's keeping.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "There forever may we sing Alleluias to our King"
+      ],
+      "why": "Everlasting praise in the heavenly country.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

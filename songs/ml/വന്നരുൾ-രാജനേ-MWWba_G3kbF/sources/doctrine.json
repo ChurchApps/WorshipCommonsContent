@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "textHash": "db7adcb9a5d9d146f6580b7c63375712",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for the triune God, King, incarnate Word and Spirit, to come, help, bless and reign.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ത്രിയേകാ വന്ദനം",
+        "പരിശുദ്ധാത്മനേ വന്നീടണേ",
+        "ജയാളി നീ തന്നെ, താതനും നീ തന്നെ"
+      ],
+      "why": "Worships the Three-in-One; addresses Father, Word and Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സർവ്വത്തിൻ രാജനെ, മഹത്വം എന്നുമേ"
+      ],
+      "why": "God is King over all, glorious for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "വചന ജന്മമേ വാൾ ധരിക്കേണമേ",
+        "യേശുനാഥൻ വന്നു"
+      ],
+      "why": "Prays to Jesus as Lord and Word born.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "പരിശുദ്ധാത്മനേ വന്നീടണേ",
+        "സർവ്വരിൻ, ഹൃത്തിലും, വാഴുന്ന ശക്തനെ",
+        "വിട്ടുപിരിഞ്ഞീടാ- ശുദ്ധാത്മനേ"
+      ],
+      "why": "The Spirit comforts, rules in hearts and stays.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ശത്രുവേ വീഴ്തീടും- തോൽപ്പിച്ചീടും",
+        "ശക്തൻ സഹായിക്കും, ശത്രുവേ ഓടിക്കും"
+      ],
+      "why": "The Mighty One defeats and drives off the enemy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "വചനം മൂലമായ്, ആശീർവദിക്കണേ"
+      ],
+      "why": "Asks for blessing through the word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നിൻ സാക്ഷിയാകുവാൻ- ഈ സമയേ"
+      ],
+      "why": "Asks to be a witness now; wording ambiguous.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

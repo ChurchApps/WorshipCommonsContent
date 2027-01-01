@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "textHash": "918b0914f1d18ce6973ddb5f77633bc2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Everyone can serve Jesus by seeking the lost, comforting the lonely, telling of Him and praying, whatever their gifts.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Beszélj nékik Jézusunkról, Ismerjék meg Golgotát.",
+        "Keresd Te a kallódókat, Kikre senki nem figyel,"
+      ],
+      "why": "Tell the discouraged about Jesus and Golgotha.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Keress most egy sivár otthont, Magányosnak lakhelyét!",
+        "Tettel, szóval vígasztalhatsz,"
+      ],
+      "why": "Comfort the lonely in deed and word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ismerjék meg Golgotát.",
+        "Mondd, őt Isten értünk küldte,"
+      ],
+      "why": "Golgotha is the message, tied to new hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mondd, őt Isten értünk küldte,"
+      ],
+      "why": "God sent Jesus for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mondd, őt Isten értünk küldte, Általa nyújt új reményt."
+      ],
+      "why": "God sent Jesus for us and gives hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Aki hittel Hozzá fordul, Kap örök jótéteményt."
+      ],
+      "why": "Whoever turns to Him in faith receives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Általa nyújt új reményt."
+      ],
+      "why": "New hope is offered through Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Kap örök jótéteményt."
+      ],
+      "why": "An eternal benefit is promised to faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Minden percet Néki szentelj, Néki éljél komolyan!"
+      ],
+      "why": "Devote every minute to Him.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "1942c0f17479afa6d66680aa929208fd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, Lord, Savior and Light of the world, is incomparable in love, grace and greatness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "With the wonders of the love",
+        "Com-pares with Your greatness, O Lord"
+      ],
+      "why": "Praises divine love and unequalled greatness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Precious Lord, Savior Dear",
+        "Nothing in Heaven and nothing on Earth",
+        "You are the Light of the world, I pray to You"
+      ],
+      "why": "The Savior is prayed to as incomparable Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lamb of God, guiding Light"
+      ],
+      "why": "Lamb of God is a sacrificial title.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "the grace that freely flows from Heaven's throne"
+      ],
+      "why": "Links the Lord's grace with heaven's throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "the grace that freely flows"
+      ],
+      "why": "Grace is given freely.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

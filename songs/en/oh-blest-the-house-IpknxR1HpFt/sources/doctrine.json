@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "textHash": "31f3d3f453bdb1190fb62b67fe582687",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A home is blessed when Jesus is central and the family trusts, prays, serves and lives in unity.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "How richly God can bless His own",
+        "And do in all His holy will"
+      ],
+      "why": "God blesses richly and His will is holy",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Where Jesus Christ is All in All"
+      ],
+      "why": "Jesus given the supreme place",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "One spirit run of unity"
+      ],
+      "why": "May point to the Spirit's unity",
+      "otherReading": "Lower-case spirit may just mean shared attitude"
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Oh blest that house where faith ye find"
+      ],
+      "why": "Faith is the mark of the blessed home",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To trust their God and serve Him still",
+        "And do in all His holy will",
+        "That forms without the heart are naught"
+      ],
+      "why": "Calls for heartfelt obedience and service",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Oh blest the house, whate'er befall"
+      ],
+      "why": "Blessing holds whatever happens",
+      "otherReading": "\"It prospers well\" could suggest faith brings prosperity"
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "While in their lives the world is taught"
+      ],
+      "why": "Family life is a witness to the world",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

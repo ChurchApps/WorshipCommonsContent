@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "textHash": "e9b167bf67df41f415d84fdf2f4577ec",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ died for our sins, rose and conquered death, and now feeds believers as the true Passover Lamb.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In heisser Lieb’ gebraten",
+        "Der durch seiner Gnaden Glanz"
+      ],
+      "why": "Speaks of Christ's burning love and grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Das uns der Herre scheinen lässt; Er ist selber die Sonne"
+      ],
+      "why": "Calls Christ the Lord and the sun Himself.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Für unsre Sünd’ gegeben",
+        "Hier ist das rechte Osterlamm",
+        "Des Blut zeichnet unsre Tür"
+      ],
+      "why": "Christ is given for sin as the Passover Lamb.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Das Leben, das behielt den Sieg, Es hat den Tod verschlungen",
+        "Ein Spott der Tod ist worden"
+      ],
+      "why": "Life defeats and swallows death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christ lag in Todesbanden",
+        "Der ist wieder erstanden"
+      ],
+      "why": "States that the dead Christ rose again.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Christus will die Koste sein",
+        "Der Glaub’ kein’s andern lebet"
+      ],
+      "why": "Faith lives on nothing other than Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Für unsre Sünd’ gegeben",
+        "Der Sünd’ Nacht ist vergangen"
+      ],
+      "why": "Our sin required Christ's giving and had darkened us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Das haelt der Glaub’ dem Tod für",
+        "Sein bei dem Wort der Gnaden",
+        "Der Glaub’ kein’s andern lebet"
+      ],
+      "why": "Faith holds up Christ's blood against death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Der Würger kann nicht würgen"
+      ],
+      "why": "The destroyer is rendered powerless.",
+      "otherReading": "The strangler may simply be death personified."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Der alte Sauerteig nicht soll Sein bei dem Wort der Gnaden"
+      ],
+      "why": "Old leaven, the former sinful life, must go.",
+      "otherReading": "Old leaven may mean reliance on the law."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Die Schrift hat verkündet das"
+      ],
+      "why": "Appeals to Scripture as having proclaimed Christ's victory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Wir essen nun und leben wohl In rechten Osterfladen",
+        "Christus will die Koste sein Und speisen die Seel’ allein"
+      ],
+      "why": "Easter meal imagery may refer to the Supper.",
+      "otherReading": "Christ Himself is truly received as food in the Supper, by faith."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und hat uns bracht das Leben"
+      ],
+      "why": "Christ's rising brings us life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

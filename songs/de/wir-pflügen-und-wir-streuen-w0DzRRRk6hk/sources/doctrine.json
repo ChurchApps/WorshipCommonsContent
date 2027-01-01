@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "textHash": "678b1783558ba6aaa858f9cc0d6f145c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "We sow and work, but every good gift, growth and harvest comes from God, so thank Him and hope in Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Alle gute Gabe",
+        "Er schenkt uns so viel Freude",
+        "Steht in des Himmels Hand"
+      ],
+      "why": "God is generous and governs nature.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Von Gott kommt alles her",
+        "Der Strohhalm und die Sterne",
+        "Er stellt des Mondes Lauf"
+      ],
+      "why": "Everything near and far comes from God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

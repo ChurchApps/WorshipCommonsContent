@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "textHash": "69f2e17db3210dbd2e50b22615d57003",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Peace and pardon come to sinners through Jesus' suffering and death, news to be sung everywhere.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nous chantons ta clémence"
+      ],
+      "why": "Praises God's mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ô notre Dieu Sauveur",
+        "À l’Homme de douleur"
+      ],
+      "why": "Jesus is God and man of sorrows.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Qui mourut sur la croix\nPour notre délivrance!",
+        "Ô Jésus, ta souffrance\nNous acquit le bonheur"
+      ],
+      "why": "His death delivers and brings pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Gloire à l’Agneau de Dieu!\nForce, honneur et puissance"
+      ],
+      "why": "Lamb is given royal honour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pour de pauvres pécheurs!"
+      ],
+      "why": "Good news for poor sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Salut, paix et pardon!\nÔ joyeuse nouvelle",
+        "Nous acquit le bonheur"
+      ],
+      "why": "Salvation is good news won by Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Salut, paix et pardon!"
+      ],
+      "why": "God pardons sinners; turning is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tes rachetés unissent\nLeurs voix à nos concerts"
+      ],
+      "why": "Redeemed everywhere belong to the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Que ces mots retentissent\nPartout dans l’univers!"
+      ],
+      "why": "Pardon should be heard everywhere.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

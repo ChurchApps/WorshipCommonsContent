@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "5442a4e716e08c42f681527c8e3b7c80",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer has been redeemed and glories in the Savior's name.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "since I have been redeemed",
+        "of my Redeemer, Savior, King"
+      ],
+      "why": "Redemption language, though the cross is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "of my Redeemer, Savior, King"
+      ],
+      "why": "Calls the Savior King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I will glory in my Savior's name",
+        "since I have been redeemed"
+      ],
+      "why": "Glory goes to the Savior, not self.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "since I have been redeemed"
+      ],
+      "why": "Redemption is a settled, known fact.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

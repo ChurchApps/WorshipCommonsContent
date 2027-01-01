@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "textHash": "0b5525bc6121b8c31322906a946b8fd4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The church asks almighty God for protection from foes, peace, and truth and forgiveness for enemies.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "thy church's supplication, Lord God Almighty",
+        "Thou canst preserve us"
+      ],
+      "why": "God is almighty and able to save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lord of our life, and God of our salvation"
+      ],
+      "why": "Lord and God language, possibly addressed to Christ.",
+      "otherReading": "May address God generally."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "o'er Thy Rock nor death nor hell prevaileth"
+      ],
+      "why": "Death and hell cannot win; the cross is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Hope of every nation"
+      ],
+      "why": "God is the one hope for all nations.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thou canst save when sin itself assaileth",
+        "our evil thoughts assuaging"
+      ],
+      "why": "Even believers need saving from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Grant them Thy Truth, that they may be forgiven"
+      ],
+      "why": "God forgives even foes who receive truth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "their darts envenomed they are hurling, Thou canst preserve us",
+        "nor death nor hell prevaileth"
+      ],
+      "why": "Hostile powers attack but God is stronger.",
+      "otherReading": "Foes may be human opponents."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Peace, in our hearts, our evil thoughts assuaging"
+      ],
+      "why": "Asks God to calm evil thoughts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lord, Thou canst help when earthly armor faileth"
+      ],
+      "why": "God helps His people under attack.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hear and receive Thy church's supplication",
+        "Peace, in Thy Church"
+      ],
+      "why": "The church belongs to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Hope of every nation",
+        "Grant them Thy Truth"
+      ],
+      "why": "Desires truth to reach all, even enemies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Grant them Thy Truth, that they may be forgiven",
+        "Grant peace on earth"
+      ],
+      "why": "Prays for enemies and for peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "after we have striven, Peace in Thy Heaven"
+      ],
+      "why": "Hopes for peace in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

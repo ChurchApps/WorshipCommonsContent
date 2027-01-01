@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "a9b537616810ed361590207049eae3fd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "It asks whether the listener is ready to join departed loved ones in heaven by turning to Jesus.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jézus Téged úgy szeret!",
+        "Vár az Úr, Ő elfogad!"
+      ],
+      "why": "Jesus loves and the Lord welcomes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Fordulj hozzá hittel, bátran, Tőle kapsz új életet."
+      ],
+      "why": "New life is received from Jesus by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tőle kapsz új életet."
+      ],
+      "why": "Jesus gives new life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Fordulj hozzá hittel, bátran"
+      ],
+      "why": "The listener is called to turn to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Vár az Úr, Ő elfogad!",
+        "Készülsz-e mennybe föl?"
+      ],
+      "why": "The Lord waits while the listener must respond.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Most helyettük földi nóták Töltik be a szívedet?"
+      ],
+      "why": "A childhood singer of hymns may now be unready.",
+      "otherReading": "May describe someone raised among believers who never truly believed."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mondd, a mennyben, égi üdvben Lesz-e majd találkozás?",
+        "Készülsz-e mennybe föl?"
+      ],
+      "why": "Heaven is the hoped-for home and place of reunion.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mennybe már eltávozott.",
+        "Gondolj arra: \"Várnak énrám!\""
+      ],
+      "why": "The dead are already in heaven, waiting.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Teljes lesz-e fenn a létszám"
+      ],
+      "why": "Suggests some may be missing from heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

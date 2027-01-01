@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "textHash": "9f3605f8c282e9ce529b1d92884cb961",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer depends on the gracious Lord and Saviour at every hour for peace, strength and guidance.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "most gracious Lord",
+        "Most Holy One",
+        "no tender voice like thine"
+      ],
+      "why": "Calls the Lord most gracious and most holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thou blessed Son",
+        "Most Holy One",
+        "bless me now, my Savior"
+      ],
+      "why": "Prays to the Son as Lord, Saviour and Holy One.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I need thee every hour",
+        "bless me now, my Savior"
+      ],
+      "why": "Confesses constant need of a Saviour's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O make me Thine indeed"
+      ],
+      "why": "Asks to belong truly to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Teach me Thy will",
+        "Temptations lose their pow'r"
+      ],
+      "why": "Asks to be taught God's will and helped against temptation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "In joy or pain",
+        "Come quickly and abide",
+        "Stay Thou near by"
+      ],
+      "why": "Seeks Christ's abiding presence in joy and pain.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

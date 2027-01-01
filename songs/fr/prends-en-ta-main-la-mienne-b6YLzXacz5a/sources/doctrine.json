@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "e62ef83782328cf758e06b9a1da73045",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A weak child of God asks the Father to take their hand and lead them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Prends-moi donc, ô bon Père,",
+        "Lorsqu’en sa bienveillance"
+      ],
+      "why": "God is a good and kind Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Que ton bras me soutienne,",
+        "Joie et douleur.",
+        "Même en la nuit."
+      ],
+      "why": "God supports the believer through pain and darkness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Prends-moi donc, ô bon Père,",
+        "Ton faible enfant,"
+      ],
+      "why": "The believer is God's child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vers le but je m’avance,",
+        "Car je te suis."
+      ],
+      "why": "The believer follows and advances under God's teaching.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Enrichis de ta grâce",
+        "Vivre en croyant."
+      ],
+      "why": "Depends on grace and lives by believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Je suis à toi!"
+      ],
+      "why": "Claims to belong to God now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Sans toi je ne puis faire",
+        "Même un seul pas."
+      ],
+      "why": "Total dependence, though about daily guidance.",
+      "otherReading": "Likely dependence in living, not conversion."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

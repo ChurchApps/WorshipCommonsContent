@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "textHash": "63e33b0480f3b34023100507d82ac484",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A setting of Zechariah's song praising God for keeping his promises by sending a Redeemer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ce Dieu fidèle et bon veut bien se souvenir",
+        "Et le soleil levant de sa miséricorde"
+      ],
+      "why": "God is faithful, good and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Qui nous a délivrés et visités du ciel",
+        "Venu dans la maison de David, notre père"
+      ],
+      "why": "Saviour from heaven, born in David's house.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Qui donne le pardon, qui sauve les pécheurs",
+        "l’amour qui les rachète"
+      ],
+      "why": "Redeemer forgives; the cross is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Celui qui doit venir, c’est lui, le Rédempteur"
+      ],
+      "why": "He is singled out as the Redeemer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "qui sauve les pécheurs",
+        "Les peuples qui marchaient dans l’ombre de la mort"
+      ],
+      "why": "Sinners in darkness need saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dieu fait paraître en lui la grâce qu’il accorde"
+      ],
+      "why": "Salvation is grace granted by God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Qui donne le pardon, qui sauve les pécheurs"
+      ],
+      "why": "God forgives; turning is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Que nous serions à lui pour le servir sans crainte",
+        "En nous laissant guider par sa volonté sainte"
+      ],
+      "why": "Delivered to serve God and follow his will.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Par ses prophètes saints, Dieu nous avait promis"
+      ],
+      "why": "God spoke through the prophets.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Que nous serions à lui pour le servir sans crainte"
+      ],
+      "why": "A people belonging to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Béni soit le Seigneur, le grand Dieu d’Israël",
+        "Venu dans la maison de David, notre père",
+        "Au père des croyants, il avait fait promesse"
+      ],
+      "why": "Saviour comes through David and Abraham's promises.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

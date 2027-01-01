@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "textHash": "57f5f2cb1c88d39a9c3f561fdf04426d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is God, Creator and Lord of all, who died so the singer may live and belong to him for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Para vivir en Tu amor",
+        "And the Lord of all"
+      ],
+      "why": "Jesus is loving and Lord of all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You have made all the world",
+        "Tú has hecho el mundo"
+      ],
+      "why": "Jesus, as God, made the world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/image",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And You have made my very soul\nTo abide in Your love"
+      ],
+      "why": "People are made for God's love; the image is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My Jesus, my God",
+        "Jesús, mi Dios",
+        "My Jesus, You died"
+      ],
+      "why": "Calls Jesus God and Creator, and says he died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "My Jesus, You died\nSo that I now may live",
+        "You have saved me"
+      ],
+      "why": "His death gives life and saves, though sin is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And the Lord of all",
+        "Y el Señor de todos"
+      ],
+      "why": "Jesus is Lord over everyone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You have saved me"
+      ],
+      "why": "Salvation is Jesus' doing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "So that I now may live",
+        "I am Yours"
+      ],
+      "why": "The believer now lives and belongs to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "You have saved me",
+        "And I tell You that forever"
+      ],
+      "why": "Confident of being saved and belonging to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And I tell You that forever\nI am Yours"
+      ],
+      "why": "Belonging to Jesus lasts for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "textHash": "2564d3911ea75a8187568d67509d903f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises the wise and good God who made, commands and watches over all creation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ആഹാരം ഭൂവിൽ നിറച്ച തൻ നന്മയെ വാഴ്ത്താം",
+        "ചന്ദ്രനും നക്ഷത്രങ്ങളും തൻ ആജ്ഞ കേൾക്കുന്നു",
+        "നീ കരുതീടുന്നു"
+      ],
+      "why": "God is good, commands nature and cares for creatures.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "പർവ്വതങ്ങളെ സൃഷ്ടിച്ച ദൈവത്തെ പാടും ഞാൻ",
+        "ജീവജാലത്തെ സൃഷ്ടിച്ചു താൻ നല്ലതെന്നോതി"
+      ],
+      "why": "God made mountains, sea, sky and living things, calling them good.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "ഭൂവറ്റം പോയ് ഞാൻ പാർത്താലും നിൻ കണ്‍കൾ കാണുന്നു",
+      "note": "God sees the singer everywhere, even at earth's end."
+    }
+  ]
+}

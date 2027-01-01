@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "textHash": "fbcf24f6ed3404c8b3ee59bd7d413030",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Though much is unknown, the singer is sure of Christ, whose gift of grace saves and who will return.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "И как дает Христос благой",
+        "Мне благодати дар"
+      ],
+      "why": "Christ is good and grace is given.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "И как дает Христос благой",
+        "Когда Господь придет"
+      ],
+      "why": "Christ forgives sins and is called Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "В день, когда опять придет",
+        "Когда Господь придет"
+      ],
+      "why": "Christ will come again on an unknown day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Не знаю я, как Дух Святой",
+        "К греху внушает страх"
+      ],
+      "why": "The Holy Spirit works inwardly, giving fear of sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Мне дан от вечных кар",
+        "Прощение в грехах"
+      ],
+      "why": "The singer needed forgiveness and rescue from punishment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Мне благодати дар",
+        "Но я знаю, в Кого я верю"
+      ],
+      "why": "Salvation is a gift of grace, with trust in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "К греху внушает страх",
+        "Прощение в грехах"
+      ],
+      "why": "The Spirit convicts of sin and Christ forgives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Не знаю, как мой Бог дает",
+        "Мне веры слух живой"
+      ],
+      "why": "God is the one who gives faith.",
+      "otherReading": "God enables faith without excluding a human response."
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Не знаю, почему открыт",
+        "Мне благодати дар"
+      ],
+      "why": "No reason in self is known for receiving grace.",
+      "otherReading": "Humble wonder at grace, not a statement on election."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Но я знаю, в Кого я верю",
+        "И Он мне спасенье вручит"
+      ],
+      "why": "The singer is sure of Christ and of salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ничто меня с Христом не разлучит"
+      ],
+      "why": "Nothing will separate the believer from Christ.",
+      "otherReading": "Trust in Christ's faithfulness, not denial that one could turn away."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Не знаю я, что в жизни мне",
+        "Назначено нести",
+        "Скорбящему душой"
+      ],
+      "why": "Believers carry burdens, and faith brings peace to the sorrowing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "И как меня к родной стране",
+        "Бог хочет довести"
+      ],
+      "why": "God is leading the singer to the homeland.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Мне дан от вечных кар"
+      ],
+      "why": "Salvation shields from eternal punishments.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

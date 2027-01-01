@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "156611849b62db7a3c7f9f18175f82ed",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer longs to see the Lord face to face, thank Him for grace and live in His presence for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "thank You for all of Your mercy and grace"
+      ],
+      "why": "God is merciful and gracious",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Just to see You, my Lord, face to face",
+        "When I bow there at Your feet"
+      ],
+      "why": "The Lord seen face to face is worshipped",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Speak to me, I will hear",
+        "Let me know You are near"
+      ],
+      "why": "God's nearness and guidance; Spirit is not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "thank You for all of Your mercy and grace",
+        "I can stand before You without shame"
+      ],
+      "why": "Standing before God rests on His grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "For the honor to be known by Your Name"
+      ],
+      "why": "Believer belongs to the Lord and bears His name",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "I can stand before You without shame",
+        "Face to face I will be with You in glory"
+      ],
+      "why": "Confident of being accepted in glory",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In my heart, in my life, in the words that I say"
+      ],
+      "why": "Wants daily life to reflect the Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "May the world see Your face every day"
+      ],
+      "why": "Wants the world to see the Lord through them",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Face to face I will be with You in glory",
+        "In Your presence for-ever to a-bide"
+      ],
+      "why": "Expects to live for ever with the Lord",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

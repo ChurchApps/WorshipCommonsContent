@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "textHash": "6beb7e1053a4420ca8a304eed1fd32f9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises Jesus the Redeemer, whose blood cleanses sinners and whose voice gives new life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "the glories of my God and King, the triumphs of his grace",
+        "My gracious Master and my God"
+      ],
+      "why": "God is glorious and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "my great Redeemer's praise",
+        "the glories of my God and King"
+      ],
+      "why": "The Redeemer is called God and King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "His blood can make the foulest clean",
+        "His blood availed for me"
+      ],
+      "why": "Christ's blood cleanses from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He breaks the pow'r of canceled sin",
+        "He sets the prisoner free"
+      ],
+      "why": "Christ breaks sin's power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "the glories of my God and King"
+      ],
+      "why": "Christ is called King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "'Tis music in the sinner's ears",
+        "His blood can make the foulest clean"
+      ],
+      "why": "Sinners need cleansing and freeing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the triumphs of his grace",
+        "The humble poor believe"
+      ],
+      "why": "Grace saves and is received by believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "New life the dead receive"
+      ],
+      "why": "Christ's voice gives the dead new life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "His blood availed for me"
+      ],
+      "why": "Singer is confident Christ's blood counts for them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The mournful, broken hearts rejoice",
+        "the name that charms our fears"
+      ],
+      "why": "Jesus comforts the sorrowful and fearful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "spread through all the earth abroad The honors of Thy name"
+      ],
+      "why": "Asks help to proclaim him worldwide.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "8165380ddb327917d607777d483df705",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Shepherds are urged to seek the Christmas Child, in whom all find redemption.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Allez chercher l’Enfant avant le jour",
+        "Il est l’espoir de chaque nation"
+      ],
+      "why": "The newborn Child is hope and Redeemer of nations",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tous en Lui trouveront la Rédemption"
+      ],
+      "why": "Redemption is found in Him; the cross is unmentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tous en Lui trouveront la Rédemption"
+      ],
+      "why": "Everyone finds redemption in Him",
+      "otherReading": "Could say every person will finally be saved"
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tous en Lui trouveront la Rédemption",
+        "Il est l’espoir de chaque nation"
+      ],
+      "why": "Redemption and hope are for all nations",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Apportez nous la grande nouvelle",
+        "Il est l’espoir de chaque nation"
+      ],
+      "why": "Great news is brought for every nation",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

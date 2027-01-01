@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "textHash": "8024bab74b3c0859db029893df7576ac",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God sees and knows every thought, feeling and desire of the singer, and His perfection is beyond understanding.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pues tu vista escrutadora",
+        "Tu infinita perfección",
+        "Cuanto soy y cuanto encierro"
+      ],
+      "why": "God is all-knowing and infinitely perfect.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/limited",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Y hasta el íntimo deseo",
+        "Sin que el labio lo expresara",
+        "Tu infinita perfección"
+      ],
+      "why": "God knows even unspoken desires and is infinitely perfect.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

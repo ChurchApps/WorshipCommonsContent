@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "fd59e7785bd972c986919cc3ebd75d30",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians in a hard battle against Satan will conquer through Jesus their captain.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Satan, prince de ce monde,",
+        "Nous triompherons!"
+      ],
+      "why": "Satan attacks but is overcome in Christ's name.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Notre faiblesse est profonde;",
+        "C’est un secours manifeste;"
+      ],
+      "why": "Help comes to weak believers in struggle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tenez fermes, car j’avance.",
+        "Par toi nous vaincrons!"
+      ],
+      "why": "Believers stand firm by Jesus' help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Au nom du grand Capitaine",
+        "Avec Jésus notre Maître,"
+      ],
+      "why": "Victory comes through Jesus; the cross is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tenez fermes, car j’avance.",
+        "Sonnent les clairons…"
+      ],
+      "why": "Jesus approaches with trumpets sounding.",
+      "otherReading": "May mean present help in battle."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nous serons vainqueurs!"
+      ],
+      "why": "Confident of final victory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nous serons vainqueurs!",
+        "Par toi nous vaincrons!"
+      ],
+      "why": "Final victory is stated as certain.",
+      "otherReading": "May be encouragement, not a doctrine of perseverance."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "C’est un secours manifeste;"
+      ],
+      "why": "Jesus reliably helps his people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Avec Jésus notre Maître,",
+        "O Jésus, notre espérance,"
+      ],
+      "why": "Jesus is Master and hope; deity is not stated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

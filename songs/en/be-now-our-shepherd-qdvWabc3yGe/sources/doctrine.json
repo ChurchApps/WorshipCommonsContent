@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "textHash": "5e376e7ae8abdee8d424c35ef37d5bce",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A congregation welcomes its new pastor to feed, lead and serve alongside them in worship of Christ.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We thank the Almighty and open our hearts",
+        "reflecting the grace of our Father above"
+      ],
+      "why": "God is almighty and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All praise to our Father above!",
+        "And Jesus Himself is our witness today",
+        "where two or three gather, His Spirit abides"
+      ],
+      "why": "Names Father, Jesus and Spirit without explaining their relation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Leading us on as we worship the Risen Lord"
+      ],
+      "why": "Jesus is worshipped as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Leading us on as we worship the Risen Lord"
+      ],
+      "why": "Calls Jesus the Risen Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "where two or three gather, His Spirit abides"
+      ],
+      "why": "The Spirit is present with gathered believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "and feeding God's children"
+      ],
+      "why": "Calls the congregation God's children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "to live for the Lord as we serve by your side",
+        "Your faithful obedience in serving the Lord"
+      ],
+      "why": "Commends obedience and living for the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "We join now together of one heart and mind",
+        "breaking the Bread with God's children"
+      ],
+      "why": "The congregation is God's children gathered with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "breaking the Bread with God's children",
+        "breaking the Bread of Life"
+      ],
+      "why": "Breaking bread may mean communion; its meaning is not explained.",
+      "otherReading": "May mean preaching the word rather than communion."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Be now our shepherd, breaking the Bread of Life",
+      "note": "A pastor is called to shepherd and feed the congregation."
+    }
+  ]
+}

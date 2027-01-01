@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "textHash": "1fa13d9993c14cad8f734be1fab96430",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer loves the cross, where the Lamb bore sin and condemnation, and hopes to share His glory for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Porque en ella llevó el Cordero de Dios"
+      ],
+      "why": "Jesus is the Lamb of God who really died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pues en ella el Cordero inmolado murió",
+        "Para darme pureza y perdón",
+        "Por salvar al más vil pecador"
+      ],
+      "why": "The slain Lamb died to give pardon and purity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mi pecado y mi condenación",
+        "Porque en ella llevó el Cordero de Dios"
+      ],
+      "why": "The Lamb carried the singer's condemnation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "En sus triunfos mi gloria será"
+      ],
+      "why": "Speaks of the cross's triumphs.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Por salvar al más vil pecador",
+        "Mi pecado y mi condenación"
+      ],
+      "why": "The singer is a condemned sinner needing rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Para darme pureza y perdón"
+      ],
+      "why": "Pardon is given through Christ's death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Para siempre su gloria tendré",
+        "Ni corona Jesús me dará"
+      ],
+      "why": "Confident of future glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Yo seré siempre fiel a la cruz de Jesús"
+      ],
+      "why": "Pledges lifelong faithfulness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sus desprecios con él sufrié"
+      ],
+      "why": "Expects to suffer scorn with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Y algún día feliz con los santos en luz",
+        "Para siempre su gloria tendré"
+      ],
+      "why": "Hopes for endless glory with the saints.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Oh! yo siempre amaré esa cruz",
+      "note": "Devotion is voiced toward the cross itself as emblem."
+    }
+  ]
+}

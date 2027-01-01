@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "5b0a295a4eb7ae94602ef611d2e4bd31",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer that Jesus lead us through life's hardships with patience and bring us home to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jesu, geh voran auf der Lebensbahn",
+        "Ordne unsern Gang, Jesu, lebenslang"
+      ],
+      "why": "Jesus is prayed to as lifelong guide and ruler.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Dir getreulich nachzueilen",
+        "Ordne unsern Gang, Jesu, lebenslang"
+      ],
+      "why": "Asks for help to follow Jesus faithfully.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Soll’s uns hart ergehn, lass uns feste stehn",
+        "Denn durch Trübsal hier geht der Weg zu dir"
+      ],
+      "why": "Believers suffer and Christ upholds them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Kümmert uns ein fremdes Leiden"
+      ],
+      "why": "Others' suffering touches the believer's heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Führ uns an der Hand bis ins Vaterland",
+        "Tu uns nach dem Lauf deine Türe auf"
+      ],
+      "why": "Hope of the heavenly homeland after life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

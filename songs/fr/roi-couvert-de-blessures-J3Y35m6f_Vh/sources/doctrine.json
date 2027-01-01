@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "textHash": "95c23b53b5824f37497037328f8bcda3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the wounded King dies for sinners and will bring His own to the Father.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Roi couvert de blessures, mourant pour nous, pécheurs"
+      ],
+      "why": "The King dies for us sinners",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tu veux porter nos peines, souffrir jusqu’à la mort"
+      ],
+      "why": "He bears our pains",
+      "otherReading": "\"Peines\" may mean sorrows, not punishment"
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De la splendeur divine plus rien ne reste en toi",
+        "Dois-tu vraiment connaître le fond de la douleur"
+      ],
+      "why": "Divine King hides His splendour and truly suffers",
+      "otherReading": "Could say Jesus lost His divinity on the cross"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Roi couvert de blessures, mourant pour nous, pécheurs"
+      ],
+      "why": "We are sinners for whom He dies",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Toi qui venais pour être le grand libérateur?",
+        "Mais ton cruel martyre prépare un jour nouveau"
+      ],
+      "why": "The liberator's death brings a new day",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Mais ton cruel martyre prépare un jour nouveau"
+      ],
+      "why": "A new day and glory follow His death",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ta gloire et ton empire auprès du Dieu très-haut"
+      ],
+      "why": "Christ has glory and rule beside God",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Répondre à tant de haine par plus d’amour encor"
+      ],
+      "why": "Christ answers hatred with greater love",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tu veux conduire au Père tous ceux qu’il t’a donnés"
+      ],
+      "why": "Those saved are given to Christ by the Father",
+      "otherReading": "Echoes John 17; need not say how God chose"
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Vers toi, dans la lumière, tu veux nous attirer"
+      ],
+      "why": "Christ draws people to Himself first",
+      "otherReading": "Drawing could be irresistible"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vers toi, dans la lumière, tu veux nous attirer",
+        "Tu veux conduire au Père tous ceux qu’il t’a donnés"
+      ],
+      "why": "Christ brings His own into light with the Father",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

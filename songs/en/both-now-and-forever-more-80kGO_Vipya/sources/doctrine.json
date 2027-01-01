@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "172bbfed8dd36c53202ed149fa2ded0e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Lord, maker of heaven and earth, helps and watches over His people always.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My help comes from the Lord",
+        "He will watch over your life"
+      ],
+      "why": "God is a faithful, caring helper.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "the maker of heaven and earth"
+      ],
+      "why": "Names the Lord as maker of everything.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The Lord watches over Israel"
+      ],
+      "why": "Israel is under God's special care.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My help comes from the Lord",
+        "The Lord will keep you"
+      ],
+      "why": "God helps and keeps His people.",
+      "otherReading": "Keeping from all harm could sound like a trouble-free life."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

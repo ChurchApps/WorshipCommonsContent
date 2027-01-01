@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "429ca932b2be031e5e3bc6725585312c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels and shepherds praise God at the birth of Jesus the King, and all are invited to come and see him in faith.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Gloria a Dios en lo alto"
+      ],
+      "why": "God on high is glorious and worthy of praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A Jesús, autor del bien",
+        "Al recién nacido Rey"
+      ],
+      "why": "The newborn child is King and the author of good.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Al recién nacido Rey"
+      ],
+      "why": "Calls Jesus King, but at birth rather than ascended.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Para contemplar con fe\nA Jesús"
+      ],
+      "why": "Invites people to look to Jesus with faith.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

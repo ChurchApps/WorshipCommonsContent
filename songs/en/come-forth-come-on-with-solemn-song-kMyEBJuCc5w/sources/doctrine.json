@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "textHash": "9c8ce3295a1eeb74fc5770b2ab65e4d0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A burial hymn: the Christian pilgrim leaves toil for the lasting rest Christ has won.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The Lord brought here, He calls away"
+      ],
+      "why": "The Lord rules over life and death",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The rest begun, Which Christ hath for His people won!"
+      ],
+      "why": "Christ won rest; cross not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Which Christ hath for His people won!"
+      ],
+      "why": "Rest is won by Christ, not the laborer",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Which Christ hath for His people won!"
+      ],
+      "why": "Believers are Christ's people",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Here joy and grief by turns he felt",
+        "the day was sultry here, In toil and fear"
+      ],
+      "why": "Believer's life includes grief, toil and fear",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Now of a lasting home possest",
+        "The rest begun, Which Christ hath for His people won!"
+      ],
+      "why": "Lasting home and rest through Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Now of a lasting home possest"
+      ],
+      "why": "Home and rest possessed now, at death",
+      "otherReading": "The lasting home may be the grave"
+    },
+    {
+      "claim": "after-death/sleep",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ye quiet slumberers, make room In your still home"
+      ],
+      "why": "Calls the dead slumberers in a still home",
+      "otherReading": "Poetic image of bodies resting in the churchyard"
+    }
+  ],
+  "gaps": [
+    {
+      "what": "The resurrection of the dead",
+      "why": "Burial hymn speaks of rest but never of rising"
+    }
+  ],
+  "unlisted": []
+}

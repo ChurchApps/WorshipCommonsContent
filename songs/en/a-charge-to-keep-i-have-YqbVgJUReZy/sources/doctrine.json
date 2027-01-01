@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "ddc7cf434bdb3f26da6ca619699da24c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer has a God-given duty to glorify God and prepare an undying soul for heaven.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A charge to keep I have, a God to glorify"
+      ],
+      "why": "Life is a duty to glorify God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-and-works",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "a never-dying soul to save, and fit it for the sky"
+      ],
+      "why": "Saving and fitting the soul is part of the charge.",
+      "otherReading": "Could sound like saving one's own soul by effort."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "a never-dying soul to save, and fit it for the sky"
+      ],
+      "why": "The undying soul is destined for heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

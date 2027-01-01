@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "59b84c0e41f3069fbbf764bb07c5c6a4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The faithful God who has led, healed and given life can be trusted with tomorrow.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ő mindent megtehet",
+        "El nem felejt, és el nem hagy"
+      ],
+      "why": "God is almighty and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Az Ő Szentlelke vigyáz rád"
+      ],
+      "why": "The Holy Spirit watches over the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Az Úr kegyelme el nem fogy, bőven van, és ingyen"
+      ],
+      "why": "Grace is free and abundant.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ő keltett életre, élete lett Tiéd"
+      ],
+      "why": "God gave life; his life is now yours.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ő nyerte meg szíved, hogy hűen Őt kövesd",
+        "Ő magához hívott, Jöjj hát még közelebb!"
+      ],
+      "why": "God calls and wins; person is urged to come.",
+      "otherReading": "Could mean God alone brings about the turning."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "hogy csak az Övé légy",
+        "El nem felejt, és el nem hagy"
+      ],
+      "why": "Kept as God's own, never forsaken.",
+      "otherReading": "Could suggest the believer can never be lost."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "hogy hűen Őt kövesd"
+      ],
+      "why": "Won in order to follow him faithfully.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ki látja könnyeid, meghallja sóhajod",
+        "Hűen szent karján hord"
+      ],
+      "why": "God sees tears and carries his people.",
+      "otherReading": "The no-lack line could suggest guaranteed provision."
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Ő a te gyógyítód, A legjobb orvosod"
+      ],
+      "why": "God is called healer and best doctor.",
+      "otherReading": "May mean inner rather than physical healing."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "23f868203e1f07d46a57011cc9e1dec9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is a loving Father who hears prayer, shares burdens and will take His children home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God's so good, he hears our cry.",
+        "because he loves us so."
+      ],
+      "why": "God is good and loving",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "It fills his heart with joy to treat his children well.",
+        "Because a father loves his child."
+      ],
+      "why": "God relates to us as Father to children",
+      "otherReading": "May mean all people are God's children without new birth"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He takes our load, and gives us hope",
+        "He's always there to share our cares."
+      ],
+      "why": "God carries and shares believers' burdens",
+      "otherReading": "\"Treat his children well\" could suggest a trouble-free life"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Some sweet day he'll take us home.",
+        "and sing his praise through endless days"
+      ],
+      "why": "Endless praise in God's home",
+      "otherReading": "\"Rewards for what we've done\" could suggest heaven is earned"
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "We'll find rewards for what we've done,",
+      "note": "Believers' deeds are rewarded in heaven"
+    },
+    {
+      "quote": "and give advice if we but ask",
+      "note": "God answers prayer with guidance"
+    }
+  ]
+}

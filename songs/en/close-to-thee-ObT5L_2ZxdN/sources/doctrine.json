@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "textHash": "227d7882893d034e801f742677d973da",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks the Saviour, their everlasting portion, to walk closely with them through life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Thou my everlasting portion, more than friend or life to me"
+      ],
+      "why": "Saviour prayed to and valued above life",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thou my everlasting portion"
+      ],
+      "why": "Confident of belonging to the Saviour",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Savior, let me walk with thee"
+      ],
+      "why": "Desire for a life lived close to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "all along my pilgrim journey, Savior, let me walk with thee"
+      ],
+      "why": "Seeks the Saviour's company through life's journey",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thou my everlasting portion"
+      ],
+      "why": "Relationship with the Saviour is everlasting",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

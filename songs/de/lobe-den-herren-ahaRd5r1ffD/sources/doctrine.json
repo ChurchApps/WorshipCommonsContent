@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "51c6e404bc78d0609e1ac99d01ef76e4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praise the mighty and gracious King who made, guides, protects and blesses us.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "den mächtigen König der Ehren",
+        "der alles so herrlich regieret",
+        "Denke daran, was der Allmächtige kann"
+      ],
+      "why": "God is almighty, sovereign, gracious and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "der künstlich und fein dich bereitet"
+      ],
+      "why": "God skilfully made the person.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In wieviel Not hat dich der gnädige Gott",
+        "Der dich erhält, wie es dir selber gefällt"
+      ],
+      "why": "God shelters and sustains in times of need.",
+      "otherReading": "Being kept as you please and visibly blessed could suggest a trouble-free life."
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Der dir Gesundheit verliehen, dich freundlich geleitet"
+      ],
+      "why": "Health is credited to God's gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Alles was Odem hat, lobe mit Abrahams Samen"
+      ],
+      "why": "Worshippers join the people of Abraham's seed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "lobe mit Abrahams Samen"
+      ],
+      "why": "Names Abraham's offspring as God's praising people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

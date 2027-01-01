@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "textHash": "089a6879d561875c5f02401d0b63738d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The redeemed and the Church will praise the Son forever for his atoning suffering and victory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Témoin de ta gloire admirable",
+        "Chantera ta grâce adorable"
+      ],
+      "why": "Praises Christ's glory and grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pour t’exalter, ô Fils du Père",
+        "L’hymne des cieux et de la terre"
+      ],
+      "why": "The Son of the Father receives everlasting worship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De ta souffrance expiatoire",
+        "Tes rachetés diront l’histoire"
+      ],
+      "why": "Names his suffering as atoning and his people as redeemed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "De ton immortelle victoire"
+      ],
+      "why": "Praises Christ's immortal victory beside his suffering.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Dans nos cœurs, remplis de ta grâce",
+        "Chantera ta grâce adorable"
+      ],
+      "why": "Grace fills hearts and is the reason for praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Et l’Église, à son Chef semblable"
+      ],
+      "why": "Christ is the Church's Head.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Et l’Église, à son Chef semblable",
+        "Toi seul auras toute la place"
+      ],
+      "why": "The Church becomes like Christ, who fills hearts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Sur nous resplendira ta face",
+        "Montera dans le sanctuaire"
+      ],
+      "why": "The redeemed will see his face and praise him always.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

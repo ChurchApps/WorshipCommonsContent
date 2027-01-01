@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "30b0eecbe355eff68c0b7e766df772e2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer clings to the cross where Jesus died to pardon sinners, awaiting a heavenly home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "dear Lamb of God left His glory above",
+        "stained with blood so divine",
+        "Jesus suffered and died, To pardon and"
+      ],
+      "why": "Divine one leaves glory, bleeds and dies",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "for a world of lost sinners was slain",
+        "Jesus suffered and died, To pardon and"
+      ],
+      "why": "He was slain for sinners' pardon",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "for a world of lost sinners was slain"
+      ],
+      "why": "The world is lost sinners",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus suffered and died, To pardon and"
+      ],
+      "why": "Pardon is given, repentance unstated",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "for a world of lost sinners was slain"
+      ],
+      "why": "Slain for a world of sinners",
+      "otherReading": "World may mean sinners generally, not every individual"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "and exchange it some day for a crown",
+        "call me some day to my home far away"
+      ],
+      "why": "Confident of a future crown and home",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To the old rugged cross I will ever be true",
+        "Its shame and reproach gladly bear"
+      ],
+      "why": "Commits to lasting loyalty; Christ died to sanctify",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Its shame and reproach gladly bear"
+      ],
+      "why": "Believer expects to bear reproach",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "glory forever I'll share",
+        "call me some day to my home far away"
+      ],
+      "why": "Shares Christ's glory for ever",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

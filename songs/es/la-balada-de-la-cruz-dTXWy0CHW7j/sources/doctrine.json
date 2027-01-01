@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "textHash": "e624fc4b784d710eed08642e4f78f3ed",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The promised Son left His throne, suffered and died willingly as a ransom, defeated hell and the grave, and gives life to all who call on Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "al llamado siempre fiel permaneció",
+        "Mas, su_amor le ató al dolor que sufrió"
+      ],
+      "why": "Christ's faithfulness and love shown",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De su trono bajó, toda gloria_atrás dejó",
+        "A_un mundo ruin él descendió, vergüenza y dolor sufrió"
+      ],
+      "why": "The Son left His throne and truly suffered",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "a dar su vida en rescate_allí",
+        "librándonos de toda deuda_aquí",
+        "Al sufrir tan gran dolor, toda culpa llevó"
+      ],
+      "why": "Ransom, debt cancelled, guilt borne",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Al sufrir tan gran dolor, toda culpa llevó"
+      ],
+      "why": "Bears all guilt while suffering",
+      "otherReading": "May mean bearing sin without punishment language"
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "y al infierno derrotó",
+        "la tumba con poder venció"
+      ],
+      "why": "Defeated hell and the grave",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "la tumba con poder venció",
+        "Ni_oscuridad ni muerte pueden contra él"
+      ],
+      "why": "Conquered the tomb with power",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Cuantos claman a su nombre vivirán"
+      ],
+      "why": "Life is tied to calling on His name",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "conociendo bien del hombre su maldad",
+        "librándonos de toda deuda_aquí"
+      ],
+      "why": "Human wickedness and debt need deliverance",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Hoy vivimos en su luz, por su gracia en la cruz",
+        "Cuantos claman a su nombre vivirán"
+      ],
+      "why": "Life by grace for those who call",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hoy vivimos en su luz, por su gracia en la cruz"
+      ],
+      "why": "Believers now live in His light",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Cuantos claman a su nombre vivirán"
+      ],
+      "why": "All who call will live; grace is mentioned first",
+      "otherReading": "Calling may simply describe those God saves"
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "y al infierno derrotó"
+      ],
+      "why": "Hell is a defeated foe",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "En profetas Dios habló, a su Hijo prometió"
+      ],
+      "why": "God spoke through the prophets",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Cuantos claman a su nombre vivirán"
+      ],
+      "why": "Promise of life to those who call",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

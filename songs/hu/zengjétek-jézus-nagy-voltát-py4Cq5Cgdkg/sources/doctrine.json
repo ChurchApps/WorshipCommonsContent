@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "df68afbddb94829d4f9958225f253dff",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Heaven, martyrs, Israel and all people are called to praise Jesus as Lord and great King.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Te Úr vagy, s nagy Király!",
+        "Hirdesd: köztünk Immánuel"
+      ],
+      "why": "Jesus is Lord and Immanuel, God with us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dicséri Őt a menny",
+        "Dicséri Őt, a nagy Királyt"
+      ],
+      "why": "Heaven praises Him as King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "A lelkeket megmentheti"
+      ],
+      "why": "Saving souls is His work.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "A lelkeket megmentheti"
+      ],
+      "why": "Jesus can save souls; exclusivity not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Te megváltottja, Izráel"
+      ],
+      "why": "A redeemed people belong to the King.",
+      "otherReading": "May mean the Jewish people."
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hirdesd: köztünk Immánuel",
+        "Ó, embereknek ezrei"
+      ],
+      "why": "Calls for proclaiming Him to the thousands.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Kik érte haltatok"
+      ],
+      "why": "Martyrs died for Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dicsérjük Jesse gyökerét",
+        "Te megváltottja, Izráel"
+      ],
+      "why": "Christ comes from Jesse's line; Israel is addressed.",
+      "otherReading": "Israel may mean the church."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

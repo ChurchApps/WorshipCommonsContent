@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "a29b42904f2bd29756b32f672879b3ce",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus rescues shipwrecked lives: He died to heal and save from sin, and renews all who come and trust Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ő érted halt, hogy gyógyult lehess.",
+        "Meghalt, hogy téged is megmentsen,"
+      ],
+      "why": "He died to heal sin's wounds and save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Csak jönni kell, és csak bízni kell,"
+      ],
+      "why": "One need only come and trust.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mi tönkrement, Ő megújítja,",
+        "Ha átadod, Ő megújítja,"
+      ],
+      "why": "Jesus renews the ruined life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "A bűntől mindened fáj, sebes…"
+      ],
+      "why": "Sin leaves people wounded and wrecked.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Meghallja Ő hangod, hogyha szólsz.",
+        "Ha hívod őt, hidd, az Úr közel!"
+      ],
+      "why": "The Lord hears and is near.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A hívó szó ma még hallható:",
+        "Ha átadod, Ő megújítja,"
+      ],
+      "why": "Jesus calls and waits; people must yield.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Meghalt, hogy téged is megmentsen,"
+      ],
+      "why": "He died to save you too.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ha hívod őt, hidd, az Úr közel!",
+        "Hogy jó lesz még—ugye, elhiszed?"
+      ],
+      "why": "The Lord is near to the struggling.",
+      "otherReading": "Could suggest that every broken life will turn out well."
+    },
+    {
+      "claim": "healing/in-atonement",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ő érted halt, hogy gyógyult lehess."
+      ],
+      "why": "His death brings healing of wounds.",
+      "otherReading": "Healing here is a picture of rescue from sin."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

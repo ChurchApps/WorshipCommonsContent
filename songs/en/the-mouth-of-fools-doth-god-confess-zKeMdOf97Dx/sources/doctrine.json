@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "textHash": "02d16005a7c59f135d31ef4a6936da29",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A Psalm 14 paraphrase: all people are corrupt and oppress the poor, but God is with those who trust and obey him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The Lord looked down from his high tow'r",
+        "That God is his sure comfort"
+      ],
+      "why": "God watches, judges evil and comforts the poor.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/never-judges",
+      "stance": "denies",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Corrupt are they, and every one Abominable",
+        "And yet they deemed, in"
+      ],
+      "why": "God finds human sin abominable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "works hath done; There is not one welldoer",
+        "Not one there was who practiced good"
+      ],
+      "why": "States no one does good.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Their heart is full of wickedness",
+        "Corrupt are they, and every one Abominable"
+      ],
+      "why": "Universal corruption of heart; inheritance not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/basically-good",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Not one there was who practiced good",
+        "haughty mood, Their deeds must surely please Him"
+      ],
+      "why": "Rejects people's belief in their own goodness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "haughty mood, Their deeds must surely please Him"
+      ],
+      "why": "Calls confidence in deeds haughty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Who trusts him and obeys Him",
+        "In God they put no trust at all"
+      ],
+      "why": "Trust in God marks those he is with.",
+      "otherReading": "God's presence depends on doing his will."
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To see if any owned His pow'r, And truly sought to know Him",
+        "But none there was who walked with God"
+      ],
+      "why": "No one seeks God by themselves.",
+      "otherReading": "Describes universal sin, not how conversion happens."
+    },
+    {
+      "claim": "who-acts/unaided",
+      "stance": "denies",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "But none there was who walked with God"
+      ],
+      "why": "None seek God on their own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God is with him who doth His will",
+        "And all their deeds deny Him"
+      ],
+      "why": "Calls for trust with obedience, not lip service.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That God is his sure comfort"
+      ],
+      "why": "God comforts the suffering poor.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who all their understanding bent To search His holy"
+      ],
+      "why": "Searching God's holy Word is commended.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Will ye oppress the needy",
+        "But ye the poor man's hope despise"
+      ],
+      "why": "Condemns oppressing and mocking the poor.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

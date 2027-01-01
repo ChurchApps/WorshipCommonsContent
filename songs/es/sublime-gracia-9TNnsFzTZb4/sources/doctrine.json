@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "cc3983ea5375dfd8aac153163a787826",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's amazing grace found and saved a lost, blind sinner.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sublime gracia del Señor"
+      ],
+      "why": "The Lord is wonderfully gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "que a un infeliz salvó",
+        "perdido y él me halló"
+      ],
+      "why": "Singer was wretched, lost and needing rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sublime gracia del Señor",
+        "que a un infeliz salvó"
+      ],
+      "why": "Grace saves the undeserving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "fui ciego mas hoy veo yo"
+      ],
+      "why": "Blindness to sight pictures new spiritual life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "perdido y él me halló"
+      ],
+      "why": "God finds the lost person.",
+      "otherReading": "May stress God's initiative without excluding human response."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "fui ciego mas hoy veo yo"
+      ],
+      "why": "Singer is sure of a present change.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

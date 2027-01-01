@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "2194247d7d71fabe94f7b4f212866871",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A condemned sinner marvels that Jesus loved them, suffered for them and will be seen in glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "How wonderful is my Savior's love for me!"
+      ],
+      "why": "Celebrates the Saviour's love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I stand amazed in the presence of Jesus the Nazarene",
+        "But sweat drops of blood for mine."
+      ],
+      "why": "A man who really suffered, worshipped as Saviour",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "He bore for my soul that night.",
+        "When with the ransomed in glory"
+      ],
+      "why": "Sorrows borne for a sinner; believers are ransomed",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "how he could love me, a sinner, condemned, unclean"
+      ],
+      "why": "Singer confesses being a condemned sinner",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "His face I at last shall see,"
+      ],
+      "why": "Confident expectation of seeing Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When with the ransomed in glory His face I at last shall see,",
+        "'Twill be my joy thro' the ages,"
+      ],
+      "why": "Joy with Christ through the ages",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

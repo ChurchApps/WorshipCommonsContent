@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "5f8b49ce961fdf5ef010589e1070279b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Do not grieve over what God withholds; be thankful for the countless gifts He has given.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Take all as love that seems severe",
+        "And He the lot of each accords"
+      ],
+      "why": "God is loving and sovereign over each person's lot.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Earth and its treasures are the Lord's",
+        "Your God has giv'n you eyes to scan"
+      ],
+      "why": "Earth belongs to God, who made our senses.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "How thankless art you, child of man!"
+      ],
+      "why": "Charges people with ingratitude; rescue is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Have you been heard to praise aright"
+      ],
+      "why": "Urges growth in gratitude and contentment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "There is no want if God is near",
+        "Because some joys to others sent Your Father may deny"
+      ],
+      "why": "Losses come, and God's nearness is enough.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There is no right you can demand, No title you can claim"
+      ],
+      "why": "No one may demand blessings from God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

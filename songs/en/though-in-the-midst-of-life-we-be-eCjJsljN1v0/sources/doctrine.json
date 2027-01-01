@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "textHash": "cbac788732199e9e783cc92d80aead01",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Amid death, sin and hell, sinners flee to the eternal Saviour alone, whose blood won pardon.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Holy and gracious God! Holy and mighty God!"
+      ],
+      "why": "Threefold Holy echoes the Trinity",
+      "otherReading": "Threefold address may be simple emphasis"
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy and gracious God! Holy and mighty God!",
+        "It moves Thy tender heart to see"
+      ],
+      "why": "God holy, mighty and tender",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/never-judges",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "our grievous sin which hath Stirr'd the fire of Thy fierce wrath"
+      ],
+      "why": "Sin provokes God's wrath",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Savior! Thou eternal God!",
+        "Thy precious blood was shed to win"
+      ],
+      "why": "The Saviour who bled is eternal God",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thy precious blood was shed to win Peace and pardon for our sin"
+      ],
+      "why": "Blood won pardon",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "our grievous sin which hath Stirr'd the fire of Thy fierce wrath",
+        "Peace and pardon for our sin"
+      ],
+      "why": "Wrath at sin answered by blood",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To Thee alone, our Savior",
+        "Thou only, Lord, canst do it!"
+      ],
+      "why": "Only the Saviour rescues",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We mourn our grievous sin",
+        "Our great sin and misery"
+      ],
+      "why": "Shared sin needs rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thou only, Lord, canst do it!",
+        "From the true faith's comfort"
+      ],
+      "why": "Rescue is Christ's doing, held by faith",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We mourn our grievous sin",
+        "Peace and pardon for our sin"
+      ],
+      "why": "Sin mourned and pardon sought",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Thou only, Lord, canst do it!"
+      ],
+      "why": "Helpless sinners rely only on God",
+      "otherReading": "About rescue, not the decision to believe"
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Let us not, we pray, From the true faith's comfort Fall in our last need away"
+      ],
+      "why": "Prays not to fall from faith at death",
+      "otherReading": "May pray against losing comfort, not salvation"
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lest our foes confound us?",
+        "Hell's grim jaws o'ertake us"
+      ],
+      "why": "Foes and hell threaten; Saviour stronger",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Though in midst of life we be, Snares of death surround us"
+      ],
+      "why": "Believers face death and seek God's help",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "With its deep and burning flood",
+        "Into hell's fierce agony"
+      ],
+      "why": "Hell is a real fiery danger; duration unstated",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "7486534065d804337a9520c4af8d201d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Creation displays the glory of God the Father, whose love is His greatest gift.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Qu’il est redoutable dans sa majesté!",
+        "Qu’il est admirable dans sa charité!",
+        "O source éternelle de grâce et de paix"
+      ],
+      "why": "God is majestic, loving and generous",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "La gloire du Père, du Dieu créateur",
+        "Tout dans la nature nous parle de lui"
+      ],
+      "why": "Names God as Creator and giver of nature's gifts",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ton peuple fidèle te loue à jamais"
+      ],
+      "why": "Worshippers are God's faithful people",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "textHash": "0e0255831d7fa2e3343123653c0d4a2b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An evening prayer to the Creator for protection, obedience, peaceful death and being raised to reign with Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Slumber sweet Thy mercy send us",
+        "May we in Thy mighty keeping all peaceful lie"
+      ],
+      "why": "God is merciful and mighty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God, that madest earth and Heaven, darkness and light"
+      ],
+      "why": "God made earth and heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When the last dread call shall wake us"
+      ],
+      "why": "The last call wakes the dead for final reckoning.",
+      "otherReading": "Lying peacefully until woken could suggest unconscious sleep after death."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "From the pow'r of evil hide us",
+        "May Thine angel guards defend us"
+      ],
+      "why": "Evil has power and God can protect from it.",
+      "otherReading": "Evil may be general rather than a personal devil."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "May we still, whate'er befall us, Thy will obey",
+        "In the narrow pathway guide us"
+      ],
+      "why": "Asks God's help to obey and walk the narrow way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "May we still, whate'er befall us, Thy will obey",
+        "Guard us waking, guard us sleeping, and when we die"
+      ],
+      "why": "Seeks God's keeping through whatever happens.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "But to reign in glory take us with Thee on high"
+      ],
+      "why": "Hopes to reign in glory with God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "May Thine angel guards defend us",
+      "note": "Angels guard God's people."
+    }
+  ]
+}

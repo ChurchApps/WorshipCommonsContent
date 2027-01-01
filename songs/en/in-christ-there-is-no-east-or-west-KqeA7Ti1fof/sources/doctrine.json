@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "ebe871a63854d59463ebe0d8b06fa197",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In Christ, people from everywhere form one worldwide fellowship of love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In Christ there is no East or West",
+        "one great fellowship of love throughout the whole wide earth"
+      ],
+      "why": "Believers are one worldwide fellowship in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "but one great fellowship of love"
+      ],
+      "why": "Love crosses regional divisions.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

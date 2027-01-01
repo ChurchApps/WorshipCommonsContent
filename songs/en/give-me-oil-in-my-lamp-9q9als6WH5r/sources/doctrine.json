@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "1b23cc13aab128e0c0c151c55cd0d8be",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks for oil and joy to keep praising the King of kings.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "sing hosanna to the King of kings"
+      ],
+      "why": "King of kings is a title of Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "sing hosanna to the King of kings"
+      ],
+      "why": "Christ is praised with a divine title.",
+      "otherReading": "Christ is not named."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "keep me burning till the break of day"
+      ],
+      "why": "Echoes lamps awaiting the bridegroom.",
+      "otherReading": "Simply lasting devotion."
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Give me oil in my lamp, keep me burning"
+      ],
+      "why": "Oil often pictures the Spirit.",
+      "otherReading": "General prayer for zeal."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Give me oil in my lamp, keep me burning",
+        "keep me praising till the break of day"
+      ],
+      "why": "Asks help for persevering devotion.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

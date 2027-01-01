@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "textHash": "568694b1fdacb3004903f90c38feddc3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Celebrates the birth of Jesus, the eternal Lord and incarnate Word, who came to redeem, and invites worship and surrender.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Come to bring to us mercy and love",
+        "Oh, the wondrous grace we have seen"
+      ],
+      "why": "God shows mercy, love and grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus the Lord, Incarnate Word",
+        "There, in a manger, our Eternal Lord"
+      ],
+      "why": "The eternal Lord is born and laid in a manger",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus has come to redeem!",
+        "Counting the cost, loving the lost"
+      ],
+      "why": "Costly redemption named, His death left unstated",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Yes, Jesus our King, come to redeem"
+      ],
+      "why": "Jesus is King, though ascension is not mentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Counting the cost, loving the lost"
+      ],
+      "why": "People are lost and need redemption",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Oh, the wondrous grace we have seen"
+      ],
+      "why": "Redemption is a work of God's grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come to bring to us all liberty!"
+      ],
+      "why": "Liberty is for us all",
+      "otherReading": "'Us all' may mean only the singers"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Bring Him your love; give Him your life",
+        "Lay it all at the feet of the Lord"
+      ],
+      "why": "Calls for surrendering life to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Prophets of old long had foretold"
+      ],
+      "why": "Prophecy was true and has been fulfilled",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "For Messiah is now in the land",
+        "Prophets of old long had foretold"
+      ],
+      "why": "Israel's promised Messiah has come",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Bringing hope everlasting to earth!"
+      ],
+      "why": "Christ brings an everlasting hope",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "textHash": "bca48e816b8394668bbe8781b307b117",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praise for the Saviour who bore our sins, intercedes, guides by his Spirit, and will return to raise his people.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dieu pardonne au coupable",
+        "Intercesseur divin",
+        "Son Esprit nous conduit"
+      ],
+      "why": "God, divine Intercessor and Spirit all act in salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "La bonté du Seigneur",
+        "Dans son fidèle amour"
+      ],
+      "why": "The Lord is good and faithful in love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Est descendu du ciel",
+        "Intercesseur divin"
+      ],
+      "why": "Saviour came from heaven and is divine.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pour porter nos forfaits",
+        "Pour sceller notre paix"
+      ],
+      "why": "Jesus bore our offences and made peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Pour porter nos forfaits"
+      ],
+      "why": "Bearing our crimes leans toward substitution.",
+      "otherReading": "May mean simply taking sins away, without punishment."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Il est victorieux",
+        "Consommant sa victoire"
+      ],
+      "why": "Christ is victorious and will complete victory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Au trône de la grâce",
+        "Pour nous jusqu’à la fin",
+        "Intercesseur divin"
+      ],
+      "why": "The glorious Saviour intercedes at the throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Du ciel il descendra",
+        "Par lui ressuscité"
+      ],
+      "why": "Christ will descend and raise his redeemed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Son Esprit nous conduit"
+      ],
+      "why": "The Spirit guides believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dieu pardonne au coupable",
+        "Contre lui révolté"
+      ],
+      "why": "People are guilty rebels needing pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Un salut éternel",
+        "Est descendu du ciel",
+        "Dieu pardonne au coupable"
+      ],
+      "why": "Salvation comes from heaven to the guilty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Il a placé nos noms",
+        "Partage des élus"
+      ],
+      "why": "God placed names in the book; they are elect.",
+      "otherReading": "Gives no reason for election; foreseen faith is not excluded."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans le livre de vie",
+        "Il a placé nos noms"
+      ],
+      "why": "Believers know their names are written.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Gardés par son pouvoir",
+        "Vers le ciel nous marchons"
+      ],
+      "why": "Kept by his power toward heaven.",
+      "otherReading": "May express trust in God's care only."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ah! vivons chaque jour",
+        "Dans son fidèle amour"
+      ],
+      "why": "Calls believers to live daily in his love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Publions ses vertus"
+      ],
+      "why": "Calls believers to publish his excellencies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Un salut éternel",
+        "Vers le ciel nous marchons",
+        "Tel qu’il est le verra"
+      ],
+      "why": "Believers go to heaven and will see Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

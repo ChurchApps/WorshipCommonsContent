@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "textHash": "a32cebf6b063728010ef8bfbce418504",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer loves Jesus as Redeemer and Saviour, and gives up sin for him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My gracious Redeemer, my Savior art thou"
+      ],
+      "why": "Calls the Redeemer gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "My gracious Redeemer, my Savior art thou"
+      ],
+      "why": "Offers devotion to Jesus as Redeemer and Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "My gracious Redeemer, my Savior art thou"
+      ],
+      "why": "Redeemer suggests rescue from sin; the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "all the follies of sin I resign"
+      ],
+      "why": "The speaker has sins and a needed Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "for thee all the follies of sin I resign"
+      ],
+      "why": "The speaker gives up sin for Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I know thou art mine"
+      ],
+      "why": "Knows with confidence that Jesus is theirs.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "for thee all the follies of sin I resign"
+      ],
+      "why": "Love for Jesus leads to leaving sin.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

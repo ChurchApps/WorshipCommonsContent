@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "textHash": "ada011bd6d09b00044b7ce7e2e3edaf4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer flees to Jesus as only refuge, whose grace covers sin and brings them to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Szent, igaz a Te Neved",
+        "Kegyelmed bőven árad"
+      ],
+      "why": "Jesus is holy, righteous and abundantly gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Szent, igaz a Te Neved",
+        "Éleforrás csak Te vagy"
+      ],
+      "why": "Jesus is prayed to as holy and sole source of life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Csak Hozzád fordulhatok",
+        "Éleforrás csak Te vagy"
+      ],
+      "why": "Jesus alone is refuge and source of life.",
+      "otherReading": "Personal devotion rather than a claim about all people."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Saját igazságom nincs.",
+        "Elfedi minden bűnöm"
+      ],
+      "why": "The singer has no righteousness and needs sin covered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Saját igazságom nincs. Reám adta jellemed",
+        "Kegyelmed bőven árad, Elfedi minden bűnöm"
+      ],
+      "why": "Righteousness is given by Christ's grace, not one's own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Szívem mélyén hogyha vagy, Már enyém az öröklét."
+      ],
+      "why": "Christ dwelling within brings eternal life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Kegyelmed bőven árad, Elfedi minden bűnöm"
+      ],
+      "why": "Sin is admitted and covered by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Már enyém az öröklét."
+      ],
+      "why": "Eternity is already the singer's possession.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hadd tisztítsa meg bensőm."
+      ],
+      "why": "Prays for inner cleansing by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Míg zúg vihara ereje",
+        "Védje védtelen fejem Szárnyad védő árnyéka!"
+      ],
+      "why": "Jesus shelters the believer amid storms and struggle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Gyógyító kezed nyomán Béna, s halott talpra áll."
+      ],
+      "why": "Christ's healing hand raises the lame and dead.",
+      "otherReading": "Poetic picture of spiritual healing or the Gospel miracles."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Míg majd mennybe érkezem!",
+        "Már enyém az öröklét."
+      ],
+      "why": "The singer expects heaven and eternity.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

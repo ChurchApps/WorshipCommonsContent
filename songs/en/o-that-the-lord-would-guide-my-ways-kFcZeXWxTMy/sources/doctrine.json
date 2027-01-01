@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "textHash": "7988767a7079ca44bb5b715c4eae2a0f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for God's grace and Spirit to enable sincere obedience to his Word.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O send Thy Spirit down to write Thy law upon my heart"
+      ],
+      "why": "Spirit works God's law into the heart",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Assist my soul, too apt to stray"
+      ],
+      "why": "Soul needs help against straying",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Assist my soul, too apt to stray",
+        "Nor covetous desires arise"
+      ],
+      "why": "Suggests an inner pull towards sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O that my God would grant me grace"
+      ],
+      "why": "Grace is God's gift, here for obedience",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And should I e'er forget Thy way, Restore Thy wand'ring sheep"
+      ],
+      "why": "Seeks restoration after straying",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/unaided",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O that my God would grant me grace To know and do His will"
+      ],
+      "why": "Obedience needs God's grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Let sin have no dominion, Lord, But keep my conscience clear",
+        "O that the Lord would guide my ways To keep His statutes still"
+      ],
+      "why": "Seeks obedience with God's help",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Order my footsteps by Thy Word"
+      ],
+      "why": "God's Word governs life",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Restore Thy wand'ring sheep"
+      ],
+      "why": "Believer belongs to God's flock",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

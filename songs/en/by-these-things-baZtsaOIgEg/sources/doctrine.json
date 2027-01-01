@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "textHash": "d8653f0bb71d6ddbe329a9be9dfc7793",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's children are known by trusting Christ and caring for the grieving and needy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Show the world my love and kindness"
+      ],
+      "why": "The divine speaker is loving and kind.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And in simple trust lay down their heavy load"
+      ],
+      "why": "Simple trust receives rest from burdens.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-and-works",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Living your faith You truly are God's sons and daughters"
+      ],
+      "why": "Lived faith is tied to being God's children.",
+      "otherReading": "Good works show, rather than cause, belonging to God."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You truly are God's sons and daughters"
+      ],
+      "why": "Believers are called God's children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Living your faith",
+        "Who offer more than words they're praying"
+      ],
+      "why": "Faith must be lived out in love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "lay down their heavy load",
+        "Who lavish comfort on the grieving"
+      ],
+      "why": "Burdened and grieving people receive comfort.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "As my hands and feet they minister today"
+      ],
+      "why": "Believers act as Christ's body.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Show the world my love and kindness"
+      ],
+      "why": "Believers show Christ's love to the world by deeds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "As they help the weary traveler on the road",
+        "As they help someone in need along the way"
+      ],
+      "why": "Blessing is pronounced on those helping the needy.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

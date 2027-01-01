@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "841b435ad46b04fc1198222649ef61cc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All the earth is called to praise the good Creator who shepherds His people.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Qu’Il nous a formés de Sa main"
+      ],
+      "why": "God formed us with His hand",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "C’est un Dieu rempli de bonté",
+        "Sachez qu’Il est le Souverain"
+      ],
+      "why": "God is sovereign, good, true and gracious",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Nous, le peuple qu’Il veut chérir",
+        "Et le troupeau qu’Il veut nourrir"
+      ],
+      "why": "Worshippers are God's cherished people and flock",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Vous, qui sur la terre habitez"
+      ],
+      "why": "All earth's inhabitants are called to worship",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

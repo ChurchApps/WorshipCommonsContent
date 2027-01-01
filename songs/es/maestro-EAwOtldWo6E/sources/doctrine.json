@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "e3eb23750062437b25f9d4ad1dd5d3ed",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer asking the Master to teach, mould, lift and guide the singer so they can affect the world with His love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Con tu amor podré impactar al mundo entero",
+        "Que cuando caiga tu gracia harás llover"
+      ],
+      "why": "The Master is loving and gracious",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Que cuando caiga tu gracia harás llover"
+      ],
+      "why": "Falling is met by grace",
+      "otherReading": "Falling may mean hardship, not sin"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Moldéame como al barro del alfarero",
+        "De la mano y en tus pasos guíame"
+      ],
+      "why": "Asks to be shaped and to walk in His steps",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Cuando el peso de este mundo me haga caer",
+        "Que cuando caiga tu gracia harás llover"
+      ],
+      "why": "Burdened people are lifted by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Con tu amor podré impactar al mundo entero"
+      ],
+      "why": "Reaching the whole world with His love",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

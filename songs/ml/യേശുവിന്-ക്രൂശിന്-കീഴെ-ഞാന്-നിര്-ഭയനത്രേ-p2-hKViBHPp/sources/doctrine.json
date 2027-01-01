@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "textHash": "b3b30bbcc315e8fd847f3b68ae723f24",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ's cross is the sinner's refuge, where the unworthy are redeemed from eternal death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വര്‍ഗ്ഗസന്തോഷം നീതിയും സംഗമിക്കുന്നതാല്‍"
+      ],
+      "why": "Heaven's joy and justice meet at the cross",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "എനിയ്ക്കു വേണ്ടി പ്രാണനെ വെടിയും നാഥനേ"
+      ],
+      "why": "The Lord gives up His life",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "എനിയ്ക്കു വേണ്ടി പ്രാണനെ വെടിയും നാഥനേ",
+        "അയോഗ്യനാകുമെന്നെ താന്‍ വീണ്ടെടുത്തതിനാല്‍"
+      ],
+      "why": "He died for me and redeemed me",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "സ്വര്‍ഗ്ഗസന്തോഷം നീതിയും സംഗമിക്കുന്നതാല്‍"
+      ],
+      "why": "Justice being met at the cross leans this way",
+      "otherReading": "May only say God's justice is shown there"
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷിപ്പാന്‍ ശക്തനയതാ കുരിശ്ശിന്‍ കരങ്ങള്‍",
+        "നിത്യ മരണത്തില്‍ നിന്നും രക്ഷിപ്പാന്‍ കാവലായ്"
+      ],
+      "why": "The cross guards against the grave",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "പാപിയാമെനിക്കെന്നേക്കും മഹത്വം ക്രൂശ്ശിന്മേല്‍",
+        "അയോഗ്യനാകുമെന്നെ താന്‍ വീണ്ടെടുത്തതിനാല്‍"
+      ],
+      "why": "Singer is a sinner needing redemption",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "അയോഗ്യനാകുമെന്നെ താന്‍ വീണ്ടെടുത്തതിനാല്‍"
+      ],
+      "why": "The unworthy are redeemed, so it is unearned",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഹൃദയം നൊന്തു കണ്ണീരാല്‍ അനുതപിക്കും ഞാന്‍"
+      ],
+      "why": "Singer repents with tears",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "യേശുവിന്‍ ക്രൂശിന്‍ കീഴെ ഞാന്‍ നിര്‍ഭയനത്രേ",
+        "ക്രൂശ്ശിന്‍ നിഴലെനിക്കു അഭയമാണെന്നും"
+      ],
+      "why": "Fearless, with lasting refuge at the cross",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ലൌകീകമായതെല്ലാമേ നഷ്ടമെന്നെണ്ണുന്നേന്‍"
+      ],
+      "why": "Counts worldly things as loss",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഈ പാഴ്മരുവില്‍ പാറ പോല്‍ തണല്‍ നല്‍കുമതു",
+        "ഉച്ച വെയിലും, ഭാരവും അലട്ടില്ലേതുമേ"
+      ],
+      "why": "Cross gives shelter from heat and burdens",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "യാക്കോബിന്‍ സ്വപ്ന ഏണിപോല്‍ വിണ്ണെത്തുമേയതു"
+      ],
+      "why": "The cross is a ladder reaching heaven",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നിത്യ മരണത്തില്‍ നിന്നും രക്ഷിപ്പാന്‍ കാവലായ്"
+      ],
+      "why": "Eternal death is what the cross saves from",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

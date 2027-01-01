@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "textHash": "fdd7429ee00390fcf15163f66abe7c3d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Everyone weighed down by sin is invited to trust the Lord, who will save and give rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "there's mercy with the Lord"
+      ],
+      "why": "States the Lord is merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Come, every soul by sin oppressed"
+      ],
+      "why": "Sin oppresses souls, who need saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Only trust him, only trust him, only trust him now",
+        "he will surely give you rest by trusting in his word"
+      ],
+      "why": "Salvation is received by trusting him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Only trust him, only trust him, only trust him now"
+      ],
+      "why": "\"Only\" leans toward faith without works.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come, every soul by sin oppressed, there's mercy with the Lord"
+      ],
+      "why": "Every hearer is invited to respond to offered mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come, every soul by sin oppressed"
+      ],
+      "why": "The universal offer leans toward a universal atonement.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "he will save you, he will save you, he will save you now"
+      ],
+      "why": "Those who trust are promised salvation now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "by trusting in his word"
+      ],
+      "why": "The Lord's word is trustworthy.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

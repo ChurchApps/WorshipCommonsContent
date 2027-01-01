@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "b6a16dacb9c93be3065dcc753d2b8e77",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is the Shepherd who provides, leads, restores and stays near, even through death's shadow.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Surely goodness and mercy will follow"
+      ],
+      "why": "Confesses the Lord's goodness and mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, my Shepherd",
+        "I will dwell in the house of the Lord forever"
+      ],
+      "why": "Identifies Jesus with the Lord, the Shepherd of Psalm 23.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Let your anointing fall on me",
+        "Let my cup overflow with your pow'r"
+      ],
+      "why": "Anointing and power suggest the Spirit, who is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "You are my Shepherd",
+        "And I will dwell in the house of the Lord forever"
+      ],
+      "why": "Confident of belonging to the Shepherd.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "With my enemies all around"
+      ],
+      "why": "Enemies are unspecified but God prevails over them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "down paths of righteousness"
+      ],
+      "why": "The Shepherd leads in righteous living.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Down through the valley",
+        "You're always with me",
+        "Your rod and staff comfort me"
+      ],
+      "why": "God is present and comforting in the dark valley.",
+      "otherReading": "\"Want for nothing\" could be heard as promised plenty."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And I will dwell in the house of the Lord forever"
+      ],
+      "why": "Expects to live with the Lord for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

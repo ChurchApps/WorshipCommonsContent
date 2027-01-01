@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "1a6a8e26211a371c8615fc22dfcc81a2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Saviour's unfailing love satisfies, sustains in trials and will be praised forever in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Amour de mon Sauveur, fontaine jaillissante",
+        "Rien ne pourra tarir ton onde bienfaisante"
+      ],
+      "why": "The Saviour's love never runs dry.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Toujours je goûterai ta beauté ravissante",
+        "Je pourrai contempler, célébrer d’âge en âge"
+      ],
+      "why": "The singer confidently expects to enjoy Christ's love always.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Je puis tout supporter, fatigue, épreuve ou blâme"
+      ],
+      "why": "Christ's love enables endurance of trials.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans la maison du Père, au bout de mon voyage",
+        "Je pourrai contempler, célébrer d’âge en âge"
+      ],
+      "why": "Expects unending praise in the Father's house.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

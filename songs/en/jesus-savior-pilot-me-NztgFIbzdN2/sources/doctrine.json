@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "textHash": "ba4a974e9008c996598fab15f53a5605",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, sovereign over the sea, is asked to guide the singer through life's storms and through death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wondrous sovereign of the sea",
+        "As a mother stills her child"
+      ],
+      "why": "He is sovereign and tender.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thou didst walk upon the sea",
+        "Boisterous waves obey Thy will",
+        "Wondrous sovereign of the sea"
+      ],
+      "why": "Jesus holds divine command over nature.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jesus, Savior, pilot me",
+        "Over life’s tempestuous sea"
+      ],
+      "why": "Life is stormy and Jesus guides through it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When at last I near the shore",
+        "’Twixt me and the peaceful rest"
+      ],
+      "why": "Hopes for peaceful rest beyond death.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

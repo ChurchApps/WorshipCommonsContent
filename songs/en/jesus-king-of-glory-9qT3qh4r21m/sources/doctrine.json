@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "textHash": "0664087a4ff0c2e4ae098c770ee74cc0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Children pray to Jesus the King for pardon, help by his Spirit, strength against evil, and a crown in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "By Thy Spirit help us heav'nly life to win",
+        "Lord, we worship thee"
+      ],
+      "why": "Worships Jesus and names his Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Celebrate thy goodness, Mercy, grace, and"
+      ],
+      "why": "Lists goodness, mercy, grace and truth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jesus, King of glory, throned above the sky",
+        "temple, Lord, we worship thee"
+      ],
+      "why": "Jesus is worshipped as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Pardon our transgressions, cleanse us from our"
+      ],
+      "why": "Asks Jesus for cleansing, not tied to his death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Through Thy cross to conquer crafty evil powers"
+      ],
+      "why": "The cross conquers evil powers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus, King of glory, throned above the sky"
+      ],
+      "why": "Jesus is enthroned in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "By Thy Spirit help us heav'nly life to win"
+      ],
+      "why": "Spirit helps believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pardon our transgressions, cleanse us from our",
+        "strengthen these weak hearts of"
+      ],
+      "why": "Singers confess sin and weakness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-and-works",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "By Thy Spirit help us heav'nly life to win"
+      ],
+      "why": "Heavenly life is won with the Spirit's help.",
+      "otherReading": "\"Win\" may simply mean reach, by grace."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Savior, hear Thy children cry"
+      ],
+      "why": "Singers are called Jesus' children.",
+      "otherReading": "May simply mean young children singing."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pardon our transgressions, cleanse us from our"
+      ],
+      "why": "Admits sins and asks pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Help us ever steadfast in the faith to be"
+      ],
+      "why": "Steadfastness must be prayed for.",
+      "otherReading": "Ordinary prayer for perseverance, which God grants."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Through Thy cross to conquer crafty evil powers"
+      ],
+      "why": "Evil powers are real but conquerable through Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Help us ever steadfast in the faith to be",
+        "strengthen these weak hearts of"
+      ],
+      "why": "Asks help to live steadfastly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When the shadows lengthen, show us, Lord, Thy way",
+        "Through the darkness"
+      ],
+      "why": "Christ guides through darkness and strife.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Help us ever steadfast in the faith to be: In Thy Church's"
+      ],
+      "why": "The Church belongs to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "lead us to the heav'nly day",
+        "palms and crowns of life"
+      ],
+      "why": "Hopes for heaven and crowns of life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "For the loved ones resting In thy dear embrace",
+        "spirits Who thy glory see"
+      ],
+      "why": "The departed already rest with Christ and see him.",
+      "otherReading": "\"For the loved ones\" could be heard as praying for the dead."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "textHash": "ca097fb0219c2377c9d41c32c76d26fb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The story of Jesus' love, from manger to cross, frees sinners and sustains faith until death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De mon divin Sauveur;",
+        "De la crèche à la croix;"
+      ],
+      "why": "Calls Jesus divine Saviour and traces his human life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "C’est lui dont la victoire",
+        "Affranchit le pécheur."
+      ],
+      "why": "Christ's victory sets the sinner free.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De la crèche à la croix;",
+        "Affranchit le pécheur."
+      ],
+      "why": "The story reaches the cross and frees sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "De l’amour de Jésus;"
+      ],
+      "why": "The love of Jesus is the theme.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Affranchit le pécheur.",
+        "Car je suis ignorant,"
+      ],
+      "why": "The sinner needs to be freed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/conditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Parlez-moi de la gloire",
+        "Qu’il promet aux élus."
+      ],
+      "why": "Mentions the elect without explaining how they are chosen.",
+      "otherReading": "Could be read as unconditional election."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Qu’il promet aux élus.",
+        "Je prendrai mon essor,"
+      ],
+      "why": "Glory is promised and the soul leaves earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Et quand loin de la terre,",
+        "Je prendrai mon essor,"
+      ],
+      "why": "Pictures taking flight at the moment of death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Répétez-la souvent.",
+        "Ce glorieux message,"
+      ],
+      "why": "Asks that the gospel story be told often.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lorsque je perds courage,",
+        "Lorsque faiblit ma foi."
+      ],
+      "why": "The message reassures when faith weakens.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

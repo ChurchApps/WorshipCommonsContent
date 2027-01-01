@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "textHash": "473f7e3dbe65663d1612a501084a854e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer offers whole-hearted praise to the exalted God and Redeemer who died for their sin and gives eternal life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "榮 耀 歸 祢，慈 愛 的 父 神",
+        "讚 美 歸 祢，寶 貴 的 救 主"
+      ],
+      "why": "Praises both Father God and the Saviour.",
+      "otherReading": "Addressing both as one \"You\" could merge Father and Son."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "榮 耀 歸 祢，慈 愛 的 父 神",
+        "哦 憐 憫 如 江 河",
+        "讚 美 祢，至 高 神"
+      ],
+      "why": "God is most high, loving and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "我 主 我 神 祢 已 掌 權",
+        "為 贖 我 罪 捨 命 在·十 架"
+      ],
+      "why": "The one who died is called my Lord, my God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "為 贖 我 罪 捨 命 在·十 架"
+      ],
+      "why": "He gave His life on the cross to redeem sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "祢 已 經 升 上 高 天",
+        "我 主 我 神 祢 已 掌 權"
+      ],
+      "why": "He has ascended on high and reigns.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "為 贖 我 罪 捨 命 在·十 架",
+        "脫 離 罪 惡 從 今 事 奉 祢"
+      ],
+      "why": "The singer's sin needed redemption.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "蒙 恩 得 救 我 活 到 永 遠",
+        "我 無 以 回 報"
+      ],
+      "why": "Saved by grace that cannot be repaid.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "新 的 生 命 我 合 祢 心 意",
+        "阿 爸 父，我 所 愛 的 救 贖 主"
+      ],
+      "why": "New life, calling God Abba Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "脫 離 罪 惡 從 今 事 奉 祢"
+      ],
+      "why": "Leaves sin to serve God from now on.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "祢 已 賜 我 永 遠 生 命",
+        "一 生 一 世 我 在 祢 看 顧 中"
+      ],
+      "why": "Eternal life is already given.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "脫 離 罪 惡 從 今 事 奉 祢",
+        "唯 將 全 身 全 心 獻 給 祢"
+      ],
+      "why": "Free from sin, the singer serves God wholly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "祢 已 賜 我 永 遠 生 命",
+        "蒙 恩 得 救 我 活 到 永 遠"
+      ],
+      "why": "Will live for ever by God's gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "祢 以 外 我 求 告 誰"
+      ],
+      "why": "Whom else but God would I call upon?",
+      "otherReading": "May be devotion, not a statement about saints."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

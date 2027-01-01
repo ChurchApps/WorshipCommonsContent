@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "0323aac3622340d359d99927cc1f036e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All earth and heaven should praise Jesus, the blessed Redeemer, for his love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sing, O earth, his wonderful love proclaim!",
+        "strength and honor give to his holy name!"
+      ],
+      "why": "Proclaims his love and holy name.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hail him! Hail him! highest archangels in glory",
+        "strength and honor give to his holy name!"
+      ],
+      "why": "Archangels worship Jesus, implying deity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, our blessed Redeemer!"
+      ],
+      "why": "Redeemer implies ransom; the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hail him! Hail him! highest archangels in glory"
+      ],
+      "why": "Jesus is hailed in heavenly glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sing, O earth, his wonderful love proclaim!"
+      ],
+      "why": "Calls the earth to proclaim his love.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "textHash": "4b6699bbd8d76a7467a6b658a01767e2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer rejoices as Jesus' own sheep, loved, called by name, led and fed by the Good Shepherd.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "അവൻ എന്നെ-യും സ്നേഹിച്ചു",
+        "തന്നു പോറ്റും ദിനം തോറും"
+      ],
+      "why": "The Shepherd loves and provides daily.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "യേശു-വിന്റെ ആടു ഞാൻ",
+        "എന്റെ നാമ-വും വിളിച്ചു"
+      ],
+      "why": "Singer belongs to Jesus; rebirth is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "യേശു-വിന്റെ ആടു ഞാൻ",
+        "ഇത്ര ഭാഗ്യമു-ള്ള ഞാൻ",
+        "എപ്പോഴും സന്തോഷിക്കാം"
+      ],
+      "why": "Confidently and joyfully claims to belong to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നമ്മെയും നട-ത്തുമ്പോൾ"
+      ],
+      "why": "Jesus leads His people with His staff.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "വെടി-യേണം ഞാൻ ഈ വേഷം",
+        "പല നല്ല നാളിൻ ശേഷം"
+      ],
+      "why": "Expects to lay aside this earthly form; heaven is unstated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

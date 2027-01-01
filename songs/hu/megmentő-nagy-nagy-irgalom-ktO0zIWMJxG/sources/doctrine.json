@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "textHash": "a543f089dc46d8f391d9bd1b61f6f4fa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A rebel who found no refuge in the Law is called by Mercy to Christ, who bore sin's judgment.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Megmentő, nagy-nagy Irgalom,"
+      ],
+      "why": "God is hailed as great, saving mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A bűn halálba kergetett",
+        "Másként pokolba süllyedünk"
+      ],
+      "why": "Sin drives to death; without Christ we sink.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ellenkezés töltött belül."
+      ],
+      "why": "Inner rebellion filled the sinner.",
+      "otherReading": "Describes personal rebellion, not inherited nature."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nem érdemlem",
+        "A Törvény még segít talán",
+        "\"Itt nem találsz rejtekhelyet!\""
+      ],
+      "why": "Undeserved; the Law offers no refuge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A bűn súlyát, ítéletét",
+        "Vállalta Ő az emberért,"
+      ],
+      "why": "Christ took sin's weight and judgment for humanity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A bűn súlyát, ítéletét",
+        "Vállalta Ő az emberért,"
+      ],
+      "why": "Christ bore the burden of sin for people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Krisztus az én rejtekhelyem!",
+        "Másként pokolba süllyedünk"
+      ],
+      "why": "Otherwise we sink to hell; Christ is the refuge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Vállalta Ő az emberért,"
+      ],
+      "why": "He bore it for mankind.",
+      "otherReading": "\"Man\" may be general, not every individual."
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "S utam elállta Irgalom",
+        "\"Jöjj!\"—hívott engem Irgalom,",
+        "Ki megmutatta énnekem:"
+      ],
+      "why": "Mercy stops an uninterested rebel and shows Christ.",
+      "otherReading": "Prevenient mercy calls and enables a response."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tudtam, ítélet vár reám"
+      ],
+      "why": "Judgment awaits the sinner.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Másként pokolba süllyedünk"
+      ],
+      "why": "Without Christ we sink into hell.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Áldott, biztos rejtekhelyem!",
+        "S reám a mennynek üdve vár:"
+      ],
+      "why": "Christ is a sure refuge; heaven awaits.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "S reám a mennynek üdve vár:"
+      ],
+      "why": "Heaven's salvation awaits after earthly years.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

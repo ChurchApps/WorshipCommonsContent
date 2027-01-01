@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "textHash": "9e948f63b8fb382295e41a6521786f89",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ's sacrifice on the cross opens access to God, saves believers for ever and wins victory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ton amour a tout achevé"
+      ],
+      "why": "Christ's love accomplished salvation",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "L’Agneau de Dieu, le Christ expire",
+        "Soit force, honneur et majesté"
+      ],
+      "why": "Truly dies and receives eternal worship",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "L’Agneau de Dieu, le Christ expire",
+        "Par toi, Jésus, qui t’es offert",
+        "Dans ton sang le croyant lavé"
+      ],
+      "why": "Sacrificial offering whose blood washes",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pour nous tu bus la coupe amère"
+      ],
+      "why": "The cup drunk for us suggests judgment",
+      "otherReading": "The cup may mean suffering generally"
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "À toi, Jésus, fut la victoire",
+        "Pour le triomphe remporté"
+      ],
+      "why": "Victory won on the cross",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ton amour a tout achevé",
+        "Dans ton sang le croyant lavé"
+      ],
+      "why": "Believer is saved by Christ's finished work",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sait qu’il est à jamais sauvé"
+      ],
+      "why": "The believer knows they are saved",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sait qu’il est à jamais sauvé"
+      ],
+      "why": "Saved for ever suggests it cannot be lost",
+      "otherReading": "May express assurance of eternal salvation only"
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "L’accès à Dieu nous est ouvert",
+      "note": "Christ's death opens direct access to God"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "textHash": "2b10a09d564b9009f032166a20f18da5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks the Triune God for protection, guidance, inner strength and peace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Holy, Blessed Trinity, Divine, Essential Unity",
+        "God Father, Son, and Holy Ghost"
+      ],
+      "why": "Names one God in three persons",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Holy, Blessed Trinity",
+        "The Father's might shield me this day"
+      ],
+      "why": "God is holy, mighty and protecting",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My Maker, strengthen Thou my heart"
+      ],
+      "why": "God is the singer's Maker",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "God Father, Son, and Holy Ghost",
+        "The Son's pure wisdom cheer my way"
+      ],
+      "why": "The Son is named as God",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O my Redeemer, help impart"
+      ],
+      "why": "Redeemer suggests rescue, though the cross is unmentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Blest Comforter, keep at my side",
+        "The Holy Spirit's light divine"
+      ],
+      "why": "The Spirit enlightens, comforts and stays near",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Illume my heart's benighted shrine"
+      ],
+      "why": "The heart is dark and needs God's light",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "bless and keep Thou me as Thine"
+      ],
+      "why": "The singer belongs to God",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That Satan may not cause distress"
+      ],
+      "why": "Satan threatens and God protects",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "That faith and love in me abide"
+      ],
+      "why": "God's help makes faith and love remain",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My Maker, strengthen Thou my heart",
+        "And give me peace-sweet peace, from Thee"
+      ],
+      "why": "God strengthens and gives peace",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

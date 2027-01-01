@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "textHash": "881a3d4fc5940099340bf2ed79c5112d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer trusts one who is present, good, wise, strong and just, so all is well.",
+  "warnings": [
+    "Unclear who this is about. God is never named, though the qualities praised strongly suggest God."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You are good, I can be at ease",
+        "You are just, I don't need to rage",
+        "You are wise, I can trust your ways"
+      ],
+      "why": "Lists goodness, love, wisdom, strength and justice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I am yours and you are mine, all is well"
+      ],
+      "why": "Confident mutual belonging.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I will follow you, all is well",
+        "I'll forgive like you, all is well"
+      ],
+      "why": "Commits to following and imitating the one addressed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I'll forgive like you, all is well"
+      ],
+      "why": "Chooses forgiveness over rage.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You are here, I am not alone",
+        "You are strong, I'm completely safe"
+      ],
+      "why": "Presence and strength bring calm.",
+      "otherReading": "Could suggest believers are kept from all harm."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

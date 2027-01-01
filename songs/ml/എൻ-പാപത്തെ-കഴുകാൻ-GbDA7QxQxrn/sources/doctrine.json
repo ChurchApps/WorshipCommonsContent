@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "eb309096cd59e7fae68a7ac3bb99b24e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Only the blood of Jesus washes sin, makes righteous and brings a person to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "എൻ പാപത്തെ കഴുകാൻ, യേശു-വിന്റെ രക്തം മാത്രം",
+        "പ്രായശ്ചിത്തം കഴിപ്പാൻ, യേശു-വിന്റെ രക്തം മാത്രം"
+      ],
+      "why": "Jesus' blood washes sin and makes atonement.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഇ-ന്നി-താൽ ഞാൻ ജയിക്കും"
+      ],
+      "why": "The believer overcomes by the blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വേ-റെയൊന്നില്ലഹോ, യേശു-വിന്റെ രക്തം മാത്രം",
+        "എൻ പ്രത്യാശ വേറില്ല"
+      ],
+      "why": "Nothing other than Jesus' blood cleanses or gives hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "എൻ പാപത്തെ കഴുകാൻ",
+        "എൻ ക്ഷമയ്ക്കായ് കാണും ഞാൻ"
+      ],
+      "why": "The singer has sin needing washing and pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "എൻ നീതി അ-തൊന്നത്രേ",
+        "ശുദ്ധിക്കായ് ഞാൻ നമ്പുന്നു"
+      ],
+      "why": "Righteousness is only the blood, which the singer trusts.",
+      "otherReading": "Could be read as faith alone, excluding works."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർഗ്ഗം പൂകും ഇന്നി-താൽ"
+      ],
+      "why": "Speaks confidently of entering heaven through the blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സ്വർഗ്ഗം പൂകും ഇന്നി-താൽ"
+      ],
+      "why": "The believer will enter heaven by this blood.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

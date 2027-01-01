@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "664900f422f5a7caaae067b6a011ed62",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus understands the weary and troubled, and can be trusted to help, guide and give rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus te entende, pode sossegar!",
+        "Os males da vida Ele pode deter"
+      ],
+      "why": "Jesus is understanding, caring and able.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "deixe Deus falar",
+        "Ouça Sua voz: \"Venha descansar\""
+      ],
+      "why": "God's voice appears to be Jesus' own invitation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sirva aonde mandar, mesmo longe do lar",
+        "Vindo a tentação, Jesus pode suster"
+      ],
+      "why": "Calls to obedient service, upheld in temptation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Em sua aflição, sim, Ele dá a mão",
+        "Deixe seu futuro nas mãos de Jesus"
+      ],
+      "why": "Jesus helps people in affliction.",
+      "otherReading": "Halting life's evils could suggest a trouble-free life."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Conhece o caminho, pra o céu e Sião"
+      ],
+      "why": "Jesus knows the way to heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

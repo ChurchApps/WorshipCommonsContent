@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "textHash": "2a6fd8c2eb4117b9201ead0e49d8b146",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Summons all creation and people to praise God, forgive, trust Him in sorrow and worship the Trinity.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ത്രിത്വത്തിന്നു സ്തോത്രം പാടാം"
+      ],
+      "why": "Calls for praise to the Trinity by name.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നീ നല്കും പുഷ്പഫലങ്ങൾ",
+        "വേദന, ദുഃഖം പേറുന്നോർ ദൈവത്തിൽ ആശ്രയിക്കട്ടെ"
+      ],
+      "why": "God gives good things and can be trusted in sorrow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ദൈവത്തിൻ സൃഷ്ടികളെല്ലാം"
+      ],
+      "why": "All things are God's creatures, called to praise Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "കൃസ്തനെ വാഴ്ത്തി പാടട്ടെ"
+      ],
+      "why": "Christ receives the praise of everything, as God does.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ക്രിസ്തൻ തെളിച്ച പാതയിൽ ദൈവപൈതലേ നയിക്കും"
+      ],
+      "why": "The dying believer is called God's child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "വേദന, ദുഃഖം പേറുന്നോർ ദൈവത്തിൽ ആശ്രയിക്കട്ടെ"
+      ],
+      "why": "Those bearing pain and sorrow are to rely on God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "നന്മ നിറഞ്ഞ മർത്യന്മാർ അന്യോന്യം ക്ഷമിച്ചീടട്ടെ"
+      ],
+      "why": "People are called to forgive one another.",
+      "otherReading": "'People full of goodness' could suggest humans are basically good."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "അന്ത്യ ശ്വാസം നിലക്കുമ്പോൾ",
+        "ക്രിസ്തൻ തെളിച്ച പാതയിൽ ദൈവപൈതലേ നയിക്കും"
+      ],
+      "why": "At death God's child is led along Christ's path.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "textHash": "1b4c1c7d78ace2e57d14dad7a0f08884",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Those who would live happily and dwell with God forever must keep the ten commandments.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "biddeth us. Kyr' eleison",
+        "call on Me in time of need",
+        "I am the Lord and God"
+      ],
+      "why": "God is asked for mercy and help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "biddeth us. Kyr' eleison"
+      ],
+      "why": "Refrain means 'Lord, have mercy'.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-and-works",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "dwell with God eternally, The ten commandments keep",
+        "Thy heart shall trust alone in Me"
+      ],
+      "why": "Ties eternal life to keeping commandments.",
+      "otherReading": "Could teach earning eternal life by obedience."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The ten commandments keep",
+        "that I may Work in thy heart on that day",
+        "Honor My Name in word and deed"
+      ],
+      "why": "Calls for obedience, with God working within.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "for thus Our God Himself biddeth us"
+      ],
+      "why": "Commandments come from God Himself.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thy heart shall trust alone in Me",
+        "call on Me in time of need"
+      ],
+      "why": "Trust and call on God alone.",
+      "otherReading": "Forbids false gods; does not address saints."
+    },
+    {
+      "claim": "day/seventh",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Hallow the Sabbath, that I may Work in thy heart"
+      ],
+      "why": "Commands keeping the Sabbath.",
+      "otherReading": "May mean Sunday worship or rest generally."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "dwell with God eternally",
+        "My kingdom then thou shalt be"
+      ],
+      "why": "Holds out dwelling with God forever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Steal not, nor do thy neighbor wrong",
+        "Kill no man: even anger dread",
+        "Nor grudge him aught he hath got"
+      ],
+      "why": "Forbids wronging neighbours.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Christ and forgiveness",
+      "why": "Eternal life is tied to commandments without naming the Savior."
+    }
+  ],
+  "unlisted": [
+    {
+      "quote": "My kingdom then thou shalt be",
+      "note": "Those who trust God alone are His kingdom."
+    }
+  ]
+}

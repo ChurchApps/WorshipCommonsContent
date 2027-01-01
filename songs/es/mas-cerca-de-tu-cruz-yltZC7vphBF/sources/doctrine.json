@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "textHash": "b451231e667e7724cb37fd6e1f36f712",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer belongs to Jesus, seeks to be nearer His cross, and gives everything to serve Him until glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Del amor divino jamás sabré, la inmensa profundidad",
+        "al Amigo fiel hallar"
+      ],
+      "why": "Divine love is immense and the Friend is faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "por servir a mi Señor"
+      ],
+      "why": "Jesus is called Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Más cerca, cerca de Tu cruz, do salvaste al pecador"
+      ],
+      "why": "Jesus saved the sinner at the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "do salvaste al pecador",
+        "llévame, ¡oh Salvador!"
+      ],
+      "why": "Jesus is the Saviour; exclusivity is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "do salvaste al pecador"
+      ],
+      "why": "Sinners needed saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "luz y gracia fue para mí",
+        "Mas en brazos de fe anhelo subir"
+      ],
+      "why": "Grace came through His voice; faith draws near.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ya Tu voz oí, luz y gracia fue para mí",
+        "me consagro hoy, constreñido por Tu amor"
+      ],
+      "why": "Christ's voice and love come first; the singer responds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tuyo soy, Jesús, ya Tu voz oí"
+      ],
+      "why": "States belonging to Jesus now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A seguirte, Jesús, me consagro hoy, constreñido por Tu amor",
+        "Y gozoso mi ser entero doy, por servir a mi Señor"
+      ],
+      "why": "Consecration and service moved by Christ's love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hasta que con Jesús descansaré, en la gloria celestial"
+      ],
+      "why": "Expects to rest with Jesus in heavenly glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

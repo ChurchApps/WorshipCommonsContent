@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "textHash": "0d1c2935180efb6e2a3a4319925719b7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's almighty hand sends weather and harvest, so people should thank Him for His love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "it is fed and watered by God's almighty hand",
+        "then thank the Lord, O thank the Lord for all his love"
+      ],
+      "why": "God is almighty and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "he sends the snow in winter, the warmth to swell the grain",
+        "All good gifts around us are sent from heaven above"
+      ],
+      "why": "God rules and provides through nature, distinct from it.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

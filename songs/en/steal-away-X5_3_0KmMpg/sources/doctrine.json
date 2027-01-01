@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "d8fb1fde0194c204b076b3e33f8e3cba",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer hears the Lord's call to leave this short life and go home to Jesus.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "steal away to Jesus",
+        "My Lord, he calls me"
+      ],
+      "why": "Jesus is called Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "the trumpet sounds within my soul"
+      ],
+      "why": "The trumpet echoes the last-day call.",
+      "otherReading": "The trumpet is inward, so may be a personal call."
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "the trumpet sounds within my soul"
+      ],
+      "why": "An inward divine call is felt; the Spirit is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "steal away to Jesus",
+        "steal away home — I ain't got long to stay here"
+      ],
+      "why": "Home with Jesus follows this short life.",
+      "otherReading": "May also carry a coded call to escape slavery."
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "steal away to Jesus",
+        "I ain't got long to stay here"
+      ],
+      "why": "Leaving here means going to Jesus.",
+      "otherReading": "Timing relative to resurrection is not stated."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "textHash": "3aa87457a6bb178b0d615124d942f6d7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A guilty nation and church repent and plead for God's mercy on the ground of Christ's death and righteousness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We view the terrors of Your sword",
+        "We plead Your mercy for His sake",
+        "Your promise stronger than our sin"
+      ],
+      "why": "God judges guilt yet is merciful and faithful",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "His death for us is our redress"
+      ],
+      "why": "Christ's death is the remedy for sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Christ is our only righteousness"
+      ],
+      "why": "No other righteousness is available",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "While o'er our guilty land, O Lord",
+        "Blot out O Lord what we have been"
+      ],
+      "why": "Whole people are guilty and need mercy",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christ is our only righteousness",
+        "And trust that You will not forsake"
+      ],
+      "why": "Relies on Christ and mercy, not merit",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "See, we repent, we weep, we mourn",
+        "Blot out O Lord what we have been"
+      ],
+      "why": "Repents and asks God to forgive",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The Church which You have planted there"
+      ],
+      "why": "God planted the church",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "While o'er our guilty land, O Lord",
+      "note": "Nation is corporately guilty and under God's judgment"
+    }
+  ]
+}

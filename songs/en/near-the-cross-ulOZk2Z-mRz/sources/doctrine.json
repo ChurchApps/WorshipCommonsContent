@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "39f9f932885222b200643feca3645a05",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer glories in the cross, whose healing stream is free to all, until final rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "there a precious fountain",
+        "flows from Calvary's mountain"
+      ],
+      "why": "Healing fountain flows from Christ's death",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "free to all, a healing stream"
+      ],
+      "why": "The cross's benefit is free",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "free to all, a healing stream, flows from Calvary's mountain"
+      ],
+      "why": "The stream from Calvary is free to all",
+      "otherReading": "May mean freely offered to all"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus, keep me near the cross"
+      ],
+      "why": "Asks Jesus to keep life centred on the cross",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "till my raptured soul shall find rest beyond the river"
+      ],
+      "why": "Hopes for rest beyond death",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

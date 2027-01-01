@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "textHash": "34bfab6b4dee2b92e5dc724c7475a896",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Son of God walks and talks personally with the singer, who belongs to Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And he walks with me, and he talks with me"
+      ],
+      "why": "Shows loving nearness",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the Son of God discloses"
+      ],
+      "why": "Jesus is called Son of God",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "and he tells me I am his own"
+      ],
+      "why": "Believer belongs to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "and he tells me I am his own"
+      ],
+      "why": "Christ assures the singer of belonging",
+      "otherReading": "Assurance could seem to rest on a private voice"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "textHash": "e6ea35f8e1942881c0f03ede99ba98d9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Calls children to run to Jesus with hosannas as he rides to the cross to remove evil.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "മോടിയോടു വാനോർ സൈന്യം",
+        "നാഥനിങ്ങനെ പോകയിൽ"
+      ],
+      "why": "Heaven's host is amazed that the Lord goes this way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ക്രൂശിങ്കലാമിതിൻ അന്തം",
+        "നാശ ദോഷമാകെ നീക്കാൻ"
+      ],
+      "why": "His road ends at the cross to remove all ruin and evil.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ചേരും വേഗം അന്ത്യയുദ്ധം",
+        "തീരും എല്ലാം കുരിശിങ്കൽ"
+      ],
+      "why": "The final battle is finished at the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സീയോന്റെ രാജൻ വാഴട്ടെ",
+        "ഈ ഉള്ളോരെല്ലാവർമേലും"
+      ],
+      "why": "Prays that Zion's King, crowned, reign over everyone.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

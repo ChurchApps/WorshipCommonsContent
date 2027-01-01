@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "3f4a1331d901b9cda0f12c2e3c9d5f68",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, the righteous Saviour, died on the cross in the place of an unworthy sinner to save.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "El es justo Salvador"
+      ],
+      "why": "The Saviour is righteous.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "¡Gloria a Cristo!",
+        "Mas Jesús murió por mí"
+      ],
+      "why": "Gives glory to Christ, who truly died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dio su vida en mi favor",
+        "Mas Jesús murió por mí"
+      ],
+      "why": "Jesus died for the guilty sinner's salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Por mis culpas yo me vi\nEn peligro de morir",
+        "Mas Jesús murió por mí"
+      ],
+      "why": "Guilt earned death, and Jesus died instead.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Soy indigno pecador",
+        "Por mis culpas yo me vi"
+      ],
+      "why": "The singer confesses being an unworthy, guilty sinner.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Para darme la salud",
+        "Soy indigno pecador"
+      ],
+      "why": "Salvation is given to someone unworthy.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

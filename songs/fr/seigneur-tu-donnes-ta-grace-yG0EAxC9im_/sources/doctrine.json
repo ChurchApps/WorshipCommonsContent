@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "textHash": "3fcb3888ffd84053be94e47bd7665793",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to Father, Redeemer and Holy Spirit for pardon, cleansing by blood and salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dieu trois fois saint, sauve-moi!",
+        "Père tendre et secourable,",
+        "Saint-Esprit, souffle de vie,"
+      ],
+      "why": "Father, Redeemer and Spirit are each addressed as God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dieu trois fois saint, sauve-moi!",
+        "Par ton amour, ô bon Père,"
+      ],
+      "why": "God is holy, good, tender and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rédempteur toujours propice,",
+        "Par le sang versé pour moi,"
+      ],
+      "why": "The Redeemer is prayed to and shed blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans le sang qui purifie,",
+        "Par le sang versé pour moi,"
+      ],
+      "why": "Shed blood cleanses from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Saint-Esprit, souffle de vie,",
+        "Viens en mon coeur par la foi!"
+      ],
+      "why": "The Spirit gives life and enters the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Je fus rebelle à ta loi;",
+        "Oh! pardonne et bénis-moi!"
+      ],
+      "why": "Singer confesses rebellion and asks pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Seigneur, tu donnes ta grâce",
+        "Au coeur qui regarde à toi:",
+        "Viens en mon coeur par la foi!"
+      ],
+      "why": "Grace is given to the heart that looks in faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Saint-Esprit, souffle de vie,",
+        "Viens en mon coeur par la foi!"
+      ],
+      "why": "Life-giving Spirit enters the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Je fus rebelle à ta loi;",
+        "Oh! pardonne et bénis-moi!",
+        "Je veux m’attacher à toi;"
+      ],
+      "why": "Confession, plea for pardon and turning to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Par l’Esprit qui seul opère,"
+      ],
+      "why": "The Spirit alone is said to work.",
+      "otherReading": "May only mean the Spirit's power is needed, allowing a human response."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "J’ai faim, j’ai soif de justice;",
+        "De tout péché lave-moi!"
+      ],
+      "why": "Longs for righteousness and cleansing.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

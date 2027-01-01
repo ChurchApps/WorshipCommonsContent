@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "textHash": "0f135776415d0d13b07e572a9ca05df4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The glory of the exalted Christ recalls his shame, abandonment and suffering on the cross.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Exalte, glorifie, et le Père et le Fils!"
+      ],
+      "why": "Father and Son are distinct and praised together.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "S’élève de nos cœurs, par son amour ravis",
+        "Ta force, ton pouvoir, ta suprême grandeur!"
+      ],
+      "why": "Praises the Father's love and Christ's power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ô précieux Sauveur! Toi qu’adore notre âme!",
+        "Se détourna de toi, le Fils de son amour",
+        "À l’effroi de ton âme, à l’angoisse profonde"
+      ],
+      "why": "The worshipped Son truly suffered anguish.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Agneau de Dieu, seul digne et d’hommage et d’honneur",
+        "Nous rappelle ta croix, sa honte et tes douleurs"
+      ],
+      "why": "Saviour and Lamb of God are sacrificial titles.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Se détourna de toi, le Fils de son amour",
+        "Tu fus seul sur la croix, buvant la coupe amère"
+      ],
+      "why": "God's face turns away as he drinks the bitter cup.",
+      "otherReading": "May only echo the cry of abandonment, without punishment."
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Maintenant exalté sur le trône du Père",
+        "Répond, Seigneur Jésus, ta gloire dans le ciel"
+      ],
+      "why": "Christ is exalted on the Father's throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Et que l’hymne éternel commencé sur la terre"
+      ],
+      "why": "Praise begun on earth continues eternally.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "a352e9de9af2d8636ffe43298f3e6ea9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christmas is a holy, joyful time because Christ, Prince of heaven, was born to a wounded world.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A este mundo herido, Cristo le ha nacido",
+        "Príncipe del cielo, danos tu consuelo"
+      ],
+      "why": "The Prince of heaven was born on earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Príncipe del cielo, danos tu consuelo"
+      ],
+      "why": "Christ is asked for comfort.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "A este mundo herido, Cristo le ha nacido"
+      ],
+      "why": "The world is wounded and needs Christ; sin is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Príncipe del cielo, danos tu consuelo"
+      ],
+      "why": "Asks Christ for comfort in a wounded world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "¡Alegría, alegría, cristiandad!"
+      ],
+      "why": "Christians together are called to rejoice.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

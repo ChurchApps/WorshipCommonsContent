@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "4c1e1b4bca88985ae62f534f8c9502ef",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer asks the Spirit for daily guidance to live prayerfully and blamelessly until Christ comes.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Won’t You guide me and keep my paths straight",
+        "Let Your Spirit lead me"
+      ],
+      "why": "The Spirit guides and strengthens daily.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Oh Lord, I only want to be walking in Your will",
+        "I will ab-stain from ev’-ry ev-il"
+      ],
+      "why": "Commits to obedient living with God's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "low",
+      "quotes": [
+        "Will sancti-fy me com-pletely",
+        "So my spirit, soul, and body be saved blameless"
+      ],
+      "why": "Speaks of God sanctifying completely.",
+      "otherReading": "May mean completion only when Christ returns."
+    },
+    {
+      "claim": "spirit/continue",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I won’t de-spise prophe-cy",
+        "No, I won’t quench the Spirit"
+      ],
+      "why": "Applies the command about prophecy to today.",
+      "otherReading": "Prophecy may be taken as preaching or Scripture."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To the coming of our Lord"
+      ],
+      "why": "Looks ahead to the Lord's coming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "So that the God of peace Him-self"
+      ],
+      "why": "Names God as the God of peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Well, good morning, Holy Spirit",
+        "Lord, I thank You for another day"
+      ],
+      "why": "Addresses the Holy Spirit as divine Lord.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

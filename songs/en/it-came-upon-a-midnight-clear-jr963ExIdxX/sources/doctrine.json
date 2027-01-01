@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "2b31b48389af8f9ad7b4349f617fe755",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels announce God's peace to a sinful, warring world that will one day be at peace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "From Heaven's all gracious King"
+      ],
+      "why": "God is a gracious King",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "For lo! the days are hast'ning on, By prophet-bards foretold"
+      ],
+      "why": "Looks to a promised final age",
+      "otherReading": "May mean gradual human progress without Christ's return"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Yet with the woes of sin and strife The world has suffered long"
+      ],
+      "why": "The whole world suffers from sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O rest beside the weary road",
+        "And ye, beneath life's crushing load"
+      ],
+      "why": "Burdened people are offered rest and hope",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "By prophet-bards foretold"
+      ],
+      "why": "Prophets truly foretold the coming age",
+      "otherReading": "Prophet-bards may mean poets rather than Scripture"
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O hush the noise, ye men of strife",
+        "And man, at war with man, hears not"
+      ],
+      "why": "People are called to stop fighting",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "When peace shall over all the earth Its ancient splendors fling"
+      ],
+      "why": "Pictures a renewed earth at peace",
+      "otherReading": "May be an earthly golden age only"
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Christ's birth",
+      "why": "The angels' song is told without naming Jesus or why He came"
+    }
+  ],
+  "unlisted": []
+}

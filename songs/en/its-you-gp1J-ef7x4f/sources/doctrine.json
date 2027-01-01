@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "40c40a144d938fa0ad674d69df9d13b9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God, the ruler and maker of all, sustains the weak daily and deserves credit for every victory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "It's You who governs over all",
+        "It's You who knows our every weakness"
+      ],
+      "why": "God rules, knows and cares.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "It's You who set the world in motion",
+        "It's You who fashioned every one"
+      ],
+      "why": "God made the world and everyone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "For You, yes You, have overcome"
+      ],
+      "why": "The Lord has overcome.",
+      "otherReading": "Overcoming trouble generally; cross not mentioned."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "grace to face what lies ahead",
+        "calls the faithful to trust You again"
+      ],
+      "why": "Trust and grace, for daily life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A humble spirit so we'll give the credit where it's due"
+      ],
+      "why": "Asks for humility.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "It's You who holds us when we're hurting",
+        "strength to fight just one day more"
+      ],
+      "why": "God sustains the hurting.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/spiritually-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "How You nourish us with manna from above",
+        "Lord, You're near to us, but it's mysterious"
+      ],
+      "why": "Mysterious nourishment may echo communion.",
+      "otherReading": "General daily provision, or another view of presence."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

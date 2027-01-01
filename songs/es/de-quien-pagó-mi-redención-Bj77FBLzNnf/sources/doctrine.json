@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "03f82980c791fa2db32910ec3a7fe02d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Sinners find life and pardon by faith in the Redeemer, who suffered and died out of love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "La plenitud de su amor"
+      ],
+      "why": "Christ's death shows the fullness of His love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A ti, mi Redentor y Dios",
+        "Amargas penas y dolor"
+      ],
+      "why": "The suffering Redeemer is called God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De quien pagó mi redencíon",
+        "Por redimirnos él sufrió",
+        "Y por la muerte demostró"
+      ],
+      "why": "He paid for redemption by suffering and death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Por fe en él el pecador",
+        "Encuentra vida y perdón"
+      ],
+      "why": "The sinner needs life and pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Por fe en él el pecador",
+        "De Dios el inefable don"
+      ],
+      "why": "Life and pardon are God's gift received by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Encuentra vida y perdón",
+        "Autor de vida y salud"
+      ],
+      "why": "The sinner finds life in Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

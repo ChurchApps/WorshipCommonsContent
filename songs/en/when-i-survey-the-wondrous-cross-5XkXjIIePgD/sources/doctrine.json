@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "84c7b277b41acbe7b75987de64215137",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The death of Christ, who is God, shows amazing love that humbles pride and calls for total devotion.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Love so amazing, so divine",
+        "Sorrow and love flow mingled down"
+      ],
+      "why": "The cross shows divine love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "on which the Prince of glory died",
+        "See from His head, His hands, His"
+      ],
+      "why": "Christ is called God and dies in a human body.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "boast, Save in the death of Christ",
+        "I sacrifice them to His blood"
+      ],
+      "why": "The singer's only boast is Christ's death and blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Forbid it, Lord, that I should",
+        "my richest gain I count but loss"
+      ],
+      "why": "No boasting except in Christ's death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Then I am dead to all the globe"
+      ],
+      "why": "Echoes dying to the world with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Demands my soul, my life, my all",
+        "and pour contempt on all my pride"
+      ],
+      "why": "Christ's love calls for giving up pride and one's whole life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

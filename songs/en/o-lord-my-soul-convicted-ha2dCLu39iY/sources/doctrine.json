@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "0bee195e1b69b312e12c36471d842ca9",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The sinner, condemned by God's law and lacking righteousness, finds pardon through Christ's atonement.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Amazing wisdom, pow'r and love",
+        "on me justly might'st Thou pour Thy wrath"
+      ],
+      "why": "God is wise, powerful, loving and just.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "There's hope of pardon e'en for me",
+        "on th'atoning day"
+      ],
+      "why": "Christ's atonement brings pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "justly might'st Thou pour Thy wrath",
+        "Christ hath to Thy law restor'd Those honors"
+      ],
+      "why": "Christ satisfies the law sinners broke.",
+      "otherReading": "Honour restored to the law, without saying Christ was punished."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "my soul convicted stands Of breaking all Thy ten commands",
+        "Lost and undone, I come to Thee"
+      ],
+      "why": "The sinner is lost and guilty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "my faith increase To love and trust Thy plan of grace",
+        "my fig leaf righteousness Can ne'er Thy broken law redress"
+      ],
+      "why": "Grace is received by trust.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "my fig leaf righteousness Can ne'er Thy broken law redress"
+      ],
+      "why": "Good deeds cannot earn pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "my soul convicted stands Of breaking all Thy ten commands",
+        "Lost and undone, I come to Thee",
+        "There's hope of pardon e'en for me"
+      ],
+      "why": "Confesses sin and comes for pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "pour Thy wrath in one eternal show'r"
+      ],
+      "why": "Eternal wrath is deserved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Christ hath to Thy law restor'd Those honors",
+        "Yet in the gospel plan I see, There's hope of pardon"
+      ],
+      "why": "Christ alone did what sinners could not.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "3caf75d26a2b5e746aaa936e48bc44ff",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "It is a joy to tell others the true old story of Christ, his glory and his love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "de Cristo y de su amor",
+        "del celestial favor"
+      ],
+      "why": "Celebrates Christ's love and heaven's favour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "de Cristo y de su gloria"
+      ],
+      "why": "Christ's glory and heavenly favour lean toward his deity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Grato es decir la historia\ndel celestial favor"
+      ],
+      "why": "Heavenly favour suggests grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "por eso a ti deseo\ndecírtela también",
+        "Grato es decir la historia"
+      ],
+      "why": "The singer wants to tell others the story of Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mi tema allá en la gloria"
+      ],
+      "why": "Expects to sing the story in glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

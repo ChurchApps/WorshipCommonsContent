@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "textHash": "2178fee34564786f97e313e1e1401434",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Calls all to praise the Lord who created, rules, provides for and shelters His people.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സര്‍വ്വം ഭരിച്ചു വാഴുന്ന നാഥാ",
+        "തന്‍ കരുണ എന്നെ നിശ്ചയം പിന്തുടര്‍ന്നീടും",
+        "തന്നാല്‍ അസാധ്യമെന്തു?"
+      ],
+      "why": "God rules all, His mercy follows, nothing is impossible for Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സര്‍വ്വഭൂമിയിന്‍ സൃഷ്ടാവാം രാജാ",
+        "നമ്മെ അത്ഭുതാല്‍ നിര്‍മ്മിച്ചവനെ"
+      ],
+      "why": "Names God Creator of all the earth and maker of us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ശത്രുവിന്നസ്ത്രങ്ങള്‍ എന്‍ ചുറ്റും പറന്നീടുമ്പോള്‍",
+        "തടുക്കും താന്‍, നല്‍കും തന്‍ സമാധാനം"
+      ],
+      "why": "An enemy's weapons fly, and God blocks them; enemy unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ദുഖത്തിലും ആവശ്യവേളയിലും",
+        "കൊടുങ്കാറ്റും വന്‍ പോരും വരുമ്പോള്‍",
+        "തടുക്കും താന്‍, നല്‍കും തന്‍ സമാധാനം"
+      ],
+      "why": "In sorrow, storm and war God shelters and gives peace.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

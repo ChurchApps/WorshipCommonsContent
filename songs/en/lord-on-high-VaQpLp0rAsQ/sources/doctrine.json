@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "textHash": "56555c7f5777b91fdb8d863694929e94",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Proclaims love for the everlasting Lord who carries, guides and keeps the singer until the Promised Land.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "to rescue me in my hour of need",
+        "All the earth declares Your glory"
+      ],
+      "why": "God is everlasting, glorious and a faithful rescuer",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All creation shouts Your praise"
+      ],
+      "why": "Creation praises God, as distinct from Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Every knee shall bow"
+      ],
+      "why": "Universal homage echoes Christ's exaltation; Christ is unnamed",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Every knee shall bow"
+      ],
+      "why": "Future universal homage leans toward the last day",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "You will lead me and guide my path"
+      ],
+      "why": "Divine guidance, without naming the Spirit",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Watching every step I take, until I’m in the Promised Land"
+      ],
+      "why": "Confident of God's care all the way home",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To hold me close and not let go"
+      ],
+      "why": "God's firm hold leans toward final keeping",
+      "otherReading": "May only express trust in God's faithfulness"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "keeping me on level ground"
+      ],
+      "why": "God directs the believer's path",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "to carry me through every storm"
+      ],
+      "why": "Storms come, and God carries the believer",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "until I’m in the Promised Land"
+      ],
+      "why": "Promised Land pictures heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

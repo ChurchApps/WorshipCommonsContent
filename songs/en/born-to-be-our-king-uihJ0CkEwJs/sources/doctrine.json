@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "0fcabd7124cc2c6fbb51e4c66d788343",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Retells the Christmas story: a child of David's line is born in Bethlehem as Savior, Lord and King.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A Savior who is Christ the Lord",
+        "In the town of Bethlehem a child was born"
+      ],
+      "why": "The human child is Christ the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Of the line of David, born to be a king",
+        "Born to be our king"
+      ],
+      "why": "Christ is our King, though ascension is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "They told all of their friends about the joy they’d found"
+      ],
+      "why": "Shepherds model telling others about Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Peace on earth and good-will to men"
+      ],
+      "why": "Peace and goodwill among people accompany Christ's birth.",
+      "otherReading": "Peace may mean God's favour rather than human peacemaking."
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Of the line of David, born to be a king"
+      ],
+      "why": "Christ comes through Israel's royal line.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

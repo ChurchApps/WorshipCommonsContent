@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "textHash": "cd267fd67d54e2bb5f6e3febb3772f87",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ, God and King, became human and comes to His people, giving Himself as heavenly food amid angelic worship.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "With fear and trembling stand",
+        "with ceaseless voice they cry",
+        "Veil their faces to the presence",
+        "Alleluia, Lord Most High!",
+        "For with blessing in His hand"
+      ],
+      "why": "The Lord Most High is awesome and holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christ our God to earth descendeth",
+        "King of kings, yet born of Mary",
+        "Lord of lords, in human vesture"
+      ],
+      "why": "Christ is God, born human of Mary.",
+      "otherReading": "Human vesture could suggest merely outward humanity."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "That the pow'rs of hell may vanish"
+      ],
+      "why": "Christ's coming drives out hell, without naming the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "King of kings, yet born of Mary",
+        "At His feet the six wingèd seraph"
+      ],
+      "why": "Christ is enthroned amid angels.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "As the Light of light descendeth",
+        "Our full homage to demand"
+      ],
+      "why": "Descent language may point to His coming.",
+      "otherReading": "May describe incarnation or Communion instead."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That the pow'rs of hell may vanish"
+      ],
+      "why": "Hell's powers are real and defeated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/truly-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In the body and the blood",
+        "He will give to all the faithful His own self for heav'nly food"
+      ],
+      "why": "Christ gives Himself as food in body and blood.",
+      "otherReading": "Could mean spiritual feeding by faith."
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "King of kings, yet born of Mary"
+      ],
+      "why": "Mary is named as the King's mother.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

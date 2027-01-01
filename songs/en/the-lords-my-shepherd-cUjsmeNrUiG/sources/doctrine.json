@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "bf90661ab6aac643dffe274ca111e04b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Lord shepherds, restores and protects His people through death's valley and into His home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Goodness and mercy all my days",
+        "The Lord's my shepherd, I'll not want"
+      ],
+      "why": "God is good, merciful and caring",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And in my Father's heart always"
+      ],
+      "why": "Calls God my Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Goodness and mercy all my days",
+        "My dwelling place shall be"
+      ],
+      "why": "Confident of God's lasting care",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And me to walk doth make",
+        "Within the paths of blessedness"
+      ],
+      "why": "God leads in right paths",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yea, though I walk in death's dark vale, Yet will I fear no ill",
+        "For Thou art with me"
+      ],
+      "why": "God is present in the dark valley",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And in my Father's heart always",
+        "My dwelling place shall be"
+      ],
+      "why": "Dwells with God always",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

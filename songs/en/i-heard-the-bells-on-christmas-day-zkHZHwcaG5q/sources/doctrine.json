@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "cfe8b4a09f30b9ce0040c112b9e9ddb0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christmas bells answer despair over hatred: God lives, and right and peace will prevail.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God is not dead, nor doth",
+        "The wrong shall fail, the right prevail"
+      ],
+      "why": "God is living and just.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/limited",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "God is not dead, nor doth"
+      ],
+      "why": "Denies that God is absent or inactive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The wrong shall fail, the right prevail"
+      ],
+      "why": "Hints at God's final righting of wrongs.",
+      "otherReading": "May mean justice within history."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And in despair I bowed my head",
+        "Then pealed the bells more loud and deep"
+      ],
+      "why": "Despair is met by assurance of God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "peace on earth, good will to men",
+        "For hate is strong and mocks the song"
+      ],
+      "why": "Peace and goodwill are valued over hate.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

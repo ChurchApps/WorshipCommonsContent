@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "a3e49767686074e68208066ad60bbc98",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus coming into the heart brings a wonderful change, light and joy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "since Jesus came into my heart",
+        "What a wonderful change in my life"
+      ],
+      "why": "Christ's entry into the heart transforms the person.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I have light in my soul"
+      ],
+      "why": "Speaks confidently of present possession of Christ's light.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "What a wonderful change in my life has been wrought"
+      ],
+      "why": "The life itself has been changed.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

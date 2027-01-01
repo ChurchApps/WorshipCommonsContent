@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "df51730bee92b5e8c817b1892fd30492",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Lord shelters the believer with loving wings in every trouble and into eternal rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Drückt mich Kummer, Müh’ und Sorgen",
+        "Tröstest mich und deckst mich zu",
+        "Mag es auch im Leben stürmen"
+      ],
+      "why": "The Lord comforts and shelters in trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Deiner Liebe sanft mich zu",
+        "Denn Du schirmest mich so freundlich"
+      ],
+      "why": "God is loving, kind and protective.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Geh’ ich ein zur ew’gen Ruh’",
+        "Ewiglich Dein Kindlein zu"
+      ],
+      "why": "At death the believer enters eternal rest with God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sicher bin ich und geborgen"
+      ],
+      "why": "Singer is confident of safety with the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ewiglich Dein Kindlein zu"
+      ],
+      "why": "The believer is called God's little child.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

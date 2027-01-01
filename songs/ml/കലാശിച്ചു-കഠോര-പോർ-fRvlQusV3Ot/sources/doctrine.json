@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "8a922ae5b372f6b6219e8dda236d5eb6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ has won the battle over death, risen on the third day, and freed His servants.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "കലാശിച്ചു കഠോര പോർ കത്താവു താൻ ജയാളിയായ്",
+        "മശിഹായ്ക്കു സ്തുതി പാടിൻ"
+      ],
+      "why": "Christ is praised as Lord and Messiah",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "നീ ഏറ്റതായ് അടികളാൽ നിന്നടിയാർ സ്വതന്ത്രരായ്"
+      ],
+      "why": "His stripes set His servants free",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "കലാശിച്ചു കഠോര പോർ കത്താവു താൻ ജയാളിയായ്",
+        "മരണസേനകളെല്ലാം മന്നന്റെ മുൻപിൽ നിന്നോടി",
+        "പാതാള വായ് അടച്ചു താൻ"
+      ],
+      "why": "Christ is victor; death's armies flee before Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഉയിർത്തു താൻ മൂന്നാം ദിനം"
+      ],
+      "why": "States He rose on the third day",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഉയിർത്തു താൻ മൂന്നാം ദിനം ഉന്നതനായ് വാണീടുന്നു"
+      ],
+      "why": "Says He reigns exalted",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർലോക വാതിൽ തുറന്നു",
+        "നിൻ മുമ്പിലെന്നും പാടീടും"
+      ],
+      "why": "Heaven's door opened; servants sing before Him always",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

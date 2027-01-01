@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "textHash": "fc02c8abce048610101df46b7b8df89b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God will protect and provide for His people at all times, through danger, weariness and testing.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ദൈവം കാത്തീടുമേ നിങ്ങളെ",
+        "തന്‍ ചിറകിന്‍ കീഴെ സൂക്ഷിക്കും"
+      ],
+      "why": "God faithfully cares for and shelters people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "കാത്തീടും എന്നെന്നും",
+        "പേടിച്ചീടേണ്ടൊട്ടും"
+      ],
+      "why": "Promise of being kept always gives confidence without fear.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "ശോധന ഒട്ടേറെ വന്നാലും",
+        "ഘോരമാം ആപത്തിന്‍ വേളയില്‍",
+        "യാചനകളെല്ലാം നല്‍കി താന്‍"
+      ],
+      "why": "Trials and dangers come, and God sustains through them.",
+      "otherReading": "Granting all requests could sound like a guarantee of whatever is asked."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

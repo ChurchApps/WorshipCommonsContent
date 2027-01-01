@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "1f906326ba29aad235109b6ea600da6d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All peoples everywhere are called to praise the merciful Creator and Redeemer and proclaim His salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Eternal are Thy mercies, Lord;"
+      ],
+      "why": "God's mercy is stated to be eternal",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Let the Creator’s praise arise;"
+      ],
+      "why": "Names God as Creator",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Let the Redeemer’s name be sung,",
+        "And shout for joy the Savior’s name."
+      ],
+      "why": "Redeemer praised alongside the Creator; Jesus not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The great salvation loud proclaim,",
+        "Through every land, by every tongue."
+      ],
+      "why": "Salvation to be proclaimed in every land",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Eternal truth attends Thy Word."
+      ],
+      "why": "God's Word carries eternal truth",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

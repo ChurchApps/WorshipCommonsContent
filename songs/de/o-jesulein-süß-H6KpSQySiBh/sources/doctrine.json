@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "6e8ec02b8288a20cb5a0edc3ec3d3ce6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The sweet child Jesus came from heaven, became human, stilled the Father's wrath and paid our guilt.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bist kommen aus dem Himmelreich",
+        "Uns armen Menschen worden gleich"
+      ],
+      "why": "He came from heaven and became like us",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Des Vaters Zorn hast Du gestillt",
+        "Du zählst für uns all uns’re Schuld"
+      ],
+      "why": "Christ stills the Father's wrath and pays our debt",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Du zählst für uns all uns’re Schuld",
+        "Und schaffst uns Deines Vaters Huld"
+      ],
+      "why": "Christ deals with guilt, though the cross is not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Du bist der Lieb’ ein Ebenbild",
+        "Und schaffst uns Deines Vaters Huld"
+      ],
+      "why": "Jesus is the image of love; the Father shows favour",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Du zählst für uns all uns’re Schuld"
+      ],
+      "why": "All our guilt needed paying by another",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Und schaffst uns Deines Vaters Huld"
+      ],
+      "why": "The Father's favour is obtained for us by Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Zünd an ins uns der Liebe Flamm",
+        "Dass wir Dich lieben allsusamm"
+      ],
+      "why": "Asks Christ to kindle love in believers",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Des Vaters Will’n hast Du erfüllt"
+      ],
+      "why": "Distinguishes the Father from the Son who came from heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "textHash": "ba60fb6f2a0d394bb5e9b3a6420f44f3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God alone is worshipped, and only through Christ's death and the Spirit do we have life, freedom and peace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sólo a ti, Dios y Señor",
+        "Sólo a Cristo, nuestra Luz",
+        "Un Espíritu, no más"
+      ],
+      "why": "Stanzas honour God, Christ and one Spirit together.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que sólo en tu gran poder",
+        "Por Jesús, fuente de amor"
+      ],
+      "why": "God is powerful; Jesus is a lasting source of love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sólo tú, oh Creador"
+      ],
+      "why": "Addresses God as Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sólo a Cristo, nuestra Luz",
+        "Por su muerte en la cruz"
+      ],
+      "why": "Christ is the exclusive light and truly died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Por su muerte en la cruz"
+      ],
+      "why": "Christ's death gives life to believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sólo él nos libertó",
+        "De la muerte, de la muerte"
+      ],
+      "why": "Christ freed us from death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Un Espíritu, no más",
+        "Nos gobierna, nos gobierna",
+        "El es fuego celestial"
+      ],
+      "why": "The Spirit governs believers and kindles love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sólo él nos libertó",
+        "Sólo a Cristo, nuestra Luz"
+      ],
+      "why": "Deliverance and favour come only through Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Disfrutamos tu favor",
+        "Por Jesús, fuente de amor"
+      ],
+      "why": "God's favour is received only through Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Revivimos, revivimos"
+      ],
+      "why": "Believers come alive through Christ's death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nos libraste del furor",
+        "Paz eterna, paz eterna"
+      ],
+      "why": "Believers speak of deliverance as already theirs.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Sólo a ti, Dios y Señor",
+        "Sólo a Cristo, nuestra Luz"
+      ],
+      "why": "Exclusive worship and approach lean this way.",
+      "otherReading": "May concern worship only, not saints' intercession."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Paz eterna, paz eterna"
+      ],
+      "why": "God gives eternal peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nos libraste del furor",
+        "Del infierno, del infierno"
+      ],
+      "why": "Hell is a real danger from which God delivers.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

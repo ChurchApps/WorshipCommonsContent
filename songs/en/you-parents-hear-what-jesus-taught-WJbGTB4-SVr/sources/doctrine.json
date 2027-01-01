@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "textHash": "573723f8a740be636dee08703b429f24",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Urges parents to obey Jesus by bringing their children to Him and teaching them His truth in church and school.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "in his care, All in your family well shall fare"
+      ],
+      "why": "Christ's care can be trusted with children",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "hear what Jesus taught",
+        "Obey your Lord and let his truth"
+      ],
+      "why": "Jesus' recorded teaching is truth to be obeyed",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Obey your Lord and let his truth"
+      ],
+      "why": "Calls parents to obey and teach",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All in your family well shall fare"
+      ],
+      "why": "Families entrusted to Christ are in His care",
+      "otherReading": "Could promise that faithful parents' families will always prosper"
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "That they in church and"
+      ],
+      "why": "Children are to belong within the church",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "learn their Savior's praise to tell"
+      ],
+      "why": "Children are taught Christ and tell His praise",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-who/infants-too",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Permitting them to come to me",
+        "To Christ your"
+      ],
+      "why": "Bringing little ones to Christ; baptism never mentioned",
+      "otherReading": "May mean only teaching and prayer, not baptism"
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "For if you love them as you ought"
+      ],
+      "why": "Parents ought to love their children",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "All in your family well shall fare",
+      "note": "Promises family wellbeing when children are entrusted to Christ"
+    }
+  ]
+}

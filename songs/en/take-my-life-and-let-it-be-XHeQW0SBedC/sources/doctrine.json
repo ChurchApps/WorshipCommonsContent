@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "74e2dcb1a9668ad83c032d10f79cecaf",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer offers every part of life, body, wealth, mind, will and heart to God's service.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "let them move at the impulse of Thy"
+      ],
+      "why": "God's love moves the believer",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "it shall be Thy royal throne"
+      ],
+      "why": "The Lord rules as King in the heart",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "let them be filled with messages from Thee"
+      ],
+      "why": "Lips carry God's messages",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Take my life and let it be consecrated, Lord, to thee",
+        "Take my will, and make it Thine"
+      ],
+      "why": "Whole life consecrated to God",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

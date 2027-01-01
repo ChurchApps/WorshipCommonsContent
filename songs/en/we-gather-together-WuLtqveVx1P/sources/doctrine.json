@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "b46c5d33fc5da26241a3963ab0af774d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Thanks God for guiding, defending and disciplining his people and asks for continued protection and freedom.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "he forgets not his own",
+        "maintaining His kingdom divine",
+        "Thou Leader triumphant"
+      ],
+      "why": "God is faithful, sovereign and triumphant.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "sing praises to his name, he forgets not his own"
+      ],
+      "why": "God remembers those who belong to him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "he chastens and hastens his will to make known"
+      ],
+      "why": "God disciplines his people to show his will.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Beside us to guide us, our God with us",
+        "the wicked oppressing now cease from distressing"
+      ],
+      "why": "God stands beside his people under oppression.",
+      "otherReading": "\"Escape tribulation\" could suggest believers are spared trouble."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Let Thy congregation escape tribulation",
+        "We gather together to ask the Lord's blessing"
+      ],
+      "why": "The gathered congregation belongs to God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

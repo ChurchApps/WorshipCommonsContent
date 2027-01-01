@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "scorer": "singability 2",
+  "melodySha256": "b0320d8f846490f010abce253a2e5e5d08eebf61e1ee0e167b44826db93da8ce",
+  "score": 39.2,
+  "label": "challenging",
+  "hardestPart": "rhythm surprise",
+  "percentiles": {
+    "range": 71,
+    "movement": 44,
+    "melodySurprise": 73,
+    "rhythmSurprise": 100
+  },
+  "lowest": "A3",
+  "highest": "B4",
+  "rangeSemitones": 14,
+  "key": "D",
+  "suggestedKey": "D",
+  "reliability": "low",
+  "reliabilityNote": "modern style; the scorer had no modern songs to compare with"
+}

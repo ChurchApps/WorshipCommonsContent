@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "2f7ee550b2306c8c152b6eb8512729e0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer trusts a kindly Light for guidance one step at a time through darkness.",
+  "warnings": [
+    "Unclear who this is about. Addressed only as \"kindly Light\"; God is not named."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lead, kindly Light, amid the encircling gloom"
+      ],
+      "why": "The guide is kind and trustworthy",
+      "otherReading": "Light is not identified as God"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Keep thou my feet"
+      ],
+      "why": "Asks to be kept on the right path",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lead, kindly Light, amid the encircling gloom",
+        "one step enough for me"
+      ],
+      "why": "Guidance is given within darkness",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I am far from home"
+      ],
+      "why": "Home may mean heaven",
+      "otherReading": "Home may simply mean safety or belonging"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "textHash": "e3a9c985635b2815970e5e46e5037e45",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "On the holy night God himself was revealed as a baby, Jesus the Saviour, born to save us.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ç’dashuri! Zoti vetë",
+        "Plot hare për të na shpëtuar"
+      ],
+      "why": "God's own coming to save is hailed as love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ç’dashuri! Zoti vetë",
+        "Si një foshnjë na u zbulua",
+        "Ja, Jezusi u lind"
+      ],
+      "why": "The Lord himself was revealed as a baby, Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Plot hare për të na shpëtuar"
+      ],
+      "why": "He came to save us, so we need saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Vetëm Jozefi edhe Maria",
+        "Janë të zgjuar me të shenjtin fëmijë"
+      ],
+      "why": "Mary watches with the holy child; virginity is not stated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

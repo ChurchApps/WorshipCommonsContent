@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "textHash": "9902cb9b67c4b50895b59e42948895a4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Sweet prayer lifts the heart from worldly influence to the tender heavenly Father.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "al tierno Padre celestial"
+      ],
+      "why": "The Father is tender.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "de toda influencia mundanal",
+        "elevas tú mi corazón"
+      ],
+      "why": "Prayer draws the heart away from worldly influence.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

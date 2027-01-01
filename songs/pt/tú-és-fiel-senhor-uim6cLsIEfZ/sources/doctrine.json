@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "da4f42126510c4d894a3a912e4353b0b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God the heavenly Father is unchangingly faithful, creates all, sustains, forgives and guides his children.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu és fiel, Senhor, meu Pai celeste",
+        "Nunca mudaste: Tu nunca faltaste",
+        "Tua mercê me sustenta e me guarda"
+      ],
+      "why": "God is faithful, unchanging and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tudo criaste na terra e nos ares"
+      ],
+      "why": "God created everything.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Pleno perdão Tu dás: paz, segurança"
+      ],
+      "why": "Pardon is something God gives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pleno poder aos Teus filhos darás",
+        "Tu és fiel, Senhor, meu Pai celeste"
+      ],
+      "why": "Believers are God's children with him as Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pleno perdão Tu dás: paz, segurança"
+      ],
+      "why": "God forgives fully; turning is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pleno perdão Tu dás: paz, segurança",
+        "Desfrutarei do Teu rico favor"
+      ],
+      "why": "The singer has pardon, security and a sure hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tua mercê me sustenta e me guarda",
+        "Cada momento me guias, Senhor"
+      ],
+      "why": "God sustains and guides daily; suffering is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "E, no porvir, oh! que doce esperança"
+      ],
+      "why": "A sweet hope of God's favour in the time to come.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

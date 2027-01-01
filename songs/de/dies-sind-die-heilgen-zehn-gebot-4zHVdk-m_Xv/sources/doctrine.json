@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "textHash": "0c66ae94156926cd19795d5baee9d0ce",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Teaches the Ten Commandments as God's law, showing sin and right living, with Christ the Mediator as our only help.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ich bin allein dein Gott der Herr",
+        "Verdienen doch eitel Zorn"
+      ],
+      "why": "The one Lord gives law and is angry at sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Das helf’ uns der Herr Jesus Christ"
+      ],
+      "why": "Jesus is called Lord and asked for help",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Der unser Mittler worden ist"
+      ],
+      "why": "Christ mediates for us; ascension not mentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Der unser Mittler worden ist",
+        "Es ist mit unserm Thun verlor’n"
+      ],
+      "why": "Our deeds fail; Christ is the mediator",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dass du dein Suend’, o Menschenkind",
+        "Verdienen doch eitel Zorn"
+      ],
+      "why": "People sin and deserve only wrath",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Es ist mit unserm Thun verlor’n",
+        "Der unser Mittler worden ist"
+      ],
+      "why": "Our doing cannot save; help comes from Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Es ist mit unserm Thun verlor’n",
+        "Verdienen doch eitel Zorn"
+      ],
+      "why": "Our works earn only wrath",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dass du dein Suend’, o Menschenkind",
+        "Erkennen sollt, und lernen wohl"
+      ],
+      "why": "The commandments call people to recognise their sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wie man für Gott leben soll",
+        "Das Gott sein Werk in dir hab’",
+        "Das helf’ uns der Herr Jesus Christ"
+      ],
+      "why": "Calls for obedient living with Christ's help",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Die uns gab unser Herre Gott",
+        "Ohn’ was Gott selbst red’t und thut"
+      ],
+      "why": "The commandments are given by God Himself",
+      "otherReading": ""
+    },
+    {
+      "claim": "day/seventh",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Du sollt heil’gen den siebent’ Tag"
+      ],
+      "why": "Repeats the Sabbath commandment wording",
+      "otherReading": "Probably a general call to rest and let God work"
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und auch dem Feind thun das Gut’",
+        "Du solt aufthun dein’ milde Hand",
+        "Sein’ Unschuld sollt auch retten du"
+      ],
+      "why": "Do good to enemies, the poor and neighbours",
+      "otherReading": ""
+    },
+    {
+      "claim": "marriage/man-woman",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dein’ Eh’ sollt du bewahren rein",
+        "Du sollt dein’s Nächsten Weib und Haus"
+      ],
+      "why": "Marriage kept pure, assuming husband and wife",
+      "otherReading": "Concerns faithfulness, not who may marry"
+    },
+    {
+      "claim": "peace/nonviolence",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Du sollt nicht tödten zorniglich",
+        "Nicht hassen noch selbst raechen dich"
+      ],
+      "why": "Forbids angry killing and personal revenge",
+      "otherReading": "Personal conduct only; does not address war"
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Erkennen sollt, und lernen wohl",
+      "note": "The law reveals sin and guides life"
+    }
+  ]
+}

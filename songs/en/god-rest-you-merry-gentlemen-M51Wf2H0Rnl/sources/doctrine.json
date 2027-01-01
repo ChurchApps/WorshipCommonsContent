@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "2779146daabb87cb70d6eb82fb1b4d06",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ was born to save straying people from Satan's power.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "to save us all from Satan's power"
+      ],
+      "why": "Satan holds power from which Christ rescues",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "remember Christ our Savior was born on Christmas Day"
+      ],
+      "why": "Christ the Savior was born as a human",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "to save us all from Satan's power when we were gone astray"
+      ],
+      "why": "All had gone astray and needed saving",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "remember Christ our Savior",
+        "to save us all from Satan's power"
+      ],
+      "why": "Salvation is Christ's rescue, though faith is unmentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "to save us all from Satan's power"
+      ],
+      "why": "Christ came to save \"us all\"",
+      "otherReading": "\"Us all\" may mean only believers"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

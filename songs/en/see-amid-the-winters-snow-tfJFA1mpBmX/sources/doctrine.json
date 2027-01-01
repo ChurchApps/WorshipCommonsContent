@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "4fcf739a6aa211c31471aa7a5dc38a9a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The child in the manger is the Creator and promised Lamb, who came down in love to bring redemption.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "What a tender love was Thine"
+      ],
+      "why": "Praises the tender love that brought him down.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He Who built the starry skies"
+      ],
+      "why": "The child in the manger made the heavens.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sacred Infant, all divine",
+        "Lo, within a manger lies He Who built the starry skies"
+      ],
+      "why": "A true infant who is fully divine.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "See, the gentle Lamb appears",
+        "Hail redemption's happy dawn"
+      ],
+      "why": "Lamb and redemption point to his sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Down to such a world as this",
+        "Told us of the Savior's birth"
+      ],
+      "why": "The world is lowly and needs a Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sing through all Jerusalem: Christ is born in Bethlehem"
+      ],
+      "why": "Calls for Christ's birth to be announced widely.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

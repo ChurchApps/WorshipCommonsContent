@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "007901fc8e70b548b5e6bc63630845d9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A straying believer asks God to forgive, refine and guide them through his Word until only Jesus remains.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I know that it grieves You, as Father to son",
+        "It's not that You haven't provided the way"
+      ],
+      "why": "God is a caring Father, grieved by sin and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Turn Your light on my soul, search and try me today"
+      ],
+      "why": "God works within, but the Spirit is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "But more times than I count, I go off on my own",
+        "clear each sin that You see"
+      ],
+      "why": "Singer confesses repeated sin and need of cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And I find my heart going astray"
+      ],
+      "why": "The heart itself is prone to wander.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I know that it grieves You, as Father to son"
+      ],
+      "why": "Relates to God as child to Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Turn my heart to Your own, clear each sin that You see",
+        "But more times than I count, I go off on my own"
+      ],
+      "why": "Confesses straying and asks to be turned and cleared.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O God, open my heart, help my will to let go",
+        "Help my staggering faith to believe!"
+      ],
+      "why": "God's help precedes the will's yielding and believing.",
+      "otherReading": "God alone opens the heart and gives faith."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Seeking daily to follow Your Way",
+        "Burn away all the dross I've collected in vain"
+      ],
+      "why": "Prays for daily obedience and refinement by God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Til Jesus is all that is left of me"
+      ],
+      "why": "Could lean toward complete purification.",
+      "otherReading": "Ordinary lifelong growth in Christlikeness."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thy Word is a Lamp and a Light for my path",
+        "Thy Word I have hidden, dear Lord, in my heart"
+      ],
+      "why": "Scripture is God's own word and guide.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

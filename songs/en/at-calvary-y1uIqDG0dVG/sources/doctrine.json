@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "textHash": "fbc8bb906642e71e1e5b4184e8465ff8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "After years of proud indifference, the singer found free grace and pardon through Christ's death at Calvary.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mercy there was great, and grace was free"
+      ],
+      "why": "God's mercy is great.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "caring not my Lord was crucified"
+      ],
+      "why": "Calls the crucified one Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "knowing not it was for me he died",
+        "pardon there was multiplied to me"
+      ],
+      "why": "His death for me brings pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Years I spent in vanity and pride",
+        "there my burdened soul found liberty"
+      ],
+      "why": "The singer was sinful and needed pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mercy there was great, and grace was free"
+      ],
+      "why": "Grace is a free gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "there my burdened soul found liberty"
+      ],
+      "why": "Describes a changed, freed life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Years I spent in vanity and pride",
+        "pardon there was multiplied to me"
+      ],
+      "why": "Admits past sin and receives forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "pardon there was multiplied to me"
+      ],
+      "why": "Speaks confidently of having been pardoned.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

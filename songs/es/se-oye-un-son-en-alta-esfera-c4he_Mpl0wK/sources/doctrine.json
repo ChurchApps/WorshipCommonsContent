@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "textHash": "9bc529bc17f5951ff3f0a3c009bbe8c9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels and people praise the incarnate Word, who left His majesty to save sinners and give life by His death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Y buscarnos te has dignado",
+        "Gloria al Santo de Israel"
+      ],
+      "why": "The Holy One graciously seeks us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gloria al Verbo encarnado",
+        "En humanidad velado",
+        "Cuyo nombre es Emanuel"
+      ],
+      "why": "The eternal Word and Lord became flesh.",
+      "otherReading": "\"Veiled in humanity\" could suggest only an appearance of being human."
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A salvar los pecadores",
+        "Para darnos el vivir",
+        "A la muerte quieres ir"
+      ],
+      "why": "He goes to death to give life to sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A salvar los pecadores",
+        "Tú nos traes vida y luz"
+      ],
+      "why": "Christ is the Saviour; exclusivity is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A salvar los pecadores"
+      ],
+      "why": "Sinners needed saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Y buscarnos te has dignado",
+        "Para darnos el vivir"
+      ],
+      "why": "Life is His gift to those He sought.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Gloria al Santo de Israel",
+        "El Ungido celestial"
+      ],
+      "why": "Christ is Israel's Holy One and Messiah.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

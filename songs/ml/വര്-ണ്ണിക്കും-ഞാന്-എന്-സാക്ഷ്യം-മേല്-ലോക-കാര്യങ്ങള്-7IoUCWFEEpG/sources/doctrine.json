@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "66e65878e1bbeb00edb56e7e39c883c7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer loves to tell the story of Jesus's glory and love, especially to those who have not heard it.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "യേശുവിന്‍ വന്‍ മഹത്വം- തന്‍ സ്നേഹ വാത്സല്ല്യം"
+      ],
+      "why": "Celebrates Jesus's great glory and tender love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷയരുളും വാര്‍ത്ത നല്‍ ദൈവ വചനം"
+      ],
+      "why": "The saving message is called God's word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഞാന്‍ വര്‍ണ്ണിക്കുമെന്‍സാക്ഷ്യം ഹാ കേട്ടിടാത്തോര്‍ക്കായ്",
+        "വര്‍ണ്ണിക്ക മാത്രം ലക്‌ഷ്യം യേശുവിന്‍ സ്നേഹത്തെ"
+      ],
+      "why": "Tells the story for those who have not heard.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "മഹത്വദര്‍ശനത്തില്‍ ഞാന്‍ പാടും നല്‍ ഗാനം",
+        "സ്വര്‍ ഗ്ഗേ അതെന്റെ ലക്‌ഷ്യം"
+      ],
+      "why": "Expects to sing in the vision of glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

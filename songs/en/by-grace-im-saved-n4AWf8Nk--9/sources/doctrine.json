@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "textHash": "534278bb03aa499deaa6329b6f2388d4",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Salvation is entirely by God's free grace through Christ's death, with no place for works or merit.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Has ever God a falsehood taught?",
+        "As long as God is true endures"
+      ],
+      "why": "God is true and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "By grace His Son, on earth appearing, Vouchsafed beneath thy woe to bend"
+      ],
+      "why": "God's Son came to earth under human woe.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That He by death redeems our race"
+      ],
+      "why": "His death redeems.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "What all our faith must rest upon",
+        "Is grace, free grace through His dear Son"
+      ],
+      "why": "All faith must rest on grace through Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When sin rolls sorrows o'er thy breast",
+        "That He by death redeems our race",
+        "Hadst thou, damnation justly fearing, Done aught to render Him thy friend"
+      ],
+      "why": "Sin burdens people and the race needs redeeming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "By grace! our works are all rejected, All claims of merit pass for naught",
+        "And we are saved alone by grace"
+      ],
+      "why": "Works and merit are excluded from salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "All claims of merit pass for naught",
+        "our works are all rejected"
+      ],
+      "why": "Rejects salvation by merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Done aught to render Him thy friend?",
+        "Was't not that He thy welfare sought",
+        "but by grace deliv'rance wrought"
+      ],
+      "why": "Nothing we did moved God; he acted first.",
+      "otherReading": "May deny merit only, not a grace-enabled response."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That He by death redeems our race"
+      ],
+      "why": "Redemption is for the human race.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "By grace there is a crown for thee",
+        "Why tremblest thou with terror groundless?",
+        "this ground of our salvation As long as God is true endures"
+      ],
+      "why": "Believers need not fear for their salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When Satan threats with pride o'erweening"
+      ],
+      "why": "Satan threatens the believer, and grace answers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "What saints have penned by inspiration",
+        "Has ever God a falsehood taught"
+      ],
+      "why": "Scripture's writers were inspired.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By grace there is a crown for thee"
+      ],
+      "why": "The crown pictures eternal reward.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hadst thou, damnation justly fearing"
+      ],
+      "why": "Damnation is real and deserved.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}
