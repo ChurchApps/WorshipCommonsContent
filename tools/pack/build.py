@@ -229,6 +229,9 @@ def check_click(pack_dir: Path, bpm: float) -> None:
         raise RuntimeError(problem)
 
 
+HUMAN_SCORES = ("score.musicxml", "score.xml", "score.mxl", "sheetPdf.musicxml", "sheetPdf.xml", "sheetPdf.mxl", "tune.abc")
+
+
 def build(pkg: Path, song: dict, master: Path, force: bool = False, fmt: str = "ogg") -> str:
     out = pkg / "output" / "audio"
     inputs = [master, pkg / "song.json", pkg / "sources" / "manifest.json", *TOOL_FILES]
@@ -267,7 +270,8 @@ def build(pkg: Path, song: dict, master: Path, force: bool = False, fmt: str = "
     # A granted mix always yields a generated score unless a human score already
     # lives in sources/. Sketch MIDI/MusicXML/lead-sheet go in output/composition/.
     # a transcribed tune.abc is a human score too: generate.mjs owns output/composition/score.musicxml then
-    human_score = next((p for p in (pkg / "sources" / "score.musicxml", pkg / "sources" / "tune.abc") if p.exists()),
+    # and so is a MusicXML upload under another name (tools/lib.mjs UPLOADED_SCORES), unpacked there by generate.mjs
+    human_score = next((p for p in (pkg / "sources" / n for n in HUMAN_SCORES) if p.exists()),
                        pkg / "sources" / "score.musicxml")
     comp = pkg / "output" / "composition"
     lyrics = pkg / "sources" / "lyrics.chordpro"
