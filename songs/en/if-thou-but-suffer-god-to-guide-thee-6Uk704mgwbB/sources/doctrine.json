@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "textHash": "0290ad16fa4c75e3acbe7a353523678b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Those who trust God's unchanging love are strengthened and carried through evil days.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "who trusts in God's unchanging love"
+      ],
+      "why": "States God's love is unchanging.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "who trusts in God's unchanging love builds on the rock"
+      ],
+      "why": "Trust is the foundation, though salvation is not discussed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "If thou but suffer God to guide thee"
+      ],
+      "why": "One allows God to guide.",
+      "otherReading": "Addresses trust in providence, not conversion."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "builds on the rock that naught can move"
+      ],
+      "why": "Trust rests on an immovable foundation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "If thou but suffer God to guide thee and hope in him through all thy ways"
+      ],
+      "why": "Calls for life under God's guidance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "he'll give thee strength, whate'er betide thee",
+        "bear thee through the evil days"
+      ],
+      "why": "God sustains through evil days.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

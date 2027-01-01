@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "textHash": "cb04f9918c77c86bb466628ee0ff5cd2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer that the Lord Jesus stay with His people in grace, word, light, blessing, protection and faithfulness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bei uns, mein Herr und Gott",
+        "Bei uns, Herr Jesu Christ"
+      ],
+      "why": "Jesus is addressed as Lord and God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ach bleib mit deiner Treue",
+        "Ach bleib mit deiner Gnade"
+      ],
+      "why": "The Lord is gracious and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Des bösen Feindes List",
+        "Daß uns der Feind nicht trutze"
+      ],
+      "why": "The evil foe attacks; Christ protects.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ach bleib mit deinem Schutze",
+        "Hilf uns aus aller Not"
+      ],
+      "why": "Seeks Christ's presence and help in trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Beständigkeit verleihe",
+        "Noch fäll’ die böse Welt"
+      ],
+      "why": "Asks Christ for perseverance against the world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sei Güt’ und Heil beschert",
+        "Bei uns, Erlöser wert"
+      ],
+      "why": "Salvation is bestowed by the Redeemer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ach bleib mit deinem Worte",
+        "Dein’ Wahrheit uns umschanze"
+      ],
+      "why": "Christ's word and truth bring salvation and guard from error.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Daß uns beid’ hier und dorte"
+      ],
+      "why": "Salvation is sought here and hereafter.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

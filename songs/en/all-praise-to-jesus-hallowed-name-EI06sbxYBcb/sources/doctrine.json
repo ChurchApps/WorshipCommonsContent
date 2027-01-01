@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "b51db420b40ff58a2b903b6ea5d0aea1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The eternal Son of God became a true human baby of the virgin Mary to make us heirs of His kingdom.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Th'Eternal Father's only Son",
+        "The Father's Son, God ever-blest"
+      ],
+      "why": "Father and divine Son are distinct; the Spirit is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "now the everlasting Good",
+        "by His might upholdeth all"
+      ],
+      "why": "Calls Him everlasting Good and mighty upholder.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who of virgin pure became True man for us",
+        "The Father's Son, God ever-blest",
+        "Disguised in our poor flesh and blood"
+      ],
+      "why": "States true deity, true manhood and virgin birth.",
+      "otherReading": "\"Disguised\" alone could suggest only seeming human, but \"True man\" excludes it."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "maketh us the sons of light",
+        "makes us in his kingdom heirs"
+      ],
+      "why": "Christ makes people sons and heirs.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He leads us from this vale of tears"
+      ],
+      "why": "Life is sorrowful and Christ leads us through it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who of virgin pure became",
+        "Yonder lies in Mary's lap"
+      ],
+      "why": "Names Mary as Jesus' pure virgin mother.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "He leads us from this vale of tears",
+        "makes us in his kingdom heirs"
+      ],
+      "why": "Led out of this world to inherit His kingdom.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

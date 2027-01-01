@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "d22dbb246554773b9d46021a34967aed",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus stands ready, with pity, love and power, to save needy sinners who come.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "full of pity, love, and power"
+      ],
+      "why": "Jesus is described as compassionate, loving and powerful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus ready stands to save you, full of pity, love, and power"
+      ],
+      "why": "Jesus has divine saving power; deity is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Come, ye sinners, poor and needy, weak and wounded, sick and sore"
+      ],
+      "why": "Sinners are needy and need saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Come, ye sinners, poor and needy",
+        "Jesus ready stands to save you"
+      ],
+      "why": "Salvation is Jesus' work for people with nothing to offer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come, ye sinners, poor and needy"
+      ],
+      "why": "Sinners are called to come to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come, ye sinners, poor and needy",
+        "Jesus ready stands to save you"
+      ],
+      "why": "An open invitation calls for a response to Jesus' readiness.",
+      "otherReading": "An invitation alone does not settle how people become able to come."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "textHash": "de82b3007dfb3f27c358d19e0eac3528",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Holy Spirit, God the Creator, is asked to fill, comfort, purify, strengthen and protect believers.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Come, God Creator, Holy Ghost",
+        "The Father's Word Thou sendest swift"
+      ],
+      "why": "The Spirit is God, distinguished from the Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sweet gift of God most high above",
+        "And strengthen us with Thy might"
+      ],
+      "why": "God is most high and mighty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Come, God Creator, Holy Ghost",
+        "Thy creatures make pure again"
+      ],
+      "why": "The Spirit is called Creator of His creatures.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For Comforter Thy name we call",
+        "Our minds illumine and refresh",
+        "And strengthen us with Thy might"
+      ],
+      "why": "The Spirit comforts, enlightens and strengthens.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thy creatures make pure again",
+        "Thou know'st the weakness of our flesh"
+      ],
+      "why": "People are impure and weak, needing God's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thou know'st the weakness of our flesh"
+      ],
+      "why": "Weak flesh leans toward fallen nature.",
+      "otherReading": "Ordinary human frailty."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Drive far from us our wily foe"
+      ],
+      "why": "Asks God to drive away the enemy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That in Thy footsteps we may go",
+        "And shun the dark ways of sin"
+      ],
+      "why": "Believers are to follow God and avoid sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The Father's Word Thou sendest swift On tongues of fire to each land"
+      ],
+      "why": "The Spirit sends God's Word to every land.",
+      "otherReading": ""
+    },
+    {
+      "claim": "spirit/continue",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thou with Thy wondrous sev'nfold gifts"
+      ],
+      "why": "Mentions the Spirit's gifts without naming tongues or healing.",
+      "otherReading": "The sevenfold gifts of wisdom and the like."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

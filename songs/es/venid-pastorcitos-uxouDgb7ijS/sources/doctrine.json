@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "f30abf76336264b34aa48a30ab1a6169",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Shepherds are called to hurry to Bethlehem and sing to the child, who gives an example of humility.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vinieron al Niño adorar",
+        "Un himno de amor y de gloria"
+      ],
+      "why": "The child is adored",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Que ejemplo nos da de humildad"
+      ],
+      "why": "Christ is an example of humility to follow",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

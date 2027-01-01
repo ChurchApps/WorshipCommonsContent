@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "8cedac4e76b16a6a292e22f0bbd19f9b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ gave His life and blood to redeem sinners, and asks for their wholehearted devotion in return.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർഗ്ഗത്തിൽ നിന്നു ഞാൻ സൗജന്യ രക്ഷയും സ്നേഹം മോചനവും സർവ്വ വരങ്ങളും"
+      ],
+      "why": "Christ brings love and every gift",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "വിട്ടെൻ പിതൃഗ്രഹം, തേജ്ജസ്സൊത്താസനം",
+        "ധാത്രിയിൽ അലഞ്ഞു ദുഃഖിച്ചും തനിച്ചും"
+      ],
+      "why": "Left His Father's house and throne to suffer on earth",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "എന്‍ ജീവന്‍ ഞാന്‍ തന്നു, എന്‍ രക്തം ചൊരിഞ്ഞു",
+        "നിന്നെ വീണ്ടെടുപ്പാൻ, നീ എന്നും ജീവിപ്പാൻ"
+      ],
+      "why": "Blood shed and life given to redeem",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നാവാൽ അവർണ്ണ്യമാം നാശം ഒഴിഞ്ഞിതേ",
+        "പാടേറെ ഞാൻ പെട്ടു-പാപി എന്തേറ്റു നീ?"
+      ],
+      "why": "Hearer is a sinner rescued from ruin",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സ്വർഗ്ഗത്തിൽ നിന്നു ഞാൻ സൗജന്യ രക്ഷയും",
+        "സ്നേഹം മോചനവും സർവ്വ വരങ്ങളും"
+      ],
+      "why": "Salvation is called free and brought by Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "നിന്നായുസ്സെനിക്കായ് നീ പ്രതിഷ്ഠിക്കിന്നേ",
+        "ലോകവും വെറുക്ക മോദിക്ക താപത്തിൽ",
+        "സർവ്വവും വെറുത്തു-രക്ഷകൻ കൂടെ വാ."
+      ],
+      "why": "Calls hearer to dedicate life and follow the Saviour",
+      "otherReading": "Devotion could sound like repayment for salvation"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ലോകവും വെറുക്ക മോദിക്ക താപത്തിൽ"
+      ],
+      "why": "Rejoicing in affliction is expected of followers",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "നിന്നെ വീണ്ടെടുപ്പാൻ, നീ എന്നും ജീവിപ്പാൻ"
+      ],
+      "why": "Redeemed so that the hearer may live for ever",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നാവാൽ അവർണ്ണ്യമാം നാശം ഒഴിഞ്ഞിതേ"
+      ],
+      "why": "Unspeakable destruction averted suggests final loss",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

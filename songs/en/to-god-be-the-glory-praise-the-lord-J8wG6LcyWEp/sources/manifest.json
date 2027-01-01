@@ -11,6 +11,16 @@
       "note": "Catalog audit notes and judgments; not a citable source"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "ce3bcdb81a85cd9f47d4deb2947f040542d85975f1d190d86b917296fabd627c",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "grants/cmpilato-public-domain.txt",
       "url": "https://github.com/cmpilato/worship-music/blob/b09635b8887afab8a01936d22ddb1e9341f7b654/To_God_Be_the_Glory_Praise_the_Lord/README.md",
       "acquired": "2026-09-16",
@@ -57,6 +67,16 @@
       "original": false,
       "submittedBy": null,
       "note": "Existing catalog copy"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "559896762de24818669ee1ee4db0ab0eda6e5e86b19cd74a2bf6050702928054",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "tune.abc",

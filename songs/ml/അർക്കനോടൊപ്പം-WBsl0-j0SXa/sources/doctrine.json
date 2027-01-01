@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "textHash": "f8206def00d9a968a1a0f922ddedc22c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A morning hymn calling the soul to wake, praise the triune God, live sincerely and be ready for the last day.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "താത സുതാത്മനു സ്തോത്രം!"
+      ],
+      "why": "One doxology praises Father, Son and Spirit together.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "താൻ അറിയും നിൻ ചിന്തയും",
+        "ഉന്നത സ്തോത്രം രാജനു!",
+        "രാവിലെ തന്ന ശാന്തിക്കും"
+      ],
+      "why": "God is the all-knowing King who guards and gives peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സർവ്വ സൃഷ്ടിയും പാ-ട-ട്ടെ"
+      ],
+      "why": "All creation is called to praise the giver of gifts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "താത സുതാത്മനു സ്തോത്രം!"
+      ],
+      "why": "The Son receives praise alongside the Father and Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നിൻ വരവിൽ ഞാനു-യി-ർക്കുമ്പോൾ",
+        "അന്ത്യദിനം അടുത്താകാം"
+      ],
+      "why": "Singer expects to rise at the Lord's coming; last day near.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ആത്മവരങ്ങൾ പാലിക്ക"
+      ],
+      "why": "Mentions spiritual gifts to be kept and used.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "മഞ്ഞുപോൽ നീക്ക പാപത്തെ"
+      ],
+      "why": "Singer has sin that God must remove.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "എൻ പ്രതിജ്ഞ പുതുക്കുന്നു",
+        "മഞ്ഞുപോൽ നീക്ക പാപത്തെ"
+      ],
+      "why": "Renews vows and asks God to take sin away.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "വാഴ്ത്തുവോർ മദ്ധ്യേ ഞാനില്ലെങ്കിൽ",
+        "നിന്നെ ഞാൻ കാ-ണുന്നില്ലെങ്കിൽ"
+      ],
+      "why": "Singer contemplates possibly missing the Lord's presence.",
+      "otherReading": "May be only a devout expression of longing, not a doctrine of falling."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നിൻ ഇഷ്ടം എന്നിൽ പാലിക്ക",
+        "നീ നിയന്ത്രിക്കണ-മിന്നെന്നെ",
+        "വാക്കുകളിൽ ആത്മാർത്ഥതയും"
+      ],
+      "why": "Asks God to direct will, work and words for His glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നീ വസിക്കുന്ന ഇടം സ്വർഗ്ഗം",
+        "ചാവിൽ നിന്നും ഞാൻ ഉണരുമ്പോൾ"
+      ],
+      "why": "Hopes to wake from death and see God; heaven is His presence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നരകമല്ലോ നീ ഇല്ലെങ്കിൽ",
+        "ഖേദം എനിക്കു എന്നെന്നും"
+      ],
+      "why": "Absence of God is hell, and missing Him brings everlasting sorrow.",
+      "otherReading": "Hell may be only a figure for feeling God's absence."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

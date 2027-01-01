@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "textHash": "02add106a4cdfa195f0d2d88c3a628c4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Creator made people in his image, pardons them and prepares a heavenly home they freely choose.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "God bestows wondrous gifts",
+        "In the palm of His hand"
+      ],
+      "why": "God is generous and sovereign over the world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "All remind us of our Maker",
+        "Is Creator of all!"
+      ],
+      "why": "States God created all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/image",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In His image made",
+        "In the heart of every man"
+      ],
+      "why": "People are made in God's image.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By His pardon saved"
+      ],
+      "why": "Needing pardon implies sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By His pardon saved"
+      ],
+      "why": "Salvation comes by God's pardon, faith unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "By His pardon saved"
+      ],
+      "why": "God forgives; turning is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "With a free will to roam",
+        "We choose heaven as our home"
+      ],
+      "why": "Free will chooses heaven within God's gifts and pardon.",
+      "otherReading": "People choose heaven by their own unaided will."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "with our home prepared",
+        "As we journey to His throne"
+      ],
+      "why": "Confident that a home awaits.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By His Word we understand"
+      ],
+      "why": "God's Word gives true understanding.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We choose heaven as our home",
+        "with our home prepared"
+      ],
+      "why": "Heaven with God is the destination.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Christ as the source of pardon",
+      "why": "Speaks of being saved without mentioning Jesus."
+    }
+  ],
+  "unlisted": []
+}

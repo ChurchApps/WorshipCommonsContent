@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "3161b203126998395b2f4f53f2c6adab",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The church rests on Christ its foundation, and will triumph and rest in Him after its struggles.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "É forte em Seu amor",
+        "Que Deus providenciou"
+      ],
+      "why": "Christ's love strengthens the church; God provides.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Pois sobre a Rocha eterna"
+      ],
+      "why": "Christ is called the eternal Rock.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Será do Rei Jesus"
+      ],
+      "why": "Jesus is King and receives the glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Pois a visão gloriosa"
+      ],
+      "why": "A glorious vision will at last be fulfilled.",
+      "otherReading": "May mean only the church's final victory."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Que a graça trabalhou"
+      ],
+      "why": "Grace shaped the living stones.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sejamos sempre unidos",
+        "Vivendo em plena luz"
+      ],
+      "why": "Calls believers to unity and living in light.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Em meio às duras lutas",
+        "Espera a Igreja, em Cristo"
+      ],
+      "why": "The church hopes in Christ amid hard struggles.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Da Igreja o fundamento",
+        "Em Cristo edificada",
+        "Sustenta pedras vivas"
+      ],
+      "why": "The church is built on Christ from living stones.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E a Igreja vitoriosa",
+        "Em pas repousará"
+      ],
+      "why": "The victorious church will rest in peace.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

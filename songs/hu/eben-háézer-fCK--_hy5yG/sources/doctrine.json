@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "textHash": "5bf51fb55d9e369a16ee06b446952679",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "At the year's turn, believers thank their Redeemer God for life, grace and help, and trust him ahead.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mentő szereteted!",
+        "Áldunk jóvoltodér’!",
+        "Megsegített az Úr!"
+      ],
+      "why": "God is loving, good and helpful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ajándék életünk",
+        "Elménk, kezünk, erőnk"
+      ],
+      "why": "Life and abilities are God's gifts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Megváltó Istenünk"
+      ],
+      "why": "Redeemer is called God; Jesus not named.",
+      "otherReading": "May address God generally as Redeemer."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "S nemet mondtam Neked",
+        "Utaddal nem törődtem én"
+      ],
+      "why": "Personal confession of refusing God's way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De megmutattad énnekem",
+        "Megtartóm Te voltál nekem"
+      ],
+      "why": "God showed grace to a wanderer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Megújult életem"
+      ],
+      "why": "Speaks of a renewed life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "S nemet mondtam Neked",
+        "Nem érdekelt Neved",
+        "Megújult életem"
+      ],
+      "why": "Confesses past rejection, then restored.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Igét adtál elém",
+        "S nemet mondtam Neked"
+      ],
+      "why": "God's offered word could be refused.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "És bízzunk—bármi ér!",
+        "Ám gondtól óvni, jó Urunk"
+      ],
+      "why": "Trusts God whatever comes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Igét adtál elém"
+      ],
+      "why": "God gave the Word to the singer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

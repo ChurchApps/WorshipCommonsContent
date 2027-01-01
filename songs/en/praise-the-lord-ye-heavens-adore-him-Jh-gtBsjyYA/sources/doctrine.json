@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "81e229f8a7c6f04ca42cbceece0904dd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All creation, saints and angels are called to praise the glorious, faithful God of salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Praise the Lord, for He is glorious; Never shall His promise fail"
+      ],
+      "why": "God is glorious and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Heav'n and earth and all creation, Laud and magnify His name",
+        "sun and moon, rejoice before him"
+      ],
+      "why": "Creation is distinct from God and owes Him praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "God hath made His saints victorious; Sin and death shall not"
+      ],
+      "why": "Sin and death are beaten, though the cross is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Praise the God of our salvation",
+        "God hath made His saints victorious"
+      ],
+      "why": "Salvation and victory are God's doing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Never shall His promise fail",
+        "Sin and death shall not"
+      ],
+      "why": "Confidence that God's promise and victory hold.",
+      "otherReading": "Could mean the saints can never finally fall."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "So on earth Thy will be done"
+      ],
+      "why": "Seeks obedience on earth as in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "God hath made His saints victorious",
+        "saints in Heav'n adore Thee; We would bow before Thy throne"
+      ],
+      "why": "Saints in heaven and earth worship God together.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "saints in Heav'n adore Thee"
+      ],
+      "why": "The saints are in heaven with God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "saints in Heav'n adore Thee"
+      ],
+      "why": "Saints worship in heaven now, in the present tense.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

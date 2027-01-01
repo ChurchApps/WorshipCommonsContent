@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "textHash": "0cce0e5fc3deada9e226264fb7ff8afb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to Christ that the divided church be made one through the Eucharist and finally united with the saints and Trinity.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "One with the Trinity in unity"
+      ],
+      "why": "Names the Trinity in unity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By drawing all to Thee, O Prince of Peace",
+        "longing heart and soul, \"Thy will be done.\""
+      ],
+      "why": "Christ gathers and brings peace; His will is trusted.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thou, who at Thy first Eucharist didst pray",
+        "For all Thy Church, O Lord, we intercede"
+      ],
+      "why": "The historical Jesus is prayed to as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "We pray Thee too for wand'rers from Thy fold"
+      ],
+      "why": "People in Christ's fold can wander and need bringing back.",
+      "otherReading": "Wanderers may be separated Christians, not people losing salvation."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "longing heart and soul, \"Thy will be done.\""
+      ],
+      "why": "Asks for wholehearted submission to God's will.",
+      "otherReading": ""
+    },
+    {
+      "claim": "authority/with-tradition",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Back to the faith which saints believed of old",
+        "Back to the Church which still that faith doth keep"
+      ],
+      "why": "The Church is presented as keeper of the ancient faith.",
+      "otherReading": "May simply mean returning to historic Christian faith."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For all Thy Church, O Lord, we intercede",
+        "That all Thy Church might"
+      ],
+      "why": "The church belongs to Christ and is one body.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thou, who at Thy first Eucharist didst pray",
+        "Through this blest sacrament of unity"
+      ],
+      "why": "Communion looks back to Christ's first Eucharist and unites believers.",
+      "otherReading": "The sacrament itself effects unity, suggesting more than remembrance."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "So, Lord, at length when sacraments shall cease",
+        "One with Thy saints in one unbroken peace"
+      ],
+      "why": "Hopes for unending unity with God and the saints.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "all Thy Church above, One with Thy saints in one unbroken peace"
+      ],
+      "why": "A church already above suggests the departed are with Christ.",
+      "otherReading": "May describe only the final heavenly state."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Through this blest sacrament of unity",
+      "note": "Eucharist is a means of uniting the church."
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "textHash": "fd7b888d8df3c9bd6573552e7f18d312",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praise for the grace of Jesus, who sought and redeemed the singer and will bring the wandering heart home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Streams of mercy, never ceasing",
+        "How His kindness yet pursues me"
+      ],
+      "why": "God is merciful, kind and good.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He, to rescue me from danger, Interposed His precious blood",
+        "Take my ransomed soul away",
+        "Clothèd then in blood washed linen"
+      ],
+      "why": "Christ's blood rescues and ransoms.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He, to rescue me from danger, Interposed His precious blood"
+      ],
+      "why": "Blood placed between sinner and danger leans toward substitution.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come, my Lord, no longer tarry"
+      ],
+      "why": "May ask for Christ's coming.",
+      "otherReading": "May only ask to be taken at death."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wand'ring from the fold of God",
+        "O to grace how great a debtor"
+      ],
+      "why": "The singer strayed and depends on grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Prone to wander, Lord, I feel it",
+        "Till released from flesh and sin",
+        "Prone to leave the God I love"
+      ],
+      "why": "Describes an inner inclination to sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O to grace how great a debtor",
+        "How I'll sing Thy sovereign grace",
+        "Tune my heart to sing Thy grace"
+      ],
+      "why": "Salvation is owed wholly to grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus sought me when a stranger",
+        "How I'll sing Thy sovereign grace",
+        "Let Thy goodness, like a fetter, Bind my wand'ring heart to Thee"
+      ],
+      "why": "Christ takes the initiative; grace is sovereign.",
+      "otherReading": "Could simply mean grace comes first, leaving response open."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And I hope, by Thy good pleasure, Safely to arrive at home",
+        "I shall see Thy lovely face"
+      ],
+      "why": "Hopes confidently to reach home by God's pleasure.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Seal it for Thy courts above"
+      ],
+      "why": "Sealing leans toward being kept to the end.",
+      "otherReading": "It is a request, not a stated guarantee."
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Prone to leave the God I love"
+      ],
+      "why": "Fears a real tendency to leave God.",
+      "otherReading": "May describe straying without final loss."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bind my wand'ring heart to Thee"
+      ],
+      "why": "Asks God's help to stay faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sorr'wing I shall be in spirit, Till released from flesh and sin",
+        "O that day when freed from sinning"
+      ],
+      "why": "Freedom from sin is expected only after this life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Here by Thy great help I've come",
+        "Sorr'wing I shall be in spirit"
+      ],
+      "why": "God has helped through life so far.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I shall see Thy lovely face",
+        "Me to realms of endless day"
+      ],
+      "why": "Looks to seeing Christ in endless day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Take my ransomed soul away",
+        "Send thine angels now to carry",
+        "Till released from flesh and sin"
+      ],
+      "why": "The soul is carried to heaven now.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

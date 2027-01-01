@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "df1d07889e1144f8dcade29660a0c35b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer has resolved to follow Jesus permanently, leaving the world behind even if alone.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "I have decided to follow Jesus",
+        "no turning back, no turning back"
+      ],
+      "why": "Commits to lasting obedience; God's help unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The world behind me, the cross before me"
+      ],
+      "why": "Turning from the world toward the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I have decided to follow Jesus"
+      ],
+      "why": "Following Jesus is a personal decision; grace unmentioned.",
+      "otherReading": "Could sound like deciding without needing grace."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Though none go with me, still I'll follow"
+      ],
+      "why": "Expects loneliness in following; God's sustaining is unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "the cross before me"
+      ],
+      "why": "The cross is the focus, meaning unstated.",
+      "otherReading": "Taking up one's own cross."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

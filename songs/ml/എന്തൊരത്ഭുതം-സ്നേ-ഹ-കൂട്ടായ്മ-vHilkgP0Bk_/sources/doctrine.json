@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "5a7a64743151875dda344171cd8ecd86",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer leans on the Lord's everlasting arms and finds joy, safety and peace there.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "എന്തൊ-രത്ഭുതം! സ്നേ-ഹ കൂട്ടായ്മ",
+        "നി-ത്യ കൈകളിൽ ഞാൻ ചാ-രീ-ടും"
+      ],
+      "why": "Everlasting arms picture God's loving, reliable strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ചാ-രും, ചാ-രും, തൻ നിത്യ കൈകളിൽ ഞാൻ ചാ-രീ-ടും"
+      ],
+      "why": "Confident present rest in God's arms.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "എ-ന്തിനു ഭയം? എ-ന്തിന്നാകുലം?",
+        "നാ-ഥൻ ചാരെയാം, ശാ-ന്തി എകിടും",
+        "ആ-പത്തന-ർത്ഥം കൂടാതെ"
+      ],
+      "why": "The Lord is near and gives peace against fear.",
+      "otherReading": "'Without danger or calamity' could suggest a trouble-free life."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

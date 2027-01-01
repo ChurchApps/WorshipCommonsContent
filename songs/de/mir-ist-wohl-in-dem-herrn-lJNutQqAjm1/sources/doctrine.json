@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "f5b337790312c18f3b1152448e092fcc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Peace with God rests on Jesus having borne sin and finished salvation, even amid storms and Satan's attacks.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ich bin rein durch das Blut meines Herrn"
+      ],
+      "why": "Jesus is called Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ich bin rein durch das Blut meines Herrn",
+        "Die Last meiner Sünde trug Jesus, das Lamm",
+        "Er starb ja für mich auch am blutigen Stamm"
+      ],
+      "why": "Jesus' blood cleanses and His death removes sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Die Last meiner Sünde trug Jesus, das Lamm"
+      ],
+      "why": "The singer confesses a burden of sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mein Jesus hat alles für mich schon vollbracht",
+        "Mein Herze im Glauben doch allezeit singt"
+      ],
+      "why": "Christ has done everything; the heart trusts.",
+      "otherReading": "Could be taken as faith alone, without works."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nun leb ich in Christo für Christum allein"
+      ],
+      "why": "New life is lived in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wenn Friede mit Gott meine Seele durchdringt",
+        "Meine Seele ist selig im Herrn"
+      ],
+      "why": "Confident of peace with God now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wenn Satan mir nachstellt und bange mir macht"
+      ],
+      "why": "Satan pursues and frightens; Christ's work answers him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nun leb ich in Christo für Christum allein",
+        "Sein Wort ist mein leitender Stern"
+      ],
+      "why": "Lives for Christ, guided by His word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ob Stürme auch drohen von fern",
+        "Mir ist wohl, mir ist wohl in dem Herrn"
+      ],
+      "why": "Peace persists while storms threaten.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sein Wort ist mein leitender Stern"
+      ],
+      "why": "Christ's word is the guiding star.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

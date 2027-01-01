@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "457104a744bfd7afdec52d0a00e545fd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is a loving shepherd whose goodness never fails and who keeps those who are his.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The King of love my shepherd is",
+        "whose goodness faileth never"
+      ],
+      "why": "Names God as loving King whose goodness never fails.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "if I am his, and he is mine forever"
+      ],
+      "why": "Confident mutual belonging, described as lasting forever.",
+      "otherReading": "Could suggest permanent security, but only belonging is stated."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I nothing lack if I am his"
+      ],
+      "why": "The shepherd supplies what his own need.",
+      "otherReading": "Could be heard as a promise of no want at all."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

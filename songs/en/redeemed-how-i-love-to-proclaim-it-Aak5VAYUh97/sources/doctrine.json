@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "textHash": "748b49a0ece3298362dbab810d643a27",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers are redeemed by Christ's blood through mercy and are God's children forever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Redeemed by the blood of the Lamb"
+      ],
+      "why": "Christ's blood redeems",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "redeemed through his infinite mercy"
+      ],
+      "why": "Names God's infinite mercy",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "redeemed through his infinite mercy"
+      ],
+      "why": "Redemption credited to mercy, not merit",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "his child, and forever, I am"
+      ],
+      "why": "The redeemed are God's children",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "his child, and forever, I am"
+      ],
+      "why": "Singer is confident of belonging to God",
+      "otherReading": "\"Forever\" could mean salvation can never be lost"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "redeemed by the blood of the Lamb"
+      ],
+      "why": "Needing redemption suggests bondage to sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Redeemed, how I love to proclaim it"
+      ],
+      "why": "Redemption is gladly proclaimed",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "textHash": "e6389834181388b430a6d54a2e61d571",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for the faith that sustained earlier believers and martyrs, to face evil and witness faithfully until death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Omnipotente Padre Dios"
+      ],
+      "why": "God is almighty Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Danos la fe del Salvador"
+      ],
+      "why": "Jesus is called Saviour",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Danos la fe del Salvador"
+      ],
+      "why": "Faith is asked for as God's gift",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Para enfrentarnos con el mal"
+      ],
+      "why": "Believers must confront evil",
+      "otherReading": "Evil may be moral, not personal"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Y por palabra y por acción",
+        "Danos la fe que dé valor"
+      ],
+      "why": "Asks for courage and faithful conduct",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que a nuestros padres fue sostén",
+        "En los momentos de dolor"
+      ],
+      "why": "Faith sustained believers in pain",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Que a nuestros padres fue sostén"
+      ],
+      "why": "Shares faith with earlier believers",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Buen testimonio siempre dar"
+      ],
+      "why": "Witness by word and action",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

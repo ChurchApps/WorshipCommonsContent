@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "8db205f392614e54991631b141022e53",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus in love and grace prepares a heavenly place where believers will see Him and rejoice.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sing the wondrous love of Jesus, sing his mercy and his grace"
+      ],
+      "why": "Praises Jesus' love, mercy and grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "he'll prepare for us a place"
+      ],
+      "why": "Christ prepares a place in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When we all get to heaven",
+        "he'll prepare for us a place"
+      ],
+      "why": "Speaks of reaching heaven with certainty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When we all get to heaven, what a day of rejoicing that will be",
+        "When we all see Jesus"
+      ],
+      "why": "Believers will be with Jesus in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "textHash": "d46583733597dc5f754379b9506360cc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All creatures and nature praise the Lord, whose blessings show in flowers, rain and harvest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Fala das bênçãos do Senhor",
+        "Deus perpetua seu mister"
+      ],
+      "why": "God blesses and faithfully continues His work",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ó criaturas do Senhor",
+        "Louvam ao Pai a marulhar"
+      ],
+      "why": "Creatures belong to the Lord and praise Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "E o evangelho de Jesus É estrela guia que conduz"
+      ],
+      "why": "The gospel guides people",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "E o evangelho de Jesus É estrela guia que conduz",
+      "note": "The gospel of Jesus is a guiding star"
+    }
+  ]
+}

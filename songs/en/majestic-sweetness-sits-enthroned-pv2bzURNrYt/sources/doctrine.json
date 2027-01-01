@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "59d860ce70933be908d09d3159639fa6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Describes the Savior enthroned in majesty, glory and grace.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "his lips with grace o'erflow"
+      ],
+      "why": "The Savior is majestic and gracious",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Majestic sweetness sits enthroned upon the Savior's brow"
+      ],
+      "why": "Gives the Savior divine majesty and human features",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "his head with radiant glories crowned"
+      ],
+      "why": "The Savior is crowned in glory",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

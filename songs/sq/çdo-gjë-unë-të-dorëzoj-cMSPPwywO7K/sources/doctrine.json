@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "347f9ec5bf2613e0797fe6277b04864f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer surrenders everything to the Lord and asks to be filled with His Spirit, power and love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Me fuqi dhe dashuri"
+      ],
+      "why": "Power and love come from the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Frymën Tënde ta pranoj, Zot",
+        "Mua më mbush, këtë kërkoj, Zot"
+      ],
+      "why": "Receives the Lord's Spirit and asks to be filled.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Do t’të doj’ dhe t’të besoj, Zot",
+        "Më prano, prano Ti mua"
+      ],
+      "why": "Trusts the Lord and asks to be accepted.",
+      "otherReading": "Surrender could be heard as the condition of acceptance."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Qejfe t’kota i lëshoj, Zot"
+      ],
+      "why": "Gives up empty pleasures at the Lord's feet.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Çdo gjë unë të dorëzoj, Zot",
+        "Plotësisht i yti t’jem",
+        "Tërë jetën merre Ti"
+      ],
+      "why": "Whole life is yielded to the Lord.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

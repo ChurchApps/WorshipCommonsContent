@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "50c93931467a826b78e1396106cf32fc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The almighty Father rules the sea and hears prayer for those in danger on it.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Eternal Father, strong to save",
+        "whose arm hath bound the restless wave"
+      ],
+      "why": "God is eternal and mighty to save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "who bidd'st the mighty ocean deep its own appointed limits keep"
+      ],
+      "why": "God orders and limits the sea he rules.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "O hear us when we cry to thee for those in peril on the sea"
+      ],
+      "why": "People face danger and look to God for help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "when we cry to thee for those in peril on the sea"
+      ],
+      "why": "Shows care by praying for others in danger.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "textHash": "eaf749de24ae96c28cea66a3af939ca1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Life is short, so hearers must welcome Jesus now before judgment comes.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hívd be ma Isten Fiát!"
+      ],
+      "why": "Jesus is called God's Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vár terád az ítélet"
+      ],
+      "why": "Judgment awaits at life's end.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Szentlelkének hívását"
+      ],
+      "why": "The Holy Spirit is calling the hearer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus az, ki fölmenthet",
+        "Mert ha Ő kívül marad"
+      ],
+      "why": "Jesus is the one who can acquit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vár terád az ítélet",
+        "Tartozásod megmarad"
+      ],
+      "why": "The hearer has a debt needing acquittal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus még ma elfogad",
+        "Újult, tiszta szívet ad"
+      ],
+      "why": "Jesus accepts and gives a new heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Újult, tiszta szívet ad"
+      ],
+      "why": "Jesus gives a renewed heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Halld meg végre Jézus szavát",
+        "Jézus még ma elfogad"
+      ],
+      "why": "Urgent call to respond; Jesus accepts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Hívd be ma Isten Fiát!",
+        "Mert ha Ő kívül marad"
+      ],
+      "why": "The Spirit calls; the hearer may admit or exclude Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hogy ne érjen kárhozat",
+        "Késő lesz majd jaj-szavad"
+      ],
+      "why": "Damnation follows once it is too late.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Ám eldöntik sorsodat",
+      "note": "Choices in this short life settle one's eternal destiny."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "textHash": "5e582ccb0f938d97ea14214c4ba48c5f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers are saved from sin, death and hell to serve, love and follow Christ.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Saved from death, saved from Hell, saved from sin"
+      ],
+      "why": "The singer needed rescue from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He saved me for honour and a crown"
+      ],
+      "why": "Salvation is His act; faith and grace are not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I am saved, yes I’m saved, I am saved"
+      ],
+      "why": "Repeated certainty of being saved now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Saved from enemies dragging me down"
+      ],
+      "why": "Enemies may include evil powers.",
+      "otherReading": "Enemies may be human or inner troubles."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Saved to serve, saved to love, saved to give",
+        "Saved to follow the Christ, saved to live"
+      ],
+      "why": "Salvation leads to service, love and following Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Though each day may bring tears till I die",
+        "One day saved from the troubles I’m in"
+      ],
+      "why": "Suffering continues in this life, with sure hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Saved to serve, saved to love, saved to give"
+      ],
+      "why": "Saved to love, serve and give, presumably to others.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "One day He’ll wipe every tear from my eye"
+      ],
+      "why": "Echoes the promise of the new creation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Saved from death, saved from Hell, saved from sin"
+      ],
+      "why": "Hell is a real danger; its duration is not stated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

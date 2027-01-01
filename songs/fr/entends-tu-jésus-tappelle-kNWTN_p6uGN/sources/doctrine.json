@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "textHash": "1f1889e959a7d68dcba9f30e7bf4aea2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus knocks and calls sinners to open their hearts to him today without delay.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "À cette voix si fidèle",
+        "Aujourd’hui, c’est jour de grâce"
+      ],
+      "why": "Christ's voice is faithful and grace is offered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Laisse entrer le roi de gloire",
+        "Rien pour l’homme de douleur!"
+      ],
+      "why": "King of glory and man of sorrows are one.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Laisse entrer le roi de gloire"
+      ],
+      "why": "Jesus is called King of glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Viens, ô pécheur! Il t’attend",
+        "Ouvre à ton libérateur"
+      ],
+      "why": "The hearer is a sinner needing a liberator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Aujourd’hui, c’est jour de grâce",
+        "Saisis sa puissante main!"
+      ],
+      "why": "Grace is offered and the hearer grasps Christ's hand.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Viens, ô pécheur! Il t’attend",
+        "Pour le péché, pour le monde"
+      ],
+      "why": "Calls a sinner from love of sin to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Tu résistas trop souvent",
+        "Jésus frappe, il frappe encore",
+        "Ouvre ton coeur à Jésus!"
+      ],
+      "why": "Jesus calls first; hearers can resist or open.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Point pour le Sauveur du monde"
+      ],
+      "why": "Calls Jesus Saviour of the world.",
+      "otherReading": "A title only; the extent of his death is not discussed."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Ne compte pas sur demain",
+      "note": "Urgency: the chance to respond may pass."
+    }
+  ]
+}

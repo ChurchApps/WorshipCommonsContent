@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "2b32f8aff3c2ea569db1ed0ed3ce6726",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer longs for the Living Water to restore, fill, comfort and satisfy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You give sweet rest"
+      ],
+      "why": "The one addressed is kind and generous",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Live in me pure and free",
+        "Till my spirit is full"
+      ],
+      "why": "Living Water dwells within and fills",
+      "otherReading": "Spirit is never named; could be general feeling"
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All other springs are dry",
+        "Only You satisfy"
+      ],
+      "why": "No other source satisfies",
+      "otherReading": "About satisfaction, not explicitly salvation"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And my heart is whole in You",
+        "And take control"
+      ],
+      "why": "Yields control and asks to be made whole",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You drown my fears",
+        "And wash my tears"
+      ],
+      "why": "Comfort in fear and tears",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "textHash": "ca50d378ef5c742a149f20b123899b25",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Salvation is God's gift through the death of Christ, and sinners are urged to come to him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "C’est pour sauver que Jésus-Christ est mort!"
+      ],
+      "why": "Christ's death was in order to save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Notre salut est un don du Dieu fort,",
+        "Qui croit au Fils a la vie éternelle:"
+      ],
+      "why": "Salvation is a gift received by believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Qui croit au Fils a la vie éternelle:"
+      ],
+      "why": "Believers have eternal life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Qui croit au Fils a la vie éternelle:"
+      ],
+      "why": "Eternal life is a present possession of believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vers un Dieu saint n’osez lever les yeux,",
+        "Le Dieu d’amour qui l’envoya des cieux,"
+      ],
+      "why": "God is holy, loving and strong.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Accourez tous vers ce divin Sauveur.",
+        "Le Dieu d’amour qui l’envoya des cieux,"
+      ],
+      "why": "The Son sent from heaven is the divine Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Venez à Christ: il révèle le Père,",
+        "Que l’Esprit Saint adresse à votre cœur."
+      ],
+      "why": "Father, Son and Spirit each act distinctly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que l’Esprit Saint adresse à votre cœur."
+      ],
+      "why": "The Spirit speaks to the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "C’est Jésus seul qui guérit et console:"
+      ],
+      "why": "Jesus alone heals and consoles sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pécheurs perdus qui, dans votre misère,"
+      ],
+      "why": "Hearers are addressed as lost sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ah! recevez cette douce parole",
+        "Que l’Esprit Saint adresse à votre cœur."
+      ],
+      "why": "The Spirit speaks first, then hearers are urged to receive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Écoutez tous une bonne nouvelle:",
+        "Accourez tous vers ce divin Sauveur."
+      ],
+      "why": "Everyone is invited, though the extent of the atonement is unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Écoutez tous une bonne nouvelle:"
+      ],
+      "why": "The good news is announced to all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "C’est Jésus seul qui guérit et console:"
+      ],
+      "why": "Jesus heals, probably meaning spiritual healing.",
+      "otherReading": "Could mean physical healing."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "textHash": "308a834a579235d7f888c411bd6639b1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus was wounded for our sin, rose alive from the tomb and now reigns, which is good news.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Our God reigns, Our God reigns!",
+        "God loves us so, see here His hands"
+      ],
+      "why": "God is sovereign and loving",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Yet now He reigns with the Most High",
+        "Our God reigns! Our God reigns!",
+        "His life ran down upon the ground"
+      ],
+      "why": "Suffering man is sung of as the reigning God",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "It was our sin and guilt that bruised and wounded Him",
+        "And on His shoulders bore our shame"
+      ],
+      "why": "Christ suffered because of and for our sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "It was our sin and guilt that bruised and wounded Him",
+        "And on His shoulders bore our shame"
+      ],
+      "why": "He bears what our guilt brought",
+      "otherReading": "Our sin caused His death, without saying He took punishment"
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Out of the tomb He came with grace and majesty"
+      ],
+      "why": "Rises majestic out of death",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Out of the tomb He came with grace and majesty",
+        "see here His hands, His feet, His side",
+        "Yes, we know He is alive"
+      ],
+      "why": "Leaves the tomb with a visible wounded body",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yet now He reigns with the Most High"
+      ],
+      "why": "Christ reigns with God now",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When we like sheep had gone astray our Shepherd came",
+        "It was our sin that brought Him down"
+      ],
+      "why": "All strayed and needed the Shepherd",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "When we like sheep had gone astray our Shepherd came"
+      ],
+      "why": "Rescue begins with Christ coming, not our effort",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That we might be born again"
+      ],
+      "why": "New birth is the purpose of His death",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who brings good news, good news",
+        "Announcing peace, proclaiming news of happiness"
+      ],
+      "why": "Praises the proclaiming of good news",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

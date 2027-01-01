@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "textHash": "7a47640e1c6167d8a27771331d8f123e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians joyfully honour the newborn Christ, God's gift who crushes the serpent, frees us and brings us to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Seinen Sohn zum ew’gen Leben!",
+        "Zu besuchen aus der Höh’",
+        "Schönstes Kindlein in dem Stalle"
+      ],
+      "why": "God's Son from on high is a child in the stable",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sehet, was hat Gott gegeben!",
+        "Lieb’ und Gunst hat ihn gezogen"
+      ],
+      "why": "Love and favour moved God's giving and Christ's coming",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bricht den Kopf der alten Schlange Und zerstört der Hölle Reich"
+      ],
+      "why": "Christ defeats the devil, though His death is not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Uns, die Satanas betrogen",
+        "Bricht den Kopf der alten Schlange",
+        "Tod und Teufel mag sich schämen"
+      ],
+      "why": "Satan deceives, but Christ crushes him",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Uns, die Satanas betrogen",
+        "Unser Kerker, da wir saßen"
+      ],
+      "why": "We were deceived captives needing rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wir, die unser Heil annehmen",
+        "Sehet, was hat Gott gegeben!",
+        "Da wir das von Herzensgrunde Glauben"
+      ],
+      "why": "Salvation is given by God, accepted and believed",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Wir, die unser Heil annehmen"
+      ],
+      "why": "God gives first and people accept",
+      "otherReading": "Accepting may simply mean faith that God Himself gives"
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Herz und Sinnen zu ihm kehren!"
+      ],
+      "why": "Calls hearts to turn to Christ",
+      "otherReading": "May only mean directing attention to Christ in praise"
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Wertes Volk der Christenheit!"
+      ],
+      "why": "Christians are addressed as one precious people",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jakobs Stern ist aufgegangen"
+      ],
+      "why": "Christ is the promised star out of Jacob",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Seinen Sohn zum ew’gen Leben!",
+        "Aus dem Leid in’s Himmels Freud’",
+        "Dich der Engel Heer erhöht!"
+      ],
+      "why": "The Son brings believers to heaven's joy",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

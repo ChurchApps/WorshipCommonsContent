@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "textHash": "c48d307c5dc977bdf52c1a56f9887689",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer praises the Most High God as Father and Saviour, who saved them by eternal grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mi-ai aratat mila si harul",
+        "Tata bun Salvator sfint"
+      ],
+      "why": "God is merciful, good, holy and most high",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tu este Salvator si Domn de-apururi"
+      ],
+      "why": "Saviour is eternal Lord; Christ not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Si sunt azi salvat prin haru-Ti vesnic"
+      ],
+      "why": "Singer needed saving by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Si sunt azi salvat prin haru-Ti vesnic"
+      ],
+      "why": "Saved by God's eternal grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Eu am primit viata din Tine",
+        "Eu sunt acum al Tau"
+      ],
+      "why": "Received life from God and belongs to Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Eliberat de tot trecutul"
+      ],
+      "why": "Freed from the past suggests forgiveness",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Eu sunt acum al Tau",
+        "Si sunt azi salvat prin haru-Ti vesnic"
+      ],
+      "why": "Confident of being saved and God's now",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sunt liber de-acum sa-Ti slujesc Tie"
+      ],
+      "why": "Freed in order to serve God",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

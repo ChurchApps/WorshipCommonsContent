@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "8300da7f83ddfd3b0e6b50da1d699ed6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer needs the gracious, holy Son of God at every hour, in joy, sorrow and temptation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വേണം നിന്നെ സദാ-കൃപാ നാഥാ",
+        "വേണം നിന്നെ സദാ-പരിശുദ്ധാ"
+      ],
+      "why": "The Lord is gracious and holy",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "നിൻ സ്വന്തമാക്കെന്നെ-ദൈവപുത്രാ"
+      ],
+      "why": "Prays to the Holy One as Son of God",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "അന്യരിൻ വാക്കൊന്നും-ശാന്തി നൽകാ"
+      ],
+      "why": "No one else's word can give peace",
+      "otherReading": "May speak of inner comfort rather than salvation"
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നിൻ സ്വന്തമാക്കെന്നെ-ദൈവപുത്രാ"
+      ],
+      "why": "Asks to be made Christ's own",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പരീക്ഷ നിസ്സാരം-നീ ഇങ്ങെങ്കിൽ",
+        "വേണം നിന്നെ സദാ നിൻ ജ്ഞാനം താ"
+      ],
+      "why": "His presence defeats temptation; asks for His wisdom",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "വേണം നിന്നെ സദാ-സുഖേ, ദുഃഖേ",
+        "വേണം നിന്നെ സദാ-കൂടെ പാർക്ക"
+      ],
+      "why": "Needs Him near in gladness and sorrow",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

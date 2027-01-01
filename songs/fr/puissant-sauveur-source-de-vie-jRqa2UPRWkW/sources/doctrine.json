@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "textHash": "b728b81a7f6f0563547060da01a1a6e6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sinner called and washed by Christ's blood is shepherded now and awaits his return and the Father's house.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Du Dieu d’amour qui m’a sauvé",
+        "De ta grâce et de ta bonté"
+      ],
+      "why": "God is loving, gracious and good.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Puissant Sauveur, source de vie",
+        "Toutes les gloires de l’Agneau"
+      ],
+      "why": "Christ is source of life and worshipped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Par ton sang précieux lavé"
+      ],
+      "why": "Washed by Christ's blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "À la veille de ton retour"
+      ],
+      "why": "Christ's return is expected soon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Lorsque je fuyais loin de toi",
+        "Le pécheur au banquet du Roi"
+      ],
+      "why": "The singer was a fleeing sinner.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Je goûte l’ineffable grâce",
+        "Du Dieu d’amour qui m’a sauvé"
+      ],
+      "why": "Salvation is experienced as God's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "J’entendis la voix qui convie",
+        "Le pécheur au banquet du Roi"
+      ],
+      "why": "God's invitation comes first to a fleeing sinner.",
+      "otherReading": "Could describe an effectual call that God alone accomplishes."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dès lors, en paix devant ta face",
+        "Tu recevras ton racheté"
+      ],
+      "why": "At peace now and sure of being received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans ce temps sombre et difficile",
+        "Bon Berger, tu prends soin de moi"
+      ],
+      "why": "The Shepherd cares in dark times.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Avec les saints, ton cher troupeau"
+      ],
+      "why": "The saints are Christ's flock.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bientôt, dans la maison du Père",
+        "Tu recevras ton racheté"
+      ],
+      "why": "The redeemed will live in the Father's house.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

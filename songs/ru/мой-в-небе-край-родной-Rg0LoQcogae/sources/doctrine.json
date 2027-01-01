@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "textHash": "bf8283b82f570e9416a317cd25e5846d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer is a stranger on earth whose true home is in heaven with the Father and Christ.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Там мой Отец благой"
+      ],
+      "why": "The Father is called good",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ведь Сам Христос страдал",
+        "Иисуса воспевать Перед Его лицом"
+      ],
+      "why": "Christ truly suffered and is worshipped",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Там мой Отец благой"
+      ],
+      "why": "Singer calls God my Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "И буду я с Отцом—мой в небе дом!"
+      ],
+      "why": "Confident of a home with the Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "И скорби лишь кругом—мой в небе дом!",
+        "И буду ль я страдать—мой в небе дом!"
+      ],
+      "why": "Believers suffer, upheld by heavenly hope",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Там где Христа народ—мой в небе дом!"
+      ],
+      "why": "A people belong to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Мой в небе край родной мой в небе дом!",
+        "И буду я с Отцом—мой в небе дом!"
+      ],
+      "why": "Believers will live with God in heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

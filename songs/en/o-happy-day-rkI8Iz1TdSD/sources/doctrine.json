@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "textHash": "c961c359617da9d5c1d0affa56b67d4d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer rejoices at choosing the Saviour, whose cleansing brought a joyful, prayerful life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "my Savior and my God!"
+      ],
+      "why": "Saviour addressed as God",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "when Jesus washed my sins away!"
+      ],
+      "why": "Jesus cleanses sin; blood not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "when Jesus washed my sins away!"
+      ],
+      "why": "Singer needed cleansing",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "when Jesus washed my sins away!"
+      ],
+      "why": "Jesus does the cleansing",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "when Jesus washed my sins away!",
+        "that fixed my choice on thee"
+      ],
+      "why": "Turning to Christ and being forgiven",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O happy day that fixed my choice on thee"
+      ],
+      "why": "Conversion described as a choice for Christ",
+      "otherReading": "The day, or God, fixed the choice, suggesting God's action"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Happy day, happy day, when Jesus washed my sins away!"
+      ],
+      "why": "Confident sins are already forgiven",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He taught me how to watch and pray"
+      ],
+      "why": "Jesus teaches daily faithful living",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "tell its raptures all abroad"
+      ],
+      "why": "Joy in Christ told widely",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

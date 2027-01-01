@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "a9a4e8a9f891dcca0c16599bced0c9ec",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Lord is King, so people should adore Him, give thanks and rejoice always.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rejoice, the Lord is King"
+      ],
+      "why": "The Lord is sovereign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rejoice, the Lord is King",
+        "Your Lord and King adore"
+      ],
+      "why": "The Lord reigns as King now.",
+      "otherReading": "Could mean God's kingship generally; Christ is not named."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

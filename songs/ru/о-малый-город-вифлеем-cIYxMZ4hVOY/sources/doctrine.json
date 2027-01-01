@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "textHash": "ec0616d835349339b2598f251eddbae5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ, the long-awaited Son of God, came down at Bethlehem to bring people to heaven and live in their hearts.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Людским сердцам любовь Отца",
+        "Поет о Боге сил"
+      ],
+      "why": "The Father's love is given; he is God of hosts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Сошел Христос в долину слез",
+        "О, Божий Сын! Нас не покинь",
+        "Иисус Еммануил"
+      ],
+      "why": "Son of God came down, was born, and is Emmanuel.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Живи в сердцах искупленных"
+      ],
+      "why": "Believers are redeemed; the cross is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Живи в сердцах людей"
+      ],
+      "why": "Divine indwelling is asked, but of Christ, not the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Грех изгони и в наши дни"
+      ],
+      "why": "Christ must drive out sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "В тиши ночной дар неземной",
+        "Готовым Господа принять"
+      ],
+      "why": "Christ is a heavenly gift to those ready to receive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Живи в сердцах искупленных"
+      ],
+      "why": "Christ is asked to live in redeemed hearts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Готовым Господа принять",
+        "Является Христос"
+      ],
+      "why": "Christ comes to those ready to receive him.",
+      "otherReading": "Says only who receives Christ, not how readiness arises."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "И в царство зла с небес пришла"
+      ],
+      "why": "The gospel entered a kingdom of evil.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Грех изгони и в наши дни"
+      ],
+      "why": "Asks Christ to drive out sin today.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "О, звезды! Весть о Чудном",
+        "Несите вдаль и вширь"
+      ],
+      "why": "News of Christ to spread widely, though addressed to stars.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Родился Тот, Кого народ"
+      ],
+      "why": "The people awaited him for many years.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Чтоб к небу нас привесть"
+      ],
+      "why": "Christ came to bring us to heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

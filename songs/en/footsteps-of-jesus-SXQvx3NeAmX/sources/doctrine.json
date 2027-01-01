@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "c186309eb9a566d05494b3ebc210484c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus calls people to follow Him, and believers answer by walking in His steps.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Sweetly, Lord, have we heard thee calling"
+      ],
+      "why": "Addresses Jesus as Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Sweetly, Lord, have we heard thee calling",
+        "we will follow the steps of Jesus"
+      ],
+      "why": "His call comes first, then we follow",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "we will follow the steps of Jesus where'er they go"
+      ],
+      "why": "Commits to following Jesus",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

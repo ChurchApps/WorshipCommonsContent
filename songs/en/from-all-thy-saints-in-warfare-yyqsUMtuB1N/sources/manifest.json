@@ -11,6 +11,16 @@
       "note": "Catalog audit notes and judgments; not a citable source"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "fb94899973d28b425555745e7f7670fbba7541014826f52a00d349828c15161b",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "hymnary.json",
       "url": null,
       "acquired": null,
@@ -30,6 +40,16 @@
       "submittedBy": null,
       "note": "OH ABC SATB (51 chords)",
       "layer": "text"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "c35a2d6f1b8086fc4cd4c15037e9cb06613540ff44986085b1e2421dccc80976",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "tune.abc",

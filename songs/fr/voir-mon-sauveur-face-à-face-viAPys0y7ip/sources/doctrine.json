@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "713ce0cfd291f5e538c33d61b3be4b95",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer longs to see face to face the Saviour who died for them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Voir mon sauveur face à face",
+        "O bonheur! félicité!"
+      ],
+      "why": "Joyful hope of seeing Jesus face to face",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Je mourus aussi pour toi!",
+        "Ah! d’un voile ensanglanté!"
+      ],
+      "why": "Jesus says He died for the singer; blood is mentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bientôt sera révélée"
+      ],
+      "why": "Christ's hidden glory will soon be revealed",
+      "otherReading": "May mean seeing Christ at death, not His return"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Quand tes yeux baissés sur moi",
+        "Me diront avec tendresse"
+      ],
+      "why": "Expects a tender personal welcome from Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ta gloire est encore voilée",
+        "Voir Jésus dans sa beauté"
+      ],
+      "why": "Jesus has divine glory now veiled, and He died",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

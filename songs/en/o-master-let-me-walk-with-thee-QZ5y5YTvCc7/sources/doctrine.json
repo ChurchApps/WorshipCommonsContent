@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "textHash": "ab9ccb9ce81000e7471cc9308df1a500",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks to walk with the Master in humble service and for help to bear toil and care.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O Master, let me walk with thee in lowly paths of service free"
+      ],
+      "why": "Seeks a life of humble service with the Master.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "help me bear the strain of toil, the fret of care"
+      ],
+      "why": "Asks help to bear strain and care.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "in lowly paths of service free"
+      ],
+      "why": "Lowly service suggests serving others.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

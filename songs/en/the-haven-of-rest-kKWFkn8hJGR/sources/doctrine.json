@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "textHash": "9c58315162c8efc9fd339ff78d8dfe20",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A soul burdened by sin answered Jesus' call and found lasting rest and safety in Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "so burdened with sin and distressed"
+      ],
+      "why": "Singer was lost under sin, needing rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I've anchored my soul in the haven of rest",
+        "in Jesus I'm safe evermore"
+      ],
+      "why": "Safety comes by entrusting oneself to Jesus",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I'll sail the wide seas no more",
+        "so burdened with sin and distressed"
+      ],
+      "why": "Leaves the old wandering life for Jesus",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "till I heard a sweet voice saying, \"Make me your choice!\" — and I entered the haven of rest"
+      ],
+      "why": "Christ calls first, then the person chooses",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "in Jesus I'm safe evermore"
+      ],
+      "why": "Confident of present safety in Jesus",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "in Jesus I'm safe evermore"
+      ],
+      "why": "\"Evermore\" suggests permanent safety",
+      "otherReading": "Safe for as long as one remains in Jesus"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "the tempest may sweep o'er the wild, stormy deep"
+      ],
+      "why": "Storms may come, yet Jesus keeps safe",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

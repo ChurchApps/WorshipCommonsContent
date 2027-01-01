@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "textHash": "89fa6cfe98267319a83f5bb9cf4b4120",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Sinners' only hope is Jesus, whose blood pleads for them and who sought and chose them first.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Denn wo ist solch ein Herz wie deins voll Liebe?",
+        "nahmst mich mit Erbarmen"
+      ],
+      "why": "Jesus is full of love and mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ach, mein Herr Jesu",
+        "Dass du nach deinem ewigen Erwählen"
+      ],
+      "why": "Jesus is Lord and chooses from eternity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und wenn dein Blut nicht für die Sünder redte"
+      ],
+      "why": "Christ's blood speaks on behalf of sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "dein Blut nicht für die Sünder redte"
+      ],
+      "why": "Blood that speaks for sinners suggests ongoing intercession.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Du, du bist meine Zuversicht alleine",
+        "Sonst weiß ich keine"
+      ],
+      "why": "Jesus alone is the singer's confidence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wo sollt ich Ärmster unter den Elenden",
+        "dein Blut nicht für die Sünder redte"
+      ],
+      "why": "Sinners are wretched and have nowhere else to turn.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "nahmst mich mit Erbarmen",
+        "Und selig machtest"
+      ],
+      "why": "Jesus saves by mercy, trusted as only confidence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ich wär von selbst dich wohl nicht suchen gangen",
+        "Hättst du dich nicht zuerst an mich gehangen"
+      ],
+      "why": "The singer would never have sought Christ unaided.",
+      "otherReading": "Grace comes first, while the person still freely responds."
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dass du nach deinem ewigen Erwählen",
+        "Auch mich zu deiner Kreuzgemeine brachtest"
+      ],
+      "why": "Eternal choosing by Christ leads to salvation.",
+      "otherReading": "Eternal choosing is stated, but its basis is not explained."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Auch mich zu deiner Kreuzgemeine brachtest",
+        "Und selig machtest"
+      ],
+      "why": "Thanks Christ for salvation already given.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Auch mich zu deiner Kreuzgemeine brachtest"
+      ],
+      "why": "Christ brings people into His own congregation.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

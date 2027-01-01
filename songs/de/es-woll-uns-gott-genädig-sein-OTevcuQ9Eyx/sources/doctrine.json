@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "textHash": "f8eae284bdf75eb1023554d92c2b96dd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Asks the triune God for grace and blessing so that all nations know Christ, turn to God and praise Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Uns segne Vater und der Sohn, Uns segne Gott der Heil’ge Geist"
+      ],
+      "why": "Blessing sought from Father, Son and God the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Es woll’ uns Gott genädig sein",
+        "Dass du auf Erden Richter bist"
+      ],
+      "why": "God is gracious and judges rightly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und Jesus Christus Heil und Stärk’ Bekannt den Heiden werden"
+      ],
+      "why": "Nations need to know Christ's salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Es woll’ uns Gott genädig sein"
+      ],
+      "why": "Everything begins with asking for God's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Und sie zu Gott bekehren"
+      ],
+      "why": "Desires the nations to be converted to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In rechter Bahn zu wallen",
+        "Das Volk in guten Taten"
+      ],
+      "why": "God's word keeps people in right paths and good deeds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dein Wort die Hut und Weide ist"
+      ],
+      "why": "God's word guards and feeds the people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und Jesus Christus Heil und Stärk’ Bekannt den Heiden werden Und sie zu Gott bekehren"
+      ],
+      "why": "Prays that Christ be known among the nations.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Erleucht’ zum ew’gen Leben"
+      ],
+      "why": "God's light leads to eternal life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

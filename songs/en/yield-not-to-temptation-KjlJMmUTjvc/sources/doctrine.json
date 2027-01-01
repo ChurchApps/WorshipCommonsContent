@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "textHash": "d7be9034c937e442bfd9f846efdc54c3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers must resist temptation, looking to Jesus, who helps and carries them through.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "he is willing to aid you — he will carry you through"
+      ],
+      "why": "The Savior is willing, kind and dependable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ask the Savior to help you, comfort, strengthen, and keep you"
+      ],
+      "why": "Jesus answers prayer and gives strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Yield not to temptation, for yielding is sin",
+        "dark passions subdue"
+      ],
+      "why": "Everyone faces temptation and needs the Savior's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "dark passions subdue"
+      ],
+      "why": "Inner dark passions suggest a sinful pull.",
+      "otherReading": "May describe ordinary temptations without teaching inherited corruption."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Yield not to temptation, for yielding is sin"
+      ],
+      "why": "Calls people away from sin; no confession mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "comfort, strengthen, and keep you",
+        "he will carry you through"
+      ],
+      "why": "Jesus promises to keep and carry believers.",
+      "otherReading": "Help in temptation is not a statement about never being lost."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Fight manfully onward, dark passions subdue"
+      ],
+      "why": "Spiritual battle is pictured; no devil named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yield not to temptation, for yielding is sin",
+        "look ever to Jesus: he'll carry you through"
+      ],
+      "why": "Calls for obedience by Jesus' help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ask the Savior to help you, comfort, strengthen, and keep you"
+      ],
+      "why": "The Savior sustains people in struggle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ask the Savior to help you"
+      ],
+      "why": "Prayer is directed to the Savior.",
+      "otherReading": "Does not forbid asking saints."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

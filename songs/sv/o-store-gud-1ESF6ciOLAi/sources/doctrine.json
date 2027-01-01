@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "f3aadbada7da689b087b7e3eee973679",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The soul praises the great God for creation, his gracious works in the Bible and eternal rest to come.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Som du har skapat med ditt allmaktsord",
+        "Hur nådefull Han varit alla stunder"
+      ],
+      "why": "God is almighty, wise and always gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O store Gud, när jag den värld beskådar",
+        "Som du har skapat med ditt allmaktsord"
+      ],
+      "why": "God created the world by his almighty word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Och hjälpt sitt folk ur livets synd och strid"
+      ],
+      "why": "God's people needed help out of sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hur nådefull Han varit alla stunder",
+        "Uti åskådning byter sig min tro",
+        "Min frälsta ande till dess sabbatsro"
+      ],
+      "why": "God's grace, the singer's faith and a saved spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Min frälsta ande till dess sabbatsro"
+      ],
+      "why": "The singer calls their spirit saved and expects rest.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Och hjälpt sitt folk ur livets synd och strid"
+      ],
+      "why": "God helps his people in life's struggle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "När jag i bibeln skådar alla under",
+        "Som Herren gjort se’n förste Adams tid"
+      ],
+      "why": "The Bible is trusted as showing God's deeds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Och hjälpt sitt folk ur livets synd och strid"
+      ],
+      "why": "God has a people of his own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Och evighetens klara klockor kalla",
+        "Min frälsta ande till dess sabbatsro"
+      ],
+      "why": "Eternity calls the saved spirit to its rest.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

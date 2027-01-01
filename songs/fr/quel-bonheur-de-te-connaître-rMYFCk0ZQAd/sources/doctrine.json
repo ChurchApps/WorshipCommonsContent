@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "textHash": "f8d5ce324bfa43f5b9991dfe76ee315a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the unchanging Good Shepherd provides, consoles in the valley and brings believers to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mon Sauveur, mon divin Maître,",
+        "Ô toi qui ne peux changer,"
+      ],
+      "why": "The Saviour is divine and unchanging.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Secourable et bon Berger!",
+        "Ô toi qui ne peux changer,"
+      ],
+      "why": "The Shepherd is good, helpful and unchanging.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Même en la sombre vallée,",
+        "Tu te tiens tout près de moi,"
+      ],
+      "why": "The Shepherd is near in the dark valley.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Je n’aurai point de disette:",
+        "Tu préviens tous mes besoins."
+      ],
+      "why": "Promises no want, echoing Psalm 23.",
+      "otherReading": "Fairly read as trust in God's provision, alongside suffering."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Au céleste sanctuaire",
+        "Pour te voir dans la lumière,"
+      ],
+      "why": "The believer will see Christ in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bientôt je vais être admis,",
+        "Rassuré par ta houlette,"
+      ],
+      "why": "Confident of being admitted to heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bientôt je vais être admis,",
+        "Pour te voir dans la lumière,"
+      ],
+      "why": "Soon seeing Christ may mean at death.",
+      "otherReading": "May refer to the resurrection or Christ's return."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Quel bonheur de te connaître,"
+      ],
+      "why": "The believer knows Christ personally.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "5da02aeb8c6ba269b4303358b214e322",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ left His throne to be born humbly, and the singer welcomes Him and awaits His return.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tú dejaste tu trono y corona por mí"
+      ],
+      "why": "Giving up His throne for me shows love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tú dejaste tu trono y corona por mí",
+        "Al venir a Belén a nacer",
+        "En que rinden al Verbo loor"
+      ],
+      "why": "The heavenly Word came and was born.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cuando vengas glorioso de allí",
+        "Y tu voz entre nubes dirá"
+      ],
+      "why": "Christ will come in glory from heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A dar vida al más vil pecador"
+      ],
+      "why": "Sinners need the life Christ brings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A dar vida al más vil pecador"
+      ],
+      "why": "Life is given even to the vilest.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A dar vida al más vil pecador",
+        "Ven a mi corazón, ¡oh Cristo!"
+      ],
+      "why": "Christ gives life and enters the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ven a mi corazón, ¡oh Cristo!",
+        "Pues en él hay lugar para Ti"
+      ],
+      "why": "Christ came first; the singer welcomes Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Que hay lugar junto a Mí para ti"
+      ],
+      "why": "A place beside Christ is promised at His return.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

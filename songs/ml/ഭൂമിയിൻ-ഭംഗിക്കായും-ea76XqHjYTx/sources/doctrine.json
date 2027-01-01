@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "99e294b669163a161f0efadfd21f9fd0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Gives the Father thanks for creation, human love, the church and all His gifts.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "നിത്യം ഞങ്ങ-ളിൻ ചുറ്റും നിൽക്കും സ്നേ-ഹത്തിന്നായും",
+        "മാനു-ഷർക്കു സൗ-ജന്യം നീ നൽ-കും നൽ വരങ്ങൾ"
+      ],
+      "why": "His love surrounds us and He gives freely",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ഭൂമിയിൻ ഭം-ഗിക്കായും വ്യോമ തേജ്ജ-സിന്നായും",
+        "സൂര്യൻ, ചന്ദ്ര-താരങ്ങൾ സർ-വ്വങ്ങടെ ഭംഗിക്കായ്",
+        "*കാഴ്ച്ച, കേൾവി നിൻ ദാനം"
+      ],
+      "why": "Thanks God for earth, skies and senses as gifts",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "*ശുഭ്ര ധാരി കന്യക കൃപയേറും മാതാവും വി-ളങ്ങും നിൻ ഹൃത്തിനും പാപമില്ലാ കർത്തന്നും"
+      ],
+      "why": "Sinless Lord is named alongside His virgin mother",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ലോക-മെങ്ങും പ-വിത്ര സ്നേ-ഹായാഗ-മർപ്പിച്ചു ശുദ്ധ-കൈയ്ക-ളുയർത്തും നിൻ തിരു സഭക്കായും"
+      ],
+      "why": "The worldwide holy church is called God's own",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "*ശുഭ്ര ധാരി കന്യക കൃപയേറും മാതാവും"
+      ],
+      "why": "Gives thanks for the virgin mother, full of grace",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

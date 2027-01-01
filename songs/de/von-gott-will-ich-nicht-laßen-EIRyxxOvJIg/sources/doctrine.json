@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "textHash": "ef6f32e29b645f88ce39c83417d74cd8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God never abandons His people, gives His Son, sustains them through trouble and raises them to eternal life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Daß ist des Vater’s Wille",
+        "Auch Gott der Heilig Geist"
+      ],
+      "why": "Closing stanza praises Father, Son and God the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sein’ Macht und Gnad’ bewärt",
+        "Er meints gut mit uns allen"
+      ],
+      "why": "God is powerful, gracious and well-meaning.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der uns geschafen hat"
+      ],
+      "why": "The Father created us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Schenkt uns den Herren Christ Sein allerliebster Sohn"
+      ],
+      "why": "Christ is Lord and God's dearest Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Errett’t von Sünd’ und Schanden",
+        "Erworben durch sein Gnad"
+      ],
+      "why": "Son won blessings and God rescues from sin; no cross named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tief in der Erd begraben",
+        "Wird uns erwecken Gott"
+      ],
+      "why": "God will raise the buried dead; Christ's coming unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Auch Gott der Heilig Geist In Glauben uns regieren Zum Reich des Himmels führet"
+      ],
+      "why": "The Spirit governs in faith and leads to heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "da ich sonst irret sehr",
+        "Errett’t von Sünd’ und Schanden"
+      ],
+      "why": "Without God the singer strays and needs rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Schenkt uns den Herren Christ",
+        "Erworben durch sein Gnad"
+      ],
+      "why": "Christ and His benefits are gifts of grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ein Kind und Erb des Herren"
+      ],
+      "why": "Believer becomes the Lord's child and heir.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Denn er laßt nicht von mir",
+        "Die Seel bleibt unverlorn",
+        "Mir widerfahren soll"
+      ],
+      "why": "Confident that God will not let go.",
+      "otherReading": "Could mean the saved are certainly kept to the end."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Den Teufel’s listig Art"
+      ],
+      "why": "The devil's cunning must not mislead us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mein Leib, mein Seel’, mein Leben Sei Gott dem Herrn ergeben"
+      ],
+      "why": "Yields whole life to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Auf ihn will ich vertrauen In meiner schweren Zeit",
+        "Darum, ob ich schon dulde Hier Widerwärtigkeit"
+      ],
+      "why": "Trusts God through hardship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wir sollen selig werden Und bleib’n in Ewigkeit",
+        "Die aller Freuden voll"
+      ],
+      "why": "Promises endless joyful eternity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Die Seel bleibt unverlorn Geführt in Abrahams Schoß"
+      ],
+      "why": "The soul goes to Abraham's bosom while the body waits.",
+      "otherReading": "Elsewhere the dead are said to have slept until raised."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

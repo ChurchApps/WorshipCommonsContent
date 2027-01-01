@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "f51213a71fab083f6e7e316eb7429834",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Gratefully praises the almighty God who made and leads the stars.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God of our fathers, whose almighty hand"
+      ],
+      "why": "God is almighty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "leads forth in beauty all the starry band",
+        "of shining worlds in splendor through the skies"
+      ],
+      "why": "God rules the heavens as distinct from them.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

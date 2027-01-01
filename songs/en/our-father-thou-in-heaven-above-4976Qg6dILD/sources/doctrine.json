@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "textHash": "01f565ea359a597d1d3e165f8ef9a4aa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sung Lord's Prayer asking the Father for purity, sound doctrine, his kingdom, obedience, daily bread and peace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thy name be hallowed",
+        "Thy gracious will on earth be done"
+      ],
+      "why": "God is holy, gracious and sovereign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Thy kingdom come. Thine let it be In time and in eternity"
+      ],
+      "why": "Prays for the kingdom's coming, no explicit return.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Let Thy good Spirit e'er be nigh Our hearts with graces to supply"
+      ],
+      "why": "Spirit is near and supplies graces.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All poor, deluded souls convert"
+      ],
+      "why": "The deluded need conversion; Christ is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Curb flesh and blood and ev'ry ill",
+        "Help us, Lord, In purity to keep Thy Word"
+      ],
+      "why": "People need God's help against sinful desires.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Curb flesh and blood and ev'ry ill",
+        "That sets itself against Thy will"
+      ],
+      "why": "Flesh itself opposes God's will.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Our Father, Thou in heav'n above",
+        "As brethren of one family"
+      ],
+      "why": "Believers are God's children in one family.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All poor, deluded souls convert"
+      ],
+      "why": "Asks God himself to do the converting.",
+      "otherReading": "Simple prayer for conversion, silent on human choice."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Break Satan's pow'r, defeat his rage"
+      ],
+      "why": "Satan is real and God can defeat him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We walk before Thee free from blame",
+        "Obedience in our weal and woe"
+      ],
+      "why": "Asks God's help for pure, obedient living.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "And patience in all grief bestow",
+        "To cry in ev'ry need to Thee"
+      ],
+      "why": "Grief comes and God gives patience.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "In purity to keep Thy Word",
+        "Let no false doctrine us pervert"
+      ],
+      "why": "God's Word is to be kept pure.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Preserve Thy Church from age to age",
+        "As brethren of one family"
+      ],
+      "why": "The Church is God's and preserved by him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All poor, deluded souls convert"
+      ],
+      "why": "Prays for conversion of all the deluded.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who biddest us to dwell in love",
+        "And let us all be clothed and fed"
+      ],
+      "why": "God commands love; prays all be fed.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "bf470db99a25ad884b72f87c5a138d57",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "As God gave Israel daily bread, Jesus is asked to supply peace, joy, faith and guidance each day.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Do Sustentador fiel",
+        "Tudo supre com amor"
+      ],
+      "why": "God is faithful sustainer who supplies with love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tu, Jesus, também assim, Paz e gozo dá-me a mím",
+        "Cada dia, ó bom Senhor"
+      ],
+      "why": "Jesus is prayed to as Lord alongside God the sustainer",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Sempre Tu meu guia sê, Cada dia dá-me fé"
+      ],
+      "why": "Asks for guidance and daily faith",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Do Sustentador fiel Da família de Israel"
+      ],
+      "why": "God faithfully sustained Israel",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

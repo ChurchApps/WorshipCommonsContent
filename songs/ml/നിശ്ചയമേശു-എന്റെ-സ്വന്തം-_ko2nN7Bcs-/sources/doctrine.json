@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "textHash": "56bf8a89b26863236f1bdf5f59fd5027",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer is certain of belonging to Jesus, redeemed, born again and washed in blood, and praises Him always.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്നേഹസമുദ്രേ മുങ്ങിയഹോ",
+        "സ്നേഹത്തിന്‍ ശബ്ദം കേള്‍പ്പിക്കുന്നു"
+      ],
+      "why": "Immersed in an ocean of divine love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ഈശോയെ വാഴ്ത്തും എന്നെന്നേക്കും"
+      ],
+      "why": "Jesus is praised for ever, as God is.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ധ്വീജനായി രക്തത്തില്‍ കുളിച്ചു",
+        "രക്ഷിച്ചു എന്നെ വീണ്ടെടുത്തു"
+      ],
+      "why": "Redeemed and washed in blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "കാത്തിരുന്നു ഞാന്‍ കണ്ണുയര്‍ത്തി"
+      ],
+      "why": "Waiting with eyes lifted upward.",
+      "otherReading": "May describe devotion rather than Christ's return."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷിച്ചു എന്നെ വീണ്ടെടുത്തു"
+      ],
+      "why": "Singer needed saving and redeeming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷിച്ചു എന്നെ വീണ്ടെടുത്തു"
+      ],
+      "why": "Salvation is something done for the singer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ധ്വീജനായി രക്തത്തില്‍ കുളിച്ചു"
+      ],
+      "why": "Says the singer is twice-born.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നിശ്ചയമേശു എന്റെ സ്വന്തം",
+        "ഇതെന്റെ സാക്ഷി എന്‍ ഗീതം ഹേ"
+      ],
+      "why": "Certainty that Jesus is the singer's own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "പൂര്‍ണ്ണമാം താഴ്മ സ്വസ്തതയും"
+      ],
+      "why": "Perfect submission brings rest.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ഇതെന്റെ സാക്ഷി എന്‍ ഗീതം ഹേ"
+      ],
+      "why": "The song is called a testimony.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ദിവ്യമഹത്വം അനുഭവം",
+        "ഈശോയെ വാഴ്ത്തും എന്നെന്നേക്കും"
+      ],
+      "why": "Experiences divine glory and will praise Jesus for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

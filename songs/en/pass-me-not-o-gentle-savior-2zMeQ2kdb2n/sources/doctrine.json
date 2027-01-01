@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "e1600308c8474e94414cd43346d111d4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A contrite sinner pleads with the Savior for mercy, healing and salvation by grace, trusting only in His merit.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pass me not, O gentle Savior",
+        "Let me at Thy throne of mercy Find a sweet relief"
+      ],
+      "why": "The Savior is gentle and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Whom have I on earth beside Thee? Whom in",
+        "Let me at Thy throne of mercy"
+      ],
+      "why": "The Savior is given devotion owed to God alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Let me at Thy throne of mercy"
+      ],
+      "why": "The Savior has a throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Trusting only in Thy merit"
+      ],
+      "why": "Only the Savior's merit is relied on.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Kneeling there in deep contrition",
+        "Heal my wounded, broken spirit"
+      ],
+      "why": "The singer needs mercy and rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Trusting only in Thy merit",
+        "Heal my wounded, broken spirit, Save me by Thy grace"
+      ],
+      "why": "Saved by grace, trusting Christ's merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Kneeling there in deep contrition"
+      ],
+      "why": "Kneels in contrition to seek mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "while on others thou art calling, do not pass me by",
+        "Help my unbelief"
+      ],
+      "why": "The Savior calls and the singer responds, asking help.",
+      "otherReading": "Could suggest the Savior calls some and passes over others."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Thou the Spring of all my comfort"
+      ],
+      "why": "The Savior comforts a wounded spirit.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

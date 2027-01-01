@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "7513fd4090adacd33a4b85ccbeb22879",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A greeting of gratitude for a loving family bond that lasts until they meet the Lord.",
+  "warnings": [
+    "Unclear who this is about. Addressed to a human father and friend, not God"
+  ],
+  "claims": [
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Then as brother unto brother"
+      ],
+      "why": "Believers pictured as brothers",
+      "otherReading": "May mean only natural family"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "'Til the day we stand complete"
+      ],
+      "why": "Life moves towards completeness",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "'Til the day we stand complete",
+        "As our Lord at last we meet"
+      ],
+      "why": "Journey ends in meeting the Lord",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

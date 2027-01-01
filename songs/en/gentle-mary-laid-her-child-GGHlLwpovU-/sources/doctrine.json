@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "textHash": "39ee3fccc23e1312a42ae868f1816b59",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The baby Mary laid in a manger is the undefiled Son of God, Savior and King of glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Son of God, of humble birth, beautiful the story",
+        "There He lay, the undefiled, to the world a Stranger"
+      ],
+      "why": "Son of God born as a baby",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Praise His Name in all the earth, hail the King of glory"
+      ],
+      "why": "Jesus is hailed as King now",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ask the saved of all the race who have found His favor"
+      ],
+      "why": "People need to be saved",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "the saved of all the race who have found His favor"
+      ],
+      "why": "Saved people are those who found His favor",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Praise His Name in all the earth"
+      ],
+      "why": "Christ is to be praised everywhere",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Gentle Mary laid her Child lowly in a manger"
+      ],
+      "why": "Mary spoken of warmly as Jesus' mother",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

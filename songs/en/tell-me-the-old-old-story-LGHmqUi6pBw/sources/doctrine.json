@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "textHash": "b93f5633aa33037c3119915110674e24",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks to hear again the story of Jesus, His glory and His love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "of Jesus and his glory, of Jesus and his love"
+      ],
+      "why": "Jesus is glorious and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "of Jesus and his glory"
+      ],
+      "why": "Glory and things above lean toward His deity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tell me the old, old story of unseen things above"
+      ],
+      "why": "Asks for the story of Jesus to be told.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

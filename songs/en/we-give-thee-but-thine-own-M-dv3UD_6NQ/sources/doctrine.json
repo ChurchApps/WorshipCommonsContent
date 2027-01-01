@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "textHash": "8e51f59ef6da1296c170d0617dd6a4a6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All we have belongs to God, so we give gladly to help the needy and bring back the lost.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "May we Thy bounties thus",
+        "And gladly, as Thou blessest us"
+      ],
+      "why": "God is the generous giver of all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All that we have is Thine alone"
+      ],
+      "why": "Everything belongs to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And lambs for whom the Shepherd bled"
+      ],
+      "why": "The Shepherd bled for the sheep; sin not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Are straying from the fold",
+        "To God the lost to bring"
+      ],
+      "why": "People stray and are lost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Are straying from the fold"
+      ],
+      "why": "Christ's lambs are leaving the fold.",
+      "otherReading": "Straying need not mean final loss."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "As stewards true receive",
+        "To Thee our firstfruits give"
+      ],
+      "why": "Believers live as grateful stewards.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To God the lost to bring",
+        "To teach the way of life and peace"
+      ],
+      "why": "Calls for bringing the lost to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To comfort and to bless, To find a balm for woe",
+        "To tend the lone and fatherless",
+        "The captive to release"
+      ],
+      "why": "Calls for care of the needy and captive.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "All that we have is Thine alone, A trust, O Lord, from Thee",
+      "note": "Stewardship: possessions are held in trust from God."
+    }
+  ]
+}

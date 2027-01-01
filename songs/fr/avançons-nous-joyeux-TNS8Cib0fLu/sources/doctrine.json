@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "5c8a576eac7d3427360871f11ca44425",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers journey joyfully toward heaven, awaiting Jesus and a new world without sin or sorrow.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dans son amour nous serons bienheureux!"
+      ],
+      "why": "Jesus' love brings lasting blessedness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Car c’est à toi qu’appartient notre cœur",
+        "Nous chanterons les gloires de l’Agneau"
+      ],
+      "why": "Jesus is Lord and receives worship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nous chanterons les gloires de l’Agneau"
+      ],
+      "why": "\"Lamb\" alludes to sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vers la demeure où Jésus pour nous prie"
+      ],
+      "why": "Jesus intercedes for us in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Oui, des hauts cieux, nous t’attendons, Seigneur",
+        "Viens, ô Jésus"
+      ],
+      "why": "Church awaits the Lord from heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Quand nous aurons atteint notre patrie",
+        "c’est là notre patrie"
+      ],
+      "why": "Confident expectation of arriving home.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "c’est le cri de l’Église"
+      ],
+      "why": "Church calls for her Lord as one.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Là plus de deuil, plus de cris, plus de larmes"
+      ],
+      "why": "Implies present sorrows on the journey.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Là plus de deuil, plus de cris, plus de larmes",
+        "Avec Jésus, joyeux, toujours joyeux"
+      ],
+      "why": "Eternal joy with Jesus in a new world.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

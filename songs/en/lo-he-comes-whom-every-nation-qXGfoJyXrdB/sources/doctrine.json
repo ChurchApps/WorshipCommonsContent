@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "552d226785523e8a4d8f3e535d8e900d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Celebrates the coming of the long-awaited Savior, the incarnate Son, who brings redemption and calls His Bride home, ending in Trinitarian praise.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Glory to th'Eternal Father, Glory to th'Incarnate Son",
+        "Glory to the Holy Spirit, Glory to the Three in One!"
+      ],
+      "why": "Equal glory to three persons who are one",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Glory to th'Incarnate Son"
+      ],
+      "why": "The Son is incarnate and given divine glory",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Peace, redemption, joy, salvation"
+      ],
+      "why": "Redemption comes with Christ, without mention of His death",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lo! He calls us to our home",
+        "See the Heav'nly Bridegroom cheering"
+      ],
+      "why": "Bridegroom and homecoming images lean toward final coming",
+      "otherReading": "Mainly describes Christ's first coming"
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Now from Heav'n to earth are come"
+      ],
+      "why": "Salvation arrives from heaven as a gift",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Haste we to our Father's home"
+      ],
+      "why": "Believers call God their Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "His dear Bride with words of love"
+      ],
+      "why": "The church is Christ's beloved Bride",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Prophets, patriarchs of old"
+      ],
+      "why": "Israel's prophets and patriarchs awaited Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lo! He calls us to our home",
+        "Haste we to our Father's home"
+      ],
+      "why": "Believers are bound for the Father's home",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "whom every nation, Taught of God, desired to see",
+      "note": "All nations were taught by God to long for the Savior"
+    }
+  ]
+}

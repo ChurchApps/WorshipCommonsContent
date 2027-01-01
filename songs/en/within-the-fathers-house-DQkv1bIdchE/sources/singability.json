@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "scorer": "singability 2",
+  "melodySha256": "db37a4b28b17ae7b61fc7742706ca8b749b0371bccc99657ff39c4d4562db0d9",
+  "score": 87.6,
+  "label": "easy",
+  "hardestPart": null,
+  "percentiles": {
+    "range": 39,
+    "movement": 48,
+    "melodySurprise": 73,
+    "rhythmSurprise": 13
+  },
+  "lowest": "Eb4",
+  "highest": "Eb5",
+  "rangeSemitones": 12,
+  "key": "Eb",
+  "suggestedKey": "C",
+  "reliability": "normal"
+}

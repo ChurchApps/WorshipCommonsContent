@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "textHash": "94c9f31c37cdcb409c517fe674e2706b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God gives perfect, growing peace and rest to hearts that rely on him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "finding, as he promised, perfect peace and rest"
+      ],
+      "why": "God keeps his promise of peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "perfect, yet it groweth deeper all the way"
+      ],
+      "why": "Peace deepens as the believer goes on.",
+      "otherReading": "Concerns peace, not moral change."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Stayed upon Jehovah, hearts are fully blest"
+      ],
+      "why": "God sustains those who rely on him.",
+      "otherReading": "Could suggest a trouble-free life, but peace is inward."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "82b046f4ab7847a131f39c65cf908c9a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A confident believer praises the great, faithful God who delivers and brings salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Great are you, Lord; higher than heavens",
+        "Your faithfulness fills the skies"
+      ],
+      "why": "God is great, exalted and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Salvation You bring, so my soul will sing to You"
+      ],
+      "why": "God is the one who brings salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My heart is sure, O God",
+        "I am secure, O God"
+      ],
+      "why": "The singer is confident of standing with God.",
+      "otherReading": "Could mean salvation can never be lost."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You will deliver, O God"
+      ],
+      "why": "God is trusted to rescue from trouble.",
+      "otherReading": "Could be heard as guaranteed escape from trouble."
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I will praise You, O God, before the world"
+      ],
+      "why": "Praise is offered publicly before the world.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

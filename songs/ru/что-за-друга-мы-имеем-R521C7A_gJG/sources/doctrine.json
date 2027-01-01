@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "ee474063e6d32c37fe2424c64ab5ace5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ is the faithful Friend who gives life and strength, and believers should bring every sorrow to him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Что Он верный Друг во всем",
+        "В Нем источник вечных сил"
+      ],
+      "why": "Christ is faithful and the source of eternal strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Скажем Господу о том",
+        "Он один среди вселенной"
+      ],
+      "why": "Christ is called Lord, prayed to, uniquely able.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Может свет средь тьмы пролить",
+        "Лишь Христос один мгновенно"
+      ],
+      "why": "Only Christ gives light and relief; salvation is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Нас Он к жизни пробудил"
+      ],
+      "why": "He awakened us to life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Искушенье ль нас тревожит",
+        "Скорбь свою всю на Него",
+        "И Он даст душе покой"
+      ],
+      "why": "Believers suffer and Christ gives rest and help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Чтоб один помог Он нам",
+        "Скажем Господу о том"
+      ],
+      "why": "Prayer goes to Christ, who alone helps.",
+      "otherReading": "Encourages prayer to Christ without addressing saints."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

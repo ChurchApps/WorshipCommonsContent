@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "da9f1cb2a7a54999da7a92ffbd50bcbf",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Villagers hurry quietly to the stable to admire the newborn Christ and his mother.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Le Christ est né, Marie appelle",
+        "Au moindre bruit Jésus s’éveille"
+      ],
+      "why": "Shows Christ as a truly born, sleeping child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ah! Ah! Que la mère est belle"
+      ],
+      "why": "Admires Mary as mother; virginity is not mentioned.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

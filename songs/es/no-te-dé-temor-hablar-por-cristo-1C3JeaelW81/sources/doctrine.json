@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "textHash": "58fdc6e1eb9441d27705cd172998174c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Do not be afraid to speak, work, suffer and live for Christ, who saved you and will satisfy you.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Es tu amante Salvador"
+      ],
+      "why": "The Saviour is loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Cual sufríio tu Salvador"
+      ],
+      "why": "The Saviour truly suffered; deity is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Todo debes a Jesús",
+        "Al que te salvó, confiesa siempre"
+      ],
+      "why": "Salvation is Jesus' work, owed wholly to him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tus trabajos premiará"
+      ],
+      "why": "Works are rewarded.",
+      "otherReading": "Reward for service by someone already saved, not earned salvation."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Esa vida que te da"
+      ],
+      "why": "Christ gives the believer life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Obra con amor, con fe y constancia",
+        "No te dé temor vivir por Cristo"
+      ],
+      "why": "Calls believers to live and work faithfully for Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sufre con amor tus pruebas todas",
+        "No te dé temor sufrir por Cristo"
+      ],
+      "why": "Believers suffer trials, and Christ satisfies those who trust him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "No te dé temor hablar por Cristo",
+        "Haz que brille en ti su luz"
+      ],
+      "why": "Urges believers to speak of Christ without fear.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Tus trabajos premiará",
+      "note": "Christ rewards believers' service."
+    }
+  ]
+}

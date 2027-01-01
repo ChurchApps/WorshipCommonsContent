@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "c328aa4ad7a614ee2f925843235d3fac",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers endure life's storms now but will understand when gathered home to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "when the morning comes, when the saints of God are gathered home"
+      ],
+      "why": "Final gathering may suggest Christ's coming",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "we'll tell the story how we've overcome"
+      ],
+      "why": "Confident of reaching home",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "We are tossed and driven on the restless sea of time"
+      ],
+      "why": "Believers suffer now yet overcome",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "when the saints of God are gathered home"
+      ],
+      "why": "Saints belong to God and gather together",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "in that land of perfect day, when the mists have rolled away",
+        "when the saints of God are gathered home"
+      ],
+      "why": "Saints are gathered to a perfect land",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

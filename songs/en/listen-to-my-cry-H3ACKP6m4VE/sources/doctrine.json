@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "textHash": "e37e43be05fecff325ae7fb290838306",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A desperate, unrighteous person cries to the faithful God for mercy and rescue, trusting Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "in your faithfulness and righteousness",
+        "I lift up my voice to You for mercy"
+      ],
+      "why": "God is faithful, righteous and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "for I am not righteous before you",
+        "Do not bring me into judgment"
+      ],
+      "why": "Admits having no righteousness before God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I have put my trust in You",
+        "for I am not righteous before you"
+      ],
+      "why": "Relies on trust and mercy, not own righteousness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "for I am not righteous before you",
+        "listen to my cry for mercy"
+      ],
+      "why": "Confesses unrighteousness and asks mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When my spirit grows faint within me",
+        "It is You who know my way",
+        "Rescue me from those who pursue me"
+      ],
+      "why": "God is the help of a suffering believer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

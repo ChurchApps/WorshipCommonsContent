@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "d9b7c73f8943d7c534459719a7b27a6f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A believer rejoices in belonging to the Father and Jesus, cleansed by His blood and awaiting heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jó mennyei Atyám, a Tiéd vagyok!",
+        "mert szeret engem"
+      ],
+      "why": "God is called good and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tudom, vére megtisztít, megváltott engem"
+      ],
+      "why": "His blood cleanses and redeems.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nincs más név, mely mélyebben boldogító"
+      ],
+      "why": "No other name compares, echoing Acts 4:12.",
+      "otherReading": "May only say no name brings deeper joy."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Amit Ő nyújt nekem, üdv az már itt lenn"
+      ],
+      "why": "Salvation is something He gives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jó mennyei Atyám, a Tiéd vagyok!",
+        "hogy Jézushoz tartozhatok"
+      ],
+      "why": "Believer belongs to the Father and to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jó mennyei Atyám, a Tiéd vagyok!",
+        "Tudom, vére megtisztít, megváltott engem"
+      ],
+      "why": "Speaker knows they are redeemed now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ám vár ránk a mennyei találkozó",
+        "Jézus engem ott vár, hogy nála legyek!"
+      ],
+      "why": "Looks forward to being with Jesus in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

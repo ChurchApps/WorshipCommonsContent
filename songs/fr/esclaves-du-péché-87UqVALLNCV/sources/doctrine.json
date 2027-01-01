@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "2173bec8188e8824e87a18d41e77b08d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ left heaven, bore God's wrath for lost sinners and opened the way to eternal rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Heureux dans ton amour, nous marchons vers le ciel",
+        "Du jugement divin tu reçus tous les coups"
+      ],
+      "why": "Shows both divine judgment and saving love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Et pour nous secourir tu quittas le Saint Lieu",
+        "La mort et l’abandon passèrent sur ton âme"
+      ],
+      "why": "He came from heaven and truly suffered death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu t’abaissas pour nous jusqu’à la croix infâme",
+        "Esclaves du péché, nous marchions dans ce monde"
+      ],
+      "why": "His cross rescues slaves of sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Où tu subis de Dieu le terrible courroux",
+        "Du jugement divin tu reçus tous les coups"
+      ],
+      "why": "He underwent God's wrath and judgment for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nous attendons le jour de notre délivrance"
+      ],
+      "why": "Awaits a coming day of deliverance.",
+      "otherReading": "May mean death or entry to heaven, not Christ's return."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Esclaves du péché, nous marchions dans ce monde",
+        "Perdus et malheureux, sans espoir et sans Dieu"
+      ],
+      "why": "We were lost slaves of sin without God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et maintenant, sauvés par ta grâce infinie",
+        "Qui déjà resplendit aux regards de la foi"
+      ],
+      "why": "Saved by infinite grace, looking in faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Et maintenant, sauvés par ta grâce infinie",
+        "En paix et pleins d’espoir, car ton œuvre bénie"
+      ],
+      "why": "Believers know they are saved now, with peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nous a frayé l’accès du repos éternel",
+        "Heureux dans ton amour, nous marchons vers le ciel"
+      ],
+      "why": "Christ opened access to eternal rest in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

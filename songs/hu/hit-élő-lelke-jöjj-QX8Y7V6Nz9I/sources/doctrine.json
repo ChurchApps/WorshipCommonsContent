@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "textHash": "388ab5be77f153b65f1f438be1c3b49c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Spirit reveals that Christ died for everyone, and whoever believes in him has forgiveness and life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Hit élő Lelke, jöjj! Jelentsd ki Istenünk!",
+        "Ki a Fiúban hisz, annak van élete"
+      ],
+      "why": "Spirit, God and Son all named; unity not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ó, míly nagy kegyelem: Ő értünk bűnhődött!",
+        "hogy Isten megbocsát!"
+      ],
+      "why": "God is forgiving and greatly gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "hogy Jézus Krisztus Úr",
+        "\"Én Uram, Istenem!\""
+      ],
+      "why": "Jesus confessed as Lord and God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Az Úr kiontott véréről Te tanúskodsz nekünk!",
+        "Vére lett érdemem!"
+      ],
+      "why": "Christ's shed blood is the believer's merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Ő értünk bűnhődött!"
+      ],
+      "why": "He bore punishment for us.",
+      "otherReading": "The verb can mean suffering or atoning more generally."
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hit élő Lelke, jöjj! Jelentsd ki Istenünk!",
+        "Te vagy, ki biztosít"
+      ],
+      "why": "The Spirit reveals God and gives assurance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ki Jézus által jön Hozzá, elnyeri váltságát"
+      ],
+      "why": "Redemption is gained by coming through Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ki a Fiúban hisz, annak van élete",
+        "Megtartja azt hite, ki Őhozzá kiált",
+        "Vére lett érdemem!"
+      ],
+      "why": "Life comes by faith; merit is Christ's blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ki Benne hisz, azt szeretet, új Lélek hatja át!"
+      ],
+      "why": "Believers are filled with a new Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "hogy Isten megbocsát!"
+      ],
+      "why": "God forgives those who come; turning not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mindenkiért meghalt az Úr"
+      ],
+      "why": "Says the Lord died for everyone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "énértem is, tudom!",
+        "Ott van szívében elrejtve tanúságtétele"
+      ],
+      "why": "Believer knows Christ died for them; inner witness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hinné el a világ: hogy Isten megbocsát!",
+        "Ó, nyílna még meg sok-sok szív a Megváltó előtt!"
+      ],
+      "why": "Longs for the world to believe.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ki a Fiúban hisz, annak van élete"
+      ],
+      "why": "Life in the Son; everlasting not stated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

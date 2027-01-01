@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "398140c611b5f0e3a9b28d969864ced3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Heaven and earth worship the holy, almighty and merciful triune God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ദേവ ത്രിയേക ഭാഗ്യ ത്രിത്വമേ"
+      ],
+      "why": "God is addressed as triune, the blessed Trinity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ശുദ്ധാ! ശുദ്ധാ! ശുദ്ധാ! സർവ്വ ശക്താ ദേവാ!",
+        "നീയേ ശുദ്ധൻ തുല്യൻ അന്യനില്ല എങ്ങും",
+        "പാപം ശാപം പോക്കും കാരുണ്യ യഹോവ"
+      ],
+      "why": "God is holy, almighty, merciful and without equal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർഗ്ഗം ഭൂമി സൃഷ്ടി സർവ്വം നിന്നെ വാഴ്ത്തുന്നു"
+      ],
+      "why": "Heaven, earth and all creation praise their Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപം ശാപം പോക്കും കാരുണ്യ യഹോവ",
+        "ഭക്തി ഹീനൻ നിൻ പ്രഭാവം കാണാ എങ്കിലും"
+      ],
+      "why": "Sin and curse need removing; the ungodly cannot see God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "പാപം ശാപം പോക്കും കാരുണ്യ യഹോവ"
+      ],
+      "why": "The merciful Lord Himself removes sin and curse.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

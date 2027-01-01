@@ -1,0 +1,2699 @@
+{
+  "version": 1,
+  "denominations": {
+    "core": "Shared Christian core",
+    "cat": "Roman Catholic",
+    "ort": "Eastern Orthodox",
+    "sbc": "Southern Baptist",
+    "lcms": "Lutheran, Missouri Synod",
+    "pca": "Presbyterian, PCA",
+    "umc": "United Methodist",
+    "tec": "Episcopal",
+    "ag": "Assemblies of God"
+  },
+  "doctrines": {
+    "trinity": {
+      "name": "Trinity",
+      "group": "God",
+      "tier": "core",
+      "claims": {
+        "three-in-one": {
+          "label": "One God in three persons",
+          "meaning": "One God who is eternally Father, Son and Holy Spirit; distinct, co-equal persons.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "modalism": {
+          "label": "One person in three modes",
+          "meaning": "Father, Son and Spirit are roles, forms or phases of one person (e.g. water/ice/steam said to explain God).",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "unequal-gods": {
+          "label": "Lesser or separate gods",
+          "meaning": "The Son or Spirit is a lesser being, a created being, a force, or there are several gods.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "procession": {
+      "name": "Procession of the Spirit",
+      "group": "God",
+      "tier": "minor",
+      "claims": {
+        "father-and-son": {
+          "label": "From the Father and the Son",
+          "meaning": "The Spirit eternally proceeds from the Father AND the Son (filioque).",
+          "holds": [
+            "cat",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "sbc"
+          ],
+          "rejects": [
+            "ort"
+          ],
+          "inferred": [
+            "sbc"
+          ]
+        },
+        "father-only": {
+          "label": "From the Father alone",
+          "meaning": "The Spirit proceeds eternally from the Father only.",
+          "holds": [
+            "ort"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "sbc",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "inferred": [
+            "cat",
+            "sbc",
+            "lcms",
+            "umc",
+            "tec"
+          ]
+        }
+      }
+    },
+    "attributes": {
+      "name": "God's character",
+      "group": "God",
+      "tier": "major",
+      "claims": {
+        "holy-loving": {
+          "label": "Holy, loving, almighty",
+          "meaning": "God is holy, good, loving, faithful, just, merciful, sovereign or almighty.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "never-judges": {
+          "label": "God never judges",
+          "meaning": "God has no holiness or judgment toward sin; love means He accepts everything.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "limited": {
+          "label": "God is limited",
+          "meaning": "God is not all-powerful or all-knowing, is unreliable, or needs us to be complete.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "creation": {
+      "name": "Creation",
+      "group": "God",
+      "tier": "core",
+      "claims": {
+        "creator": {
+          "label": "God made everything",
+          "meaning": "God created all things and is distinct from creation.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "image": {
+          "label": "People bear God's image",
+          "meaning": "God made people in His own image, so every person has worth.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "pantheism": {
+          "label": "God is everything",
+          "meaning": "God is the universe or an energy in all things, or people are divine by nature.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "christ": {
+      "name": "Who Jesus is",
+      "group": "Jesus",
+      "tier": "core",
+      "claims": {
+        "god-and-man": {
+          "label": "Fully God and fully man",
+          "meaning": "Jesus is the eternal Son, truly God, who became truly human (including the virgin birth). Calling Him Lord and God counts.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "not-divine": {
+          "label": "Not truly God",
+          "meaning": "Jesus was only a teacher, prophet or created being, or stopped being God on earth.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "not-human": {
+          "label": "Not truly human",
+          "meaning": "Jesus only seemed human or did not really suffer.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "cross": {
+      "name": "What the cross did",
+      "group": "Jesus",
+      "tier": "core",
+      "claims": {
+        "died-for-sins": {
+          "label": "He died for our sins",
+          "meaning": "Christ's death or blood deals with sin: sacrifice, ransom, forgiveness, cleansing.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "penal": {
+          "label": "He bore God's wrath in our place",
+          "meaning": "Christ took the punishment or wrath of God that sinners deserved.",
+          "holds": [
+            "sbc",
+            "lcms",
+            "pca"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "ort",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "rejects": [],
+          "inferred": [
+            "cat"
+          ]
+        },
+        "victory": {
+          "label": "He defeated sin and death",
+          "meaning": "By His death and rising Christ conquered sin, death or the devil.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "example-only": {
+          "label": "Only an example",
+          "meaning": "The cross is merely an inspiring example or tragedy and does not itself save.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "resurrection": {
+      "name": "Resurrection",
+      "group": "Jesus",
+      "tier": "core",
+      "claims": {
+        "bodily": {
+          "label": "He truly rose",
+          "meaning": "Jesus rose bodily from the dead.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "symbolic": {
+          "label": "Only a symbol",
+          "meaning": "The resurrection is a metaphor and not something that happened.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "reign": {
+      "name": "Christ's reign and prayer for us",
+      "group": "Jesus",
+      "tier": "core",
+      "claims": {
+        "ascended": {
+          "label": "He reigns and prays for us",
+          "meaning": "The risen Christ ascended to heaven, reigns as King at God's right hand, or intercedes for His people.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        }
+      }
+    },
+    "return": {
+      "name": "Christ's return and judgment",
+      "group": "Jesus",
+      "tier": "core",
+      "claims": {
+        "will-return": {
+          "label": "He will return and judge",
+          "meaning": "Christ will come again, raise the dead and judge.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "no-return": {
+          "label": "No return or judgment",
+          "meaning": "Christ will not return, or there is no judgment to come.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "holy-spirit": {
+      "name": "The Holy Spirit at work",
+      "group": "God",
+      "tier": "major",
+      "claims": {
+        "helper": {
+          "label": "God at work in us",
+          "meaning": "The Holy Spirit is God present with us: gives new life, lives in believers, guides, comforts or strengthens them.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        }
+      }
+    },
+    "only-way": {
+      "name": "Is Jesus the only way",
+      "group": "Salvation",
+      "tier": "core",
+      "claims": {
+        "christ-only": {
+          "label": "Saved only through Christ",
+          "meaning": "Salvation comes through Jesus Christ and no one else.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "conscious-faith": {
+          "label": "Only those who consciously believe",
+          "meaning": "No one is saved without hearing of Christ and knowingly trusting Him.",
+          "holds": [
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "ort",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "cat"
+          ],
+          "inferred": [
+            "ort",
+            "umc",
+            "tec"
+          ]
+        },
+        "unreached-hope": {
+          "label": "Hope for those who never heard",
+          "meaning": "People who never knew the gospel may still be saved, through Christ.",
+          "holds": [
+            "cat"
+          ],
+          "allows": [
+            "core",
+            "ort",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "many-paths": {
+          "label": "Many paths to God",
+          "meaning": "Other religions or sincere living save apart from Christ.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "sin": {
+      "name": "Sin and human nature",
+      "group": "Salvation",
+      "tier": "core",
+      "claims": {
+        "all-need-grace": {
+          "label": "All sin and need God's grace",
+          "meaning": "Every person sins and needs rescue or forgiveness.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "born-bent": {
+          "label": "Born inclined to sin",
+          "meaning": "Humans inherit a fallen or corrupted nature.",
+          "holds": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [],
+          "inferred": []
+        },
+        "born-guilty": {
+          "label": "Born guilty of Adam's sin",
+          "meaning": "People share Adam's guilt from birth, not only his weakness.",
+          "holds": [
+            "lcms",
+            "pca"
+          ],
+          "allows": [
+            "core",
+            "sbc",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "ag"
+          ],
+          "inferred": [
+            "cat",
+            "sbc",
+            "umc",
+            "tec",
+            "ag"
+          ]
+        },
+        "born-innocent": {
+          "label": "Born with no fallen nature",
+          "meaning": "People are born with no inherited pull toward sin; sin is only a matter of their own choices. (Saying children are not yet accountable is NOT enough to choose this.)",
+          "holds": [],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": [
+            "sbc",
+            "tec",
+            "ag"
+          ]
+        },
+        "basically-good": {
+          "label": "No need of rescue",
+          "meaning": "People are good enough as they are and need self-belief, not salvation.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "saved-how": {
+      "name": "Grace, faith and works",
+      "group": "Salvation",
+      "tier": "major",
+      "claims": {
+        "grace-through-faith": {
+          "label": "By grace, through faith",
+          "meaning": "Salvation is God's gift received in faith and cannot be earned. Shared by all; use this unless the text goes further.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "faith-alone": {
+          "label": "By faith alone",
+          "meaning": "Works or obedience play NO part in being declared right with God.",
+          "holds": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort"
+          ],
+          "inferred": []
+        },
+        "faith-and-works": {
+          "label": "Faith working with obedience",
+          "meaning": "Being saved includes a real, grace-enabled role for works, sacraments, obedience or being transformed.",
+          "holds": [
+            "cat",
+            "ort"
+          ],
+          "allows": [
+            "core",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "inferred": [
+            "tec",
+            "ag"
+          ]
+        },
+        "earned": {
+          "label": "Earned by being good",
+          "meaning": "People earn salvation or God's acceptance by good deeds.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "new-birth": {
+      "name": "New birth and adoption",
+      "group": "Salvation",
+      "tier": "major",
+      "claims": {
+        "made-new": {
+          "label": "Made new, God's children",
+          "meaning": "God gives believers new birth, makes them His children, or unites them with Christ.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        }
+      }
+    },
+    "repentance": {
+      "name": "Repentance and forgiveness",
+      "group": "Salvation",
+      "tier": "major",
+      "claims": {
+        "turn-and-confess": {
+          "label": "Turn to God and be forgiven",
+          "meaning": "God calls people to turn from sin and confess it, and He forgives them.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "to-priest": {
+          "label": "Confession to a priest",
+          "meaning": "Serious sins should be confessed to a priest, who gives God's forgiveness.",
+          "holds": [
+            "cat",
+            "ort"
+          ],
+          "allows": [
+            "core",
+            "lcms",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "umc"
+          ]
+        }
+      }
+    },
+    "who-acts": {
+      "name": "God's grace and human choice",
+      "group": "Salvation",
+      "tier": "minor",
+      "claims": {
+        "god-alone": {
+          "label": "God alone brings us to faith",
+          "meaning": "The sinner is dead or helpless and contributes nothing, not even the decision; God gives faith.",
+          "holds": [
+            "lcms",
+            "pca"
+          ],
+          "allows": [
+            "core",
+            "sbc",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "umc",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "enabled-choice": {
+          "label": "Grace enables, we respond",
+          "meaning": "God's grace comes first and each person can accept or refuse it.",
+          "holds": [
+            "cat",
+            "ort",
+            "umc",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "sbc",
+            "tec"
+          ],
+          "rejects": [
+            "lcms",
+            "pca"
+          ],
+          "inferred": []
+        },
+        "unaided": {
+          "label": "We make the first move",
+          "meaning": "People turn to God by their own strength without needing grace.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "election": {
+      "name": "Election",
+      "group": "Salvation",
+      "tier": "minor",
+      "claims": {
+        "unconditional": {
+          "label": "God chose freely",
+          "meaning": "God chose who will be saved for reasons in Himself, not foreseen faith.",
+          "holds": [
+            "lcms",
+            "pca"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "sbc",
+            "tec"
+          ],
+          "rejects": [
+            "ort",
+            "umc",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "conditional": {
+          "label": "Chosen as those who believe",
+          "meaning": "God elects those He foreknows will believe, or elects a people anyone may join.",
+          "holds": [
+            "ort",
+            "umc",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "sbc",
+            "tec"
+          ],
+          "rejects": [
+            "lcms",
+            "pca"
+          ],
+          "inferred": [
+            "tec"
+          ]
+        },
+        "double": {
+          "label": "Some destined to be lost",
+          "meaning": "God predestined some to damnation.",
+          "holds": [
+            "pca"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": [
+            "sbc",
+            "tec"
+          ]
+        }
+      }
+    },
+    "died-for-whom": {
+      "name": "For whom Christ died",
+      "group": "Salvation",
+      "tier": "minor",
+      "claims": {
+        "for-all": {
+          "label": "For everyone",
+          "meaning": "Christ died for every person.",
+          "holds": [
+            "cat",
+            "ort",
+            "lcms",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "sbc"
+          ],
+          "rejects": [
+            "pca"
+          ],
+          "inferred": []
+        },
+        "for-elect": {
+          "label": "For the elect",
+          "meaning": "Christ died to save only those God chose.",
+          "holds": [
+            "pca"
+          ],
+          "allows": [
+            "core",
+            "sbc"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "lcms",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": [
+            "tec"
+          ]
+        }
+      }
+    },
+    "security": {
+      "name": "Assurance, and can salvation be lost",
+      "group": "Salvation",
+      "tier": "minor",
+      "claims": {
+        "assured": {
+          "label": "Believers can be sure",
+          "meaning": "A believer can be confident of belonging to God now. Says nothing on whether that could be lost.",
+          "holds": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "ort"
+          ],
+          "rejects": [],
+          "inferred": []
+        },
+        "secure": {
+          "label": "True believers cannot be lost",
+          "meaning": "Those truly saved will certainly be kept to the end. (Trusting God to be faithful is NOT enough to choose this.)",
+          "holds": [
+            "sbc",
+            "pca"
+          ],
+          "allows": [
+            "core",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "lcms",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "tec"
+          ]
+        },
+        "can-fall": {
+          "label": "A believer can fall away",
+          "meaning": "A real believer can turn away and be lost.",
+          "holds": [
+            "cat",
+            "ort",
+            "lcms",
+            "umc",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "pca"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "evil": {
+      "name": "The devil and evil powers",
+      "group": "Salvation",
+      "tier": "minor",
+      "claims": {
+        "real-enemy": {
+          "label": "A real enemy",
+          "meaning": "The devil or evil spirits are real and oppose people, and God is stronger.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        }
+      }
+    },
+    "holiness": {
+      "name": "Holy living",
+      "group": "Salvation",
+      "tier": "major",
+      "claims": {
+        "growth": {
+          "label": "Growing in holiness",
+          "meaning": "Believers are called to be changed and to live in obedience and love, by God's help.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "entire": {
+          "label": "Entire sanctification",
+          "meaning": "A believer can be made perfect in love or freed from inbred sin in this life.",
+          "holds": [
+            "umc"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "ort"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "tec",
+            "ag"
+          ],
+          "inferred": [
+            "cat",
+            "ort",
+            "tec",
+            "ag"
+          ]
+        },
+        "no-matter": {
+          "label": "How you live does not matter",
+          "meaning": "Because of grace, sin and obedience are of no importance.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "blessing": {
+      "name": "Suffering and prosperity",
+      "group": "Salvation",
+      "tier": "minor",
+      "claims": {
+        "with-us": {
+          "label": "God is with us in suffering",
+          "meaning": "Believers do suffer, and God sustains them.",
+          "holds": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [],
+          "inferred": []
+        },
+        "guaranteed": {
+          "label": "Faith guarantees success",
+          "meaning": "Enough faith or giving guarantees wealth, success or a trouble-free life. (Victory over sin, death or the devil is NOT this.)",
+          "holds": [],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "bible": {
+      "name": "The Bible",
+      "group": "Authority",
+      "tier": "core",
+      "claims": {
+        "inspired": {
+          "label": "God's inspired word",
+          "meaning": "Scripture is inspired by God and authoritative.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "inerrant": {
+          "label": "Without any error",
+          "meaning": "Scripture is without error in everything it says.",
+          "holds": [
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "ort",
+            "umc",
+            "tec"
+          ],
+          "rejects": [],
+          "inferred": [
+            "ort",
+            "umc",
+            "tec"
+          ]
+        },
+        "human-only": {
+          "label": "Only a human book",
+          "meaning": "The Bible is merely human writing and may be set aside.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "authority": {
+      "name": "Scripture and tradition",
+      "group": "Authority",
+      "tier": "major",
+      "claims": {
+        "scripture-final": {
+          "label": "Scripture is the final authority",
+          "meaning": "Scripture alone has final authority over church teaching and tradition.",
+          "holds": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort"
+          ],
+          "inferred": []
+        },
+        "with-tradition": {
+          "label": "Scripture together with Tradition",
+          "meaning": "The church's Tradition or teaching office carries God's word with binding authority alongside Scripture.",
+          "holds": [
+            "cat",
+            "ort"
+          ],
+          "allows": [
+            "core",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "umc",
+            "tec"
+          ]
+        },
+        "new-revelation": {
+          "label": "New revelation overrides Scripture",
+          "meaning": "Private or modern revelation outranks or replaces Scripture.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "church": {
+      "name": "The church",
+      "group": "Church life",
+      "tier": "major",
+      "claims": {
+        "gods-people": {
+          "label": "Christ's own people",
+          "meaning": "The church is called together by God and belongs to Christ: His body, His people or the communion of saints.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "human-made": {
+          "label": "Only a human project",
+          "meaning": "The church is essentially something people create or remake for themselves.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "mission": {
+      "name": "Sharing the gospel",
+      "group": "Church life",
+      "tier": "major",
+      "claims": {
+        "make-known": {
+          "label": "Tell everyone",
+          "meaning": "Christians are to make Christ known to all people.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        }
+      }
+    },
+    "baptism-meaning": {
+      "name": "What baptism does",
+      "group": "Church life",
+      "tier": "major",
+      "claims": {
+        "commanded": {
+          "label": "Christ commands it",
+          "meaning": "Baptism is commanded and marks new life or belonging to Christ. Shared by all.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "gives-new-birth": {
+          "label": "God gives new birth in it",
+          "meaning": "God forgives sins or gives new birth through baptism itself.",
+          "holds": [
+            "cat",
+            "ort",
+            "lcms",
+            "tec"
+          ],
+          "allows": [
+            "core",
+            "umc"
+          ],
+          "rejects": [
+            "sbc",
+            "pca",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "covenant-sign": {
+          "label": "Sign and seal of God's covenant",
+          "meaning": "Baptism is a sign and seal of God's covenant promises, or of joining His covenant people.",
+          "holds": [
+            "pca",
+            "umc"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "tec",
+            "ag"
+          ],
+          "rejects": [],
+          "inferred": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "ag"
+          ]
+        },
+        "symbol-only": {
+          "label": "Only an outward symbol",
+          "meaning": "Baptism merely pictures a salvation that has already happened.",
+          "holds": [
+            "sbc",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "inferred": [
+            "umc"
+          ]
+        },
+        "required": {
+          "label": "Required for salvation",
+          "meaning": "A person who could be baptized and is not is not saved.",
+          "holds": [
+            "cat"
+          ],
+          "allows": [
+            "core",
+            "ort",
+            "lcms",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "tec"
+          ]
+        }
+      }
+    },
+    "baptism-who": {
+      "name": "Who is baptized",
+      "group": "Church life",
+      "tier": "major",
+      "claims": {
+        "infants-too": {
+          "label": "Infants too",
+          "meaning": "Babies or young children of believers should be baptized.",
+          "holds": [
+            "cat",
+            "ort",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "sbc",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "believers-only": {
+          "label": "Believers only",
+          "meaning": "Only those who personally profess faith should be baptized.",
+          "holds": [
+            "sbc",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "baptism-how": {
+      "name": "How baptism is done",
+      "group": "Church life",
+      "tier": "minor",
+      "claims": {
+        "immersion-only": {
+          "label": "Immersion only",
+          "meaning": "Only full immersion is proper baptism.",
+          "holds": [
+            "sbc",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "ort"
+          ],
+          "rejects": [
+            "cat",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "inferred": []
+        },
+        "any-mode": {
+          "label": "Any mode",
+          "meaning": "Pouring or sprinkling is as valid as immersion.",
+          "holds": [
+            "cat",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "ort",
+            "sbc",
+            "ag"
+          ],
+          "inferred": [
+            "ort"
+          ]
+        }
+      }
+    },
+    "communion": {
+      "name": "Communion",
+      "group": "Church life",
+      "tier": "major",
+      "claims": {
+        "remembrance": {
+          "label": "Done in remembrance",
+          "meaning": "Communion remembers and proclaims Christ's death. Shared by all; use this unless the text says it is ONLY that.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "changed": {
+          "label": "Bread and wine become His body and blood",
+          "meaning": "The substance changes and bread and wine no longer remain (transubstantiation).",
+          "holds": [
+            "cat"
+          ],
+          "allows": [
+            "core",
+            "ort"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": [
+            "ort"
+          ]
+        },
+        "truly-present": {
+          "label": "His body and blood are truly there",
+          "meaning": "Christ's true body and blood are present in the elements.",
+          "holds": [
+            "cat",
+            "ort",
+            "lcms",
+            "tec"
+          ],
+          "allows": [
+            "core",
+            "umc"
+          ],
+          "rejects": [
+            "sbc",
+            "pca",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "spiritually-present": {
+          "label": "Christ is present spiritually",
+          "meaning": "Christ is truly received by faith through the Spirit, not in the elements themselves.",
+          "holds": [
+            "pca",
+            "umc"
+          ],
+          "allows": [
+            "core",
+            "sbc",
+            "tec",
+            "ag"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "lcms"
+          ],
+          "inferred": [
+            "sbc",
+            "ag"
+          ]
+        },
+        "symbol-only": {
+          "label": "Only a symbol",
+          "meaning": "The elements are nothing more than a symbol or memorial.",
+          "holds": [
+            "sbc",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "inferred": []
+        },
+        "sacrifice": {
+          "label": "An offering made present",
+          "meaning": "The Eucharist is itself a sacrifice, or makes Christ's one sacrifice present.",
+          "holds": [
+            "cat",
+            "ort",
+            "tec"
+          ],
+          "allows": [
+            "core",
+            "umc"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "spirit": {
+      "name": "Gifts of the Spirit",
+      "group": "Church life",
+      "tier": "minor",
+      "claims": {
+        "continue": {
+          "label": "All the gifts continue",
+          "meaning": "Tongues, prophecy and healing gifts are for today.",
+          "holds": [
+            "cat",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "rejects": [],
+          "inferred": [
+            "lcms",
+            "pca"
+          ]
+        },
+        "tongues-sign": {
+          "label": "Tongues are the sign of Spirit baptism",
+          "meaning": "Speaking in tongues is the evidence of a Spirit baptism after conversion.",
+          "holds": [
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "inferred": [
+            "cat",
+            "ort",
+            "sbc",
+            "umc",
+            "tec"
+          ]
+        },
+        "ceased": {
+          "label": "Miraculous gifts have ceased",
+          "meaning": "Tongues and prophecy ended with the apostles.",
+          "holds": [],
+          "allows": [
+            "core",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "ag"
+          ],
+          "inferred": [
+            "ort",
+            "umc",
+            "tec"
+          ]
+        }
+      }
+    },
+    "healing": {
+      "name": "Healing",
+      "group": "Church life",
+      "tier": "minor",
+      "claims": {
+        "god-heals": {
+          "label": "God can heal",
+          "meaning": "God heals today and we may pray for it.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "in-atonement": {
+          "label": "Healing is provided in the atonement",
+          "meaning": "Christ's death secured physical healing for believers now.",
+          "holds": [
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "cat",
+            "ort",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca"
+          ],
+          "inferred": [
+            "cat",
+            "ort",
+            "sbc",
+            "pca",
+            "umc",
+            "tec"
+          ]
+        },
+        "always": {
+          "label": "Enough faith always heals",
+          "meaning": "Anyone with enough faith will be healed; sickness shows a lack of faith.",
+          "holds": [],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "saints": {
+      "name": "Prayer and the saints",
+      "group": "Church life",
+      "tier": "minor",
+      "claims": {
+        "ask-saints": {
+          "label": "Ask the saints to pray",
+          "meaning": "Christians may ask Mary or departed saints for their prayers.",
+          "holds": [
+            "cat",
+            "ort"
+          ],
+          "allows": [
+            "core",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "tec"
+          ]
+        },
+        "god-only": {
+          "label": "Pray to God alone",
+          "meaning": "Prayer should be directed only to God, never through saints.",
+          "holds": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "mary": {
+      "name": "Mary",
+      "group": "Church life",
+      "tier": "minor",
+      "claims": {
+        "honoured": {
+          "label": "Blessed mother of the Lord",
+          "meaning": "Mary is honoured as the virgin mother of Jesus.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "sinless": {
+          "label": "Sinless and taken to heaven",
+          "meaning": "Mary was without sin, was assumed into heaven, or reigns as queen.",
+          "holds": [
+            "cat"
+          ],
+          "allows": [
+            "core",
+            "ort",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "tec"
+          ]
+        }
+      }
+    },
+    "ordination": {
+      "name": "Women as pastors",
+      "group": "Church life",
+      "tier": "minor",
+      "claims": {
+        "women-too": {
+          "label": "Women and men",
+          "meaning": "Women may be ordained as pastors or priests.",
+          "holds": [
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca"
+          ],
+          "inferred": []
+        },
+        "men-only": {
+          "label": "Men only",
+          "meaning": "The office of pastor or priest is limited to men.",
+          "holds": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "day": {
+      "name": "Day of worship",
+      "group": "Church life",
+      "tier": "minor",
+      "claims": {
+        "sunday": {
+          "label": "Sunday, the Lord's Day",
+          "meaning": "Christians gather on Sunday.",
+          "holds": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [],
+          "inferred": []
+        },
+        "seventh": {
+          "label": "Saturday Sabbath",
+          "meaning": "The seventh-day Sabbath still binds Christians.",
+          "holds": [],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": [
+            "sbc",
+            "umc",
+            "tec",
+            "ag"
+          ]
+        }
+      }
+    },
+    "neighbour": {
+      "name": "Loving others",
+      "group": "Life",
+      "tier": "major",
+      "claims": {
+        "love-and-justice": {
+          "label": "Love, mercy and justice",
+          "meaning": "God calls His people to love their neighbours, care for those in need, seek justice or make peace.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "only-social": {
+          "label": "The gospel is only social change",
+          "meaning": "The Christian message is nothing more than improving society.",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "jewish-people": {
+      "name": "The Jewish people",
+      "group": "Life",
+      "tier": "major",
+      "claims": {
+        "chosen": {
+          "label": "God chose Israel",
+          "meaning": "God chose Israel, and Christ and the promises came through them.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        },
+        "blamed": {
+          "label": "Blamed for Christ's death",
+          "meaning": "The Jewish people as a whole are guilty of Christ's death or cursed by God. (Naming the leaders or crowd in the story is NOT this.)",
+          "holds": [],
+          "allows": [],
+          "rejects": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "marriage": {
+      "name": "Marriage and same-sex relationships",
+      "group": "Life",
+      "tier": "major",
+      "claims": {
+        "man-woman": {
+          "label": "One man and one woman",
+          "meaning": "Marriage is only between a man and a woman, or same-sex sexual relationships are contrary to God's will.",
+          "holds": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "umc",
+            "tec"
+          ],
+          "rejects": [],
+          "inferred": []
+        },
+        "same-sex": {
+          "label": "Same-sex marriage affirmed",
+          "meaning": "Same-sex marriages or relationships can be blessed by God.",
+          "holds": [
+            "umc",
+            "tec"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "inferred": []
+        },
+        "dignity": {
+          "label": "Everyone has dignity",
+          "meaning": "Gay people are loved by God and must be treated with respect. Shared by all; says nothing on marriage itself.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        }
+      }
+    },
+    "life": {
+      "name": "Abortion and unborn life",
+      "group": "Life",
+      "tier": "minor",
+      "claims": {
+        "protect": {
+          "label": "Unborn life must be protected",
+          "meaning": "Life is sacred from conception and abortion is wrong.",
+          "holds": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "umc",
+            "tec"
+          ],
+          "rejects": [],
+          "inferred": [
+            "tec"
+          ]
+        },
+        "permitted": {
+          "label": "Abortion can be acceptable",
+          "meaning": "Abortion can be a morally acceptable decision.",
+          "holds": [],
+          "allows": [
+            "core",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "peace": {
+      "name": "War and nonviolence",
+      "group": "Life",
+      "tier": "minor",
+      "claims": {
+        "nonviolence": {
+          "label": "Christians must not fight",
+          "meaning": "Followers of Jesus may not take part in war or violence.",
+          "holds": [],
+          "allows": [
+            "core",
+            "ort",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "rejects": [
+            "cat",
+            "sbc",
+            "lcms",
+            "pca"
+          ],
+          "inferred": [
+            "ort",
+            "sbc",
+            "tec",
+            "ag"
+          ]
+        },
+        "may-serve": {
+          "label": "Christians may serve",
+          "meaning": "Christians may fight in a just war or serve as soldiers.",
+          "holds": [
+            "cat",
+            "lcms",
+            "pca"
+          ],
+          "allows": [
+            "core",
+            "ort",
+            "sbc",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "rejects": [],
+          "inferred": []
+        }
+      }
+    },
+    "eternal-life": {
+      "name": "Eternal life",
+      "group": "Last things",
+      "tier": "major",
+      "claims": {
+        "with-god-forever": {
+          "label": "With God for ever",
+          "meaning": "Those who belong to Christ will live with God for ever, in heaven or the new creation.",
+          "holds": [
+            "core",
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [],
+          "rejects": [],
+          "inferred": []
+        }
+      }
+    },
+    "after-death": {
+      "name": "After death",
+      "group": "Last things",
+      "tier": "minor",
+      "claims": {
+        "with-christ": {
+          "label": "With Christ at once",
+          "meaning": "Believers are consciously with Christ as soon as they die, before the resurrection. (Hoping for heaven is NOT enough; use eternal-life.)",
+          "holds": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [],
+          "inferred": []
+        },
+        "sleep": {
+          "label": "Asleep until the resurrection",
+          "meaning": "The dead are unconscious until raised.",
+          "holds": [],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": [
+            "sbc",
+            "umc",
+            "tec"
+          ]
+        },
+        "purification": {
+          "label": "Purified first",
+          "meaning": "Some of the saved are purified after death (purgatory).",
+          "holds": [
+            "cat"
+          ],
+          "allows": [
+            "core",
+            "ort",
+            "tec"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "ort",
+            "tec"
+          ]
+        },
+        "pray-for-dead": {
+          "label": "Pray for the dead",
+          "meaning": "Christians should pray for those who have died.",
+          "holds": [
+            "cat",
+            "ort",
+            "tec"
+          ],
+          "allows": [
+            "core",
+            "umc"
+          ],
+          "rejects": [
+            "sbc",
+            "lcms",
+            "pca",
+            "ag"
+          ],
+          "inferred": []
+        }
+      }
+    },
+    "hell": {
+      "name": "Hell",
+      "group": "Last things",
+      "tier": "major",
+      "claims": {
+        "eternal": {
+          "label": "Eternal separation or punishment",
+          "meaning": "Those who finally reject God are lost for ever.",
+          "holds": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "allows": [
+            "core"
+          ],
+          "rejects": [],
+          "inferred": []
+        },
+        "destroyed": {
+          "label": "The lost cease to exist",
+          "meaning": "The wicked are finally destroyed and do not suffer for ever.",
+          "holds": [],
+          "allows": [
+            "core",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "umc",
+            "tec"
+          ]
+        },
+        "all-saved": {
+          "label": "Everyone is saved in the end",
+          "meaning": "No one will finally be lost.",
+          "holds": [],
+          "allows": [
+            "core",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "ag"
+          ],
+          "inferred": [
+            "tec"
+          ]
+        }
+      }
+    },
+    "end-times": {
+      "name": "End times order",
+      "group": "Last things",
+      "tier": "minor",
+      "claims": {
+        "thousand-years": {
+          "label": "A thousand-year reign on earth",
+          "meaning": "Christ returns and then reigns on earth for a thousand years.",
+          "holds": [
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "sbc",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "lcms"
+          ],
+          "inferred": [
+            "umc",
+            "tec"
+          ]
+        },
+        "rapture": {
+          "label": "The church is caught up first",
+          "meaning": "Believers are taken away before a time of tribulation.",
+          "holds": [
+            "ag"
+          ],
+          "allows": [
+            "core",
+            "sbc"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "inferred": [
+            "pca",
+            "umc",
+            "tec"
+          ]
+        },
+        "reigns-now": {
+          "label": "Christ reigns now",
+          "meaning": "The thousand years are a picture of the present church age.",
+          "holds": [
+            "cat",
+            "ort",
+            "lcms"
+          ],
+          "allows": [
+            "core",
+            "sbc",
+            "pca",
+            "umc",
+            "tec"
+          ],
+          "rejects": [
+            "ag"
+          ],
+          "inferred": []
+        },
+        "heaven-millennium": {
+          "label": "A thousand years in heaven",
+          "meaning": "The saints spend the millennium in heaven.",
+          "holds": [],
+          "allows": [
+            "core"
+          ],
+          "rejects": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec",
+            "ag"
+          ],
+          "inferred": [
+            "cat",
+            "ort",
+            "sbc",
+            "lcms",
+            "pca",
+            "umc",
+            "tec"
+          ]
+        }
+      }
+    }
+  }
+}

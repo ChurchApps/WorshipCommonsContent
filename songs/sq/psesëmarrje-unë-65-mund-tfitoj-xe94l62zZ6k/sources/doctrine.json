@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "textHash": "80a3416fa8a16158a92bf76039ced988",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer marvels that the immortal God died for them, freed them from sin and clothed them in divine righteousness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ah, ç’dashuri që m’u afrua",
+        "Ç’mëshirë e plotë e papërshkruar"
+      ],
+      "why": "God's love and mercy are praised",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Ka vdekur i pavdekshmi Zot",
+        "Zbriti porsi shërbyes në botë",
+        "U zhvesh nga çdo lavdi e tij"
+      ],
+      "why": "The immortal Lord descends, serves and dies",
+      "otherReading": "Stripping off all glory could suggest He stopped being fully God"
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Në gjak të shpëtimtarit tim",
+        "U bë kurban nga shkaku im"
+      ],
+      "why": "Saviour's blood and sacrifice for the singer",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jetën e dha, për mua pësoi",
+        "Asnjë dënim tani s’do t’ket’"
+      ],
+      "why": "He suffered for me; no condemnation remains",
+      "otherReading": "Suffering on my behalf need not mean bearing punishment"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Si i burgosur në lig’si",
+        "Lëngonte shpirti im shumë ditë"
+      ],
+      "why": "Soul imprisoned in wickedness",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Si i burgosur në lig’si"
+      ],
+      "why": "Bondage to wickedness suggests corrupted nature",
+      "otherReading": "May describe personal sin only"
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ësht’ krejt mëshirë! Çdokush lëvdoftë",
+        "Jam veshur me drejt’sinë hyjnor’"
+      ],
+      "why": "All is mercy; righteousness is given",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rreze jet’dhën’se lëshove ti",
+        "Jezusi dhe çdo gjë jet’sor’"
+      ],
+      "why": "God gives life; singer belongs with Jesus and is heir",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rreze jet’dhën’se lëshove ti",
+        "Zinxhir’t e mi at’ çast u thyen"
+      ],
+      "why": "God's life-giving ray frees a helpless prisoner",
+      "otherReading": "May describe grace freeing a person to respond"
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Gjith’ njerëzia k’të e pranoftë"
+      ],
+      "why": "All humanity is urged to accept mercy",
+      "otherReading": "Accept may mean acknowledge"
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Gjith’ njerëzia k’të e pranoftë"
+      ],
+      "why": "Mercy is held out to all humanity",
+      "otherReading": "Does not say directly for whom Christ died"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Asnjë dënim tani s’do t’ket’",
+        "Nga Zoti im kuror’ do t’marr"
+      ],
+      "why": "No condemnation; bold confidence of a crown",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nga Zoti im kuror’ do t’marr"
+      ],
+      "why": "Heir expects a crown from the Lord",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

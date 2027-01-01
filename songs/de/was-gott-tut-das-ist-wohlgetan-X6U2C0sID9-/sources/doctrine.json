@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "textHash": "b9b8c08c93e5252a82320cc2d7900a3d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Whatever God gives or takes is good, for He loves His children and uses hardship to draw them to Himself.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Was Gott tut, das ist wohlgetan",
+        "Und lieb sie doch nicht minder"
+      ],
+      "why": "God's deeds are good and His love undiminished.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ein Ziel der Plagen werden",
+        "Er zieht ihr Herz nur himmelwärts",
+        "Die Linke schmerzt, die Rechte herzt"
+      ],
+      "why": "God's children suffer under His loving purpose.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "So denken Gottes Kinder"
+      ],
+      "why": "Believers are called God's children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Wir doch in Demut küssen",
+        "Weil er allein der Schatz will sein"
+      ],
+      "why": "Calls for humble submission and undivided love for God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "So macht er andre Güter",
+      "note": "God makes earthly goods bitter through loss so He alone is treasured."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "c3e236e0340cc67cff90091bd1a49afd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ in wondrous love laid aside His crown and bore the curse for sinners.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To God and to the Lamb, I will sing",
+        "And to the Great I AM"
+      ],
+      "why": "God and Lamb are praised together",
+      "otherReading": "Could be heard as listing separate beings"
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "What wondrous love is this",
+        "Beneath God's righteous frown"
+      ],
+      "why": "God is loving and righteous",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That caused the Lord of bliss",
+        "Christ laid aside His crown"
+      ],
+      "why": "Heavenly Lord left His glory",
+      "otherReading": "Could be misread as giving up deity"
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To bear the dreadful curse, For my soul"
+      ],
+      "why": "Bore the curse for the soul",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To bear the dreadful curse",
+        "Beneath God's righteous frown, Christ laid aside His crown"
+      ],
+      "why": "Christ bears the curse sinners deserved",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come friends of Zion's King"
+      ],
+      "why": "Christ is Zion's King",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When I was sinking down",
+        "Beneath God's righteous frown"
+      ],
+      "why": "Singer was perishing under God's displeasure",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Christ laid aside His crown, For my soul!"
+      ],
+      "why": "Christ rescued one who was sinking",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come friends of Zion's King, Join the praise"
+      ],
+      "why": "God's people are Zion's King's friends",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bear the news, Ye winged seraphs fly!",
+        "Fill vast eternity with the news"
+      ],
+      "why": "News is to spread everywhere, here by seraphs",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "While millions join the theme, I will sing"
+      ],
+      "why": "Millions praising may suggest heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

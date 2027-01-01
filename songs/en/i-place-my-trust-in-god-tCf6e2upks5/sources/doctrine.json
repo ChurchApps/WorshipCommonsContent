@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "194c6d6063ecb0e14d37732ca04fad4b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer trusts God daily to guide, guard and bear burdens until the promised land.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I trust His judgment, true and wise",
+        "Beneath His everlasting care"
+      ],
+      "why": "God is wise, true and caring.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Led by His guidance, safe and sure",
+        "I know that God is always near"
+      ],
+      "why": "God guides and is near; Spirit not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Alone I could not find my way"
+      ],
+      "why": "Admits inability without God's help.",
+      "otherReading": "May only mean needing guidance in life."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I then can rest in peace, secure"
+      ],
+      "why": "Trust brings a present sense of security.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Committed, yielded to His way",
+        "while I walk the narrow way"
+      ],
+      "why": "Commits daily to God's way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Each burden God will help me bear",
+        "even though the skies are gray"
+      ],
+      "why": "God sustains through burdens and gray skies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Until I reach the promised land"
+      ],
+      "why": "Promised land pictures heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

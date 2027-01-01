@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "textHash": "c3b6d8b302ef8463e2ac58fafc180556",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Begin each day with praise and live diligently, honestly and ready for judgment before God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Think how all seeing God thy ways",
+        "High praise to the eternal King"
+      ],
+      "why": "God is all-seeing and eternal King",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For the great day thyself prepare"
+      ],
+      "why": "Great day is the coming judgment",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "By influence of Light divine"
+      ],
+      "why": "Divine influence enables; Spirit not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thy precious time misspent, redeem",
+        "Keep conscience as the noontide clear"
+      ],
+      "why": "Calls for diligent, upright living",
+      "otherReading": "Preparing oneself could sound like earning acceptance"
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Let thy own light to others shine"
+      ],
+      "why": "Believers' light should reach others",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Reflect all Heaven's propitious ways In ardent love"
+      ],
+      "why": "Reflect heaven's kindness in love",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

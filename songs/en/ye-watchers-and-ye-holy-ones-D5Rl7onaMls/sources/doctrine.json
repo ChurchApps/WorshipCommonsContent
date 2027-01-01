@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "textHash": "658d0556a3dbb172b42c0ad7c2cb9ead",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels, Mary, departed saints and the living together praise the triune God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To God the Father, God the Son, And God the Spirit, Three in One"
+      ],
+      "why": "Direct Trinitarian statement.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thou bearer of th’eternal Word",
+        "God the Son"
+      ],
+      "why": "The eternal Word was borne by a human mother.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ye holy twelve, ye martyrs strong, All saints triumphant, raise the song",
+        "O friends, in gladness let us sing"
+      ],
+      "why": "Saints in heaven and earth sing as one.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/ask-saints",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Respond, ye souls in endless rest",
+        "Lead their praises, Alleluia"
+      ],
+      "why": "Addresses Mary and saints, calling them to praise.",
+      "otherReading": "Poetic summons to praise only, not a request for intercession."
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Thou bearer of th’eternal Word, Most gracious, magnify the Lord",
+        "O higher than the cherubim, More glorious than the seraphim"
+      ],
+      "why": "Mary is honoured as bearer of the Word.",
+      "otherReading": "Rank above the angels could suggest Mary reigns as heaven's queen."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ye souls in endless rest",
+        "All saints triumphant, raise the song"
+      ],
+      "why": "Saints enjoy endless rest.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Respond, ye souls in endless rest, Ye patriarchs and prophets blest"
+      ],
+      "why": "Departed souls are addressed as consciously praising now.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Bright seraphs, cherubim and thrones",
+      "note": "Names ranked orders of angels who worship God."
+    }
+  ]
+}

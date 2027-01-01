@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "textHash": "86069480dda8cba0b1572e980100b587",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "At a year's end, the soul longs for Jesus the bridegroom to come soon and presses on toward eternity.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O! daß du selber kämest bald!",
+        "Komm doch in deiner Herrlichkeit",
+        "Komm bald, ach Jesu, komme!"
+      ],
+      "why": "Pleads for Jesus to come in glory",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Du hast, weil du voll liebe bist",
+        "O Quell, dar aus mein Leben fließt"
+      ],
+      "why": "Jesus is full of love and the source of life",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Quell, dar aus mein Leben fließt",
+        "Und du, o theurer Lebensfürst",
+        "Komm doch in deiner Herrlichkeit"
+      ],
+      "why": "Jesus is source of life and glorious prince",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Du kennest mich, O Gottes Lamm"
+      ],
+      "why": "Lamb of God points to His sacrifice",
+      "otherReading": "May serve only as a title here"
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und weil das Öl des Geistes ja Ist in mir ausgegossen"
+      ],
+      "why": "The Spirit is poured out within the believer",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Und alle gnade sich ergießt In meine Seel zum leben"
+      ],
+      "why": "Grace flows from Him into the soul for life",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Daß du in mir, und ich in dir",
+        "Weil ich in Jesu lebe"
+      ],
+      "why": "Believer and Christ live in each other",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Mich ganz zu dir gezogen"
+      ],
+      "why": "Christ drew the soul wholly to Himself",
+      "otherReading": "May describe grace's drawing that invites a response"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Daß ich dir bin vertrauet",
+        "Ich bin vergnügt, daß mich nichts kann Von deiner Liebe trennen"
+      ],
+      "why": "Confident of being betrothed to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "daß mich nichts kann Von deiner Liebe trennen"
+      ],
+      "why": "Nothing can separate the believer from Christ's love",
+      "otherReading": "Echoes Romans 8 assurance without settling whether believers can depart"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Laß dich nicht von der rechten Bahn Die Lust der Welt ablocken",
+        "Damit durch deine Kraft mein Herz Sich stärke"
+      ],
+      "why": "Resists worldly desire and presses on by Christ's strength",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Wenn auch die Hände läßig sind",
+        "So biet mir deine Hand geschwind"
+      ],
+      "why": "Christ's hand strengthens the weary",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Schau, deine Braut hat sich bereit",
+        "Komm! ist die Stimme deiner Braut"
+      ],
+      "why": "The bride waiting for Christ suggests the church",
+      "otherReading": "The bride may be the individual soul"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und ich unsterblich werde",
+        "Dich dort mit mir vermählen wirst",
+        "Jerusalems dort oben"
+      ],
+      "why": "Hopes for immortality and marriage with Christ above",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ich bin bald in der Ewigkeit, Weil ich in Jesu lebe"
+      ],
+      "why": "Expects to be in eternity soon",
+      "otherReading": "May mean Christ's near return, not the state at death"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

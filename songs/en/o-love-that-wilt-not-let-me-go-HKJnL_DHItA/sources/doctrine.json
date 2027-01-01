@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "34e5b9019c4f54757e90be1e622fdd6c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's love holds the weary believer through pain, prompting surrender and hope of endless life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O Love that wilt not let me go"
+      ],
+      "why": "God is addressed as unfailing Love",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I give thee back the life I owe"
+      ],
+      "why": "Life is owed to God",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O Cross that liftest up my head"
+      ],
+      "why": "Cross gives hope, sin not mentioned",
+      "otherReading": "Cross may mean the believer's own suffering"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Love that wilt not let me go",
+        "I rest my weary soul in thee"
+      ],
+      "why": "Rests confidently in God's hold",
+      "otherReading": "Could mean the believer can never be lost"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I yield my flickering torch to thee",
+        "I give thee back the life I owe"
+      ],
+      "why": "Surrenders life to God",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O Joy that seekest me through pain",
+        "I trace the rainbow through the rain"
+      ],
+      "why": "God meets the sufferer in pain",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Life that shall endless be",
+        "That morn shall tearless be"
+      ],
+      "why": "Hopes for endless, tearless life",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

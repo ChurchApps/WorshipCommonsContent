@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "textHash": "4440d71ba1118a9e36001cfff852a140",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is the believer's greatest treasure, truest friend and deepest longing.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "source of purest pleasure, truest friend to me"
+      ],
+      "why": "Jesus is good and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "thirsting, Lord, for thee"
+      ],
+      "why": "Jesus addressed as Lord in prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "truest friend to me"
+      ],
+      "why": "Claims present friendship with Jesus.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

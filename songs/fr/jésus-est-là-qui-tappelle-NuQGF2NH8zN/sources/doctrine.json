@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "f790587998fb65dbafcff4dc11ce1b55",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, God the Saviour, calls people to come today and offers unearned pardon and heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Car il est le Dieu Sauveur."
+      ],
+      "why": "Jesus is called God the Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Il est là, t’offrant sa grâce,",
+        "Un pardon immérité,"
+      ],
+      "why": "Pardon is offered as undeserved grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Réponds à sa voix fidèle,",
+        "Tu refuses de l’entendre;"
+      ],
+      "why": "Jesus calls first and can be refused or answered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Viens à Jésus aujourd’hui.",
+        "Un pardon immérité,"
+      ],
+      "why": "Calls hearers to come and be forgiven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Un pardon immérité,"
+      ],
+      "why": "The hearer needs pardon they do not deserve.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Le ciel, la félicité."
+      ],
+      "why": "Heaven is offered to those who come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Il ne veut que ton bonheur.",
+        "Réponds à sa voix fidèle,"
+      ],
+      "why": "Jesus is faithful and seeks our good.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Il ne veut que ton bonheur."
+      ],
+      "why": "Could suggest a promise of happiness.",
+      "otherReading": "Fairly read as eternal good, peace and heaven."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "La paix, qui jamais ne passe,"
+      ],
+      "why": "The offered peace never passes away.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

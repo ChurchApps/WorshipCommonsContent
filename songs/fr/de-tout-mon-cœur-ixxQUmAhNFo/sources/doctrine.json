@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "textHash": "adf658b45272b2ef47813fa71a7c80bf",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praise to God the loving Father, King and Saviour who bore sin on the cross and saves by grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Toi, mon Sauveur, tendre Père, toi que j'aime",
+        "Seul sur la croix, tu portas mon péché"
+      ],
+      "why": "Father and crucified Saviour are both addressed as God.",
+      "otherReading": "Could suggest the Father himself died on the cross, blurring the persons."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Père d'amour, à toi l'honneur",
+        "Ta grâce est infinie",
+        "Tu es mon Dieu, et toi seul règnes"
+      ],
+      "why": "God is loving, gracious and sovereign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Reçois la louange, mon Dieu, mon Sauveur",
+        "Seul sur la croix, tu portas mon péché"
+      ],
+      "why": "The one on the cross is called God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Seul sur la croix, tu portas mon péché"
+      ],
+      "why": "Sin was borne on the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "tu portas mon péché",
+        "C'est toi, Seigneur, qui m'as sauvé"
+      ],
+      "why": "The singer had sin and needed saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et par ta grâce, je suis délivré",
+        "C'est par ta grâce que je viens devant Toi"
+      ],
+      "why": "Deliverance and access come by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "C'est toi, Seigneur, qui m'as sauvé",
+        "ma vie t'appartient"
+      ],
+      "why": "Singer confidently claims present salvation and belonging.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et, libre enfin, je peux te servir",
+        "Que pour te plaire, je puisse t'obéir"
+      ],
+      "why": "Freed to serve and obey.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

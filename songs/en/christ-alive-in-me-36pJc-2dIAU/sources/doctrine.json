@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "74ea9407fa86ef5097c6ac549a01e21e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ living in the believer gives redemption, peace, purpose and hope, not anything the believer has done.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There is a plan; I understand",
+        "in the Lord's provision"
+      ],
+      "why": "God plans and provides",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "In Him I find redemption"
+      ],
+      "why": "Redemption is in Christ; the cross is unnamed",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "It's Christ alive in me"
+      ],
+      "why": "Christ is alive now",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Not by a thing that I have done"
+      ],
+      "why": "Excludes personal achievement as the cause",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "It's Christ alive in me",
+        "In Him I will abide"
+      ],
+      "why": "Believer is united with the living Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I do not fear tomorrow",
+        "In Him I will abide"
+      ],
+      "why": "Confident of a future with Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I'm all I'm meant to be"
+      ],
+      "why": "Christ makes the believer what God intends",
+      "otherReading": "Could suggest the believer is already complete or perfect"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And yet the Lord is with me",
+        "In trial and victory"
+      ],
+      "why": "God is present in trial",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "This world is not the glory",
+        "Eternity's the goal"
+      ],
+      "why": "Hope lies in eternity",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

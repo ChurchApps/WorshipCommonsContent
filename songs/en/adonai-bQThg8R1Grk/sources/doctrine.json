@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "textHash": "46f222d9aa5b1d9b9642d48db20bb761",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Asks the holy God to purify his servants, reign in their hearts and raise them to everlasting life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Help us to comprehend Your holiness",
+        "Your lovingkindness will raise us up"
+      ],
+      "why": "God is holy, righteous and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Help us to love the things that You love",
+        "Your righteousness, may it reign in us"
+      ],
+      "why": "Asks God to change the heart and life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Take out every part of us that isn’t just like You are"
+      ],
+      "why": "Asks for removal of everything unlike God.",
+      "otherReading": "Most simply a prayer for growth, not a claim of completion now."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Your lovingkindness will raise us up",
+        "Into everlasting life"
+      ],
+      "why": "God raises his people to everlasting life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Your lovingkindness will raise us up",
+        "May we find favor in Your eyes"
+      ],
+      "why": "Life comes from God's kindness and favour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "No one can look upon Your face and live",
+        "Take from us all of our complacency"
+      ],
+      "why": "People are unfit before God and need cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And to hate what is against Your heart",
+        "Take from us all of our complacency"
+      ],
+      "why": "Asks to turn from what opposes God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come and bring Your fire into our very hearts"
+      ],
+      "why": "Fire in the heart may mean the Spirit.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

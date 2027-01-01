@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "textHash": "50218c363e763a643c88a90523a43a6d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God incarnate came by the virgin to undo Adam's fall and defeat the deceiver by giving his life on the cross.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "This world's Maker left His Father"
+      ],
+      "why": "Maker and Father are distinct, both divine.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "God his Maker sorely grieving That the first born Adam fell"
+      ],
+      "why": "God grieves over the fall and plans rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "This world's Maker left His Father",
+        "God his Maker"
+      ],
+      "why": "God made the world and Adam.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And proceeded, God Incarnate, From the virgin's holy womb",
+        "Of her God the feet and hands"
+      ],
+      "why": "The virgin's infant is God incarnate.",
+      "otherReading": "\"Left His Father\" could be misread as ceasing to be divine."
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "For the work of our salvation",
+        "How the world's Redeemer conquered"
+      ],
+      "why": "His surrendered life redeems and saves.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tell the triumph of the strife",
+        "How the world's Redeemer conquered"
+      ],
+      "why": "The cross is a battle won.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For the work of our salvation",
+        "Whose reward was death and hell"
+      ],
+      "why": "Humanity's ruin requires a work of salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That the first born Adam fell",
+        "the ruin Of the ancient wood to quell"
+      ],
+      "why": "Adam's fall brought ruin that Christ must undo.",
+      "otherReading": "May speak only of Adam's own penalty."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "How the world's Redeemer conquered"
+      ],
+      "why": "Calls Christ Redeemer of the world.",
+      "otherReading": "\"World\" may mean people from every nation."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And the multiform deceiver's Art by art would overthrow",
+        "Whence the venom of the foe"
+      ],
+      "why": "A real deceiver is overthrown by God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "From the virgin's holy womb",
+        "And His limbs the virgin mother"
+      ],
+      "why": "Honours Mary as virgin mother of God incarnate.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Whose reward was death and hell"
+      ],
+      "why": "Hell is named as sin's result.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "textHash": "3f4a303aea19482335cc64293a1272f7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "One sheep has strayed far from the fold and from the tender Shepherd's care.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "away from the tender Shepherd's care"
+      ],
+      "why": "Shepherd figure for God is tender",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "but one was out on the hills away, far off from the gates of gold"
+      ],
+      "why": "Lost sheep pictures a sinner away from God",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "but one was out on the hills away"
+      ],
+      "why": "One sheep is outside the fold",
+      "otherReading": "Lost sheep may be any sinner, and nothing says finally lost"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

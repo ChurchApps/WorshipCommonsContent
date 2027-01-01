@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "76485e629aa39e689fef91ef4a859bc5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In wonderful love Christ left heaven and bore the curse for the singer, who will praise Him for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "എത്രയോ അത്ഭുതം തന്‍ സ്നേഹം",
+        "മാറ്റമില്ലാത്തോനാം യാഹേ ഞാന്‍ സ്തുതിക്കും",
+        "ദൈവത്തിന്‍ കോപത്തിന്‍ തീയ്യാല്‍"
+      ],
+      "why": "God is loving, unchanging and angry at sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വര്‍ഗ്ഗം വെടിഞ്ഞു താന്‍ എന്‍ പേര്‍ക്കായ്‌"
+      ],
+      "why": "He left heaven before suffering on the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഹീനമാം ശാപം താന്‍ ഏറ്റല്ലോ എന്‍ പേര്‍ക്കായ്",
+        "ദൈവത്തിന്‍ കുഞ്ഞാടെ സ്തുതിക്കും"
+      ],
+      "why": "The Lamb bore the curse on the sinner's behalf.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ഹീനമാം ശാപം താന്‍ ഏറ്റല്ലോ എന്‍ പേര്‍ക്കായ്",
+        "ദൈവത്തിന്‍ കോപത്തിന്‍ തീയ്യാല്‍ ഞാന്‍ വെന്തപ്പോള്‍ ക്രൂശില്‍ താന്‍ മുള്‍മുടി ഏറ്റല്ലോ എന്‍ പേര്‍ക്കായ്"
+      ],
+      "why": "Sinner under God's wrath; Christ bears the curse instead.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "പാപത്തില്‍ ഞാനന്നു വീണപ്പോള്‍ താണപ്പോള്‍"
+      ],
+      "why": "The singer had sunk in sin and needed rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ആനന്ദാല്‍ കുഞ്ഞാട്ടിന്‍ കൃപയെ"
+      ],
+      "why": "Proclaims the grace of the Lamb.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ചേര്‍ന്നങ്ങു പാടും ഞാന്‍ തന്‍ സ്തുതി"
+      ],
+      "why": "Confident of joining heaven's praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നിത്യതയിങ്കലും നിര്‍ത്താതെ പാടും ഞാന്‍",
+        "ലക്ഷങ്ങള്‍ സ്വര്‍ഗ്ഗത്തില്‍ പാടുമ്പോള്‍ വാഴ്ത്തുമ്പോള്‍"
+      ],
+      "why": "Will sing without ceasing in eternity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ദേഹി ജഡം വിട്ടാല്‍ പാടും ഞാന്‍"
+      ],
+      "why": "The soul sings once it leaves the body.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

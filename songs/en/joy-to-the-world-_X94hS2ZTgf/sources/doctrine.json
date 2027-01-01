@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "textHash": "eb20b6192cd1c110ddaada344a43fd43",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Lord and Savior has come as King, bringing joy, blessing and grace wherever the curse is found.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The glories of His righteousness, And wonders of His love"
+      ],
+      "why": "God is righteous and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "and heaven and nature sing"
+      ],
+      "why": "Nature praises its Lord, distinct from Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Joy to the world! the Lord is come"
+      ],
+      "why": "The one who came is called Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Joy to the earth, the Savior reigns!",
+        "He rules the world with truth and grace"
+      ],
+      "why": "The Savior reigns as King; ascension itself is unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "No more let sins and sorrows grow",
+        "the Lord is come"
+      ],
+      "why": "Ended curse and universal rule can look to His final coming.",
+      "otherReading": "May describe only His first coming and present reign."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "No more let sins and sorrows grow",
+        "as the curse is found"
+      ],
+      "why": "Sin and curse affect the world, needing the Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "let every heart prepare him room"
+      ],
+      "why": "Every heart is urged to welcome the Lord who came first.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "makes the nations prove"
+      ],
+      "why": "The nations experience His righteousness and love.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "make His blessings flow Far as the curse is found",
+      "note": "Redemption reaches the whole cursed creation."
+    }
+  ]
+}

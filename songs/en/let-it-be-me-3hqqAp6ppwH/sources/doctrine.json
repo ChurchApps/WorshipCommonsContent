@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "textHash": "67145e81bf6c185411bafedda0d9af76",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer volunteers to announce that sin's debt is paid and God is coming.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Here comes our mighty God",
+        "May the Glory of the Lord be revealed"
+      ],
+      "why": "God is mighty and glorious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "their debt of sin is fully paid"
+      ],
+      "why": "Sin's debt is paid, though Christ's death is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Here comes our mighty God",
+        "Prepare the way, now, for the Lord"
+      ],
+      "why": "God's coming is announced; could be first or final coming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "their debt of sin is fully paid"
+      ],
+      "why": "People had a debt of sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Be made known in all my life",
+        "May His will be ever done"
+      ],
+      "why": "The singer wants God's glory shown in life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "For the Word of the Lord Endures forever",
+        "For God has spoken"
+      ],
+      "why": "God's word is lasting and spoken by Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who’ll bring the happy news",
+        "Let it be me, my Lord",
+        "Who’ll shout it from on high"
+      ],
+      "why": "The singer volunteers to announce good news.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

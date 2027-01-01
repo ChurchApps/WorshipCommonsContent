@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "textHash": "5cce7bb3ba494f60399b767483dbae89",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sinner's prayer to Jesus, Son of God, for mercy, then receiving it and living gratefully forgiven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "I humbly re-ceive your mercy"
+      ],
+      "why": "Christ gives mercy",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lord Jesus Christ, Son of God"
+      ],
+      "why": "Jesus is Lord and Son of God",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Have mercy on me, a sinner"
+      ],
+      "why": "The speaker is a sinner needing mercy",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "I humbly re-ceive your mercy"
+      ],
+      "why": "Mercy is received, not earned",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Have mercy on me, a sinner",
+        "gratefully live for-given"
+      ],
+      "why": "Confesses being a sinner and is forgiven",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I humbly re-ceive your mercy"
+      ],
+      "why": "Personal receiving of offered mercy",
+      "otherReading": "Does not say whether God gives the response"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "gratefully live for-given"
+      ],
+      "why": "Lives knowing forgiveness now",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "gratefully live for-given"
+      ],
+      "why": "Forgiveness leads to a grateful life",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

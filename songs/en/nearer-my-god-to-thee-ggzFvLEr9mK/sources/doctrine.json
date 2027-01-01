@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "2e08135e220a775ae9b1617e176f5df9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer wants to be nearer to God through suffering, service, the cross and the Spirit's fellowship.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nearer, my God, to thee",
+        "Nearer, my Lord, to thee",
+        "Nearer, O Comforter, Nearer to"
+      ],
+      "why": "God, Lord and Comforter are each addressed",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Who with my loving Lord"
+      ],
+      "why": "The Lord is loving",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nearer, my Lord, to thee"
+      ],
+      "why": "The one who died is called Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "didst come, Dying for me!"
+      ],
+      "why": "Christ came and died for the singer",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus, I wait for thee"
+      ],
+      "why": "Waits for Jesus",
+      "otherReading": "May mean waiting in prayer"
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dwellest with me! Grant me thy fellowship!"
+      ],
+      "why": "The Comforter lives with the believer",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hold me in service sweet",
+        "me each day to keep"
+      ],
+      "why": "Asks for strength for daily service",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "E'en though it be a cross that raiseth me",
+        "Darkness be over me, my rest a stone"
+      ],
+      "why": "Hardship can bring the singer nearer God",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Then evermore to be Nearer to Thee!"
+      ],
+      "why": "Hopes to be near God for ever",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

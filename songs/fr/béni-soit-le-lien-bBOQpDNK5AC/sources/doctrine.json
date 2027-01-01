@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "0bd0f90548f4e277d3a47087218b99ef",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers are bound in Christ by Spirit-given love, share burdens, and will be reunited forever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Le saint amour, l’amour divin"
+      ],
+      "why": "Describes divine love as holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que verse en nous l’Esprit",
+        "Le saint amour, l’amour divin"
+      ],
+      "why": "The Spirit pours love into believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Qui nous unit en Christ",
+        "En Jésus nous ne sommes qu’un"
+      ],
+      "why": "Believers are united in Christ.",
+      "otherReading": "May refer mainly to unity among believers."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "En Jésus nous ne sommes qu’un",
+        "Qui nous unit en Christ"
+      ],
+      "why": "The fellowship is one in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Nos fardeaux, nos labeurs",
+        "Dans la joie et les pleurs"
+      ],
+      "why": "Believers share one another's burdens, joys and tears.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Nous nous retrouverons là-haut",
+        "Pour toujours réunis"
+      ],
+      "why": "Expects reunion above forever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

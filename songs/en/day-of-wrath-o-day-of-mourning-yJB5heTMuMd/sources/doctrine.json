@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "textHash": "c83ea950a1a44e8126797b3a9bb7134c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "At the last day all will rise to be judged, and the singer pleads Christ's saving cross.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "King of majesty tremendous",
+        "Nothing unavenged remaineth",
+        "Fount of pity, then befriend us"
+      ],
+      "why": "God is majestic, just and merciful",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/never-judges",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nothing unavenged remaineth",
+        "When from Heav'n the Judge descendeth On whose sentence all dependeth"
+      ],
+      "why": "God certainly judges sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Think, good Jesus, my salvation Caused Thy wondrous incarnation"
+      ],
+      "why": "Jesus became incarnate",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "On the cross of suff'ring bought me; Shall such grace be vainly brought me?"
+      ],
+      "why": "Ransomed by the cross",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When from Heav'n the Judge descendeth On whose sentence all dependeth",
+        "All before the throne it bringeth"
+      ],
+      "why": "Judge descends, dead raised, all judged",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "What shall I, frail man, be pleading?",
+        "Leave me not to reprobation!"
+      ],
+      "why": "Only Jesus is offered as plea",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When the just are mercy needing?"
+      ],
+      "why": "Even the just need mercy",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who dost free salvation send us"
+      ],
+      "why": "Salvation is free",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-elect",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Shall such grace be vainly brought me?"
+      ],
+      "why": "Hints that bought grace should not fail",
+      "otherReading": "A plea for mercy, not a limit on the atonement"
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Leave me not to reprobation!"
+      ],
+      "why": "One bought by Christ fears being lost",
+      "otherReading": "May be a sinner's humble plea only"
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Leave me not to reprobation!"
+      ],
+      "why": "Real danger of final rejection",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "See fulfilled the prophet's warning"
+      ],
+      "why": "Prophetic warning comes true",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

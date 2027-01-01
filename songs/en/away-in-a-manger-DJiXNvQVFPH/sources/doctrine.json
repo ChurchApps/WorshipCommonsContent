@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "textHash": "c4ab8f01be4721c5cfcc377ccf1192c9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The infant Lord Jesus is loved and asked to stay near and fit children for heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Close by me for ever, and love me, I pray",
+        "Bless all the dear children in Thy tender care"
+      ],
+      "why": "Jesus cares tenderly",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "the little Lord Jesus laid down his sweet head",
+        "But little Lord Jesus, no crying He makes"
+      ],
+      "why": "The Lord is a real human baby",
+      "otherReading": "No crying could suggest He was not fully human"
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I love Thee, Lord Jesus, look down from the sky"
+      ],
+      "why": "Jesus now in heaven watches over people",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And fit us for Heaven to live with Thee there"
+      ],
+      "why": "Christ, not self, prepares us for heaven",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And fit us for Heaven to live with Thee there"
+      ],
+      "why": "Being made fit leans to being changed",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And fit us for Heaven to live with Thee there"
+      ],
+      "why": "Living with Christ in heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "textHash": "34ad648786962771badbc94c9b895001",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An Advent call to welcome Christ the King, who comforts the afflicted, warns sinners, saves by grace and overcomes death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der König ist gerecht",
+        "Gar nichts ist ihm verborgen",
+        "Du liebest unvergleichlich",
+        "Das steht in seiner Macht"
+      ],
+      "why": "The King is just, all-knowing and loving",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wirst selbst doch arm und schwach",
+        "Den Heiland zu begrüßen",
+        "Ja, König, hoch erhoben",
+        "Ihm Hosianna singen",
+        "Gar nichts ist ihm verborgen"
+      ],
+      "why": "The exalted Lord became poor and weak",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und uns erlösen kann",
+        "Als der sich selbst uns giebt"
+      ],
+      "why": "The Saviour gives Himself and redeems; death not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ja dämpfen gar den Tod"
+      ],
+      "why": "The King subdues death itself",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ja, König, hoch erhoben",
+        "Der König kommt mit Macht"
+      ],
+      "why": "Christ is the exalted, powerful King",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Eur König kommt heran",
+        "Der König kommt mit Macht",
+        "Er giebt auf alles acht",
+        "Der König merket drauf"
+      ],
+      "why": "The King's coming may include His return",
+      "otherReading": "Mainly His Advent coming and entry into Jerusalem"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Nun hört, ihr frechen Sünder",
+        "Du jagst den Sündern nach",
+        "Und uns erlösen kann"
+      ],
+      "why": "Sinners are lost and pursued by the King",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Dieweil uns Gott aus Gnaden",
+        "Durch seine Gnad und Wort",
+        "Mit rechter Zuversicht"
+      ],
+      "why": "God accepts us by grace, trusted in hope",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Läßt seine Kinder sein"
+      ],
+      "why": "God by grace makes us His children",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nun hört, ihr frechen Sünder",
+        "Auf Arges seid bedacht",
+        "Du jagst den Sündern nach",
+        "Wenn ihr verlorne Kinder Im vollen Lasterlauf",
+        "Seid fromm, ihr Untertanen"
+      ],
+      "why": "Warns careless sinners that the King sees",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Die Seinen nicht verderben",
+        "Noch Zorn hinfort uns schaden"
+      ],
+      "why": "God's children need not fear wrath or death",
+      "otherReading": "Could imply that true believers can never be lost"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Seid fromm, ihr Untertanen",
+        "Laßt uns den Weg ihm bahnen"
+      ],
+      "why": "Calls the King's subjects to godliness",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mit reichem Trost euch speisen",
+        "Die er uns schickt, ertragen",
+        "Euch machen groß und reich"
+      ],
+      "why": "God comforts and provides amid war, loss and trouble",
+      "otherReading": "\"Great and rich\" could be heard as promising wealth"
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Im Nachtmahl, Tauf’ und Wort",
+        "Durch seine Gnad und Wort"
+      ],
+      "why": "Christ is found and given through the Word",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/commanded",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Da wir ihn finden können",
+        "Im Nachtmahl, Tauf’ und Wort"
+      ],
+      "why": "Christ is found in baptism; its effect is unstated",
+      "otherReading": "Could imply baptism itself conveys grace"
+    },
+    {
+      "claim": "communion/truly-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Da wir ihn finden können",
+        "Im Nachtmahl, Tauf’ und Wort"
+      ],
+      "why": "Christ Himself is found in the Supper",
+      "otherReading": "May mean spiritual presence, as in baptism and Word"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ins Leben aus der Not",
+        "Dich freudig hier und dort",
+        "Und ewig dankbar sein"
+      ],
+      "why": "The dead enter life; praise continues hereafter",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Wohlan so sind sie kommen",
+        "Ins Leben aus der Not"
+      ],
+      "why": "Loved ones who died have already entered life",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Von Gott kommt alles her",
+      "note": "Everything, including troubles, comes from God's hand"
+    }
+  ]
+}

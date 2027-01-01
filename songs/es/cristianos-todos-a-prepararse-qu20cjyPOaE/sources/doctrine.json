@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "textHash": "578436c13a6f5a6cb6c1811f134e38f2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the Bridegroom is coming soon, so Christians should be ready and everyone should accept his invitation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ven y recibe Su don de amor"
+      ],
+      "why": "The Lord gives a gift of love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ved al Esposo, vuestro Señor"
+      ],
+      "why": "Calls Christ Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cristo ya viene, pronto, sí, viene",
+        "Sin tardanza aparecerá"
+      ],
+      "why": "States that Christ is coming soon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ven y recibe Su don de amor"
+      ],
+      "why": "What Christ offers is a gift to be received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Presto acude, alma acepta\nEste convite de tu Señor",
+        "el Salvador llama"
+      ],
+      "why": "The Saviour calls and the soul must accept.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Llenas tened las lámparas siempre",
+        "Cristianos todos, a prepararse"
+      ],
+      "why": "Christians must stay ready and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ved al Esposo, vuestro Señor"
+      ],
+      "why": "Christ is the Bridegroom of Christians together.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A la mansión que El nos dará",
+        "Con El iremos, ¡Aleluya!"
+      ],
+      "why": "Believers will go with Christ to the home he gives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "end-times/rapture",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Con El iremos, ¡Aleluya!"
+      ],
+      "why": "Believers leave with Christ, but no tribulation is mentioned.",
+      "otherReading": "Simply going to be with Christ at his return."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Ya las señales cúmplense todas",
+      "note": "Claims all the signs of Christ's return are now being fulfilled."
+    }
+  ]
+}

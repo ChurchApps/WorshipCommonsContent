@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "b90d7c67f1033c9a4a4d890c108956ea",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's small, threatened people would have been destroyed had He not been with them and set them free.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wär’ Gott nicht mit uns diese Zeit",
+        "Des Herren Name steht uns bei"
+      ],
+      "why": "God stands by His people under attack.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Gott Lob und Dank, der nicht zugab",
+        "Strick ist entzwei, und wir sind frei"
+      ],
+      "why": "God is a faithful, powerful deliverer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Des Gott’s Himmels und Erden"
+      ],
+      "why": "He is the God of heaven and earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "So soll Israel sagen",
+        "Die so ein armes Häuflein sind"
+      ],
+      "why": "Singers speak as God's own small people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

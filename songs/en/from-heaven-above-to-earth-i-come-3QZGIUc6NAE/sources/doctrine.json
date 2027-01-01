@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "67799d4937d67b4bec464fa1d65f06a9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An angel announces that Christ our God is born of Mary to free people from sin.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Had heard your sad and bitter cry",
+        "He brings those blessings long ago Prepared by God"
+      ],
+      "why": "God hears distress and prepares blessings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "By Whom the heav'ns and earth were made"
+      ],
+      "why": "The Child is Maker of heaven and earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "'Tis Christ our God, Who far on high",
+        "is born a Child Of Mary",
+        "the young Child laid, By Whom the heav'ns and earth were made"
+      ],
+      "why": "The Child is God and Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Himself will your Salvation be"
+      ],
+      "why": "Christ Himself is salvation; exclusivity is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Himself from sin will make you free",
+        "heard your sad and bitter cry"
+      ],
+      "why": "Hearers need freeing from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Himself will your Salvation be, Himself from sin will make you free"
+      ],
+      "why": "Christ does the saving as a gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Prepared by God for all below"
+      ],
+      "why": "Blessings are for all, though His death is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "is born a Child Of Mary, chosen mother mild"
+      ],
+      "why": "Mary is the chosen mother of Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That in His heavenly kingdom blest You may with us forever rest"
+      ],
+      "why": "Eternal rest in His kingdom.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -23,6 +23,16 @@
       "obtainedVia": "generated"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "a9fff264b96d4aff9d6bf504266f08b5fc71c94870438e8d4f913bbb5920e960",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "grants/open-hymnal-public-domain.txt",
       "url": "http://openhymnal.org/Abc/I_Place_My_Trust_In_God-Haly_Trust.abc",
       "acquired": "2026-09-16",
@@ -59,6 +69,16 @@
       "license": "PD",
       "obtainedVia": "public-domain",
       "evidence": "grants/open-hymnal-public-domain.txt"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "4bfc535fc1a2331a0c60e7e9a251c7ad7de2d57887efef8acc734251a44090bf",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "tune.abc",

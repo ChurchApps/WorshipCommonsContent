@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "414024985b8305db537072039b68b580",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God leads his follower by the hand through calm, trouble and death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mindig Isten keze vezet!",
+        "Kezében tartja kezemet"
+      ],
+      "why": "God is a faithful, constant guide.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Balga önfejűségemet"
+      ],
+      "why": "Admits foolish self-will; only personal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tudom, vezet, tudom, vezet",
+        "S enyém Veled a győzelem"
+      ],
+      "why": "Confident of God's leading and final victory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Hű követőd, ó, hadd legyek",
+        "Kezedbe teszem kezemet"
+      ],
+      "why": "Wants to be a faithful follower, surrendering self-will.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bár néha sok baj vesz körül",
+        "Átvezet Ő a tengeren!"
+      ],
+      "why": "God leads through troubles.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jordántól meg nem rettenek",
+        "Oda is Istennel megyek!"
+      ],
+      "why": "Crosses death with God, unafraid.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

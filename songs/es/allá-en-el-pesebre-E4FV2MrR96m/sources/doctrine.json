@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "e7517bb1f30ad799e47d0d558f70f667",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The birth of Jesus in a manger is told, and the child is asked to watch over His people always.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "pues es puro amor"
+      ],
+      "why": "The child Christ is pure love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Nacido en pesebre del mundo la luz",
+        "¡Oh vélanos, Cristo Jesús sin cesar!"
+      ],
+      "why": "Born child is light of the world, prayed to",
+      "otherReading": "Saying the baby does not cry could understate his humanity"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "¡Oh vélanos, Cristo Jesús sin cesar!"
+      ],
+      "why": "Asks Christ's constant care",
+      "otherReading": "Always happy could sound like a trouble-free life"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

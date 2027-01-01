@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "textHash": "331c300b9dbd23ecf4bb49cb7b6e656e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer that Father, Son and Spirit bless, guide and keep children faithful until heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Heav'nly Father, send Thy blessing",
+        "Holy Savior, who in meekness",
+        "Holy Spirit, from above"
+      ],
+      "why": "Each person is addressed in prayer as God",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bear Thy lambs, when they are weary",
+        "Holy Savior, who in meekness"
+      ],
+      "why": "God is holy, tender and caring",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy Savior, who in meekness Didst vouchsafe a child to be"
+      ],
+      "why": "The Savior chose to become a child",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Guide them, lead them, go before them",
+        "Thy true temples, Holy Spirit"
+      ],
+      "why": "Spirit guides and indwells",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And their faith, like David, proving"
+      ],
+      "why": "Lasting faith is asked of God",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "On Thy children gathered here"
+      ],
+      "why": "Gathered ones are called God's children",
+      "otherReading": "May mean simply young children"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Guide their steps, and help their weakness",
+        "Bless and make them like to Thee"
+      ],
+      "why": "Asks God to make them Christlike",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Through life's desert, dry and dreary",
+        "Bear Thy lambs, when they are weary"
+      ],
+      "why": "Christ carries them through hard life",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "May they all, Thy Name confessing, Be to Thee forever dear"
+      ],
+      "why": "Gathered confessors belong to God",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And immortal bliss inherit, And for evermore be Thine",
+        "Bring them to Thy heav'nly rest"
+      ],
+      "why": "Heavenly rest and endless belonging",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

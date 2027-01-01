@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "textHash": "dfeb2d043142d683c24933a90ae888e2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Lord is holy and a God of love, to be praised in heaven and on earth.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Santo, santo, santo, És Tu, Senhor!",
+        "Ó Deus de Amor"
+      ],
+      "why": "God is called holy and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "E na terra os filhos Teus"
+      ],
+      "why": "Worshippers on earth are called God's children.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

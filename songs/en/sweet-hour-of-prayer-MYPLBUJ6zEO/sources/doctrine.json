@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "2d09c2c451c83eb771fb1138ed860d9c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Prayer brings our needs to the Father and gives relief in grief and escape from temptation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "and bids me at my Father's throne"
+      ],
+      "why": "God is a welcoming Father and King",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "at my Father's throne"
+      ],
+      "why": "The singer approaches God as Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "and oft escaped the tempter's snare"
+      ],
+      "why": "The tempter sets snares but is escaped",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "and oft escaped the tempter's snare"
+      ],
+      "why": "Prayer helps resist temptation",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "in seasons of distress and grief",
+        "my soul has often found relief"
+      ],
+      "why": "Prayer brings relief in distress",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

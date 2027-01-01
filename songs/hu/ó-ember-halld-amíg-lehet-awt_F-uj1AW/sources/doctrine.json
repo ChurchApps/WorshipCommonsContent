@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "textHash": "daa0f2b8dcf6c6c09269e746a710bdbb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Sinners are urged to confess, believe and come to Christ before it is too late.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ma még Isten kegyelmet ad",
+        "Hidd, Ő terajtad szánakoz"
+      ],
+      "why": "God is merciful and pities the sinner.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Eltörli Krisztus bűnödet!",
+        "Magára vette múltadat"
+      ],
+      "why": "Christ takes and blots out sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Magára vette múltadat",
+        "Ne érjen érte kárhozat!"
+      ],
+      "why": "He bears the past so damnation does not fall.",
+      "otherReading": "May mean bearing sin without bearing punishment."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bírád el nem kerülheted!"
+      ],
+      "why": "Everyone must face the Judge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ne játssz Isten Szentlelkével!"
+      ],
+      "why": "The Spirit is at work in the call.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bocsánat nélkül elveszel",
+        "Hív Szabadítód!"
+      ],
+      "why": "Without the Redeemer's forgiveness one is lost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bár súlyos baj a vádirat",
+        "Bocsánat nélkül elveszel"
+      ],
+      "why": "The hearer is guilty and needs forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jöjj Hozzá, hittel teljesen!",
+        "Kegyelme téged is elér"
+      ],
+      "why": "Grace reaches the one who comes in faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Így szíved tiszta, hófehér!"
+      ],
+      "why": "The heart is made clean.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Valld hát meg bűnöd, térdeden"
+      ],
+      "why": "Direct call to confess sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ó, jöjj, és add át életed",
+        "Ha hívó hangját megveted"
+      ],
+      "why": "The call comes first and can be despised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ne érjen érte kárhozat!",
+        "Bocsánat nélkül elveszel"
+      ],
+      "why": "Warns of damnation after the chance has passed.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Lesz nap, mikor már nem lehet!",
+      "note": "The opportunity to turn to Christ will end."
+    }
+  ]
+}

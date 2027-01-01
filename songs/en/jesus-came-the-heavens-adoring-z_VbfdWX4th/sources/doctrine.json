@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "textHash": "f8bc6e6eb6436de9fc3cf6a70809bfcb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus came humbly to die for us, comes to hearts now, and will come again in glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus comes again in mercy"
+      ],
+      "why": "Christ comes with mercy and comfort.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus came, the heav'ns adoring, Came with peace from realms on high",
+        "Lowly came on earth to die"
+      ],
+      "why": "Adored in heaven, he came to earth and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus came for man's redemption, Lowly came on earth to die",
+        "Bringing news of sins forgiv'n"
+      ],
+      "why": "His death redeems and brings forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Now the gate of death is riv'n"
+      ],
+      "why": "Christ has broken open death's gate.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus comes on clouds triumphant, When the heav'ns shall pass away",
+        "Jesus comes again in glory"
+      ],
+      "why": "Describes his glorious return at the end.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Bringing news of sins forgiv'n"
+      ],
+      "why": "People need redemption and forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bringing news of sins forgiv'n"
+      ],
+      "why": "God forgives, though turning from sin is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus came for man's redemption"
+      ],
+      "why": "\"Man\" leans toward all humanity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus comes, whate'er befalls us",
+        "Jesus comes in joy and sorrow, Shares alike our hopes and fears"
+      ],
+      "why": "Christ is present and comforts in sorrow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Leading souls redeemed to Heav'n",
+        "Till the dawn of endless day"
+      ],
+      "why": "Redeemed souls are led to heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

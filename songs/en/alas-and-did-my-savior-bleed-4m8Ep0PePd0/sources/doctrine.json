@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "04448f5b1ad698adceee536bb1a20f54",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Savior bled and died for sinners, and by faith at the cross the singer's burden was lifted.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Would he devote that sacred head for sinners such as I?"
+      ],
+      "why": "Wonder at self-giving love for sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "did my Savior bleed, and did my Sovereign die?"
+      ],
+      "why": "The Sovereign truly bled and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "did my Savior bleed, and did my Sovereign die?",
+        "Would he devote that sacred head for sinners such as I?"
+      ],
+      "why": "Savior died for sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "for sinners such as I?",
+        "and the burden of my heart rolled away"
+      ],
+      "why": "Singer is a burdened sinner needing rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "it was there by faith I received my sight"
+      ],
+      "why": "Salvation is received by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "where I first saw the light",
+        "it was there by faith I received my sight"
+      ],
+      "why": "Conversion pictured as new sight.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "and the burden of my heart rolled away",
+        "and now I am happy all the day!"
+      ],
+      "why": "Present assurance that the burden is gone.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "textHash": "5d7599fa9526c1e8cc67472420334b05",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Calls people to crown and worship Christ, the divine Saviour who triumphed through the cross.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "su grande amor mostró",
+        "Potente Rey de paz"
+      ],
+      "why": "Christ is loving and mighty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A Cristo coronad divino Salvador",
+        "A él, pues, adorad, Señor de salvación"
+      ],
+      "why": "Christ is called divine and worshipped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Y por su muerte en la cruz su grande amor mostró",
+        "A Cristo coronad divino Salvador"
+      ],
+      "why": "The Saviour's death is linked with salvation.",
+      "otherReading": "Names the death as showing love, without mentioning sin."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Con alabanzas proclamad los triunfos de la cruz",
+        "el triunfo consumó"
+      ],
+      "why": "The cross is proclaimed as triumph.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sentado en alta majestad es digno de loor",
+        "Al Rey de gloria y paz"
+      ],
+      "why": "Christ is enthroned on high as King.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

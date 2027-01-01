@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "61c08cf249366dd13f200e4561f65521",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Saviour leads, comforts and provides for the believer through every trial until the Father's house is reached.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ശങ്ക വേണ്ട, തൻ ദയയിൽ",
+        "സ്നേഹത്തി-ന്റെ പൂർണ്ണത! പൂർണ്ണ ശാ-ന്തി തൻ വാഗ്ദാ-നം"
+      ],
+      "why": "The Saviour's mercy and full love can be trusted.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ആരുള്ളൂ വേറാശ്രയം?"
+      ],
+      "why": "Asks who else could be a refuge.",
+      "otherReading": "May concern daily help rather than salvation."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ഇതൊന്നേ എൻ അന്ത്യ ഗാ-നം, \"യേശു നയിച്ചീടുന്നു!\"",
+        "ചേരും ഞാൻ നിത്യ-ത-യിൽ"
+      ],
+      "why": "Confident that Jesus leads the singer home.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "എന്തു ക-ഷ്ടം നേരിട്ടാലും, നിർവ്വഹിക്കും താൻ ന-ന്നായ്",
+        "ശോധന-യിൽ നൽകും കൃ-പ"
+      ],
+      "why": "Hardship comes and the Saviour gives grace in it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മേൽ ലോകേ പിതാ വീട്ടിൽ",
+        "ചേരും ഞാൻ നിത്യ-ത-യിൽ"
+      ],
+      "why": "Expects to enter eternity in the Father's house.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

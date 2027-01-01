@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "textHash": "fb03c0107c665fa9c638e61318d740c1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The weary believer longs for Christ to come, take them up and give eternal rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Viens, oh! viens, Seigneur!",
+        "Viens, enlève-moi;"
+      ],
+      "why": "Prays for the Lord to come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "end-times/rapture",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Viens, enlève-moi;",
+        "Je veux te rejoindre,"
+      ],
+      "why": "Asks to be taken up; no tribulation is mentioned.",
+      "otherReading": "May mean death or being gathered at Christ's return."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu seras ma joie",
+        "Aux siècles sans fin!",
+        "Je verrai ta face"
+      ],
+      "why": "Endless joy in seeing Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Agneau glorieux,",
+        "Sauveur adorable,"
+      ],
+      "why": "Lamb and Saviour titles allude to his sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Viens, oh! viens, Seigneur!",
+        "Sauveur adorable,"
+      ],
+      "why": "Jesus is addressed as Lord and worshipped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ton amour sans prix,",
+        "Brillante de grâce"
+      ],
+      "why": "Christ's love is priceless and his face gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Et t’être semblable,"
+      ],
+      "why": "Hopes to be made like Christ in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Car ce triste monde,",
+        "Mon repos, c’est toi!"
+      ],
+      "why": "Christ is rest in a sorrowful world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Où le mal abonde,"
+      ],
+      "why": "Evil abounds in the world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dans le paradis,",
+        "Je verrai ta face"
+      ],
+      "why": "Hopes to see Christ in paradise.",
+      "otherReading": "Timing is unstated; may be after Christ comes."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Je verrai ta face",
+        "Sera tout pour moi."
+      ],
+      "why": "Speaks with certainty of seeing Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

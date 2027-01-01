@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "textHash": "336c8011e0db1402ba6eb1a2af2bd9ad",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Invites the suffering to Jesus, who heals, forgives and gives eternal life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Venez, Jésus vous aime;"
+      ],
+      "why": "Jesus loves the isolated and suffering.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Adoré par les anges,",
+        "Et, dans le ciel, du Roi des rois"
+      ],
+      "why": "Jesus receives angelic worship as King of kings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Il s’est offert Lui-même.",
+        "En Christ nous sommes pardonnés;"
+      ],
+      "why": "Christ's self-offering and forgiveness in Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Exaltons sa victoire;"
+      ],
+      "why": "Christ's victory is praised without detail.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Et, dans le ciel, du Roi des rois"
+      ],
+      "why": "Christ is King of kings in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Par Lui les cieux nous sont donnés,",
+        "En Christ nous sommes pardonnés;"
+      ],
+      "why": "Forgiveness and heaven come through Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "En Christ nous sommes pardonnés;"
+      ],
+      "why": "Being pardoned presupposes sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Par Lui les cieux nous sont donnés,"
+      ],
+      "why": "Heaven is given, not earned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Venez, cœurs souffrants et meurtris,",
+        "En Christ nous sommes pardonnés;"
+      ],
+      "why": "Call to come and be forgiven; turning from sin unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/conditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nom célébré par les élus,",
+        "Vous tous qui souffrez isolés,"
+      ],
+      "why": "Names the elect alongside an open invitation.",
+      "otherReading": "\"Les élus\" may mean those unconditionally chosen, or simply the saints."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "En Christ nous sommes pardonnés;",
+        "Nous redirons la gloire."
+      ],
+      "why": "Present forgiveness and confident hope of heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vous tous qui souffrez isolés,",
+        "Venez, Jésus vous aime;"
+      ],
+      "why": "Jesus meets sufferers with love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Au Médecin de l’âme.",
+        "Par Jésus vous serez guéris;"
+      ],
+      "why": "Healing promised, chiefly of the soul.",
+      "otherReading": "Could be heard as promising certain physical healing."
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "C’est la Bonne Nouvelle.",
+        "Que votre voix l’acclame:"
+      ],
+      "why": "Song proclaims the good news and invites hearers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et la vie éternelle.",
+        "Par Lui les cieux nous sont donnés,"
+      ],
+      "why": "Heaven and eternal life are given through Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

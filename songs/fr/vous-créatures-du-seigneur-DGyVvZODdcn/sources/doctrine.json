@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "19c0775c495a0d145128e1478a0bbe2b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All creation, peacemakers and sufferers give reason to praise the triune God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Gloire au Père et louange au Fils",
+        "Et loué soit le Saint-Esprit",
+        "Dieu trois fois saint, nous Te louons"
+      ],
+      "why": "One God is praised as Father, Son and Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dieu trois fois saint, nous Te louons"
+      ],
+      "why": "Calls God thrice holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Dieu, sois loué pour le soleil"
+      ],
+      "why": "God gives the sun its light and is praised for creation.",
+      "otherReading": "Brother sun and sister earth could sound like nature is sacred."
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Gloire au Père et louange au Fils"
+      ],
+      "why": "The Son receives praise with the Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ceux qui ont souffert et pâti",
+        "Ils te remettent leurs soucis"
+      ],
+      "why": "Sufferers entrust their cares to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Car c’est Lui seul qu’il faut louer"
+      ],
+      "why": "Praise belongs to God alone.",
+      "otherReading": "Concerns praise only, not asking saints to pray."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Heureux les artisans de paix",
+        "Leur nom soit béni à jamais"
+      ],
+      "why": "Blesses those who make peace.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

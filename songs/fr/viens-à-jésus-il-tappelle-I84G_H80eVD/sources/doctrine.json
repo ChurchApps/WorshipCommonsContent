@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "textHash": "c91d1e2ce5430cd96ef7c1dc247db998",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An invitation to rebellious sinners to come today to Jesus, who loves, forgives and gives salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jésus t’aime aujourd’hui",
+        "Il pardonne aujourd’hui"
+      ],
+      "why": "Jesus loves and forgives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Il efface, il efface",
+        "Tes péchés aujourd’hui"
+      ],
+      "why": "Jesus himself blots out sins, a divine act.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Trop longtemps tu fus rebelle",
+        "Avec ta misère extrême"
+      ],
+      "why": "The hearer is a rebel needing forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Reçois le salut qu’il donne",
+        "Ce jour est un jour de grâce"
+      ],
+      "why": "Salvation is given and received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Trop longtemps tu fus rebelle",
+        "Aujourd’hui viens à lui",
+        "Il pardonne aujourd’hui"
+      ],
+      "why": "Calls rebels to come and be forgiven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Viens à Jésus: il t’appelle",
+        "Reçois le salut qu’il donne"
+      ],
+      "why": "Jesus calls first; the hearer is urged to respond.",
+      "otherReading": "A general gospel call, compatible with God alone giving faith."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jésus t’aime aujourd’hui"
+      ],
+      "why": "Love and pardon offered to any hearer.",
+      "otherReading": "Does not mention the cross or its extent."
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Christ's death and resurrection",
+      "why": "Invitation to forgiveness never says how Jesus secured it."
+    }
+  ],
+  "unlisted": []
+}

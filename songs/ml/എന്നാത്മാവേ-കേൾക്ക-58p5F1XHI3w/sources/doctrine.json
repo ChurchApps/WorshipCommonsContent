@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "textHash": "127b37284696e5bf9731d06498d741f8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels sing of the life to come while Jesus calls the weary and God mercifully brings pilgrims home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "തൻ കരുണയാൽ ദൈവം ര-ക്ഷി-ക്കും"
+      ],
+      "why": "God saves out of His mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഭോ-ഷരെ-പ്പോൽ നാം ലക്ഷ്യം തെറ്റുമ്പോൾ",
+        "തൻ കരുണയാൽ ദൈവം ര-ക്ഷി-ക്കും"
+      ],
+      "why": "We stray foolishly and need God's rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "തൻ കരുണയാൽ ദൈവം ര-ക്ഷി-ക്കും"
+      ],
+      "why": "Salvation comes through God's mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "യേ-ശുനമ്മെ മാടി വിളിക്കുന്നു",
+        "ആ-യിരങ്ങൾ പിന്മാറ്റക്കാരായിടു-മ്പോൾ"
+      ],
+      "why": "Jesus calls, and the Shepherd leads backsliders.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർ-ഗ്ഗ ഭവനേ നാമന്നു ചെ-ന്നെ-ത്തും",
+        "മോ-ദിക്ക നീ പേടിക്കാ- മനമേ"
+      ],
+      "why": "Confident of arriving home; the soul need not fear.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ക്ഷീ-ണിച്ചോരെ യേശു വിളിക്കുന്നു",
+        "ജീ-വിതേ നാം വീണു തളർന്നു പോയാലും",
+        "രാ-ത്രി പോയി പകൽ വന്നീടുമേ"
+      ],
+      "why": "Believers grow weary; Jesus calls them and day follows.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സ്വർ-ഗ്ഗ ഭവനേ നാമന്നു ചെ-ന്നെ-ത്തും",
+        "ജീ-വൻ നൽകീടും, പാപം ഇല്ലിനി"
+      ],
+      "why": "Journey of faith ends in heaven, where sin is gone.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "പാ-ടീടുന്നിതാ സ്വാഗതവുമവർക്കു",
+      "note": "Angels sing welcome to pilgrims."
+    }
+  ]
+}

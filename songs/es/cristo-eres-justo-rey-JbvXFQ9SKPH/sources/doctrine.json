@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "3280283ed0c3f5824598c9092a465040",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ, the eternal Word and God, rules all creation justly; the singer asks Him to guide their will into obedience.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cristo, eres justo Rey",
+        "Guardan los cielos tu santa ley",
+        "Riges desde eternidad"
+      ],
+      "why": "Christ is just, holy in law and sovereign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gloria a ti, Verbo eterno y Dios",
+        "Riges desde eternidad"
+      ],
+      "why": "Christ is called eternal Word and God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Cristo, eres justo Rey",
+        "Cielos y tierra y mar"
+      ],
+      "why": "Christ reigns as King over all; ascension not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cumplir tu ley de amor también",
+        "Y haz que en querer y obrar",
+        "Acate yo tu autoridad"
+      ],
+      "why": "Asks Christ's help to obey and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Quiero en tu humilde grey"
+      ],
+      "why": "The church is Christ's own flock.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Cumplir tu ley de amor también"
+      ],
+      "why": "Wants to fulfil Christ's law of love.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

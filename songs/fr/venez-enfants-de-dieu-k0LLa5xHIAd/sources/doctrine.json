@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "9bcc7923e36ae3b0704426626f1d06d3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's children praise Jesus the Redeemer, who saved them by His blood, now and for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "exaltons la tendresse",
+        "Nous chantons ici-bas ton amour ineffable",
+        "Nous bénirons ton saint nom"
+      ],
+      "why": "Tender, loving and holy",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Nous t’adorons, Jésus, Rédempteur charitable"
+      ],
+      "why": "Jesus is worshipped",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Qui nous sauvas par ton sang précieux"
+      ],
+      "why": "Saved by Christ's blood",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "La paix, la grâce à la source des eaux"
+      ],
+      "why": "Grace is freely drawn, like water",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Venez, enfants de Dieu"
+      ],
+      "why": "Believers are called God's children",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Du Rédempteur qui guérit tous nos maux"
+      ],
+      "why": "Redeemer heals all ills",
+      "otherReading": "Healing may be purely spiritual"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Qu’un jour, sans fin, nous chanterons aux cieux"
+      ],
+      "why": "Endless singing in heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Tu fis pour tes élus des choses magnifiques",
+      "note": "Calls believers elect without saying how God chooses"
+    }
+  ]
+}

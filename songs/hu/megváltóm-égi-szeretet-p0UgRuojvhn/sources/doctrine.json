@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "textHash": "b0cf8c6c986ef35104b216024632bc5a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for Christ and the Spirit to guard, renew and guide the singer until they see him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Megadtad nékem Lelkedet",
+        "Ó, Szentlélek, Vígasztaló"
+      ],
+      "why": "Saviour and Holy Spirit are both addressed in prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Megváltóm, égi Szeretet, Ki mindig gondolsz énreám"
+      ],
+      "why": "The Redeemer is heavenly love, always mindful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Úr Jézus, hadd járjak Veled",
+        "Megváltóm, égi Szeretet"
+      ],
+      "why": "Jesus is prayed to as Lord and giver of the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ó, Szentlélek, Vígasztaló, Lágyítsd meg oly kemény szívem!",
+        "Gyümölcsöd érleld meg bennem!"
+      ],
+      "why": "The Spirit counsels, comforts, softens and bears fruit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Térj vissza, térj, Krisztus az út",
+        "Te vagy az Út"
+      ],
+      "why": "Christ is called the Way, without explicit exclusion.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A szívem gyönge nélküled",
+        "Veszélytől, bűntől óvj Te meg"
+      ],
+      "why": "The heart is weak and needs keeping from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lágyítsd meg oly kemény szívem!"
+      ],
+      "why": "The heart is hard and needs changing.",
+      "otherReading": "Describes personal hardness, not inherited corruption."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Kegyelmed üdvre elvezet.",
+        "Hit által járom napjaim"
+      ],
+      "why": "Grace leads to salvation and life is walked by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "És nékem új, jó szívet adj!"
+      ],
+      "why": "Asks God for a new heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Térj vissza, térj, Krisztus az út",
+        "Elhagyva régi utakat."
+      ],
+      "why": "Christ calls the wanderer back from old ways.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Formáld ki bennem lényedet!",
+        "Gyümölcsöd érleld meg bennem!"
+      ],
+      "why": "Prays to be formed in Christ's likeness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Veszélytől, bűntől óvj Te meg"
+      ],
+      "why": "Asks for divine keeping in danger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Míg majd elérem szent színed!"
+      ],
+      "why": "The journey ends in God's holy presence.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

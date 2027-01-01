@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "textHash": "935fdd594cc1ee5055ad1db5c44b17e5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Amazed that God's immortal Son died for a sinner, the singer celebrates pardon, freedom, new life and a heavenly crown.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Énértem halt Isten Fia?",
+        "A Halhatatlan halált lát",
+        "Elhagyta Atyja trónusát,"
+      ],
+      "why": "God's immortal Son left the throne and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Énértem halt Isten Fia?",
+        "Éltét miértünk áldozva.",
+        "Teljes bocsánat már tiéd!"
+      ],
+      "why": "The Son died; His blood brings pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Eloltá a harag tüzét.",
+        "Énértem állt ki kínokat!"
+      ],
+      "why": "Golgotha quenched the fire of wrath.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Felfoghatatlan szeretet,",
+        "Oly végtelen volt irgalma."
+      ],
+      "why": "Infinite mercy and unfathomable love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mely engem, bűnöst megmentett!",
+        "Lelki éj s bűn bilincsében."
+      ],
+      "why": "The singer was a sinner chained in sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mérhetetlen e kegyelem,",
+        "Mert rámtalált, ó, Istenem!"
+      ],
+      "why": "Measureless grace found and saved the singer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Rám hullott szemed sugara,",
+        "S fény ébresztett börtönömben."
+      ],
+      "why": "God's light wakes the prisoner before any response.",
+      "otherReading": "Grace comes first and enables the sinner to follow."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hoz újulást a drága vér,",
+        "És érzem: Jézus bennem él."
+      ],
+      "why": "Renewal, and Jesus living within.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nem félek már kárhozattól:",
+        "Jézus enyém: s Véle minden!"
+      ],
+      "why": "No fear of damnation; Jesus is mine.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "És szentségét felölthetem.",
+        "Lábam készen utánad indult."
+      ],
+      "why": "Freed feet follow Him; His holiness is put on.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nem félek már kárhozattól:"
+      ],
+      "why": "Damnation is the danger escaped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Életem őbenne örök,",
+        "Hol koronámat megkapom."
+      ],
+      "why": "Eternal life and a crown in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "c588476adda4c3ac0e7ac9f1aa5fe285",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's Word is a precious, life-giving letter from heaven that comforts believers and offers peace to all.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ta gloire, ô notre Dieu, brille dans ta Parole",
+        "Que donne l’Evangile et l’éternel amour"
+      ],
+      "why": "God is glorious and eternally loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Le fleuve de la grâce aux salutaires eaux"
+      ],
+      "why": "Saving grace flows through the Word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Elle est, pour tes enfants, un trésor précieux",
+        "C’est la source abondante où se puise la vie"
+      ],
+      "why": "Believers are God's children, drawing life from the Word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "C’est la voix d’un ami qui soutient et console",
+        "Notre cœur déchargé des plus rudes fardeaux"
+      ],
+      "why": "God's Word sustains the burdened.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ta gloire, ô notre Dieu, brille dans ta Parole",
+        "C’est la lettre d’amour écrite dans les cieux"
+      ],
+      "why": "Scripture is God's own word, from heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Venez tous y trouver la paix pure et profonde"
+      ],
+      "why": "Invites all to find peace in the gospel.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

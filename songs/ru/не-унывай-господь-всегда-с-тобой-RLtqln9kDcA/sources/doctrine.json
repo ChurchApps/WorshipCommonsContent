@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "f1ccac13a08b18d3af70289ed20841aa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers should not despair in suffering, for the faithful God is with them and a heavenly home awaits.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Он верен нам, Общенья с Ним ищи",
+        "Грядущим такь как прошлым управлял"
+      ],
+      "why": "God is faithful and governs past and future.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "В руках Творца и ты и жребий твой"
+      ],
+      "why": "God is named Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Не унывай! Уж близок славый час",
+        "Когда с Христом мы будем навсегда"
+      ],
+      "why": "A glorious hour with Christ is near.",
+      "otherReading": "The hour may be the believer's death."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "На небесах, нас дом Отцовский ждет"
+      ],
+      "why": "The Father's house awaits us as his own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Когда с Христом мы будем навсегда",
+        "На небесах, нас дом Отцовский ждет"
+      ],
+      "why": "Confident that heaven awaits us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Неси свой крест, в страданьях не ропщи"
+      ],
+      "why": "Calls believers to bear the cross without complaint.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Не унывай! Господь всегда с тобой",
+        "Неси свой крест, в страданьях не ропщи"
+      ],
+      "why": "Believers suffer and the Lord is always with them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Когда с Христом мы будем навсегда",
+        "На небесах, нас дом Отцовский ждет"
+      ],
+      "why": "We will be with Christ forever in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

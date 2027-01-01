@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "textHash": "1ac0699db121034a5ea0789beb305976",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer longs to stay in Jesus' presence, be filled and obey His commands.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I want to clearly hear, your righteous thunder"
+      ],
+      "why": "God is righteous and powerful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Than in your anointing Lord",
+        "to keep your commandments"
+      ],
+      "why": "Jesus is addressed as Lord whose commandments bind.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "with your Holy fire",
+        "in your anointing Lord, where I am made free"
+      ],
+      "why": "Fire and anointing suggest the Spirit.",
+      "otherReading": "May suggest a special later Spirit experience."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "where I am made free"
+      ],
+      "why": "Being freed implies earlier bondage.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "to abide in the vine"
+      ],
+      "why": "Vine image speaks of union with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Make me to know and walk, in the way of your judgments",
+        "For to keep your commandments, is my soul's desire"
+      ],
+      "why": "Asks God's help to obey.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To sit at your table, to drink the new wine"
+      ],
+      "why": "Table and wine may echo Communion.",
+      "otherReading": "A general image of fellowship or the Spirit."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

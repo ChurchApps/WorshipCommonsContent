@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "a9bafdf3c8098c0e4cc88f02343cab50",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is the matchless friend who heals, forgives, never leaves and prepares heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "പരിശുദ്ധനായ് വേറെ മിത്രം ഇല്ല",
+        "സ്നേഹം പകരുന്ന മിത്രം ഇല്ല",
+        "കൈവെടിയാത്തൊരു മിത്രം ഇല്ല"
+      ],
+      "why": "Jesus is uniquely holy, loving and faithful",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "പരിശുദ്ധനായ് വേറെ മിത്രം ഇല്ല",
+        "സർവ്വം ക്ഷമിക്കുന്ന മിത്രം ഇല്ല"
+      ],
+      "why": "Unique holiness and forgiving everything suggest deity",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷകനെപോലെ ദാനം ഇല്ല",
+        "യേശുവെ പോൽ വേറെ മിത്രം ഇല്ല"
+      ],
+      "why": "No gift or friend compares with the Saviour",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷകനെപോലെ ദാനം ഇല്ല"
+      ],
+      "why": "The Saviour is a gift",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സർവ്വം ക്ഷമിക്കുന്ന മിത്രം ഇല്ല"
+      ],
+      "why": "Jesus forgives all; repentance itself unmentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "വേർപിരിയാത്തൊരു മിത്രം ഇല്ല",
+        "കൈവെടിയാത്തൊരു മിത്രം ഇല്ല"
+      ],
+      "why": "Jesus never parts from or forsakes",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "യേശു അ-റി-യും വേദ-നകൾ",
+        "താൻ ന-ട-ത്തുമെ എന്നാളും"
+      ],
+      "why": "Jesus knows our pains and leads daily",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ആത്മസൗഖ്യം നല്കും വൈദ്യൻ ഇല്ല"
+      ],
+      "why": "Jesus as physician, though of the soul",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "സ്വർഗ്ഗം ഒരുക്കുന്ന മിത്രം ഇല്ല"
+      ],
+      "why": "Jesus prepares heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

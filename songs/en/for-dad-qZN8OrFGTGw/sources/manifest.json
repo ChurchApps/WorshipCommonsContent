@@ -11,6 +11,16 @@
       "note": "Catalog audit notes and judgments; not a citable source"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "698903559d5bf91afea2c0fb8069f847c8528b18fd4fea0e2833c363f3f03ff7",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "extra/For_Dad_keyof_A.mp3",
       "url": "https://larryholdermusic.org/mp3/For_Dad_keyof_A.mp3",
       "acquired": "2026-09-14",
@@ -122,6 +132,16 @@
       "layer": "arrangement",
       "obtainedVia": "harvest",
       "evidence": "grants/larry-holder-permissions.txt"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "b24ee72a7b26a321c9ca92234b378387d70951cfa93f56d9c2d2f58745b6b341",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "timing.json",

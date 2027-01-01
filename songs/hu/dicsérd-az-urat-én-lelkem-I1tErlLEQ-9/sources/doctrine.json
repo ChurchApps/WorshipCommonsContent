@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "87fb2f4bbbae2761123a15aa6a360c08",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The soul should praise God at all times as the Creator and Saviour who gives life, salvation and care.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ő tudja a te sorsodat,",
+        "Ő hordja a te gondodat."
+      ],
+      "why": "God knows, carries and rescues.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Az Alkotót s Üdvözítőt!",
+        "Őtőle kaptad éltedet,"
+      ],
+      "why": "God is called Maker and giver of life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Őtőle nyerted üdvödet,"
+      ],
+      "why": "Salvation is received from God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ő hordja a te gondodat.",
+        "Ő óv meg minden vész elől,",
+        "A porból karja fölemel,"
+      ],
+      "why": "God carries cares and lifts from the dust.",
+      "otherReading": "Could promise protection from every trouble."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ő helyez örök üdvre fel."
+      ],
+      "why": "God raises to eternal salvation.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

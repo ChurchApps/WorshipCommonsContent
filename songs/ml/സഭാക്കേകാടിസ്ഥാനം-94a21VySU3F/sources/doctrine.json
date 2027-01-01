@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "textHash": "b27160de5b2d5f89d2be4147dd6290ac",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The church, founded on Christ and bought by His blood, is one, endures conflict and awaits glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഭൂവിൽ ത്രിയേകനോ-ടു സംസർഗ്ഗം സഭയ്ക്കു"
+      ],
+      "why": "Church has communion with the Triune One",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "പോറ്റുന്നവനും നാ-ഥൻ, നൽ അന്ത്യത്തോളവും"
+      ],
+      "why": "The Lord sustains His church to the end",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "അവളെ വേൾക്കാൻ വാ-നം വെടി-ഞ്ഞു താൻ തേടി",
+        "തൻ രക്തം ചൊരിഞ്ഞ-താൽ"
+      ],
+      "why": "Left heaven and shed His blood",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "തൻ രക്തം ചൊരിഞ്ഞ-താൽ ജീവൻ അവൾ നേടി"
+      ],
+      "why": "Church gains life by His shed blood",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "കാത്തിരിക്കും മഹ-ത്വം ദർശ്ശി-ക്കും നാൾ വരെ",
+        "നീ കാന്തയെ വേൾക്കുമ്പോൾ എക്കാലവും വാഴാൻ"
+      ],
+      "why": "Church awaits the day of glory and marriage",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സഭക്കേകാടിസ്ഥാ-നം തൻ കാന്തനാം ക്രിസ്തു",
+        "നീട്ടൊന്നത്രെ രക്ഷ-യ്‌ക്കു കർത്തൻ വിശ്വാസവും"
+      ],
+      "why": "One foundation, one Lord and faith for salvation",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "നീട്ടൊന്നത്രെ രക്ഷ-യ്‌ക്കു കർത്തൻ വിശ്വാസവും",
+        "ലാ-ക്കു കൃപയാൽ നിറഞ്ഞു"
+      ],
+      "why": "Salvation is linked with faith and grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വെള്ളം വചനം മൂലം അവൾ പുതു സൃഷ്ടി"
+      ],
+      "why": "The church is a new creation",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ജയം കൊള്ളും മാ സ-ഭ ശത്രുവെ തോല്പിക്കും"
+      ],
+      "why": "Church defeats the enemy",
+      "otherReading": "Enemy may mean human opponents"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "പോരാട്ടം, സങ്കട-ങ്ങൾ പ്രയത്നം ഇരിക്കെ",
+        "വേഗം വ്യാകുലം മാ-റും വരും നിത്യാനന്ദം",
+        "പോറ്റുന്നവനും നാ-ഥൻ"
+      ],
+      "why": "Church suffers now while the Lord sustains",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സഭക്കേകാടിസ്ഥാ-നം തൻ കാന്തനാം ക്രിസ്തു",
+        "ജയിച്ച ശുദ്ധരോ-ടു രഹസ്യ കൂട്ടായ്മ"
+      ],
+      "why": "Christ founds the church; saints share communion",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/commanded",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "വെള്ളം വചനം മൂലം അവൾ പുതു സൃഷ്ടി"
+      ],
+      "why": "Water with the word is tied to new creation",
+      "otherReading": "Baptism itself gives new birth"
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ജനനം, സ്തുതി ഒ-ന്നു, വിശു-ദ്ധ ഭോജനം"
+      ],
+      "why": "Shares one holy meal; meaning not explained",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സ്വർഗേ താഴ്മയായ് വാസം ചെയ്യാൻ അരുൾ കർത്താ",
+        "താഴ്മയുള്ളവരെ-പോൽ നിൻ കൂടെ വാഴുവാൻ"
+      ],
+      "why": "Prays to dwell in heaven with Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ജയിച്ച ശുദ്ധരോ-ടു രഹസ്യ കൂട്ടായ്മ",
+        "ഹാ! ശുദ്ധർ ഭാഗ്യവാ-ന്മാർ"
+      ],
+      "why": "Departed saints are blessed and in fellowship now",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "സഭയ്ക്കു നാശമി-ല്ല; കർത്തനത്രേ രക്ഷ",
+      "note": "The church as a whole will never perish"
+    }
+  ]
+}

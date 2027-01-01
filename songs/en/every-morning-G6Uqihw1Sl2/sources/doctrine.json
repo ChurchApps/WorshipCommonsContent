@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "textHash": "912c5c94a213f1274e15a8cbcef7ae5c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A believer who keeps failing confesses sin daily and rejoices that Jesus forgives and renews.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "you are faithful to forgive my sins",
+        "that your mercies are new"
+      ],
+      "why": "God is called faithful and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, you deliver me from all my shame",
+        "I love you Lord, and I surrender to you"
+      ],
+      "why": "Jesus is addressed as Lord who forgives sins.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Oh wicked man that I am",
+        "Who will save me from sin"
+      ],
+      "why": "Singer admits wickedness and need of rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, you deliver me from all my shame"
+      ],
+      "why": "Deliverance comes from Jesus, not the singer's performance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I'm alive in Jesus name"
+      ],
+      "why": "New life is found in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I confess, and you are faithful to forgive my sins"
+      ],
+      "why": "Confession is met with forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Now my conscience, is clean and new"
+      ],
+      "why": "Singer is confident of being forgiven now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And I will walk in the light you give",
+        "My desire is set on you"
+      ],
+      "why": "Forgiveness leads to walking in God's light.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "And I will die, so that you may live",
+      "note": "Dying to self so Christ lives in him; worded ambiguously."
+    }
+  ]
+}

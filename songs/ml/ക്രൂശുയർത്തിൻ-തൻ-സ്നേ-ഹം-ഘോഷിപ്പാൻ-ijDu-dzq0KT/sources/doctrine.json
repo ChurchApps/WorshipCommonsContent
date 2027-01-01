@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "textHash": "e5c456572a032664a9ddcc24434b5c63",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ's born-again people follow the cross, proclaim His love to the world and sing its victory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ക്രൂശുയർത്തിൻ തൻ സ്നേ-ഹം ഘോഷിപ്പാൻ"
+      ],
+      "why": "The cross proclaims His love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "അന്നു നാഥൻ ക്രൂശതിലേറി",
+        "ഭൂലോകം വാ-ഴ്ത്തട്ടേ തൻ പൊൻ നാമം"
+      ],
+      "why": "The crucified Lord receives the world's praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "വാഗ്ദത്തം പോലെ തന്നോടടുപ്പിപ്പാൻ അന്നു നാഥൻ ക്രൂശതിലേറി"
+      ],
+      "why": "He went to the cross to draw people to Himself.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ക്രൂശിൻ ജയം സ്തോത്രമായെന്നും",
+        "ജയത്തിൻ ഗാനം എന്നും മുഴക്കീടാം"
+      ],
+      "why": "Celebrates the victory of the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വീണ്ടും ജനിച്ച ക്രൂശതിന്റെ ഭ്രുത്യർ"
+      ],
+      "why": "Servants of the cross are born again.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ദൈവ ജന-ത്തെ മുൻ നയിക്കുവാനായ്"
+      ],
+      "why": "God's people are led by the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ക്രൂശുയർത്തിൻ തൻ സ്നേ-ഹം ഘോഷിപ്പാൻ",
+        "ഭൂലോകം വാ-ഴ്ത്തട്ടേ തൻ പൊൻ നാമം"
+      ],
+      "why": "Proclaim His love until the world praises Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/commanded",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നെറ്റിയിലേന്തും ക്രൂശതിൻ മുദ്ര"
+      ],
+      "why": "Cross-seal on the forehead may allude to baptism.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

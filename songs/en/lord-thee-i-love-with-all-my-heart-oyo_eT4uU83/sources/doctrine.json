@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "textHash": "505cc65a4381efffe6caa10c832be500",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer loves and trusts Christ above all, asks help to serve faithfully, and hopes for resurrection at his return.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "With tender mercy cheer me",
+        "glorify Thy lavish grace"
+      ],
+      "why": "Praises God's mercy and lavish grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Yea, Lord, 'twas Thy rich bounty gave My body, soul, and all I have"
+      ],
+      "why": "Body and soul are God's gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christ, My God and Lord, my God and Lord",
+        "Thy precious blood my soul has bought"
+      ],
+      "why": "Jesus is called God and shed blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thy precious blood my soul has bought"
+      ],
+      "why": "Christ's blood purchased the soul.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Until Thy reappearing",
+        "these mine eyes with joy may see"
+      ],
+      "why": "The living Christ will be seen.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My body safe in peaceful sleep Until Thy reappearing",
+        "And then from death awaken me"
+      ],
+      "why": "Christ reappears and raises the dead.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "My Savior and my fount of grace",
+        "glorify Thy lavish grace"
+      ],
+      "why": "Christ is the source of grace, trusted by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My trust in Thee can nothing shake"
+      ],
+      "why": "Expresses unshakeable trust in Christ.",
+      "otherReading": "\"Forsake me not\" could suggest fear of being abandoned."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Let Satan not my soul defile"
+      ],
+      "why": "Asks protection from Satan.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To bear my cross and follow Thee",
+        "Give strength and patience unto me"
+      ],
+      "why": "Seeks God's strength to follow Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In death Thy comfort still afford",
+        "In this poor life of labor"
+      ],
+      "why": "God comforts through labour, sorrow and death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Forsake me not! I trust Thy Word",
+        "Let no false doctrine me beguile"
+      ],
+      "why": "God's word is trusted, false teaching refused.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And serve and help my neighbor"
+      ],
+      "why": "Prays to serve and help the neighbour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And I will praise Thee without end!",
+        "Thy glorious face"
+      ],
+      "why": "Expects endless praise before Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lord, let at last Thine angels come, To Abr'am's bosom bear me home"
+      ],
+      "why": "Carried home at death while the body sleeps.",
+      "otherReading": "\"Peaceful sleep\" could be heard as soul sleep, though only the body is named."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

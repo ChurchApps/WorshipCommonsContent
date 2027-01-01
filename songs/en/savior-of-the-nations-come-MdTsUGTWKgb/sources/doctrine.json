@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "db9ef3283f323719cb94d39e19425eb1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The eternal Word, the Father's only Son, was born of the virgin by the Spirit, conquered sin and reigns forever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "By the Spirit of our God",
+        "Thou, the Father's only Son"
+      ],
+      "why": "Father, Son and Spirit all appear, without defining the Trinity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Was the Word of God made flesh, Woman's offspring, pure and fresh",
+        "Virgin's Son, here make Thy home"
+      ],
+      "why": "Word made flesh, born of a virgin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Captive leading death and hell",
+        "Hast o'er sin the vict'ry won"
+      ],
+      "why": "Christ triumphs over sin, death and hell; cross unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "From the Father forth He came And returneth to the same",
+        "Still to be in heaven enthroned",
+        "Boundless shall Thy kingdom be"
+      ],
+      "why": "Christ returns to the Father and is enthroned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "When shall we its glories see?"
+      ],
+      "why": "Longs for the kingdom's coming glory.",
+      "otherReading": "May mean seeing glory in heaven."
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Of the virgin undefiled",
+        "Virgin's Son, here make Thy home"
+      ],
+      "why": "Mary is honoured as the virgin mother.",
+      "otherReading": "Undefiled could suggest Mary's sinlessness."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

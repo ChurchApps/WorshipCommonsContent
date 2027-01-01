@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "textHash": "48ec0aee1dc2d934a9e077f7172e67e6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Through Jesus' death justice is satisfied, peace is made and the redeemed have access to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "L’amour de Dieu nous a donné Jésus,",
+        "De la justice satisfaite"
+      ],
+      "why": "God is both loving and just.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Seigneur Jésus, ne t’aimerions-nous pas?",
+        "Vivre de toi, source de tout bonheur,"
+      ],
+      "why": "Jesus is Lord and source of all happiness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Toi qui donnas pour nous ta vie,",
+        "Et par Jésus la paix fut faite;"
+      ],
+      "why": "Christ gave His life, making peace and redeeming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "De la justice satisfaite",
+        "Les droits sur nous ne s’exigeront plus."
+      ],
+      "why": "Justice is satisfied and its claims on us end.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Te voir pour nous auprès du Père,"
+      ],
+      "why": "Jesus is with the Father on our behalf.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Et par Jésus la paix fut faite;"
+      ],
+      "why": "Peace with God came through Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Les droits sur nous ne s’exigeront plus.",
+        "S’y rend heureux, car il est racheté."
+      ],
+      "why": "We owed justice and needed redemption.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "L’amour de Dieu nous a donné Jésus,",
+        "Oh! quel bonheur! Seigneur, par ta bonté,"
+      ],
+      "why": "Access to heaven comes by God's gift and goodness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et le chrétien, d’un cœur tranquille,",
+        "S’y rend heureux, car il est racheté."
+      ],
+      "why": "The Christian goes to heaven with a calm heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Les droits sur nous ne s’exigeront plus."
+      ],
+      "why": "Justice's claims will never again be pressed.",
+      "otherReading": "May state present assurance only, not that falling is impossible."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Seigneur Jésus, ne t’aimerions-nous pas?"
+      ],
+      "why": "Christ's gift calls for love in return.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Vient chaque jour au-devant de nos pas?"
+      ],
+      "why": "Christ's tenderness meets us daily; suffering not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "L’accès aux cieux nous est facile;"
+      ],
+      "why": "The redeemed have access to heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

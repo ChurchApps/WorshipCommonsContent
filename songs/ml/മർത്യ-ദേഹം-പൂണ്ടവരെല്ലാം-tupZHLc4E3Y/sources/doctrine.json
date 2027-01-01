@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "576c38c4c6df4fd063f7da77f921dec8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Calls mortals to worship in awe the eternal God who was born of Mary, became human and gives Himself as heavenly bread.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മേരിയിൽ പിറന്നൊരു രാജൻ",
+        "ഭൂമിക്കും മുൻ ഉത്ഭവിച്ചോൻ",
+        "മാനുഷനായ് തീർന്ന ദൈവം"
+      ],
+      "why": "Names Jesus as God who became man, born of Mary.",
+      "otherReading": "'Originated before the earth' could be misheard as a created being."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "മുഖം മറയ്ക്കുന്നു തൻ മുൻപിൽ",
+        "\"അത്യുന്നതനു ഹല്ലേ-ലൂയ്യാ"
+      ],
+      "why": "Seraphim veil their faces and praise the Most High.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "മേരിയിൽ പിറന്നൊരു രാജൻ"
+      ],
+      "why": "Names Mary as the mother of the King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാതാളത്തിൻ ശക്തി മാ-ഞ്ഞു",
+        "അന്ധകാരം പോയ് മറഞ്ഞു"
+      ],
+      "why": "Hell's power and darkness vanish at Christ's coming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "സ്വർഗ്ഗ അപ്പമായ് താൻ നൽ-കി വിശ്വസിച്ചോർക്കായ് സ്വയത്തെ"
+      ],
+      "why": "Christ gives Himself to those who believe.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ലൌകീക ചിന്തകൾ വെടിഞ്ഞു"
+      ],
+      "why": "Calls worshippers to lay aside worldly thoughts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "സ്വർഗ്ഗ അപ്പമായ് താൻ നൽ-കി വിശ്വസിച്ചോർക്കായ് സ്വയത്തെ"
+      ],
+      "why": "Heavenly bread language leans toward communion.",
+      "otherReading": "Could mean Christ is truly present and given in the bread."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

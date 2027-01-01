@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "6df16a8a1b6f23b7d21ca20042ba12f1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises Jesus, whose name is above all names, as faithful friend and guide to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "No other friend can be so faithful",
+        "Wonder and majesty surround You"
+      ],
+      "why": "Jesus is faithful and majestic.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus Your's is the name above all names",
+        "it is You I glorify"
+      ],
+      "why": "Jesus is worshipped with the highest name.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus Your's is the name above all names",
+        "Wonder and majesty surround You"
+      ],
+      "why": "Exalted name and majesty suggest his reign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "No other name in earth or heaven",
+        "Guiding wayward souls to Heaven"
+      ],
+      "why": "Echoes 'no other name', but about supremacy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Guiding wayward souls to Heaven"
+      ],
+      "why": "Souls are wayward and need guiding.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Guiding wayward souls to Heaven"
+      ],
+      "why": "Heaven is where Jesus leads souls.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

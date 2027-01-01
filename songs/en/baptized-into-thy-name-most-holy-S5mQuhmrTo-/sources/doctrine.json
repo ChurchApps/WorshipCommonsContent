@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "textHash": "8d7d3d3716b48a64d1296d718716b1f8",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In baptism the triune God claims the singer as His child, who vows lifelong faith and obedience.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Baptized into Thy Name most holy, O Father, Son, and",
+        "I felt Thy Holy Spirit move me",
+        "Holy Ghost, I claim a place"
+      ],
+      "why": "One name of Father, Son and Holy Ghost, each acting.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My faithful God, Thou failest never",
+        "My loving Father, here doth take me"
+      ],
+      "why": "God is faithful, loving and holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The fruit of all His sorrows share"
+      ],
+      "why": "Christ's sufferings bring benefits to the singer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "and dead to sin, Thy Spirit now shall live within",
+        "I felt Thy Holy Spirit move me",
+        "will comfort me When darkest clouds around I see"
+      ],
+      "why": "The Spirit indwells, moves and comforts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Should I transgress it on my side",
+        "Restore Thy child, Lord, by Thy Grace",
+        "But if I fall hide not Thy face"
+      ],
+      "why": "Expects failure and need of restoring grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Restore Thy child, Lord, by Thy Grace",
+        "I claim a place, though weak and lowly"
+      ],
+      "why": "The weak are received and restored by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To be henceforth His",
+        "and dead to sin, Thy Spirit now shall live within",
+        "Holy Ghost, I claim a place, though weak and lowly",
+        "Buried with Christ"
+      ],
+      "why": "Made God's child and heir, united with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "But if I fall",
+        "Restore Thy child, Lord, by Thy Grace",
+        "Renouncing sin to keep the faith"
+      ],
+      "why": "Renounces sin and asks restoration after falling.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I felt Thy Holy Spirit move me",
+        "I dared to pledge myself Thine own"
+      ],
+      "why": "The Spirit moves first, then the singer pledges.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I claim a place, though weak and lowly",
+        "Thy cov'nant surely"
+      ],
+      "why": "Claims a place on God's sure covenant.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Oh, cast me not away forever"
+      ],
+      "why": "Prays not to be cast away for transgression.",
+      "otherReading": "May be a humble plea trusting God's unfailing covenant."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "to keep the faith And war with evil unto death"
+      ],
+      "why": "Describes lifelong war with evil.",
+      "otherReading": "Evil may mean sin, not personal powers."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And I have vowed to fear and love Thee And to obey Thee",
+        "Take full possession of my soul",
+        "Serve any will save Thine alone",
+        "Thy Spirit now shall live within"
+      ],
+      "why": "Vows obedience and asks God's possession.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "will comfort me When darkest clouds around I see"
+      ],
+      "why": "God comforts in dark times.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Among Thy seed, Thy chosen host"
+      ],
+      "why": "The baptized join God's chosen people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/commanded",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Baptized into Thy Name most holy",
+        "Buried with Christ",
+        "Among Thy seed, Thy chosen host"
+      ],
+      "why": "Baptism marks belonging to God and new life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/gives-new-birth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My loving Father, here doth take me To be henceforth His",
+        "Thy Spirit now shall live within",
+        "My faithful Savior, now doth make me"
+      ],
+      "why": "Here, in baptism, God makes the singer His child.",
+      "otherReading": "Baptism may mark adoption, not itself confer it."
+    },
+    {
+      "claim": "baptism-meaning/covenant-sign",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thy cov'nant surely",
+        "Among Thy seed, Thy chosen host"
+      ],
+      "why": "Links baptism to covenant and joining God's people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

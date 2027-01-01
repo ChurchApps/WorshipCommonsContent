@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "b59b7d5ee825d4707ef6a669053815aa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A morning prayer for Christ, the glorious light, to dispel darkness and fill the heart.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Szereteted töltsön be!",
+        "Fényed áldó, éltető"
+      ],
+      "why": "Christ's love and life-giving light are praised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Krisztus, lényed oly dicső!",
+        "Tőled árad minden fény"
+      ],
+      "why": "Christ is glorious and the source of all light.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Míly jó, hogyha lát a hit!",
+        "Élet, béke, hit, remény"
+      ],
+      "why": "Faith sees Christ, and life and faith come from him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jöjj, és költözz szívembe!"
+      ],
+      "why": "Asks Christ to dwell in the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Munkám Néked szentelem",
+        "Oszlasd szívem kételyét"
+      ],
+      "why": "Dedicates work to Christ and asks for inner change.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Vígasz nélkül reggelem, Bánt, ha tőlem távol vagy!"
+      ],
+      "why": "Christ's presence is comfort in gloom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Vesd rám ígéd napfényét!"
+      ],
+      "why": "Christ's word gives light against doubt.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

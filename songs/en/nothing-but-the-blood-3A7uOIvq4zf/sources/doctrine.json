@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "881bffea1f893ec953f0b21cfeeb19c8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Only the blood of Jesus can wash away sin and make a person whole.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "What can wash away my sin? Nothing but the blood of Jesus",
+        "that makes me white as snow"
+      ],
+      "why": "Jesus' blood cleanses from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "no other fount I know",
+        "nothing but the blood of Jesus"
+      ],
+      "why": "Nothing other than Jesus' blood can cleanse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "What can wash away my sin?"
+      ],
+      "why": "The singer has sin that needs cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "What can make me whole again? Nothing but the blood of Jesus"
+      ],
+      "why": "Cleansing comes only from Christ, not from self.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/in-atonement",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "What can make me whole again? Nothing but the blood of Jesus"
+      ],
+      "why": "Wholeness through the blood might include healing.",
+      "otherReading": "Most naturally means being made spiritually whole, not physically healed."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

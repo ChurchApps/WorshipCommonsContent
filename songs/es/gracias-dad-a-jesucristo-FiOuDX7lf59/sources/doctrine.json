@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "textHash": "2d03d84983922fa0d3121db19dc300d7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Thank Jesus for His everlasting love; He rescues, overcomes the enemy and gives victory to those who trust Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Por su sempiterno amor",
+        "Canten su benignidad",
+        "Oh Señor, tu santo nombre"
+      ],
+      "why": "Praises eternal love, kindness and holiness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Por su sempiterno amor",
+        "Oh Señor, tu santo nombre"
+      ],
+      "why": "Jesus is praised as Lord with everlasting love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Mas si fía en los hombres",
+        "Su esperanza fallará"
+      ],
+      "why": "Trust in people fails; trust in Christ wins.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "En cadenas de amargura",
+        "La salvo de la prisión"
+      ],
+      "why": "The soul needed rescue from chains.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Quién confía en Jesucristo",
+        "La victoria llevará"
+      ],
+      "why": "Victory comes through trusting Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Si me asalta el enemigo",
+        "Con Jesús podré vencer"
+      ],
+      "why": "An enemy attacks but is beaten with Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "En la lucha tremebunda",
+        "Con Jesús podré vencer"
+      ],
+      "why": "Jesus sustains believers in fierce struggle.",
+      "otherReading": "Promise of victory could be heard as guaranteed success."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Alabadle, santos todos",
+        "Que sus siervos por doquiera"
+      ],
+      "why": "Saints and servants everywhere belong to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Los que temen a su nombre",
+        "Hablen de su libertad"
+      ],
+      "why": "Those who fear Him should speak of His deliverance.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

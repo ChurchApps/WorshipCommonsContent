@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "textHash": "d281e393ada50f2d38337fc564cf1faf",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ brought eternal salvation by giving Himself on the cross, so hearers should accept Him now.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Господь нас грешных возлюбил"
+      ],
+      "why": "The Lord loved sinners",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Спасенье вечное Христос На землю к нам принес",
+        "Господь нас грешных возлюбил"
+      ],
+      "why": "Christ the Lord came to earth",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Господь нас грешных возлюбил, Себя не пощадил!",
+        "Он на кресте в предсмертный час"
+      ],
+      "why": "Gave Himself on the cross for sinners",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Он отразил греха напасть",
+        "Рассеял мрак и тьму"
+      ],
+      "why": "Christ repelled sin and scattered darkness",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Господь нас грешных возлюбил",
+        "Он жизнь нам, мертвым, подарил"
+      ],
+      "why": "We are sinners and dead",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Он жизнь нам, мертвым, подарил",
+        "О сердце, не смущайся, верь!"
+      ],
+      "why": "Life is a gift; hearers are told to believe",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Он жизнь нам, мертвым, подарил",
+        "И дал с Собой нам часть"
+      ],
+      "why": "Life given to the dead, sharing in Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Он жизнь нам, мертвым, подарил"
+      ],
+      "why": "The dead are given life",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Прими Христа теперь!"
+      ],
+      "why": "Hearers are called to accept Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Оно порок и грех казнит И сердцу мир дарит"
+      ],
+      "why": "The Word puts sin to death",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Господне Слово—меч святой",
+        "И слово нам Свое вручил"
+      ],
+      "why": "The Word is the Lord's, holy and powerful",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "И слово нам Свое вручил, Чтоб звать других к Нему"
+      ],
+      "why": "Word entrusted to call others",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Спасенье вечное Христос На землю к нам принес"
+      ],
+      "why": "Salvation is eternal",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "4548e675e1ef385fef62b461189340a5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Because Jesus watches over even sparrows, the discouraged believer can sing and trust His care.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "his eye is on the sparrow, and I know he watches me",
+        "My constant friend is he"
+      ],
+      "why": "Jesus faithfully cares for all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "his eye is on the sparrow"
+      ],
+      "why": "Gives Jesus God's watchful care.",
+      "otherReading": "He could refer to the Father."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "when Jesus is my portion",
+        "I know he watches me"
+      ],
+      "why": "Confident of belonging to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Why should I feel discouraged, why should the shadows come",
+        "My constant friend is he"
+      ],
+      "why": "Jesus accompanies the discouraged.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "long for heaven and home"
+      ],
+      "why": "Heaven is called home.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "textHash": "f750c01c4fe133827d3db3e969e5b4ed",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Prays that Jesus will stay with His church by grace and Word, guarding against Satan, sin and error.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Abide with richest blessings Among us, bounteous Lord"
+      ],
+      "why": "The Lord is generous.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Abide, O dearest Jesus, Among us with Thy grace",
+        "Among us, Lord, our Strength"
+      ],
+      "why": "Jesus is prayed to as present Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Abide, O dear Redeemer"
+      ],
+      "why": "Redeemer title only; the cross is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nor we to sin give place"
+      ],
+      "why": "Believers need grace against sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lest world and Satan fell us And overcome at length"
+      ],
+      "why": "Being finally overcome is a feared danger.",
+      "otherReading": "A prayer for protection, not a claim about losing salvation."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That Satan may not harm us",
+        "Lest world and Satan fell us"
+      ],
+      "why": "Satan threatens; Christ protects.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Let us in grace and wisdom Grow daily through Thy Word",
+        "Nor we to sin give place"
+      ],
+      "why": "Daily growth in grace through the Word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Abide with Thy protection Among us, Lord, our Strength"
+      ],
+      "why": "Christ's presence strengthens under threat.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thy truth direct, and keep us From error's gloomy night",
+        "Grow daily through Thy Word"
+      ],
+      "why": "The Word is truth that directs and guards.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Among us with Thy Word"
+      ],
+      "why": "A gathered people with Christ among them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And thus now and hereafter True peace and joy afford"
+      ],
+      "why": "Peace and joy hereafter.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "textHash": "090c9306944c50b47355d496ed5907c4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the Creator took on human flesh through the virgin Mary to rescue His creatures, and is praised with Father and Spirit.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mit Vater und dem Heil’gen Geist"
+      ],
+      "why": "Equal eternal praise to Christ, Father and Spirit",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Die göttlich’ Gnad’ vom Himmel groß",
+        "Der nie kein Vöglein hungern ließ"
+      ],
+      "why": "God is gracious and provides for creatures",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der selig’ Schöpfer aller Ding’",
+        "Der Hirt und Schöpfer aller Welt"
+      ],
+      "why": "Christ is named Creator of everything",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der selig’ Schöpfer aller Ding’",
+        "Zog an ein’s Knechtes Leib gering",
+        "Die kein Mann rühret noch erkannt"
+      ],
+      "why": "The Creator takes a human body, born of a virgin",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Daß er das Fleisch durchs Fleisch erwürb’"
+      ],
+      "why": "Flesh redeemed through His flesh; death not mentioned",
+      "otherReading": "Rescue may be credited to the incarnation itself"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Und sein Geschöpf nicht all’s verdürb’"
+      ],
+      "why": "Creatures would perish without His rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Christum wir sollen loben schon",
+        "Und an aller Welt Ende reicht"
+      ],
+      "why": "Christ's praise should reach the ends of the world",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der reinen Magd Marien Sohn",
+        "Die edle Mutter hat gebor’n"
+      ],
+      "why": "Mary honoured as pure virgin mother",
+      "otherReading": "\"Rein\" could suggest sinlessness, but plainly describes virginity"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

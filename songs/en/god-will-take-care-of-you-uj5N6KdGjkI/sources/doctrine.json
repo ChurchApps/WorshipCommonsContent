@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "a9e914ac5b094dc7bfc9b0e3525520f3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God will take care of His people through toil, danger and testing, and provide for their needs.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Beneath His wings of love abide",
+        "All you may need He will provide"
+      ],
+      "why": "God is loving, faithful and provides.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Through days of toil when heart doth fail, God will take care of you",
+        "No matter what may be the test, God will take care of you"
+      ],
+      "why": "God sustains through toil, danger and testing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nothing you ask will be denied"
+      ],
+      "why": "Unqualified promise could suggest every request is granted.",
+      "otherReading": "Fairly read, God faithfully answers prayer and meets real needs."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

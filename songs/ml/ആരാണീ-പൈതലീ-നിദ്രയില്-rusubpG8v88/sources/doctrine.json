@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "textHash": "846f95092710d5d1e41b823e33ac9a5c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Mary's child is Christ the King, the Word made man who gave His life and brings salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വചനമതോ മാനുഷനായി",
+        "ഈ- പൈതലോ ക്രിസ്തുവാം"
+      ],
+      "why": "The Word became man; the child is Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "അവന്‍ ക്രൂശില്‍ പ്രാണനെ നല്‍-കി",
+        "രാജാധിരാജന്‍ തന്‍ രക്ഷയെ"
+      ],
+      "why": "He gave His life on the cross and brings salvation",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "രാജാധിരാജന്‍ തന്‍ രക്ഷയെ",
+        "ദൂതര്‍ വാഴ്ത്തി പാടിടും രാ-ജന്‍"
+      ],
+      "why": "Christ is called King of kings",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "രാജാധിരാജന്‍ തന്‍ രക്ഷയെ",
+        "നമ്മള്‍ സ്വീകരിച്ചിന്നു വണങ്ങാം"
+      ],
+      "why": "Salvation is the King's, and we receive it",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "ഒരു കന്യാ താരാട്ടിനൊപ്പം",
+        "മേരി തന്നുടെ സൂനുവാം പൈതല്‍"
+      ],
+      "why": "Mary is the virgin mother of the child",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

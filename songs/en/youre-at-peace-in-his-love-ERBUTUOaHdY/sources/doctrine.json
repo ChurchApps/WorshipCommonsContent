@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "3612ec9d638e99fa63e37b91b72f5ebb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A loved one who died is now at peace with Jesus, and believers will be reunited.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You're at peace in His love",
+        "For our lives are in His hand"
+      ],
+      "why": "God is loving and in control",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Till the Lord gathers all up above"
+      ],
+      "why": "Jesus is called Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Till the Lord gathers all up above"
+      ],
+      "why": "Future gathering by the Lord",
+      "otherReading": "May mean each person's death, or everyone being saved"
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And by faith we carry onward"
+      ],
+      "why": "Faith is the believer's stance",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "And one day I know I'll join you there"
+      ],
+      "why": "Singer is sure of joining them",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "But we trust in God",
+        "Still so many things we do not understand"
+      ],
+      "why": "Trust sustains through grief",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Now you live with Him",
+        "In joy that never ends",
+        "We shall all be reunited"
+      ],
+      "why": "Endless joy with the Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Now you live with Him",
+        "With the angels you sing"
+      ],
+      "why": "The dead person is already living with Jesus",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

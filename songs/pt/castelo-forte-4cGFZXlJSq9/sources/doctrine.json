@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "textHash": "96bfe1dcbb3ad7a105c62922d6772b5f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is a mighty fortress who, through the victorious Christ, protects helpless people against Satan and gives them His kingdom.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Castelo forte é nosso Deus",
+        "Com seu poder defende os seus"
+      ],
+      "why": "God is powerful and faithfully defends His own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "E, sendo o próprio Deus",
+        "Senhor dos altos céus"
+      ],
+      "why": "Jesus is called God Himself and Lord of heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O que venceu na cruz"
+      ],
+      "why": "Jesus conquered on the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Senhor dos altos céus",
+        "Por nós Jesus está"
+      ],
+      "why": "Christ is heavenly Lord and stands for His people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Estamos, sim, perdidos",
+        "Defende-nos Jesus"
+      ],
+      "why": "The lost have Jesus as their defender.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "A nossa força nada faz",
+        "Estamos, sim, perdidos"
+      ],
+      "why": "Without God's help we are lost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A nossa força nada faz",
+        "Mas nosso Deus socorro traz"
+      ],
+      "why": "Rescue comes from God, not our strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "A nossa força nada faz"
+      ],
+      "why": "Human strength achieves nothing; conversion itself is not discussed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E nada nos assustará",
+        "E dar-nos-á seu reino"
+      ],
+      "why": "Believers confidently expect Christ's defence and kingdom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Persegue Satanás",
+        "Demônios não contados",
+        "Vencido cairá"
+      ],
+      "why": "Satan and demons attack but are defeated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Se temos de perder",
+        "Os filhos, bens, mulher",
+        "Por nós Jesus está"
+      ],
+      "why": "Believers may lose everything, yet Jesus is for them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sim, que a palavra ficará"
+      ],
+      "why": "God's word endures with certainty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Embora a vida vá",
+        "E dar-nos-á seu reino"
+      ],
+      "why": "Beyond death Christ gives His kingdom.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

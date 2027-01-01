@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "textHash": "eaa57d736bd2dee42e8f7116c4e809f6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer flees to the loving Saviour for shelter, rescue and guidance through the storm.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cariñoso Salvador, huyo de la tempestad",
+        "fiándome de tu bondad"
+      ],
+      "why": "Saviour is loving and good",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sálvame, Señor Jesús, de las olas del turbión"
+      ],
+      "why": "Prays to Jesus as Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Sálvame, Señor Jesús, de las olas del turbión"
+      ],
+      "why": "Needs rescue by Jesus",
+      "otherReading": "Storm may mean trouble rather than sin"
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "a tu seno protector, fiándome de tu bondad"
+      ],
+      "why": "Trusts Christ's goodness for rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "a tu seno protector, fiándome de tu bondad",
+        "hasta el puerto de salud guía tú mi embarcación"
+      ],
+      "why": "Christ shelters and guides in storms",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "hasta el puerto de salud guía tú mi embarcación"
+      ],
+      "why": "Safe harbour suggests final salvation",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "textHash": "86ae200321b6899f29645c834013622d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus waits for the hearer, who should come today and take hold of salvation before death or the last day.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Nagy baj, ha Nélküle meghalnál!",
+        "Az üdvöt Jézusban ragadd meg,"
+      ],
+      "why": "Dying without Jesus is disaster; salvation is in Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Az üdvöt Jézusban ragadd meg,",
+        "De kérheted örök üdvödet."
+      ],
+      "why": "Salvation is asked for and grasped in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "A Lélek küzd érted, értsed meg,",
+        "Ki meghátrál, arra romlás vár,",
+        "Míg Isten hív, amíg tart a ma,"
+      ],
+      "why": "God calls and Spirit strives; people may come or retreat.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "A Lélek küzd érted, értsed meg,"
+      ],
+      "why": "The Spirit strives for the hearer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus vár rád, jöjj még ma!"
+      ],
+      "why": "Repeated call to come to Jesus now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ki meghátrál, arra romlás vár,",
+        "Nagy baj, ha Nélküle meghalnál!"
+      ],
+      "why": "Ruin awaits whoever turns back.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A végső nap hamar eljöhet,"
+      ],
+      "why": "The last day may come soon.",
+      "otherReading": "Could mean the day of one's own death."
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Szeretteid már a mennyben fent."
+      ],
+      "why": "Departed loved ones are already in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De kérheted örök üdvödet.",
+        "Szeretteid már a mennyben fent."
+      ],
+      "why": "Speaks of eternal salvation and heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus vár rád, jöjj még ma!"
+      ],
+      "why": "Jesus waits patiently for sinners.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "A kérésük, bár szavuk néma:",
+      "note": "Departed loved ones are pictured silently urging conversion."
+    }
+  ]
+}

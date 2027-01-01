@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "7aabfdf730216045da2127b0e3dff604",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Asks Emmanuel to send His grace and Spirit like rain on dry hearts.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Esprit de grâce et de paix",
+        "Répands en nous une vie"
+      ],
+      "why": "The Spirit is asked to pour in lasting life",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Répands en nous une vie",
+        "Qui ne tarisse jamais"
+      ],
+      "why": "The Spirit gives unending life",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Et portent des fruits nouveaux",
+        "Ne laisse en nous rien d’aride"
+      ],
+      "why": "Asks that dry hearts become fruitful",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nous appelons la rosée",
+        "De ta grâce, Emmanuel"
+      ],
+      "why": "Hearts are parched and need grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "De ta grâce, Emmanuel"
+      ],
+      "why": "Prayer for grace is addressed to Emmanuel",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Esprit de grâce et de paix",
+        "Sous tes bienfaisantes eaux"
+      ],
+      "why": "God is the source of grace and peace",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

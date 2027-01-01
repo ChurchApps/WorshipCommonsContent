@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "textHash": "c4f946549f2d6a749670a74f6bb39e80",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers are redeemed children of God who rest safely under His protection for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Under His wings, what a refuge in sorrow!",
+        "Who from His love can sever?"
+      ],
+      "why": "God is a loving, trustworthy refuge",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He has redeemed me, and I am His child"
+      ],
+      "why": "Redemption language, cross not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He has redeemed me, and I am His child"
+      ],
+      "why": "Redemption is God's act",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He has redeemed me, and I am His child"
+      ],
+      "why": "Believer is God's child",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He has redeemed me, and I am His child",
+        "Resting in Jesus, I'm safe evermore"
+      ],
+      "why": "Present confidence of belonging",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "I know He will keep me",
+        "Safely abide forever",
+        "Resting in Jesus, I'm safe evermore"
+      ],
+      "why": "Kept and safe for ever",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Under His wings, what a refuge in sorrow!",
+        "There I find comfort, and there I am blessed"
+      ],
+      "why": "Comfort amid sorrow and trials",
+      "otherReading": "No evil can harm me could promise trouble-free life"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Safely abide forever",
+        "I'm safe evermore"
+      ],
+      "why": "Abiding with God for ever",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

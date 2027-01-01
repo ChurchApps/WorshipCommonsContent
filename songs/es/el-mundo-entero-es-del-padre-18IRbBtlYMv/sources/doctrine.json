@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "7dadf6faa06e00a097e3c9fa7f152f05",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The whole world belongs to the heavenly Father, creation shows His goodness, and God in Christ will reign for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "El pájaro, la luz, la flor proclaman su bondad",
+        "Que en el autor de tanto bien podemos descansar",
+        "nada habrá de detener su triunfo sobre el mal"
+      ],
+      "why": "God is good, trustworthy and sovereign over evil.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "El mundo entero es del Padre celestial",
+        "El fruto de su acción",
+        "Su alabanza en la creación escucho resonar"
+      ],
+      "why": "The world is God's own work and possession.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pues Dios en Cristo, nuestro Rey, por siempre reinará"
+      ],
+      "why": "God reigns in Christ the King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pues Dios en Cristo, nuestro Rey, por siempre reinará"
+      ],
+      "why": "Christ is King and reigns for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "nada habrá de detener su triunfo sobre el mal"
+      ],
+      "why": "God triumphs over evil, though no devil is named.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

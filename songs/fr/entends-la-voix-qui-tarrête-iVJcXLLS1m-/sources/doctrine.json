@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "textHash": "667276b9af7dc98aa66e6a6577cce623",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Hearers are urged to return today to the forgiving God by trusting Jesus, who bore wrath for sin.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Reviens au Dieu qui pardonne",
+        "Il endura la colère"
+      ],
+      "why": "God forgives and is opposed to sin.",
+      "otherReading": "\"God rejects nobody\" alone might suggest no judgment."
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "N’est-il pas le Dieu Sauveur?",
+        "Crois en Jésus aujourd’hui"
+      ],
+      "why": "God the Saviour is closely identified with Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pour expier le péché",
+        "Jusqu’à la croix du Calvaire"
+      ],
+      "why": "The cross atones for sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Il endura la colère\nPour expier le péché"
+      ],
+      "why": "He endured wrath to atone for sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Il jugera le rebelle\nQui refuse son pardon"
+      ],
+      "why": "Christ will judge the rebel.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Crois en Jésus aujourd’hui!",
+        "Qui refuse son pardon"
+      ],
+      "why": "Refusing his pardon brings judgment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Reviens au Dieu qui pardonne",
+        "Il est venu te chercher"
+      ],
+      "why": "Hearer is away from God and needs pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sa grâce est un libre don",
+        "Crois en Jésus aujourd’hui!"
+      ],
+      "why": "Free gift received by believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Reviens au Dieu qui pardonne"
+      ],
+      "why": "Calls the hearer back to a forgiving God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Aujourd’hui Jésus t’appelle",
+        "Qui refuse son pardon"
+      ],
+      "why": "Jesus calls first; people can refuse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Dieu ne repousse personne!",
+        "Il est venu te chercher"
+      ],
+      "why": "Offer extends to any hearer.",
+      "otherReading": "May describe an open welcome, not atonement's extent."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Se repose en paix sur lui!"
+      ],
+      "why": "Trusting soul rests in peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Il jugera le rebelle\nQui refuse son pardon"
+      ],
+      "why": "Judgment for refusers; its outcome is unstated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

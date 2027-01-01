@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "textHash": "0f1ebff6a270fbc52354380f85193448",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praise to Father, Son and Spirit, the Triune God, for redemption through the Son's death and blood.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Al Trino Dios",
+        "Mora la Trinidad",
+        "En la eternidad"
+      ],
+      "why": "Names and praises the eternal Trinity, person by person.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tal fue su amor que dio",
+        "Al fiel Consolador"
+      ],
+      "why": "The Father's love gave the Son; the Comforter is faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Al Hijo que murió",
+        "De Cristo, el Señor"
+      ],
+      "why": "The Son is Lord, praised within the Trinity, and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Su sangre derramó",
+        "Con ella nos lavó",
+        "Y así nos redimió"
+      ],
+      "why": "His shed blood washes and redeems.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Al fiel Consolador",
+        "Nos muestra el amor"
+      ],
+      "why": "The Comforter shows us Christ's love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Con ella nos lavó",
+        "Y así nos redimió"
+      ],
+      "why": "We needed washing and redeeming.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tal fue su amor que dio",
+        "Y así nos redimió"
+      ],
+      "why": "Redemption flows from the Father's loving gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Y el cielo nos abrió"
+      ],
+      "why": "Christ opened heaven to us.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

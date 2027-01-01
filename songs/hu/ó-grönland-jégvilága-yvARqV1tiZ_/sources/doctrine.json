@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "textHash": "05bc991aced08915ac90532b57c3db63",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The world's riches leave hearts empty, so the news of forgiveness through faith in Jesus must be told.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Isten nekünk ígéri bocsánat békéjét!",
+        "Hogy Jézus hívja, várja",
+        "adta Isten a sok-sok jót"
+      ],
+      "why": "God gives good things and promises forgiving peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hát mindhiába adta Isten a sok-sok jót?"
+      ],
+      "why": "The earth's many good things are God's gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mert Jézus meghalt érted, új életed lehet!"
+      ],
+      "why": "Jesus' death opens grace and new life for sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Az Ő uralkodása dicsőség és öröm!",
+        "Országa bővül, terjed"
+      ],
+      "why": "Christ has a growing kingdom and glorious reign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "míg értünk visszajön"
+      ],
+      "why": "Says He will come back for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Az ember csak elrontja, oly megátalkodott!",
+        "Ki bűnét szívből bánja, van annak kegyelem!"
+      ],
+      "why": "Humanity is stubborn and spoils God's gifts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "nem kell más, csak a hit!"
+      ],
+      "why": "Nothing else but faith is needed.",
+      "otherReading": "May simply stress that salvation is a gift received by faith."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "új életed lehet!",
+        "és meggyógyul szíved"
+      ],
+      "why": "New life is offered through Jesus' death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ki bűnét szívből bánja, van annak kegyelem!",
+        "Isten nekünk ígéri bocsánat békéjét!"
+      ],
+      "why": "Whoever heartily repents of sin finds grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Csak fordulj hozzá hittel",
+        "Hogy Jézus hívja, várja",
+        "Egyenként hív el Jézus, szólít meg Ő maga!"
+      ],
+      "why": "Jesus calls and waits; the hearer is to turn.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mert Jézus meghalt érted"
+      ],
+      "why": "Tells any hearer that Jesus died for them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ha ismered, ó, hirdesd a menny üzenetét",
+        "mondd másnak is a hírt"
+      ],
+      "why": "Those who know the message must tell others.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Egyszerre egy-egy lélek talál majd így haza"
+      ],
+      "why": "Souls find their way home.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

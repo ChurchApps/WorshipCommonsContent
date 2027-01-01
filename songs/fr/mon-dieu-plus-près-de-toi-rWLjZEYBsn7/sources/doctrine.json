@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "d2c2e5e9e20227a396d450160442186a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In trial, pain and temptation the believer asks God to hold them ever closer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans les jours où l’épreuve",
+        "Tiens-moi dans ma douleur"
+      ],
+      "why": "Believers suffer and ask God to hold them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que Satan se déchaine,",
+        "Ton amour me ramène"
+      ],
+      "why": "Satan rages but God's love prevails.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Ton amour me ramène"
+      ],
+      "why": "God's love brings the believer back.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Toujours plus près de toi,",
+        "Soutiens ma foi!"
+      ],
+      "why": "Seeks growing closeness to God with his support.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ton amour me ramène"
+      ],
+      "why": "God's love keeps bringing the believer back.",
+      "otherReading": "May be only trust in God's faithfulness."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ton ciel ouvert",
+        "Pèlerin, bon courage!"
+      ],
+      "why": "A pilgrim sees heaven opened.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

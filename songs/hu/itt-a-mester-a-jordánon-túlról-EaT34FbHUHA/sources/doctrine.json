@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "textHash": "6618fb10353e00dca0ca3a16826f8533",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A mother brings her children to Jesus, who welcomes and blesses them and lifts her burden.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "\"Engedd hozzám a gyermekeket!\"",
+        "Aztán karjára vette kis Sárát"
+      ],
+      "why": "Jesus shows tender love to children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ő majd elveszi terhemet!",
+        "Aztán bármit is hozzon az élet"
+      ],
+      "why": "Jesus lifts burdens and stays whatever comes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Egyre gyógyítja, áldja a népet",
+        "Hogy meggyógyulnak szava nyomán"
+      ],
+      "why": "Jesus heals in the story; today not addressed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Én is elviszem kisgyermekimet"
+      ],
+      "why": "Mother brings her children to Jesus.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "\"Ilyeneké az Isten országa!\"",
+      "note": "Children are said to belong to God's kingdom."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "7e4dcf2bab9510563ea8a7897d27894c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Invites children to the manger to worship the divine child who suffers for our sin and to give Him their hearts.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O betet: Du liebes, du göttliches Kind",
+        "Da liegt es das Kindlein auf Heu und auf Stroh",
+        "O beugt wie die Hirten anbetend die Knie"
+      ],
+      "why": "The child is divine, worshipped, and truly human",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Was leidest du alles für unsere Sünd!",
+        "Am Kreuze dort gar noch den bitteren Tod"
+      ],
+      "why": "He suffers and dies on the cross for our sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Was leidest du alles für unsere Sünd!"
+      ],
+      "why": "Our sin is why He suffers",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Der Vater im Himmel für Freude uns macht!"
+      ],
+      "why": "The Father kindly gives joy",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "So nimm unsre Herzen zum Opfer denn hin",
+        "Ach mache sie heilig und selig wie Deins"
+      ],
+      "why": "Offers hearts and asks Him to make them holy",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Und mach sie auf ewig mit Deinem nur eins"
+      ],
+      "why": "Asks for hearts eternally united with Christ's",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und mach sie auf ewig mit Deinem nur eins"
+      ],
+      "why": "Union with Christ is hoped for eternally",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Maria und Josef betrachten es froh"
+      ],
+      "why": "Mary appears warmly in the nativity; virginity unstated",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

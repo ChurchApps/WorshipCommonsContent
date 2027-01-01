@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "5f8f0b3b825192380d8917bd0324f277",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Living faith is Christ's gift that receives grace, acts in love, overcomes sin and makes us like him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Adja ezt meg Szentlelked!"
+      ],
+      "why": "The Spirit gives active, loving faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ajándék az élő hit",
+        "Mely kegyelmet közvetít",
+        "Kegyelmed megigazít"
+      ],
+      "why": "Grace justifies through faith, itself a gift.",
+      "otherReading": "Linking justifying and transforming could suggest faith-and-works."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A halálból fölemel",
+        "Újjá tesz, és megszentel",
+        "Benned rejtve életem"
+      ],
+      "why": "Faith raises from death, renews, unites with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "low",
+      "quotes": [
+        "Úr Jézus, adj hitet, adj",
+        "Ajándék az élő hit"
+      ],
+      "why": "Faith itself is asked for and given.",
+      "otherReading": "May be a believer's prayer for deeper faith."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Képedre átalakít",
+        "Cselekszik, áld és szeret",
+        "Bűn felett győzelmet ad"
+      ],
+      "why": "Faith transforms, loves and overcomes sin.",
+      "otherReading": "Victory over sin could hint at entire sanctification."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Szent Ígédből él hitem"
+      ],
+      "why": "Faith lives from God's holy Word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Napról napra gyógyító"
+      ],
+      "why": "Daily healing, apparently spiritual.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

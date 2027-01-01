@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "963cf7df0502521cad7b9340c75f9c65",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The eternal God reigns in glory and has lovingly blessed the world since creation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ancient of Days, who sittest throned in glory",
+        "thy love has blessed the wide world's wondrous story"
+      ],
+      "why": "God is sovereign and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "with light and life since Eden's dawning day"
+      ],
+      "why": "God has given light and life since Eden.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

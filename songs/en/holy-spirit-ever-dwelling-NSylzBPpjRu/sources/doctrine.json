@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "textHash": "6b914bf46758c1820e7dafefee828605",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises the Holy Spirit for giving life, forming and empowering the church, and setting sinners free.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "dwelling in the holiest realms of light",
+        "In community unending you we worship and extol"
+      ],
+      "why": "The Spirit is worshipped as eternal and divine.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "dwelling in the holiest realms of light"
+      ],
+      "why": "God's Spirit is holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "breathing on the church the breath of life",
+        "Quick'ning, strength'ning, and absolving"
+      ],
+      "why": "The Spirit gives life and strengthens.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "setting captive sinners free",
+        "world of gloom and blight"
+      ],
+      "why": "Sinners are captive and need freeing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "life- imparting Spirit",
+        "raising earthbound souls to glory high"
+      ],
+      "why": "The Spirit imparts life to souls.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "absolving setting captive sinners free"
+      ],
+      "why": "Sinners are absolved through the church's ministry; repentance itself is unstated.",
+      "otherReading": "Could point to sacramental absolution given by clergy."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "forming in the church the mind of Christ"
+      ],
+      "why": "The Spirit shapes believers into Christlikeness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "binding age to age and soul to soul",
+        "breathing on the church the breath of life"
+      ],
+      "why": "The church lives and is joined by the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "spirit/continue",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "praise you for your fruit and gifts unpriced"
+      ],
+      "why": "Gifts are praised as present, but not specified.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "raising earthbound souls to glory high"
+      ],
+      "why": "Souls are raised toward glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "98444b44789eaa7797fae89af9eac7e8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for Jesus the Savior to shelter the soul through life's storms and receive it at death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus, lover of my soul"
+      ],
+      "why": "Jesus loves the soul",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "hide me, O my Savior, hide",
+        "O receive my soul at last!"
+      ],
+      "why": "Prayer to Jesus as Savior receiving souls",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "let me to thy bosom fly",
+        "hide me, O my Savior, hide"
+      ],
+      "why": "Trusting flight to the Savior for refuge",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "while the tempest still is high",
+        "hide me, O my Savior, hide, till the storm of life is past"
+      ],
+      "why": "Christ shelters amid life's storms",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "safe into the haven guide, O receive my soul at last!"
+      ],
+      "why": "Hopes to be received by Christ after life",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O receive my soul at last!"
+      ],
+      "why": "Soul received by Christ at death",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

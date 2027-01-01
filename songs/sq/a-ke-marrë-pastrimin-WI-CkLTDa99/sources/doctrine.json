@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "textHash": "27594b06187ecb6e39ab6060076105a3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Searching questions ask whether the hearer is washed in Jesus' blood, walking with Him and ready for His coming.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Larë në gjakun e qengjit të shenjtë?",
+        "A ke marrë pastrimin prej Jezusit Zot?",
+        "Është një burim që shpirtin mund ta lajë"
+      ],
+      "why": "The Lamb's blood washes the soul.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A ke marrë pastrimin prej Jezusit Zot?"
+      ],
+      "why": "Jesus is called Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Kur do t’vijë dhëndrri, ç’do të bësh, pra, ti?"
+      ],
+      "why": "The Bridegroom will come and hearers must be ready.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Hidhe ti pëlhurën që ësht’ plot me faj"
+      ],
+      "why": "The garment is full of guilt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Në fuqinë e hirit a beson ti sot?"
+      ],
+      "why": "Asks for belief in grace's power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Hidhe ti pëlhurën që ësht’ plot me faj",
+        "Edhe lahu në gjakun e shtrenjtë?"
+      ],
+      "why": "Cast off guilt and be washed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Në fuqinë e hirit a beson ti sot?",
+        "Edhe lahu në gjakun e shtrenjtë?"
+      ],
+      "why": "Hearer is urged to respond to grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A po shkon me Zotin krah për krah çdo ditë?"
+      ],
+      "why": "Expects daily walking with the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A do të pranohesh në mbret’rinë e tij?"
+      ],
+      "why": "Hearer hopes to be received into His kingdom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "A do të pranohesh në mbret’rinë e tij?"
+      ],
+      "why": "Implies some may not be received.",
+      "otherReading": "Says nothing about the fate of those refused."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

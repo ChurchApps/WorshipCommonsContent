@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "e4c027e86365c13b1201398fd6c2f664",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels tell shepherds that Christ the Saviour is born in Bethlehem, bringing joy and peace to earth.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഉര ചെയ്താർ ഉന്നതത്തിൽ ദൈവത്തിനു പാരം"
+      ],
+      "why": "Angels give highest glory to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ഇന്നീ ഭൂമൗ നിങ്ങൾക്കായി ക്രിസ്തുവാം രക്ഷിതാ",
+        "തത്ര കാണും സ്വർഗ്ഗ ശിശു ഹീനമാം ഗോശാലെ"
+      ],
+      "why": "The heavenly child, Christ the Saviour, is born.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നിങ്ങൾക്കായി ക്രിസ്തുവാം രക്ഷിതാ"
+      ],
+      "why": "A Saviour born for you implies need.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "വേണ്ടാ ഭയം നിങ്ങൾക്കിപ്പോൾ ലോകത്തിന്നൊരുപോൽ"
+      ],
+      "why": "The glad news is for the whole world alike.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

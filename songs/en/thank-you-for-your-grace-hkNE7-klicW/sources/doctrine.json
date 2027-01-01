@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "textHash": "0b9f914bad7290bb6f1511cef3b0a785",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer thanks the Lord for remaking a broken life with unending love and grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For Your great love, and Your faithfulness",
+        "There is no ending to Your love"
+      ],
+      "why": "God is loving and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I Thank You Lord, my God, my Savior"
+      ],
+      "why": "The Savior is called Lord and God.",
+      "otherReading": "Jesus is not named."
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You brought a living water to my soul"
+      ],
+      "why": "Living water is a biblical image of the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A broken man, discarded and hopeless",
+        "Your grace, O Lord, which covers me"
+      ],
+      "why": "Needed rescue and covering grace.",
+      "otherReading": "Brokenness may be emotional, not sin."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thank You for Your grace, O Lord, which covers me"
+      ],
+      "why": "Grace is God's gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You stepped into my life and made me new"
+      ],
+      "why": "God makes the person new.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "You stepped into my life and made me new",
+        "no one else could do"
+      ],
+      "why": "God takes the initiative and does the work.",
+      "otherReading": "Testimony of thanks, not denying a response."
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The things you've done, no one else could do"
+      ],
+      "why": "Only the Lord could do this.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "There is no ending to Your love, it springs eternal"
+      ],
+      "why": "Confident of God's unending love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Or if I fall into the depths of the sea There is no ending to Your love"
+      ],
+      "why": "God's love holds in the depths.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Refreshing me, so cool and healing"
+      ],
+      "why": "Healing of soul.",
+      "otherReading": "Spiritual refreshment, not physical healing."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

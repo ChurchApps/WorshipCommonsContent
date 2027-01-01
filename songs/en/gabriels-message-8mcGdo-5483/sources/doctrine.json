@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "938362fe6678df692acf9c55ec5a31b2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Gabriel tells Mary she will bear Emmanuel; she humbly accepts and Christ is born.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "thy Son shall be Emmanuel, by seers foretold",
+        "Of her, Emmanuel, the Christ was born"
+      ],
+      "why": "Mary's human son is Emmanuel, God with us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To me be as it pleaseth God"
+      ],
+      "why": "Mary models humble obedience.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "thou lowly maiden, Mary",
+        "For know a blessed Mother thou shalt be",
+        "all generations laud and honor thee"
+      ],
+      "why": "Mary is honoured as the maiden mother of Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "thy Son shall be Emmanuel, by seers foretold"
+      ],
+      "why": "Prophets foretold the Christ.",
+      "otherReading": "Israel itself is not mentioned."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

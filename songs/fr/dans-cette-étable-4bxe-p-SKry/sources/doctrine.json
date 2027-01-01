@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "ca04b59d2e7d2857dd21a20d7c2d376e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The infant in the stable is God in majesty, humbled by love to defeat hell and appease the Father's wrath.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Un Dieu souffre pour nous",
+        "Et de Son Père"
+      ],
+      "why": "Jesus is God, yet distinct from his Father.",
+      "otherReading": "\"A God\" could be misheard as one of several gods."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Où l’a réduit l’amour",
+        "Apaise le courroux"
+      ],
+      "why": "Love brought him low; God's wrath is real.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Un Dieu souffre pour nous",
+        "Dans cet Enfant Qui naît",
+        "Dans Sa divinité"
+      ],
+      "why": "The newborn child is God who suffers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Un Dieu souffre pour nous"
+      ],
+      "why": "His suffering is for us and reconciles.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Un Dieu souffre pour nous",
+        "Apaise le courroux"
+      ],
+      "why": "His suffering for us appeases the Father's wrath.",
+      "otherReading": "Tied to birth and suffering; the cross is not named."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Notre ennemi dompté",
+        "L’enfer déconcerté"
+      ],
+      "why": "Enemy and hell are defeated, here through his birth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Notre ennemi dompté",
+        "L’enfer déconcerté"
+      ],
+      "why": "A real enemy is subdued by Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

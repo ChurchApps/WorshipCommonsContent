@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "textHash": "9dc54d703597358096e312e9584dda49",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Joyful testimony of the day the Saviour forgave, cleansed by His blood and entered covenant with the singer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "И дух любовь Его воспел",
+        "Когда Господь меня простил"
+      ],
+      "why": "The Lord is loving and forgiving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Когда Господь меня простил",
+        "С тех пор Христос всегда со мной"
+      ],
+      "why": "Christ is the Lord who forgives sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "И был омыт крови струей",
+        "Стекавшей некогда с креста"
+      ],
+      "why": "Cleansed by blood from the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "И водит Сам меня рукой"
+      ],
+      "why": "Divine guidance, credited to Christ rather than the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Когда Господь меня простил",
+        "Меня нашел в долине слез"
+      ],
+      "why": "The singer needed finding and forgiving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Поверил я в любовь Христа",
+        "И был омыт крови струей"
+      ],
+      "why": "Cleansing came upon believing in Christ's love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Я к жизни радостной восстал",
+        "Он мой теперь и я Его"
+      ],
+      "why": "Raised to new life and united with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Когда Господь меня простил"
+      ],
+      "why": "The Lord forgives; confession is not described.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ко мне Он руку, я прозрел",
+        "Поверил я в любовь Христа"
+      ],
+      "why": "Christ reaches out first, then the singer believes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Он мой теперь и я Его",
+        "И не страшусь я ничего"
+      ],
+      "why": "Confident present belonging to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Меня нашел в долине слез",
+        "С тех пор Христос всегда со мной"
+      ],
+      "why": "Christ found the singer in sorrow and stays.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "С душой моей в завет вступил",
+      "note": "Conversion described as Christ making a covenant with the soul."
+    }
+  ]
+}

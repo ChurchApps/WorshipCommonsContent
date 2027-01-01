@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "textHash": "9c8ba697808f09cf5e4e8b82cb12969a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's children and all nations are called to praise, obey and crown Christ as supreme King and Saviour for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "De su divino amor la ley",
+        "Suprema potestad"
+      ],
+      "why": "Divine love and supreme power are named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Loores dad a Emanuel",
+        "De su divino amor la ley",
+        "De Cristo ved su majestad"
+      ],
+      "why": "Christ is Emmanuel, divine and worshipped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Loores dad a Cristo el Rey",
+        "Del trono en derredor",
+        "Suprema potestad"
+      ],
+      "why": "Christ is King with supreme power on the throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "A Cristo el Salvador",
+        "Naciones todas, escuchad"
+      ],
+      "why": "Christ is the Saviour all nations should own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vosotros, hijos del gran Rey"
+      ],
+      "why": "Believers are children of the King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Y obedeced su ley",
+        "Postrados aceptad"
+      ],
+      "why": "Calls for obedience to Christ's law of love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ovejas de la grey",
+        "Vosotros, hijos del gran Rey"
+      ],
+      "why": "Believers are Christ's flock.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Naciones todas, escuchad",
+        "Y proclamad le Rey"
+      ],
+      "why": "Christ is to be proclaimed King among all nations.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cantemos por la eternidad",
+        "Del trono en derredor"
+      ],
+      "why": "Hopes to sing to Christ around the throne for eternity.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

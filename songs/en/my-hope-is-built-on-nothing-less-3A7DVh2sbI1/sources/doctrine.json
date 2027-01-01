@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "08c13245d826e30d23374ab8e46ed532",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer's hope rests only on Jesus' blood and righteousness, not on feelings or anything else.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "My hope is built on nothing less than Jesus' blood and righteousness"
+      ],
+      "why": "Jesus' blood is the ground of hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "On Christ, the solid rock, I stand",
+        "all other ground is sinking sand"
+      ],
+      "why": "Every foundation besides Christ fails.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "nothing less than Jesus' blood and righteousness",
+        "wholly lean on Jesus' name"
+      ],
+      "why": "Hope rests in Christ by trust, not self.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My hope is built on nothing less than Jesus' blood and righteousness",
+        "wholly lean on Jesus' name"
+      ],
+      "why": "'Nothing less' and 'wholly' exclude personal merit.",
+      "otherReading": "General trust in Christ without excluding grace-enabled obedience."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "On Christ, the solid rock, I stand"
+      ],
+      "why": "Confident present standing on Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

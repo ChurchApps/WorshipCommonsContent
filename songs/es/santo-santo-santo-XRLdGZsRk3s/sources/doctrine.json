@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "textHash": "e6ab87a232cda14c909462a9b1ed7541",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer adores the holy, almighty God who is the blessed Trinity in three persons.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dios en tres personas, bendita Trinidad"
+      ],
+      "why": "Names one God in three persons",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¡Santo, santo, santo! Señor omnipotente"
+      ],
+      "why": "God is holy and almighty",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

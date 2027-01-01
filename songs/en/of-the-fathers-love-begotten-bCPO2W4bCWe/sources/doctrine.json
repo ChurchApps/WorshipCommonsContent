@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "textHash": "109ebf05b65d120fdf91208d5e00ba29",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The eternally begotten Son, maker of all, was born of the virgin to save Adam's doomed race and is worshipped as God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Of the Father's love begotten ere the worlds began to be",
+        "By the Holy Ghost conceiving"
+      ],
+      "why": "Son eternally begotten of the Father; Spirit also named",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Of the Father's love begotten",
+        "He commanded; it was done"
+      ],
+      "why": "Shows divine love and almighty power",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "At His Word they were created",
+        "Heav'n and earth and depths of ocean"
+      ],
+      "why": "All things made by His word",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "he is Alpha and Omega, he the source, the ending he",
+        "He is found in human fashion",
+        "extol our God and King"
+      ],
+      "why": "Eternal God found in human form",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Death and sorrow here to know",
+        "May not henceforth die and perish"
+      ],
+      "why": "His death keeps the doomed from perishing",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "the race of Adam's children, Doomed by law to endless woe"
+      ],
+      "why": "The whole race is doomed and needs rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the race of Adam's children, Doomed by law"
+      ],
+      "why": "Ruin belongs to Adam's whole race",
+      "otherReading": "Could teach shared guilt from Adam, not only fallen nature"
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When the virgin, full of grace",
+        "Bare the Savior of our race"
+      ],
+      "why": "Virgin mother honoured as full of grace",
+      "otherReading": "\"Full of grace\" could suggest sinlessness"
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pow'rs, dominions, bow before Him, and extol our God and King"
+      ],
+      "why": "Christ is worshipped as King by heavenly powers",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Doomed by law to endless woe",
+        "perish In the dreadful gulf below"
+      ],
+      "why": "The lost face endless woe",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bare the Savior of our race"
+      ],
+      "why": "Savior is linked to the whole human race",
+      "otherReading": "May describe humanity generally, not the atonement's extent"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

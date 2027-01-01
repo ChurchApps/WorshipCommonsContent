@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "textHash": "c68f6bf382b4f93de54db29d5f493434",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer is happy because they trust Jesus' promises of care, pardon, renewal and a heavenly home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lelke által újjá formál",
+        "Mostan Atyja országában"
+      ],
+      "why": "Jesus, his Father and Spirit are all named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Velem lesz, és nem hagy el",
+        "Én majd hordom gondodat!"
+      ],
+      "why": "Christ is faithful and caring.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mostan Atyja országában Nekünk Ő készít helyet"
+      ],
+      "why": "Jesus is the Son in his Father's kingdom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus törli bűntartozásomat"
+      ],
+      "why": "Jesus cancels the debt of sin; cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Megígérte: büntetésünk Jézusért elengedi"
+      ],
+      "why": "Punishment is remitted for Jesus' sake.",
+      "otherReading": "Remission for his sake, without saying he bore it."
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mostan Atyja országában Nekünk Ő készít helyet"
+      ],
+      "why": "Jesus is now in the Father's kingdom preparing a place.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lelke által újjá formál, Szívem Isten lakhelye"
+      ],
+      "why": "The Spirit renews and God dwells in the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Újjá tette elrontott életem",
+        "Jézus törli bűntartozásomat"
+      ],
+      "why": "The singer's ruined life carried a debt of sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jézus törli bűntartozásomat",
+        "Minden szavát hiszem!"
+      ],
+      "why": "Pardon is Jesus' promise received by believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Újjá tette elrontott életem"
+      ],
+      "why": "Jesus made the ruined life new.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "büntetésünk Jézusért elengedi"
+      ],
+      "why": "God forgives, though turning from sin is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jézus törli bűntartozásomat",
+        "Ő szól így, s ezt én készpénznek veszem!"
+      ],
+      "why": "The singer confidently takes Jesus' promises as certain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lelke által újjá formál"
+      ],
+      "why": "The Spirit reshapes the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bármi vár ránk, minden bajban Benne itt békénk lehet!"
+      ],
+      "why": "Peace in Christ amid every trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ami kell, az Bibliánkban Érthetően írva van."
+      ],
+      "why": "The Bible clearly contains what is needed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "authority/scripture-final",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ami kell, az Bibliánkban Érthetően írva van."
+      ],
+      "why": "The Bible's sufficiency leans toward its final authority.",
+      "otherReading": "Does not compare Scripture with church tradition."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mostan Atyja országában Nekünk Ő készít helyet"
+      ],
+      "why": "Jesus prepares a place in the Father's kingdom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Megígérte, Ő vár majd ránk, Ha innen elköltözünk"
+      ],
+      "why": "Jesus awaits believers when they depart.",
+      "otherReading": "Does not specify when after death this happens."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

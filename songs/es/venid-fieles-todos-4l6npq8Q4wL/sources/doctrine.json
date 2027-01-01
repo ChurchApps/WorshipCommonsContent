@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "textHash": "f0c6e8958d5b964f22a70e0c842d77eb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The faithful are invited to Bethlehem to adore Christ the Lord, King of heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "venid, adoremos a Cristo el Señor",
+        "y al Rey de los cielos contemplar podremos"
+      ],
+      "why": "Born Christ is worshipped as Lord and heaven's King",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

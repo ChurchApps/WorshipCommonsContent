@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "textHash": "b018d2dcfbbeb6c50b88c0424f2604f9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A New Year prayer thanking Christ and asking for protection, sound teaching, forgiveness and final resurrection.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Wir bitten Dich, ewigen Sohn",
+        "Des Vaters in dem höchsten Thron"
+      ],
+      "why": "Names Father and eternal Son, but not the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Behütet hast dis ganze Jahr",
+        "Ein gnadenreich Neujahr uns schenk"
+      ],
+      "why": "Christ faithfully protects and gives grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wir bitten Dich, ewigen Sohn",
+        "Wir danken Dir, Herr Jesu Christ"
+      ],
+      "why": "Jesus is Lord and the Father's eternal Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Des Vaters in dem höchsten Thron",
+        "Mit Dir in Himmel einzugehn"
+      ],
+      "why": "Christ is addressed in connection with the heavenly throne.",
+      "otherReading": "The throne may be the Father's alone."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Am jüngsten Tage aufzustehn"
+      ],
+      "why": "Expects resurrection on the last day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Und unsrer Sünden nicht gedenk"
+      ],
+      "why": "The congregation has sins needing forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hilf, daß wir von der Sünd abstehn",
+        "Und unsrer Sünden nicht gedenk"
+      ],
+      "why": "Asks for help to leave sin, and for forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hilf, daß wir von der Sünd abstehn",
+        "Christlich zu leben, seliglich"
+      ],
+      "why": "Asks Christ's help to live a Christian life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Daß Du uns in Noth und Gefahr",
+        "Behütet hast dis ganze Jahr"
+      ],
+      "why": "Christ protected His people in need and danger.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Entzieh uns nicht Dein heilsam Wort",
+        "Es ist der seelen Trost und Hort"
+      ],
+      "why": "Christ's word is saving and a refuge for souls.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Du wollest Deine Christenheit",
+        "Bewahren ferner allezeit"
+      ],
+      "why": "The church belongs to Christ, who preserves it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mit Dir in Himmel einzugehn",
+        "Mit allen Engeln ewiglich"
+      ],
+      "why": "Believers hope to praise Christ in heaven for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Vor falscher Lehr, Abgötterey",
+      "note": "Asks Christ to guard the church from false teaching and idolatry."
+    }
+  ]
+}

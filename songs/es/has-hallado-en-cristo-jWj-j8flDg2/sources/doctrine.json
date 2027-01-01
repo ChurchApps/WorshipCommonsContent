@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "textHash": "6470dfd6b610e67c376cd788977405e3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Asks whether the hearer is cleansed by Christ's blood and ready for His coming, and invites acceptance.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "¡Oh, acude a la cruz del Señor!"
+      ],
+      "why": "Jesus is called the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Por la sangre que Cristo vertió",
+        "¿Eres limpio en la sangre eficaz?",
+        "El la fuente es que limpiará tu ser"
+      ],
+      "why": "Christ's shed blood cleanses from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¿Tendrás ropa blanca al venir Jesus?"
+      ],
+      "why": "Assumes Jesus will come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "El la fuente es que limpiará tu ser",
+        "¿Has hallado en Cristo plena salvación"
+      ],
+      "why": "Christ is the fountain; full salvation is in Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "¿Toda mancha lava de tu corazón?",
+        "¿Eres limpio en la sangre eficaz?"
+      ],
+      "why": "The hearer's heart needs cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Cristo ofrece hoy pureza y poder",
+        "¡Oh, acepta su sangre eficaz!"
+      ],
+      "why": "Cleansing is offered and accepted, not earned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "¡Oh, acude a la cruz del Señor!"
+      ],
+      "why": "Calls the hearer to come for cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Cristo ofrece hoy pureza y poder",
+        "¡Oh, acepta su sangre eficaz!"
+      ],
+      "why": "Christ offers first; the hearer must accept.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "¿Del pecado eres siempre vencedor?",
+        "Cristo ofrece hoy pureza y poder"
+      ],
+      "why": "Expects victory over sin by Christ's power.",
+      "otherReading": "Always overcoming sin may suggest entire sanctification in this life."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "¿Estás listo para la mansión de luz?"
+      ],
+      "why": "Heaven is pictured as a mansion of light.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

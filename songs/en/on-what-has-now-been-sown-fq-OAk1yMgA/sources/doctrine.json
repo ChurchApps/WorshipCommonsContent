@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "textHash": "e5db2524a955dbf90729fe74823a3197",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A closing prayer that God would bless the sown Word, pardon His people and bring them to heaven when Jesus comes.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "From Thee are all our pow'rs",
+        "Do Thou in grace"
+      ],
+      "why": "God is the gracious source of all power and growth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E'en so, Amen, Lord Jesus, come!"
+      ],
+      "why": "Jesus is addressed in prayer as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When Thou and Thine appear",
+        "E'en so, Amen, Lord Jesus, come!"
+      ],
+      "why": "Prays for and expects Jesus' appearing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And pardon what is ours"
+      ],
+      "why": "What is our own needs pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And pardon what is ours"
+      ],
+      "why": "Worshippers ask God for forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "is Thine alone To make it spring and grow"
+      ],
+      "why": "Growth of the sown Word is credited to God's power alone.",
+      "otherReading": "May simply credit God with fruitfulness, not address human choice."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To make it spring and grow"
+      ],
+      "why": "Asks that what was sown bear a harvest by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And to Thy Word a blessing give"
+      ],
+      "why": "Calls the message God's own Word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Now met before Thee here",
+        "When Thou and Thine appear"
+      ],
+      "why": "The gathered people belong to the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "to Heav'n, our home"
+      ],
+      "why": "Believers follow the Lord to heaven as home.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

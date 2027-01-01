@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "textHash": "c3f13e6e60261aa544b1a489d0ec7d66",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "At burial Christians trust that the redeemed soul lives in God and the body will rise incorruptible at the last day.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Er wird am jüngsten Tag aufstehn",
+        "Wenn Gottes Posaun wird angehn"
+      ],
+      "why": "The dead rise on the last day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In ewiger Freud und Wonne",
+        "Und ewger Freud wird gewähren"
+      ],
+      "why": "Eternal joy granted to the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sein seele lebt ewig in Gott",
+        "Die Seele lebt ohn alle Klag",
+        "Der Leib schläft bis am jüngsten Tag"
+      ],
+      "why": "Soul lives in God while only the body sleeps.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der uns durch sein Blut hat erlößt",
+        "Von aller Sünd und Missethat"
+      ],
+      "why": "Redemption from sin by Christ's blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Der uns durch sein Blut hat erlößt",
+        "Von’s Teufels G’walt und ewger Pein"
+      ],
+      "why": "His blood frees from the devil's power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der sie allhier aus lauter Gnad"
+      ],
+      "why": "Redeemed out of sheer grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Von aller Sünd und Missethat"
+      ],
+      "why": "The deceased needed redemption from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Durch seinen Sohn erlöset hat",
+        "Ihm sei Lob, Preis und Ehr allein"
+      ],
+      "why": "Christ is God's Son and receives sole praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Von’s Teufels G’walt und ewger Pein"
+      ],
+      "why": "The devil holds power from which Christ frees.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Von’s Teufels G’walt und ewger Pein"
+      ],
+      "why": "Eternal torment is what the redeemed escape.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sein Jammer, Trübsal und Elend",
+        "Das helf uns Christus, unser Trost"
+      ],
+      "why": "Believers suffer here; Christ is their comfort.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Er hat getragen Christi Joch"
+      ],
+      "why": "The Christian life is bearing Christ's yoke.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Der sie allhier aus lauter Gnad"
+      ],
+      "why": "God acts out of pure grace.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

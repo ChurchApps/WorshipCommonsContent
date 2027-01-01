@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "8bd8f1723aeff87f37e409910dd42d72",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, asleep as man yet all-knowing and almighty as God, stills the storm and can be trusted by His church.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He does the elements control; By His Almighty Will",
+        "And at His Word are still"
+      ],
+      "why": "Jesus rules nature with almighty power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "As Man He is asleep",
+        "As God He all things does discern"
+      ],
+      "why": "States both natures directly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O'er life's rough ocean sail",
+        "To Thee we fly for aid"
+      ],
+      "why": "Believers face storms and turn to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O ye, who in the Church's Bark"
+      ],
+      "why": "The church is pictured as the boat carrying believers.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

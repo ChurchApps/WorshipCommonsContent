@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "8c7d2339b7d0fc439679636c49bc6773",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Lord comforts and strengthens the struggling singer, sending blessing like gentle rain.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Yet I know You're always there for me",
+        "And shower me in love"
+      ],
+      "why": "God is faithful and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "On my own, I quickly lose my way"
+      ],
+      "why": "Without God the singer goes astray.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lord, though my hope is sure"
+      ],
+      "why": "Speaks of a sure hope in the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You could not be strong"
+      ],
+      "why": "Trials are said to build strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sometimes the storms are more than I can bear",
+        "Yet I know You're always there for me",
+        "In the comfort of Your gentle rain"
+      ],
+      "why": "Storms come and God sustains through them.",
+      "otherReading": "No more sorrow or pain could promise a trouble-free life now."
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Just healing and relief"
+      ],
+      "why": "Asks God for healing, probably emotional.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

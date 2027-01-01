@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "30d9841e9f931a8eeefd91e26ba5b0ad",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer comes to the holy Lamb just as they are, seeking cleansing and forgiveness through His blood.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Qengj i shenjt’, po vij, po vij",
+        "Küshtu si jam, me ?’dashuri"
+      ],
+      "why": "The Lamb is holy and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Kürkoj nga gjaku yt pastrim",
+        "t’marr nü gjakun tünd unü ndjes’"
+      ],
+      "why": "Cleansing and pardon come through the Lamb's blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Küshtu si jam, i mjer’ e qorr",
+        "Qü tü shpütojü shpirti im"
+      ],
+      "why": "The singer is wretched, blind and needs saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Küshtu si jam, pa ndonj’ kürkes’",
+        "Küshtu si jam, do t’mü pranosh"
+      ],
+      "why": "Comes with no claim and is accepted as they are.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "T’mü fal’sh, t’mü lash, tü mü shenjt’rosh",
+        "Duke tü tü kürkuar nü gjunj’"
+      ],
+      "why": "Kneels asking forgiveness and washing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "T’mü fal’sh, t’mü lash, tü mü shenjt’rosh",
+        "Qü ti k’tü pun’ tek un’ t’zbatosh"
+      ],
+      "why": "Asks to be made holy by God's work within.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

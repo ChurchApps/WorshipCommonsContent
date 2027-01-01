@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "5be0dfe1bfe06594fb111a343f7ead0e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Thanks God for creation, his love, the human mind and senses, and the bonds of family and friends.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Por las alas de tu amor\nQue nos cubren sin cesar"
+      ],
+      "why": "God's love covers us without ceasing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que tu inmensa creación",
+        "Por la excelsa majestad\nDe los cielos, tierra y mar"
+      ],
+      "why": "Heavens, earth and sea are God's creation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/image",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Por la mente, el corazón,\nLos sentidos que nos das"
+      ],
+      "why": "Human mind and heart are God's gifts; image is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nos acercan hoy aquí\nY a los que partieron ya"
+      ],
+      "why": "Bonds of love join those gathered and those departed.",
+      "otherReading": "May simply mean affection for family and friends."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Por los lazos del amor,\nQue en familia y amistad"
+      ],
+      "why": "Values love among family and friends as God's gift.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

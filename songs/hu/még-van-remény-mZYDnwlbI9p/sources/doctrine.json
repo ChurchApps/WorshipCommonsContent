@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "textHash": "2dba41506c6cbe3b36a76394d0b51abe",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus calls the weary wanderer to new life and a salvation that shuts no one out.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Tárva szíve ajtaja!",
+        "Ősi, hű ígérete"
+      ],
+      "why": "His heart's door is open and His promise faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Érted küldte szent Fiát"
+      ],
+      "why": "God sent His holy Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Krisztus üdvünk, életünk!",
+        "Benne lesz új életed"
+      ],
+      "why": "New life and salvation are located in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ki oly távol kóborolsz"
+      ],
+      "why": "The hearer has wandered far and needs rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hidd, ó hidd az Úr szavát",
+        "Terve megmentésünkre"
+      ],
+      "why": "Believe the Lord's word; salvation is His plan and promise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Benne minden újjá lesz",
+        "Benne lesz új életed"
+      ],
+      "why": "In Him everything becomes new.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Minden megtérőre vár"
+      ],
+      "why": "The promise awaits everyone who turns.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jézus hív! Mit válaszolsz?"
+      ],
+      "why": "Jesus calls and the hearer must answer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/conditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Terve megmentésünkre",
+        "Minden megtérőre vár"
+      ],
+      "why": "God's saving plan is open to all who turn.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Üdv, mely senkit ki nem zár"
+      ],
+      "why": "Salvation excludes no one.",
+      "otherReading": "Could be heard as saying all will be saved."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "És a menny már itt tied!",
+        "El nem múló békesség!"
+      ],
+      "why": "Heaven is already yours, with unending peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus hív és nyugtot ád",
+        "Csüggedt, fáradt, terhelt lény"
+      ],
+      "why": "Jesus gives rest to the weary and burdened.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Hidd, ó hidd az Úr szavát"
+      ],
+      "why": "Urges belief in the Lord's word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "És a menny már itt tied!"
+      ],
+      "why": "Heaven belongs to the believer.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

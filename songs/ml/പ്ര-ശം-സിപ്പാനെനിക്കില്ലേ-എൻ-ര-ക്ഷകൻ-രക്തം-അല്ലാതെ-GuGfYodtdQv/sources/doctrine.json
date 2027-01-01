@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "textHash": "238a8a38fa3cd8ab6b592e83ed28b29c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer marvels that God the Son died for them, freeing them from sin, wrath and fear of judgment.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ആശ്ച്ര്യമേ മഹൽ സ്നേഹം",
+        "അതുല്ല്യമാം വൻ കൃപയാലെ"
+      ],
+      "why": "Celebrates God's amazing love and matchless grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മരിച്ചെൻ ദൈവമെൻ പേർക്കായ്",
+        "അമർത്യനായോൻ ക്രൂശിങ്കൽ",
+        "താ-തൻ പീഠം താൻ വിട്ടല്ലോ"
+      ],
+      "why": "The immortal divine Son left the Father's throne and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "എൻ ര-ക്ഷകൻ രക്തം അല്ലാതെ",
+        "രക്തം ചൊരിഞ്ഞവൻ ക്രൂശിങ്കൽ",
+        "നിൻ പാപം ഞാൻ ക്ഷമിച്ചെന്നു"
+      ],
+      "why": "Christ's shed blood is the ground of forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷകൻ രക്തം നിൻ ചാരെ- അകറ്റും ദൈവത്തിൻ വൻ കോപം"
+      ],
+      "why": "The Saviour's blood turns away God's great wrath.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "എൻ ശിരസ്സാം താൻ വാഴുന്നു"
+      ],
+      "why": "Christ lives and reigns as the believer's head.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "പാപത്തിനാൽ ബന്ധിതനായ് എൻ ആത്മാവു വലഞ്ഞപ്പോൾ"
+      ],
+      "why": "The singer's soul was bound by sin and needed release.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഭൂ ആർക്കട്ടെ \"കൃപ മാത്രം\"",
+        "സൗജന്യമാം \"കൃപയാലെ\" ദൈവമെന്നെ ഇന്നു കണ്ടെത്തി"
+      ],
+      "why": "Salvation comes by free grace; 'grace only'.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "തൻ മുറിവേകും നൽ ജീവൻ; എൻ ഹൃത്തിൽ നാഥൻ വാഴുന്നു",
+        "യേശു-വിൻ സർവ്വം എൻ സ്വന്തം"
+      ],
+      "why": "Christ gives life, dwells in the heart and shares all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "എന്നിൽ പതിഞ്ഞു നിൻ ദൃഷ്ടി; ഇരുട്ട് വിട്ട് ഞാൻ പാഞ്ഞോടി"
+      ],
+      "why": "God's gaze comes first, then the singer runs from darkness.",
+      "otherReading": "Could be read as God alone freeing a helpless captive."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ആദാമിൻ മക്കൾക്കായി വന്നു, രക്തം ചൊരിഞ്ഞവൻ ക്രൂശിങ്കൽ"
+      ],
+      "why": "He came and bled for Adam's children, without restriction.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ന്യാവിധി ഭയമില്ലാ; യേശു-വിൻ സർവ്വം എൻ സ്വന്തം",
+        "ചെല്ലാം സധൈര്യം സിംഹാസനേ"
+      ],
+      "why": "No fear of judgment; bold approach to the throne now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ബന്ധനം പോയ് സ്വതന്ത്രനായ്; മുന്നോട്ടാഞ്ഞു പിൻഗമിപ്പാൻ"
+      ],
+      "why": "Freed in order to press forward and follow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ചെല്ലാം സധൈര്യം സിംഹാസനേ; ക്രിസ്തൻ നല്കി എൻ കിരീടം"
+      ],
+      "why": "Approaching the throne and receiving a crown suggests heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "നീതി വസ്ത്രം ധരിച്ചോനായ്",
+      "note": "Believer is clothed in a robe of righteousness."
+    }
+  ]
+}

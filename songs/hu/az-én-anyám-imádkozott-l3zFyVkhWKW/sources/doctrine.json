@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "55f39c344c7974db74cd355595f21750",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A praying mother led her child to Jesus, who sought, loved and entered the child's heart.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Így hittem el: hív és szeret!",
+        "Jövök Hozzá, Ő ki nem vet!"
+      ],
+      "why": "God calls, loves and does not cast out.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Isten értem küldte Fiát"
+      ],
+      "why": "Jesus is God's sent Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Így hittem el: hív és szeret!",
+        "Ő keresett, míg megtalált!"
+      ],
+      "why": "Believed and was found by the seeking Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "És Megváltóm beköltözött!",
+        "Istene lett én Istenem"
+      ],
+      "why": "The Redeemer moved into the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ő keresett, míg megtalált!",
+        "Szívem megnyílt az Úr előtt"
+      ],
+      "why": "God sought first; the heart opened in response.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Istene lett én Istenem",
+        "A békesség—az megmaradt"
+      ],
+      "why": "Present peace and belonging to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jézushoz ő közel hozott"
+      ],
+      "why": "Mother brought her child near to Jesus.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

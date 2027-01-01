@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "textHash": "ac508445e595fcfe01c7073bb90e5353",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In a perishing world under Satan, only the Lord's words give eternal life, truth, peace and comfort.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Du Dieu de vérité, de lumière et d’amour"
+      ],
+      "why": "Names God as truth, light and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nous les buvons, assis à tes pieds adorés"
+      ],
+      "why": "The Lord who speaks is adored.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "À qui donc irions-nous, si ce n’était à toi?",
+        "Tes paroles, Seigneur, sont la vie éternelle"
+      ],
+      "why": "No one else to go to for eternal life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Domaine de Satan, n’est qu’un désert trompeur"
+      ],
+      "why": "Calls the perishing world Satan's domain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu consoles nos coeurs et tu taris nos larmes",
+        "Quand nous marchons ployés sous un fardeau trop lourd"
+      ],
+      "why": "Christ consoles the burdened.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tes paroles, Seigneur, sont la vie éternelle"
+      ],
+      "why": "Echoes John 6:68 on eternal life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Et qui nous donnerait la paix et l’assurance"
+      ],
+      "why": "The Lord gives peace and assurance.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

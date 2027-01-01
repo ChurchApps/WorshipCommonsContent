@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "textHash": "a0915a05e4764a41eede24885b15c5c3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is God the Word, miraculously conceived, crucified, enthroned and coming again in glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "conceived by the spirit",
+        "the word was our God"
+      ],
+      "why": "Names the Spirit and the divine Word without explaining the Trinity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who reigns over all",
+        "He knew no sin"
+      ],
+      "why": "Describes sovereign rule and sinlessness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He was conceived by the spirit",
+        "He came down from heaven",
+        "the word was our God"
+      ],
+      "why": "States deity, miraculous conception and coming to live among us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Yet He laid down His life",
+        "We are healed by His stripes"
+      ],
+      "why": "The sinless one laid down his life and heals us.",
+      "otherReading": "Healing by his stripes could be taken as guaranteed physical healing."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The triumphant King"
+      ],
+      "why": "Calls the crucified Christ the triumphant King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus sits on His throne",
+        "Who reigns over all"
+      ],
+      "why": "Jesus now sits enthroned and rules all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When He comes amongst the clouds",
+        "Every eye will behold",
+        "Every knee will bow down"
+      ],
+      "why": "He comes in the clouds and all will bow.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "He knew His faith",
+      "note": "Unclear line; possibly a slip for 'fate'."
+    }
+  ]
+}

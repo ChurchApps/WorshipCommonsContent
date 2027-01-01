@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "textHash": "9df3509865a66ddf09ebb728af2c0c3b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises Father, Jesus and Spirit for grace and for Christ's saving death and victorious rising.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Father, You give me the choice",
+        "Jesus, your name calms the deepest of fears",
+        "Spirit of God, fill this place"
+      ],
+      "why": "Father, Jesus and Spirit each addressed in prayer",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "All-gracious Master, glorious God",
+        "The honor of Your holy name",
+        "Your love is the source of my peace"
+      ],
+      "why": "God is gracious, holy and loving",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sing of the glories of my King",
+        "Dying you saved us, then rising again"
+      ],
+      "why": "Jesus worshipped as King, and died",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Your blood sets the prisoners free",
+        "Dying you saved us"
+      ],
+      "why": "Christ's blood and death save",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "you'd trade perfection for all I'd do wrong"
+      ],
+      "why": "Exchange of His perfection for my wrongs; punishment unstated",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus you've broken the power of sin",
+        "then rising again Accomplished supreme victory!"
+      ],
+      "why": "Death and rising defeat sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dying you saved us, then rising again"
+      ],
+      "why": "States Jesus rose after dying",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sing of the glories of my King"
+      ],
+      "why": "Christ praised as reigning King",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Spirit of God, fill this place",
+        "Write on our hearts songs of mercy and grace"
+      ],
+      "why": "Spirit present and working in hearts",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Your mercy is music in this sinner's ears"
+      ],
+      "why": "Singer is a sinner needing mercy",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the triumph of His grace!",
+        "Dying you saved us"
+      ],
+      "why": "Salvation credited to Christ's grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Father, You give me the choice, But Your grace compels me to lift up my voice"
+      ],
+      "why": "God gives choice and grace moves; about praise",
+      "otherReading": "Grace that compels could mean grace that cannot be refused"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "may my life make a beautiful song to the King",
+        "Jesus you've broken the power of sin"
+      ],
+      "why": "Life offered to God, freed from sin's power",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus, your name calms the deepest of fears",
+        "You bid every sorrow to cease"
+      ],
+      "why": "Jesus comforts in fear and sorrow",
+      "otherReading": "Could suggest all sorrow ends now"
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Your church in heaven and earth below, this sacrifice we bring!"
+      ],
+      "why": "Church in heaven and earth belongs to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Give me the words to proclaim",
+        "Spread through the whole earth"
+      ],
+      "why": "Asks to proclaim God's name worldwide",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Your church in heaven and earth below"
+      ],
+      "why": "Church in heaven already praising now",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

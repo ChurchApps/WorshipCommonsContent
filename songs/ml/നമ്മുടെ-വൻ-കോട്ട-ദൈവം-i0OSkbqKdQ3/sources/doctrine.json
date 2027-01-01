@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "f4891199fab6fb2389a10d8fdf5c890e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is our fortress; Christ defeats Satan, and God's word and kingdom stand for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നമ്മുടെ വൻ കോട്ട ദൈവം, കൈവിടാത്ത-വൻ ത-ന്നെ"
+      ],
+      "why": "God is a mighty fortress who never forsakes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നമ്മൾ പക്ഷം ദൈവപുത്രൻ",
+        "യേശു ക്രിസ്തൻ തന്നെ, ശബത്തിൻ നാഥനാം, ശാശ്വതവാൻ തന്നെ"
+      ],
+      "why": "Jesus Christ is God's Son, Lord and eternal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പോരിൽ താൻ ജയിച്ചീടും",
+        "തോല്ക്കും സാത്താൻ സേന"
+      ],
+      "why": "Christ wins the battle over Satan; the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "തൻ രാജ്യം നില നില്ക്കും"
+      ],
+      "why": "His kingdom endures.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ശുദ്ധാത്മാവു ദൈവ ദാനം, ആത്മാവെൻ പക്ഷ-മു-ണ്ട്"
+      ],
+      "why": "The Spirit is God's gift and on the believer's side.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/unaided",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വയത്തിൽ നാം ആശ്രയിച്ചാൽ, തോൽവി നിശ്ചയം ത-ന്നെ"
+      ],
+      "why": "Relying on ourselves means certain defeat.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ശത്രു-വാം സാത്താനോ- ദുഖം നൽകുന്നെങ്ങും",
+        "ഒറ്റ വാക്കിൽ താൻ വീഴും"
+      ],
+      "why": "Satan is a hateful enemy who falls at one word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഇന്നെനിക്കു സഹായി താൻ - മാരകമാം പ്രള-യെ",
+        "ദേഹം നശിച്ചാലും, ദൈവ സത്യം വാഴും"
+      ],
+      "why": "God helps in deadly floods, even if the body perishes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ദൈവ വാക്കു ലോകേ വാഴും, ലോക ശക്തികൾ തോ-ല്ക്കും"
+      ],
+      "why": "God's word rules over worldly powers.",
+      "otherReading": "The word may mean Christ or the gospel message."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

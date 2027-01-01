@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "textHash": "b09c589462e44ee868da0ca6936b399f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A believer ashamed of repeated sin hears Jesus promise forgiveness, paid for by his blood, and a call to follow him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "So great is my steadfast love",
+        "I am faithful and you are free",
+        "My law will never bend"
+      ],
+      "why": "God is loving, faithful and morally unbending.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/never-judges",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sin separates, that part is true",
+        "My law will never bend"
+      ],
+      "why": "Sin really separates and God's law stands.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I knit you in the womb"
+      ],
+      "why": "The speaker made the singer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I knit you in the womb",
+        "My love for you is in my blood",
+        "My father only sees me when he sees you"
+      ],
+      "why": "The crucified Son speaks as Lord and maker.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You are covered in my blood",
+        "Because I paid it all, I PAID IT ALL!",
+        "Remember my love in the cross and nails"
+      ],
+      "why": "Christ's blood and payment deal with sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You and I know the verdict",
+        "Because I paid it all, I PAID IT ALL!"
+      ],
+      "why": "A guilty verdict is met by Christ's payment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You struggle because I am in you",
+        "Descend on me like a dove"
+      ],
+      "why": "God dwells within and stirs grief over sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Will never be clean without me",
+        "You can't do what I have done"
+      ],
+      "why": "No cleansing apart from Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I committed the same freaking sin",
+        "If you say you are without sin",
+        "Those that think they are clean"
+      ],
+      "why": "Confesses sin and rejects claims to be sinless.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I hate my flesh and its desires",
+        "Flesh and spirit do not mix"
+      ],
+      "why": "The flesh has destructive desires against the spirit.",
+      "otherReading": "Could suggest the physical body itself is evil."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I know you don't deserve it",
+        "You can't do what I have done",
+        "My child, rest in that, rest in me"
+      ],
+      "why": "Acceptance is undeserved and rests on Christ's work.",
+      "otherReading": "\"Posture of your heart\" determining closeness could make acceptance depend on humility."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You are my son, grafted in",
+        "I need you to make me new"
+      ],
+      "why": "The believer is adopted, grafted in and made new.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "But if you confess to me",
+        "Leave this sin behind",
+        "But this humble repentance makes you new"
+      ],
+      "why": "Confession and turning meet with forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Just follow me, you are mine",
+        "I'll leave the 99 every time",
+        "I hold no sin against you"
+      ],
+      "why": "Christ assures the struggling believer of belonging.",
+      "otherReading": "\"Every time\" could imply believers can never be finally lost."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Go and sin no more",
+        "This pain helps you grow",
+        "Run the race and finish well"
+      ],
+      "why": "Calls the forgiven believer to grow and obey.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/no-matter",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That's not a license to sin"
+      ],
+      "why": "Grace does not excuse sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You are here wiping my tears away",
+        "This pain helps you grow"
+      ],
+      "why": "God is present in pain and uses it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I know your words are true"
+      ],
+      "why": "God's words are trusted as true.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "My father only sees me when he sees you",
+      "note": "Suggests Christ's righteousness covers the believer before the Father."
+    }
+  ]
+}

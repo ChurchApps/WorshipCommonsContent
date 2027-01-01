@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "b850612e4a9cd582c7883afe30554351",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ's soldiers are called to arm themselves in the strength God gives through His eternal Son.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "which God supplies through his eternal Son"
+      ],
+      "why": "God and His eternal Son are distinct; Spirit unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "through his eternal Son"
+      ],
+      "why": "Calls Christ God's eternal Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Soldiers of Christ, arise and put your armor on"
+      ],
+      "why": "Armour implies a spiritual enemy, which is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "strong in the strength which God supplies"
+      ],
+      "why": "Believers are to stand firm by God's strength.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "textHash": "5ad9607c792ad8e554a0410fd25ccb70",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Dedicates the singer's whole life to Jesus, who gave Himself in atonement.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "didst give thyself for me"
+      ],
+      "why": "Christ's self-giving shows His love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Jesus, Lord and Savior, I give myself to thee"
+      ],
+      "why": "Jesus is Lord, given total devotion",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "for thou in thy atonement didst give thyself for me"
+      ],
+      "why": "Christ gave Himself in atonement",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "my heart shall be thy throne"
+      ],
+      "why": "Christ rules in the believer's heart",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "thou in thy atonement didst give thyself for me"
+      ],
+      "why": "Atonement and a Savior suggest need of rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "henceforth to live, O Christ, for thee alone"
+      ],
+      "why": "Describes a new life for Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "didst give thyself for me"
+      ],
+      "why": "Personally confident that Christ gave Himself for them",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "striving to please him in all that I do",
+        "my life I give, henceforth to live, O Christ, for thee alone"
+      ],
+      "why": "Commits to obedience and allegiance",
+      "otherReading": "Striving could sound like self-effort, but atonement is its reason"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "15232188145642c1a189a980b77c973f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is faithful in grief and loss, and believers will be for ever with the Lord.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "in every change he faithful will remain",
+        "Leave to thy God to order and provide"
+      ],
+      "why": "God is faithful and governs all",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the waves and winds still know His voice Who ruled them while He dwelt below"
+      ],
+      "why": "Jesus commands nature and lived on earth",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thy hope, thy confidence let nothing shake"
+      ],
+      "why": "Believer may have unshaken confidence",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Acknowledge Him in all thy words and ways"
+      ],
+      "why": "Calls for a life that honours God",
+      "otherReading": "God's pleasure could sound earned by conduct"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "bear patiently the cross of grief or pain",
+        "Who comes to soothe thy sorrow and thy fears"
+      ],
+      "why": "Believers suffer and God comforts them",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "we shall be forever with the Lord",
+        "All safe and blessèd we shall meet at last"
+      ],
+      "why": "Promises life for ever with the Lord",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

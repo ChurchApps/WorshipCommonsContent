@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "1c221ecef79ad2a73bad7b2c9abe9cf9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is constantly loving, faithful and present at His people's side, even in weakness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Your love is constant",
+        "You are always faithful"
+      ],
+      "why": "States God is loving and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You're always with us By our side",
+        "Your love will lead us day by day"
+      ],
+      "why": "God is present and leads; Spirit unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "In Your grace our rock we stand"
+      ],
+      "why": "The people stand on God's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You're always with us By our side",
+        "When we lose our way Still by our side"
+      ],
+      "why": "Confident of God's continuing presence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You've been our refuge, the one we trust",
+        "When our strength is gone Still by our side"
+      ],
+      "why": "God stays and sustains in weakness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "In all that You say is true"
+      ],
+      "why": "God's words are true.",
+      "otherReading": "Scripture is not named."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

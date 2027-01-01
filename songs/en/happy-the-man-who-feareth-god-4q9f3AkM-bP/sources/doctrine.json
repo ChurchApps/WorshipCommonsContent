@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "6e7824046fc23b2b929bef88b66cb125",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A Psalm 128 paraphrase: those who fear God and walk in his ways are blessed in home and life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Whose feet His holy ways have trod",
+        "Out of Mount Zion God shall send, And crown with joy thy latter end"
+      ],
+      "why": "God is holy and good to those who fear him.",
+      "otherReading": "Could suggest godliness guarantees health, prosperity and long life."
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the ancient curse hath fled By Adam's race inherited"
+      ],
+      "why": "Adam's race inherits the curse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Happy the man who feareth God, Whose feet His holy ways have trod"
+      ],
+      "why": "Commends obedient, God-fearing living.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And give thee health and length of days",
+        "In favor and prosperity"
+      ],
+      "why": "Promises prosperity to the godly, as the psalm does.",
+      "otherReading": "Fairly read as general wisdom about God's blessing, not a guarantee."
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And peace on Israel shall be",
+        "Out of Mount Zion God shall send"
+      ],
+      "why": "Blessing comes from Zion, with peace on Israel.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

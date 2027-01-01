@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "textHash": "a5ffefc7f765eeebbd993591e891d671",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The wise men's gifts show Jesus to be King, God and suffering Sacrifice, worthy of our offerings.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The presence of a God declare",
+        "For Mary's son is Lord of all",
+        "O King, O God, O Sacrifice"
+      ],
+      "why": "Mary's son is God, Lord of all, and suffers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O King, O God, O Sacrifice",
+        "A life of sorrows, wounds and woes",
+        "The deadly cup, that overran"
+      ],
+      "why": "Calls Jesus a Sacrifice, foreseeing wounds and the deadly cup.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "For Mary's son is Lord of all"
+      ],
+      "why": "Christ is Lord of all; ascension is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "For Mary's son is Lord of all"
+      ],
+      "why": "Names Mary as mother of the Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "For David's son in David's town",
+        "Is born the heir of David's crown"
+      ],
+      "why": "Christ comes as heir of David's royal line.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

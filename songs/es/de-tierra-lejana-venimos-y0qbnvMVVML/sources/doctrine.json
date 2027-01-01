@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "f54ba7a8036aefb67eb7f8d9249072ba",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The magi follow the star and bring gold, incense and myrrh to the child who is King, God and come from heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Como es Dios el Niño le regalo incienso",
+        "Al Niño del cielo que bajó a la tierra",
+        "Gloria en las alturas al Hijo de Dios"
+      ],
+      "why": "The child is God, come down to earth",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Le regalo mirra que inspira tristeza"
+      ],
+      "why": "Myrrh and sorrow faintly foreshadow His death",
+      "otherReading": "Death is not actually mentioned"
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Gloria en las alturas y en la tierra amor"
+      ],
+      "why": "Christ's birth brings love on earth",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

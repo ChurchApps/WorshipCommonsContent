@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "textHash": "1778f653ea41fd50105ca760283ed577",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The risen Christ has defeated death and reigns as King of kings, so all should crown and adore Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Adorad a Emanuel",
+        "Ved al Cristo, rey de gloria"
+      ],
+      "why": "Christ is adored as Emmanuel, King of glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Es del mundo el vencedor",
+        "De la muerte sale invicto",
+        "Ricos triunfos da Jesús"
+      ],
+      "why": "Christ comes out of death undefeated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "De la muerte sale invicto"
+      ],
+      "why": "He comes out of death as a real event.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Victorioso reina el Cristo",
+        "En los cielos entronadle",
+        "Coronadle rey de reyes"
+      ],
+      "why": "Christ reigns enthroned in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Pecadores se burlaron",
+        "Coronad al Salvador"
+      ],
+      "why": "Mentions sinners and a Saviour without developing it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Coronadle, santos todos",
+        "Angeles y santos danle"
+      ],
+      "why": "All the saints together worship Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

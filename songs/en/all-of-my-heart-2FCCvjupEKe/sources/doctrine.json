@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "5eb71bd8b9ef88dc75023dfeda166e9f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer offers their whole life to God, whose grace atoned for sin and gives eternal life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Glory to You, loving Father",
+        "Mercy and grace to me You have made known",
+        "You Lord my God are over all!"
+      ],
+      "why": "God is loving, merciful and sovereign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And praises to You, my Lord and Savior"
+      ],
+      "why": "The Saviour is praised as Lord; Jesus is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Atoning for sin alone on the tree"
+      ],
+      "why": "The death on the tree atones for sin.",
+      "otherReading": "Seems to address the Father as the one who died (modalism)."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Free of my sin, I'm free to serve You"
+      ],
+      "why": "The singer needed freeing from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Saved by Your grace, I live forever"
+      ],
+      "why": "Salvation is by God's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Free to begin a life to please You"
+      ],
+      "why": "Describes a new life begun after forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I have received life eternal",
+        "All of my days, I'm ever in Your care"
+      ],
+      "why": "Confident of having eternal life now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Free of my sin, I'm free to serve You",
+        "Free to begin a life to please You"
+      ],
+      "why": "Freedom from sin leads to serving and pleasing God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I have received life eternal",
+        "Saved by Your grace, I live forever"
+      ],
+      "why": "States eternal life.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

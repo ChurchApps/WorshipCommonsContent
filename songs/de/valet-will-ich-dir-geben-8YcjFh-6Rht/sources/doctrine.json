@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "textHash": "1cdd4ad5479d6973737f20ab2d0695b1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A believer bids the sinful world farewell, trusting Christ's cross in suffering and longing for eternal life with Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Daß dein Herz treue sei",
+        "Wie du, Herr Christ, so milde"
+      ],
+      "why": "Christ is faithful and gentle",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Jesu, Gottes Sohn",
+        "Dich hast geblut’t zu Tod"
+      ],
+      "why": "God's Son who truly bled and died",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dein Nam’ und Kreuz allein",
+        "Dich hast geblut’t zu Tod",
+        "In deiner offnen Seit’"
+      ],
+      "why": "Trust rests on Christ's cross and wounds; sin unstated",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Dein Nam’ und Kreuz allein"
+      ],
+      "why": "Christ's name and cross alone ground hope",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Dein sündlich, böses Leben",
+        "Verbirg mein’ Seel’ aus Gnaden"
+      ],
+      "why": "The world is sinful; the soul needs grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Verbirg mein’ Seel’ aus Gnaden"
+      ],
+      "why": "Refuge in Christ is given by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Schreib meinen Nam’n aufs beste",
+        "Ins Buch des Lebens ein"
+      ],
+      "why": "Mentions names in the book of life",
+      "otherReading": "A prayer for salvation, saying nothing about how God chooses"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Drauf kann ich fröhlich sein"
+      ],
+      "why": "Joyful confidence rests on the cross",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dein sündlich, böses Leben",
+        "Dem, der ihm dient allhier"
+      ],
+      "why": "Rejects sinful living and commends serving God",
+      "otherReading": "Reward for service could suggest heaven is earned"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Soll ich hier dulden Schmerzen",
+        "Stärk meinen blöden Mut",
+        "Zu Trost in meiner Not"
+      ],
+      "why": "Christ strengthens and comforts in suffering",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Im Himmel ist gut wohnen",
+        "Der bleibt in deinem Schoß",
+        "Und vor dir leben frei"
+      ],
+      "why": "Believers live with Christ in heaven forever",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Laß mich selig abscheiden",
+        "Der’r, die im Himmel grünen",
+        "Und vor dir leben frei"
+      ],
+      "why": "Departed believers already flourish before Christ",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

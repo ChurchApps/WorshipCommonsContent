@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "a31e745e6549612bd2e32523fd264edd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer answers Jesus' call to take up the cross and follow Him whatever the cost.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Je réponds: \"Sauveur fidèle"
+      ],
+      "why": "The Saviour is faithful",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "La voix du Seigneur m’appelle",
+        "Je sois, Jésus, pour toujours"
+      ],
+      "why": "Jesus is called Lord, without elaboration",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jésus donne grâce et gloire"
+      ],
+      "why": "Grace is Jesus' gift, here for following",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "La voix du Seigneur m’appelle",
+        "Me voici, je suis à toi!"
+      ],
+      "why": "Christ calls first; the person answers",
+      "otherReading": "Concerns discipleship rather than conversion"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Prends ta croix et viens, suis-moi!",
+        "Jusqu’au bout, fais-moi te suivre",
+        "Pour le suivre pas à pas"
+      ],
+      "why": "Costly following by Jesus' help",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dans les bons, les mauvais jours",
+        "Endurer l’injure même",
+        "Avec lui, joie et victoire"
+      ],
+      "why": "Hardship with Christ's joy and grace",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

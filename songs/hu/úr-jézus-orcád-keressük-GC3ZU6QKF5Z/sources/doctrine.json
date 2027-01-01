@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "43d2fddea0ecdfade65aa1af737984ae",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Worshippers seek Jesus' presence and thank him for his blood, wounds and victory that removed their sins.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bölcsességed, szereteted!",
+        "Szent közelséged nyugtató"
+      ],
+      "why": "Holy, wise and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Térdre borulva áld szívünk!",
+        "Hadd magasztaljuk szent Neved!",
+        "Add szemlélnünk öt sebhelyed"
+      ],
+      "why": "Jesus worshipped as divine; truly wounded.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vedd hálánk drága véredért",
+        "Értünk letett életedért!",
+        "Eltörölted bűneinket"
+      ],
+      "why": "His blood and life given wiped away sins.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Győzelmednek szívünk örül!"
+      ],
+      "why": "Rejoices in Christ's victory after suffering.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Immár dicsőség vesz körül"
+      ],
+      "why": "The wounded Christ is now surrounded by glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Add megismernünk kegyelmed"
+      ],
+      "why": "Asks to know his grace more.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

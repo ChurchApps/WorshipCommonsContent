@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "textHash": "3551429962add31d130184f85e902a97",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An angel of the Lord appeared in glory to shepherds watching their flocks.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "the angel of the Lord came down, and glory shone around"
+      ],
+      "why": "The Lord's glory accompanies His angel",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

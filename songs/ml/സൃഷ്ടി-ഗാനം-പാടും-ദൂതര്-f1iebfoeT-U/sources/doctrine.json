@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "2e34e82b8a6692059950fb8efe08eb81",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All creation, shepherds, sages and sinners are called to worship the newborn King and the Trinity.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ത്രിത്വത്തെ നാം നാള്‍ തോറും",
+        "താത പുത്രനാത്മാവേ\nഏകനായ ദൈവാത്മാവെ"
+      ],
+      "why": "Worships Father, Son and Spirit, named as the Trinity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വര്‍ഗ്ഗത്തിന്‍ സിംഹാസനെ",
+        "ദൂരെ കാണ്മിന്‍ മഹത്വം"
+      ],
+      "why": "God is glorious and enthroned in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "സൃഷ്ടി ഗാനം പാടും ദൂതര്‍",
+        "സൃഷ്ടികളെ വാഴ്ത്തിപാടിന്‍"
+      ],
+      "why": "Angels and people sing creation's song; creatures praise God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നമ്മോടോത്തായ് ദൈവം ഇന്നു",
+        "പെട്ടന്നായി ദൈവപുത്രന്‍"
+      ],
+      "why": "The child is God with us and God's Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ശിശുവാം ഈ പൈതല്‍ നാളെ\nതാതനൊത്തു വാണീടും",
+        "യേശു ക്രിസ്തു രാജാവെ"
+      ],
+      "why": "The child will reign with the Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പെട്ടന്നായി ദൈവപുത്രന്‍\nഇറങ്ങും തന്‍ ആലയെ",
+        "രാജ്യങ്ങള്‍ അടുത്തുകൂടി\nമുഴങ്കാല്‍ മടക്കുമേ"
+      ],
+      "why": "God's Son will descend suddenly and nations will kneel.",
+      "otherReading": "The descent may mean His first coming to the temple."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "പാപികളെ തന്‍ മുന്‍പില്‍",
+        "നാശയോഗ്യരായ നിങ്ങള്‍\nമോചിതരായ് തീരുവിന്‍"
+      ],
+      "why": "Sinners deserving ruin are told to be set free.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "അനുതാപാല്‍ വന്നിടുവിന്‍\nപാപികളെ തന്‍ മുന്‍പില്‍"
+      ],
+      "why": "Sinners are called to come in repentance and be released.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നാശയോഗ്യരായ നിങ്ങള്‍\nമോചിതരായ് തീരുവിന്‍"
+      ],
+      "why": "Sinners are called deserving of ruin; duration is unstated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "136028bc0f9251c798b8976443810d2a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "With Jesus leading and present, the believer can go anywhere without fear.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "anywhere with Jesus I can safely go"
+      ],
+      "why": "Jesus is trustworthy to protect",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "anywhere with Jesus I am not afraid"
+      ],
+      "why": "Jesus is present everywhere, as God is",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "anywhere he leads me in this world below"
+      ],
+      "why": "Willing to follow where Jesus leads",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "anywhere with Jesus I am not afraid",
+        "Anywhere with Jesus I can safely go"
+      ],
+      "why": "His presence removes fear in any place",
+      "otherReading": "\"Safely\" could promise a trouble-free life"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

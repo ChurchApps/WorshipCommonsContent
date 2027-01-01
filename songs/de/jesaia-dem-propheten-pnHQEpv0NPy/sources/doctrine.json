@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "8181c9534e5550ce17b6c955683e3481",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Retells Isaiah's vision of the enthroned Lord, whom seraphim praise as holy, His glory filling the world.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Heilig ist Gott, der Herre Zebaoth!",
+        "Sein’ Ehr’ die ganze Welt erfüllet hat!",
+        "Auf einem hohen Thron, in hellem Glanz"
+      ],
+      "why": "God is holy, enthroned and glorious",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Heilig ist Gott, der Herre Zebaoth!"
+      ],
+      "why": "The threefold holy is often heard as Trinitarian",
+      "otherReading": "Simply Isaiah's emphatic praise of one God"
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesaia, dem Propheten, das geschah",
+        "Dass er im Geist den Herren sitzen sah"
+      ],
+      "why": "Treats the prophet's vision as truly from God",
+      "otherReading": "Merely narrates the vision without teaching about Scripture"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

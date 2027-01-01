@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "textHash": "8d9f4ddf5c525af0b0196f084923fcbe",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians follow the victorious crucified Christ and proclaim His saving cross until all the world adores Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lift high the cross, the love of Christ proclaim"
+      ],
+      "why": "Christ's love is proclaimed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "our King victorious, Christ the Son of God",
+        "whereon their Lord was slain"
+      ],
+      "why": "Son of God and Lord who was slain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Saved by this Cross whereon their Lord was slain"
+      ],
+      "why": "The cross saves; sin is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "our King victorious, Christ the Son of God",
+        "Led on their way by this triumphant sign",
+        "This is the sign which Satan's legions fear"
+      ],
+      "why": "The cross is a triumphant sign feared by Satan.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "our King victorious, Christ the Son of God"
+      ],
+      "why": "Christ is the victorious King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the sons of Adam their lost home regain"
+      ],
+      "why": "Adam's children are lost and need saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "the sons of Adam their lost home regain"
+      ],
+      "why": "Alludes to humanity's loss through Adam.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "low",
+      "quotes": [
+        "Saved by this Cross whereon their Lord was slain"
+      ],
+      "why": "Salvation comes from Christ's cross; faith is unstated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Each newborn servant of the Crucified"
+      ],
+      "why": "Believers are newborn servants of Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "This is the sign which Satan's legions fear"
+      ],
+      "why": "Satan's legions are real and fear the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Come, brethren, follow where our Captain trod"
+      ],
+      "why": "Calls believers to follow Christ's path.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The hosts of God in conquering ranks combine"
+      ],
+      "why": "Believers are God's united hosts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "the love of Christ proclaim",
+        "Till all the world adore His sacred Name"
+      ],
+      "why": "Proclaim Christ until all adore Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/commanded",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Bears on the brow the seal of Him Who died"
+      ],
+      "why": "Alludes to the cross signed at baptism.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "the sons of Adam their lost home regain"
+      ],
+      "why": "The lost home of paradise is regained.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

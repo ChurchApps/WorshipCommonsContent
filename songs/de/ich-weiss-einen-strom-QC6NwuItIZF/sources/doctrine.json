@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "textHash": "620570ca178f9a21cfc9e0d78e10db6c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A wonderful river heals, cleanses and satisfies all who come, and only those washed in it will see God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ja machet die Unreinsten rein",
+        "Nur wer in dem Strome gewaschen sich hat"
+      ],
+      "why": "Cleansing river suggests Christ's cleansing from sin.",
+      "otherReading": "The stream could mean the Spirit, grace or baptism."
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "So rufet der Geist und die Braut",
+        "Es heilet die Kranken und stärkt wunderbar"
+      ],
+      "why": "The Spirit calls; living water strengthens.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nur wer in dem Strome gewaschen sich hat"
+      ],
+      "why": "Only one washing leads to God; Christ is unnamed.",
+      "otherReading": "Could be read as requiring baptism."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ja machet die Unreinsten rein",
+        "Nur wer in dem Strome gewaschen sich hat"
+      ],
+      "why": "People are unclean and must be washed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Wen dürstet, der komme und trinke sich satt"
+      ],
+      "why": "Free invitation to receive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ja machet die Unreinsten rein"
+      ],
+      "why": "Cleansing transforms the most impure.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Wen dürstet, der komme und trinke sich satt",
+        "So rufet der Geist und die Braut"
+      ],
+      "why": "The Spirit calls and the thirsty may come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "So rufet der Geist und die Braut"
+      ],
+      "why": "The church appears as the Bride.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Es heilet die Kranken und stärkt wunderbar"
+      ],
+      "why": "The river heals the sick, probably spiritually.",
+      "otherReading": "Could promise physical healing and freedom from all pain."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Das Angesicht Gottes einst schaut"
+      ],
+      "why": "The washed will one day see God's face.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Who or what the river is",
+      "why": "Cleansing is promised without naming Christ or His blood."
+    }
+  ],
+  "unlisted": []
+}

@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "661f7ccf2a77c2a00133f9d993354d1e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is praised for strengthening the faithful saints who now rest and will rise in glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thou wast their Rock, their Fortress and their Might"
+      ],
+      "why": "The Lord is strong and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "thy name, O Jesus, be forever blessed",
+        "Thou, Lord, their Captain"
+      ],
+      "why": "Jesus is worshipped as Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The King of glory passes on His way"
+      ],
+      "why": "Christ appears as the King of glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "there breaks a yet more glorious day; The saints triumphant rise in bright array"
+      ],
+      "why": "A coming day when the saints rise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "who thee by faith before the world confessed"
+      ],
+      "why": "Saints are marked by faith in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "For all the saints who from their labors rest",
+        "the Apostles' glorious company"
+      ],
+      "why": "Gives thanks for the company of saints.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Who bearing forth the Cross o'er land and sea",
+        "thee by faith before the world confessed"
+      ],
+      "why": "Apostles carried the cross to the world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Thou, in the darkness drear, their one true Light",
+        "their Captain in the well fought fight"
+      ],
+      "why": "Christ sustained saints through darkness and struggle.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Sweet is the calm of paradise the blessed",
+        "The saints triumphant rise in bright array"
+      ],
+      "why": "Saints enjoy paradise and future glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sweet is the calm of paradise the blessed",
+        "Soon, soon to faithful warriors comes their rest"
+      ],
+      "why": "Blessed calm precedes the more glorious day of rising.",
+      "otherReading": "Rest could be read as unconscious sleep."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

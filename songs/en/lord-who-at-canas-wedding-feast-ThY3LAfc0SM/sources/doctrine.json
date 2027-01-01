@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "textHash": "e01656cec5d6fa10ad24939dd016a3d9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ, guest at Cana, is asked to bless a couple's holy marriage, an image of His love for the Church.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lord, who at Cana's wedding feast Didst as a Guest appear",
+        "On those who at Thine altar kneel, O Lord, Thy blessing pour"
+      ],
+      "why": "The human guest at Cana is Lord receiving prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "That each may wake the other's zeal To love Thee more and more",
+        "In purity and love"
+      ],
+      "why": "Couple should grow in love and purity by God's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Which, blest by Thee, whate'er betide, No evil shall destroy",
+        "Through careworn days each care divides"
+      ],
+      "why": "God's blessing sustains marriage through cares.",
+      "otherReading": "Could sound like a guaranteed unbroken marriage."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Proclaiming it a type of love Between the Church and Thee"
+      ],
+      "why": "The Church is joined to Christ in love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "marriage/man-woman",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The bond that none may dare to break, That bindeth man and wife"
+      ],
+      "why": "Marriage is described as joining man and wife.",
+      "otherReading": "Describes marriage without excluding other views."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And, this world leaving, to receive A crown of life above"
+      ],
+      "why": "Believers receive life in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And, this world leaving, to receive A crown of life above"
+      ],
+      "why": "Life above seems to follow leaving this world.",
+      "otherReading": "General hope of heaven, timing unstated."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "The bond that none may dare to break",
+      "note": "Marriage is indissoluble, or must not be broken."
+    },
+    {
+      "quote": "Proclaiming it a type of love Between the Church and Thee",
+      "note": "Marriage is a holy type of Christ and the Church."
+    }
+  ]
+}

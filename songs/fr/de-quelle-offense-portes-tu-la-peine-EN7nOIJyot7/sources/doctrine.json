@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "textHash": "8d0a7957495f02e7bdbaaddd66754342",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ, the only righteous one, offers Himself as a sacrifice to redeem us.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christ, le seul juste, rachetant nos crimes",
+        "S’offre en victime",
+        "Oh! sacrifice qui nous rend la vie!"
+      ],
+      "why": "Christ redeems our crimes as a sacrificial victim",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "De quelle offense portes-tu la peine",
+        "Christ, le seul juste, rachetant nos crimes"
+      ],
+      "why": "The righteous one bears the penalty of others' offence",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Christ, le seul juste, rachetant nos crimes",
+        "Il intercède jusqu’à l’agonie"
+      ],
+      "why": "Christ uniquely righteous, truly suffers and prays to Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Christ, le seul juste, rachetant nos crimes"
+      ],
+      "why": "Our crimes needed redemption",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Il intercède jusqu’à l’agonie",
+        "\"Père, pardonne!\""
+      ],
+      "why": "Christ asks the Father to forgive",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Oh! saint exemple qui nous humilie!"
+      ],
+      "why": "Christ's holy example humbles us",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Toi qui nous sauves, qui nous rends au Père",
+        "Oh! sacrifice qui nous rend la vie!"
+      ],
+      "why": "Christ restores life and returns us to the Father",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Christ est le gage de la délivrance"
+      ],
+      "why": "Christ is the pledge of deliverance",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Que son royaume vienne sur la terre!"
+      ],
+      "why": "Prays for the kingdom to come on earth",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "\"Père, pardonne!\""
+      ],
+      "why": "The Father is asked for forgiveness",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

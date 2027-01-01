@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "textHash": "bcb1bf625d5202dc584606f13b6b8cd3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A believer resolves to honor and please God in word, conduct and self-denial.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "your glory will be seen by all"
+      ],
+      "why": "Ascribes visible glory to God",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "One of many of your sons am I"
+      ],
+      "why": "Singer is one of God's sons",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "If I forsake, the lusts of my youth"
+      ],
+      "why": "Forsaking lusts and calling on God",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I will strive that it would honor you",
+        "I will lose my life to find you",
+        "I will guard my heart with your commands"
+      ],
+      "why": "Resolves to live obediently and please God",
+      "otherReading": "Striving to make God smile could sound like earning His approval"
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I will guard my heart with your commands"
+      ],
+      "why": "Treats God's commands as the guide for life",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "So I pray my life will testify",
+        "So I will let my light shine before men"
+      ],
+      "why": "Life is to witness before others",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I will turn the other cheek",
+        "I will walk the extra mile"
+      ],
+      "why": "Adopts Jesus' commands on treating others",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "I have nothing, you are all I am",
+      "note": "Total dependence on God; loosely worded about identity"
+    }
+  ]
+}

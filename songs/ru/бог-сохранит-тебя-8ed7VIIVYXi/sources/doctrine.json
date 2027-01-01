@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "4c1e42893497f1651e99f4f2c11dafbc",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God will keep His people through fear, sorrow, storms and death, and bring them to their goal.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Бог сохранит тебя, Рукой Своей среди",
+        "Под сень Его всегда стремись"
+      ],
+      "why": "God is a faithful, powerful protector.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "К желанной цели доведет"
+      ],
+      "why": "Gives confidence that God will bring one through.",
+      "otherReading": "Could be a promise that believers are certainly kept to the end."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Постигнет ли невзгоды час—Бог сохранит тебя",
+        "Долиной смерти путь пойдет—Бог сохранит тебя"
+      ],
+      "why": "God preserves people in the midst of troubles.",
+      "otherReading": "Could suggest no harm will ever come."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "К желанной цели доведет"
+      ],
+      "why": "After death's valley God leads to the desired goal.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

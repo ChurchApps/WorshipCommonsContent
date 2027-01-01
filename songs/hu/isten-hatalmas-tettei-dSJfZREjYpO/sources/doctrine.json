@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "41c371cbbb449c646cbac47695101045",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God hears sailors in the storm, stills it and brings them home, so people should trust him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A bősz vihart elnémítja",
+        "Kegyelme az, mi megsegít"
+      ],
+      "why": "God rules the storm and helps in grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Kezének csodás műveit"
+      ],
+      "why": "The sea shows the wondrous works of God's hand.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Kegyelme az, mi megsegít",
+        "Megkapja jutalmát a hit"
+      ],
+      "why": "Grace helps and faith receives; about rescue at sea.",
+      "otherReading": "Faith could sound like something earning a reward."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A hangos jajt Isten hallja",
+        "Az Úrban bátran bízzatok!"
+      ],
+      "why": "God hears cries in danger and helps.",
+      "otherReading": "Could suggest faith always brings rescue."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

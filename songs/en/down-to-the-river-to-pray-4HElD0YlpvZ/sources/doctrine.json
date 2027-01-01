@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "e79384ba67142cbbfe4f45fa681c04b4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Singers go to the river to pray, asking the Lord to show them the good old way.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "good Lord, show me the way"
+      ],
+      "why": "The Lord is good and able to guide.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "studying about that good old way",
+        "good Lord, show me the way"
+      ],
+      "why": "Seeks God's help to walk the right way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/commanded",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "down to the river to pray"
+      ],
+      "why": "Going down to the river leans toward baptism, which is not named.",
+      "otherReading": "The river may be only a place of prayer."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "and who shall wear the starry crown"
+      ],
+      "why": "The starry crown suggests heavenly reward.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

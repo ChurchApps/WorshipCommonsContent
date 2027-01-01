@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "d4b775ab8621592b8bb570afbdcc60c5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels, shepherds, sages and worshippers are called to adore the newborn King, God dwelling with humanity.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dios en Cristo ya habitando",
+        "Cristo ya nació, la historia",
+        "Al recién nacido Rey"
+      ],
+      "why": "God dwells among people in the newborn Christ.",
+      "otherReading": "\"God in Christ\" could mean mere indwelling rather than incarnation."
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Al recién nacido Rey"
+      ],
+      "why": "The newborn is worshipped as King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pronto a todos proclamad"
+      ],
+      "why": "News of Christ's birth is for everyone.",
+      "otherReading": "Addressed to the angels, not directly to Christians."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "textHash": "548690191e79744a248fa5480b55517a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is a sure defence, and Christ wins the battle against the devil that we could not win ourselves.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A mighty fortress is our God, a bulwark never failing"
+      ],
+      "why": "God is mighty and unfailing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lord Sabaoth, His name, from age to age the same",
+        "Were not the right Man on our side"
+      ],
+      "why": "Christ Jesus is the Man and Lord Sabaoth.",
+      "otherReading": "\"Of God's own choosing\" could be misread as a merely chosen man."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And He must win the battle"
+      ],
+      "why": "Christ defeats the devil, though the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "His kingdom is forever"
+      ],
+      "why": "God's reign in Christ is everlasting.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The Spirit and the gifts are ours through Him who with us sideth"
+      ],
+      "why": "The Spirit is given to believers through Christ.",
+      "otherReading": "\"The gifts\" could be taken as charismatic gifts for today."
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Were not the right Man on our side",
+        "Christ Jesus, it is He"
+      ],
+      "why": "Without Christ the struggle would be lost.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Did we in our own strength confide"
+      ],
+      "why": "People cannot win by themselves.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Did we in our own strength confide, our striving would be losing"
+      ],
+      "why": "Human striving fails; Christ's help is needed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Did we in our own strength confide, our striving would be losing"
+      ],
+      "why": "Human effort achieves nothing by itself.",
+      "otherReading": "May only deny unaided strength, leaving room for a response."
+    },
+    {
+      "claim": "who-acts/unaided",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Did we in our own strength confide, our striving would be losing"
+      ],
+      "why": "Rejects reliance on human strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For still our ancient foe doth seek to work us woe",
+        "The Prince of Darkness grim, we tremble not for him",
+        "One little word shall fell him"
+      ],
+      "why": "The devil is real but doomed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "our helper he amid the flood of mortal ills prevailing",
+        "The body they may kill"
+      ],
+      "why": "Believers suffer losses and God helps them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That word above all earthly pow'rs",
+        "God's truth abideth still"
+      ],
+      "why": "God's word stands above earthly powers.",
+      "otherReading": "The word may mean Christ or the gospel, not Scripture."
+    },
+    {
+      "claim": "authority/scripture-final",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "That word above all earthly pow'rs"
+      ],
+      "why": "God's word outranks every earthly power.",
+      "otherReading": "May mean political powers, not church tradition."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "this mortal life also",
+        "His kingdom is forever"
+      ],
+      "why": "Mortal life may go; God's kingdom lasts.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

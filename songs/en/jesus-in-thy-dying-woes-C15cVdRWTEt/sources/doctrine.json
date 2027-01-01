@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "f781360664ff1c52d96f66b95205bb44",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Asks the dying Jesus to pardon sinners and make them forgiving like Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Craving pardon for Thy foes",
+        "Hear us, holy Jesus"
+      ],
+      "why": "Jesus is holy and merciful to enemies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Hear us, holy Jesus",
+        "Even while Thy lifeblood flows"
+      ],
+      "why": "Jesus truly bleeds and hears prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Savior, for our pardon sue, When our sins Thy pangs renew"
+      ],
+      "why": "The dying Savior seeks our pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Savior, for our pardon sue"
+      ],
+      "why": "Asks Christ to intercede for us.",
+      "otherReading": "May refer only to His prayer on the cross."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When our sins Thy pangs renew",
+        "O may we, who mercy need"
+      ],
+      "why": "We sin and need mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Savior, for our pardon sue, When our sins Thy pangs renew"
+      ],
+      "why": "Admits sins and seeks pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Be like Thee in heart and deed"
+      ],
+      "why": "Prays to become like Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "When with wrong our spirits bleed: Hear us, holy Jesus"
+      ],
+      "why": "Seeks Christ's help when wronged.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Be like Thee in heart and deed, When with wrong our spirits bleed"
+      ],
+      "why": "Forgive wrongdoers as Jesus did.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "When our sins Thy pangs renew",
+      "note": "Present sins renew Christ's suffering; probably poetic."
+    }
+  ]
+}

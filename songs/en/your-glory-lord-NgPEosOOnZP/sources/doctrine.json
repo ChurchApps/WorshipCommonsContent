@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "textHash": "1f66dc0f79c3f0b7995205d895d99603",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's glory shines in creation, in Christ's saving death, and in the coming new creation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Your glory, Lord, is shining bright",
+        "The love of God now overflows"
+      ],
+      "why": "God is glorious and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Through all that you have made",
+        "You breathed a word, made rivers burst"
+      ],
+      "why": "God made all things by His word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Your glory shines as we behold",
+        "The face of Jesus Christ"
+      ],
+      "why": "God's glory is seen in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "His death has paid the price for sin"
+      ],
+      "why": "States His death paid for sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Our darkened hearts with light",
+        "paid the price for sin"
+      ],
+      "why": "Dark hearts needed light and payment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Our darkened hearts with light"
+      ],
+      "why": "Hearts are described as darkened.",
+      "otherReading": "Darkness may come from personal sin."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And given us new birth",
+        "His death has paid the price for sin"
+      ],
+      "why": "Salvation is given, not achieved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And given us new birth"
+      ],
+      "why": "States believers are given new birth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "We’ll see the glory of our God",
+        "When earth has been reborn"
+      ],
+      "why": "Awaits God's final renewal; return not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Your bride will feast around that tree"
+      ],
+      "why": "The church is the Lord's bride.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We’ll see the glory of our God",
+        "When earth has been reborn"
+      ],
+      "why": "People will see God in the new creation.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "You are making all things new",
+      "note": "God renews all creation, not only individuals."
+    }
+  ]
+}

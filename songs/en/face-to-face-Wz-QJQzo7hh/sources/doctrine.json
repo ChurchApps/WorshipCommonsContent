@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "05dd893405ec88216fe51b42f06c827f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer looks forward to seeing Christ, who died for them, face to face in glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jesus Christ who died for me?",
+        "Face to face with Christ, my Savior"
+      ],
+      "why": "The Savior died for the singer; sin unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "face to face in all his glory",
+        "far beyond the starry sky"
+      ],
+      "why": "Christ is now in heavenly glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Face to face I shall behold him",
+        "I shall see him by and by!"
+      ],
+      "why": "Certain of seeing Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Face to face I shall behold him, far beyond the starry sky"
+      ],
+      "why": "Expects to be with Christ in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

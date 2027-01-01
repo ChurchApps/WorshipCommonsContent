@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "textHash": "3cfb9d5800492e3b9cdaf8747ebb9d0c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The crucified Christ will return in glory as God to judge all and bring His people into the new creation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ev'ry eye shall now behold Him Robed in dreadful majesty"
+      ],
+      "why": "God is majestic and judges",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God appears on earth to reign",
+        "Pierced and nailed Him to the tree"
+      ],
+      "why": "The crucified one is called God",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "once for favored sinners slain"
+      ],
+      "why": "Christ was slain for sinners",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lo! he comes with clouds descending",
+        "swell the triumph of his train"
+      ],
+      "why": "Comes from heaven as triumphant King",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lo! he comes with clouds descending",
+        "Hear the trump proclaim the day: Come to judgment"
+      ],
+      "why": "Christ returns visibly to judge",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "once for favored sinners slain"
+      ],
+      "why": "Those saved are sinners",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-elect",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "once for favored sinners slain"
+      ],
+      "why": "Slain for a favored group",
+      "otherReading": "Favored may simply mean graciously loved sinners"
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Answer Thine own bride and Spirit"
+      ],
+      "why": "Church is Christ's own bride",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All His saints, by man rejected, Now shall meet Him in the air"
+      ],
+      "why": "Saints suffer rejection before being vindicated",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The new Heav'n and earth inherit, Take Thy pining exiles home"
+      ],
+      "why": "Saints inherit the new creation",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All who hate Him must, confounded, Hear the trump proclaim the day"
+      ],
+      "why": "Christ's haters face final judgment",
+      "otherReading": "Judgment is stated but not its duration"
+    },
+    {
+      "claim": "end-times/thousand-years",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "God appears on earth to reign"
+      ],
+      "why": "Christ returns to reign on earth",
+      "otherReading": "No thousand years mentioned; may mean His eternal reign"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

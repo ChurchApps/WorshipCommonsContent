@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "textHash": "74494d4719cabb0522b3f36da160b693",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Thanks Jesus for suffering in our place, reconciling God with the world, and asks help to bear our cross.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Doch deine herzenslieb Erweiset unserm Herzen",
+        "Uns seine Gnade bracht"
+      ],
+      "why": "Christ's love and God's grace are shown in the passion",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Für deinen bittern Tod",
+        "O unbeflecktes Lamm!",
+        "Herr Jesu! dir sei dank"
+      ],
+      "why": "The spotless Lord truly suffers and dies",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ach! unsre Sünde bringt Dich an das Kreuz hinan!",
+        "Dein Blut das Lösegeld"
+      ],
+      "why": "His blood is the ransom for sinners",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vom Vater so geschlagen",
+        "Was du an unsrer statt",
+        "Zufrieden ihn gestellt"
+      ],
+      "why": "Struck by the Father in our place, satisfying Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dein Kampf ist unser Sieg, Dein Tod ist unser Leben",
+        "Die Freiheit uns gegeben"
+      ],
+      "why": "His struggle and death win victory, life and freedom",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ach! das hat unsre Sünd Und Missetat verschuldet",
+        "Der armen Sonder Teil"
+      ],
+      "why": "Our sin and misdeeds caused His suffering",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Uns seine Gnade bracht",
+        "Die Freiheit uns gegeben"
+      ],
+      "why": "Grace and freedom are given through Christ's death",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hat nun versöhnet Gott Den Vater mit der Welt"
+      ],
+      "why": "The Father is reconciled with the world",
+      "otherReading": "World may be general, not meaning every individual"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hilf! daß wir kreuzigen Durch dein Kreuz, Fleisch und Welt",
+        "Bind uns, wie dir’s gefällt"
+      ],
+      "why": "Asks help to crucify flesh and world",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und unter unsrer Last Des Kreuzes nicht verzagen",
+        "Hilf tragen mit Geduld"
+      ],
+      "why": "Believers bear crosses with Christ's help",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dein Leiden, Kreuz und Angst Ja nicht verloren sein"
+      ],
+      "why": "Prays that Christ's suffering not be lost on us",
+      "otherReading": "A humble plea, not teaching that believers can be lost"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Durch deinen Todeskampf Laß uns im Tode siegen",
+        "Den Trost im Tode gründen"
+      ],
+      "why": "Hopes for victory and comfort in death",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

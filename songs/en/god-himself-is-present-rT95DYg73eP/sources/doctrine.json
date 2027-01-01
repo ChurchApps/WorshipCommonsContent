@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "textHash": "dd22797f5f3df8c5980b1451df4a2126",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is present among His worshipping church, which adores Christ with heaven and trusts only His merit.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "\"Holy, holy, holy\", hear the hymn ascending",
+        "And with awe appear"
+      ],
+      "why": "God is holy and worthy of awe.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Him our God and Savior",
+        "Hear, O Christ, the praises"
+      ],
+      "why": "Christ receives the worship given to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "See the crowds the throne surrounding",
+        "Rule Thy Church terrestrial, As the hosts celestial"
+      ],
+      "why": "Christ is asked to rule church and heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Trusting only in Thy merit"
+      ],
+      "why": "Trust rests in Christ's merit only.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Trusting only in Thy merit"
+      ],
+      "why": "Relies by faith on Christ's merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Trusting only in Thy merit"
+      ],
+      "why": "Only Christ's merit is trusted.",
+      "otherReading": "Excludes earning, without excluding any role for works."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Purify my spirit",
+        "Let Thy will"
+      ],
+      "why": "Asks to be purified and governed by God's will.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That Thy Church now raises",
+        "Rule Thy Church terrestrial"
+      ],
+      "why": "The church belongs to Christ and is ruled by Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Angels, saints, their voices blending"
+      ],
+      "why": "Saints share heaven's worship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Angels, saints, their voices blending"
+      ],
+      "why": "Saints seem to be worshipping before the throne now.",
+      "otherReading": "Saints may mean believers on earth."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

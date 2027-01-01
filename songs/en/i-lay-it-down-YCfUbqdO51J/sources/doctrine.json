@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "textHash": "cf6f2b3a0793cca07ad5c33630211924",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus in Gethsemane dreads the cross yet willingly yields His life to bear sin and judgment for all.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Since before the world began",
+        "My death was in our master plan"
+      ],
+      "why": "Father and Son are distinct and share an eternal plan.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There is nothing that You cannot do",
+        "Though the wrath and judgement I must bear"
+      ],
+      "why": "The Father is almighty and judges sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And spare the suff'ring of Your Son",
+        "Since before the world began",
+        "For this moment I was born"
+      ],
+      "why": "The pre-existent Son was born and suffers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/not-human",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "With a sorrow unto death, to You I cry",
+        "Though I dread the torture, death and grave"
+      ],
+      "why": "Jesus truly dreads and suffers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "As the Lamb I come to give my life for all",
+        "Must I bear all the sin and shame"
+      ],
+      "why": "The Lamb bears sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Though the wrath and judgement I must bear",
+        "As the wages of sin are borne"
+      ],
+      "why": "Jesus bears wrath and sin's wages.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Before I wear the crown"
+      ],
+      "why": "The cross precedes His crown.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "As the Lamb I come to give my life for all"
+      ],
+      "why": "Says His life is given for all.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Must You soon turn Your face away from me",
+      "note": "The Father turns away from the Son at the cross."
+    }
+  ]
+}

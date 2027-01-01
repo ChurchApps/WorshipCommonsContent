@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "84a1120103e6a59c73b6f994b93078ab",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In prayer God lifts up, comforts and protects people who are burdened or in trouble.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In prayer Your mercy covers me",
+        "I feel Your arms in sweet embrace"
+      ],
+      "why": "God is merciful and tender.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And sense Your presence in this place"
+      ],
+      "why": "God's felt presence, though the Spirit is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "When evil rages all around",
+        "In prayer no foe has victory"
+      ],
+      "why": "Evil and foes oppose but do not win in prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When life is hard, and burdens rise",
+        "When troubles come and cares abound"
+      ],
+      "why": "God lifts believers up in hardship.",
+      "otherReading": "Tears and burdens fleeing could sound like a promise of relief."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

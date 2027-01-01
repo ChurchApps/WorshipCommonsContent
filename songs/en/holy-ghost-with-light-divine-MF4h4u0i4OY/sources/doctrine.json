@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "textHash": "68d30298b8027064931c88004d403ad4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The divine Holy Spirit is asked to enlighten, cleanse, comfort and rule the heart.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Holy Spirit, all divine",
+        "Let me see my Savior's face"
+      ],
+      "why": "The Spirit is fully divine alongside the Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In Thy mercy pity me",
+        "with pow'r divine"
+      ],
+      "why": "The Spirit is merciful and powerful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy Spirit, all divine, Dwell within this heart of mine",
+        "Shine upon this heart of mine",
+        "Cheer this saddened heart of mine"
+      ],
+      "why": "The Spirit indwells, guides and comforts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cleanse this guilty heart of mine",
+        "From sin's bondage set me free"
+      ],
+      "why": "The singer is guilty and bound by sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "From sin's bondage set me free"
+      ],
+      "why": "Bondage hints at a corrupted nature.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Cleanse this guilty heart of mine; In Thy mercy pity me"
+      ],
+      "why": "Guilt is admitted and mercy sought.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Cast down every idol-throne, Reign supreme, and reign alone"
+      ],
+      "why": "Asks for an undivided, changed heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Cheer this saddened heart of mine; Yield a sacred, settled peace"
+      ],
+      "why": "The Spirit gives peace in sadness.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "scorer": "singability 2",
+  "melodySha256": "626a57495227119e2b23235549419c2d2455eb550d1d88850689b0e11360ba68",
+  "score": 51.1,
+  "label": "moderate",
+  "hardestPart": "rhythm surprise",
+  "percentiles": {
+    "range": 39,
+    "movement": 15,
+    "melodySurprise": 35,
+    "rhythmSurprise": 100
+  },
+  "lowest": "C4",
+  "highest": "C5",
+  "rangeSemitones": 12,
+  "key": "C",
+  "suggestedKey": "C",
+  "reliability": "low",
+  "reliabilityNote": "modern style; the scorer had no modern songs to compare with"
+}

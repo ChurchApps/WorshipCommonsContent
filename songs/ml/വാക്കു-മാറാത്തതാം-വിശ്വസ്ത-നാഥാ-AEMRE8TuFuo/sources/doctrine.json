@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "e87ca96fd8c356817fbb270bde713b34",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises God's unchanging faithfulness, seen in creation, forgiveness and daily guidance.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വാക്കു മാറാത്തതാം വിശ്വസ്ത നാഥാ",
+        "രാവിലെ തോറും നിന്‍ സ്നേഹം തീരാ"
+      ],
+      "why": "God is faithful, unchanging and endlessly loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സൂര്യ ചന്ദ്രാതിയും താരകളും",
+        "ഒത്തു ചേര്‍ന്നാര്‍ത്തിടും സൃഷ്ടിയോടൊപ്പം"
+      ],
+      "why": "Sun, moon and stars are creation praising the incomparable God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപം ക്ഷമിച്ചെനിക്കാനന്ദമേകി"
+      ],
+      "why": "The singer had sins that needed forgiving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപം ക്ഷമിച്ചെനിക്കാനന്ദമേകി"
+      ],
+      "why": "God forgives sin, though turning is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപം ക്ഷമിച്ചെനിക്കാനന്ദമേകി",
+        "നീ എനിക്കെന്നെന്നും ആലംബമേ"
+      ],
+      "why": "The singer is confident of pardon and lasting support.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "നീ എനിക്കെന്നെന്നും ആലംബമേ",
+        "ഭക്തി പ്രത്യാശയും അന്നന്നു നല്‍കി"
+      ],
+      "why": "God is constant support and gives hope daily.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

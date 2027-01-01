@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "textHash": "b8b4e53027526c657d60d4f3d50c98c2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Marvels that Christ loved a sinner, bore that sinner's guilt on the cross and saved them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "El de Cristo para mí",
+        "Mis culpas su amor lievó"
+      ],
+      "why": "Celebrates Christ's great saving love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "No se haga mi voluntad",
+        "Por siempre le alabaré"
+      ],
+      "why": "Shows Christ's human submission and endless worship of Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pues él se entregó por mí",
+        "Mis culpas su amor lievó",
+        "Mas mi alma él rescató"
+      ],
+      "why": "Christ's death bears guilt and ransoms the soul.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Por mí se hizo pecado",
+        "Murío en la cruz olvidado"
+      ],
+      "why": "Christ made sin and forsaken in the sinner's place.",
+      "otherReading": "Could mean bearing sin without specifying punishment."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tan malo como yo fui",
+        "Causado fue por mí mal"
+      ],
+      "why": "Singer confesses wickedness needing rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Que Cristo me haya salvado",
+        "Pues por él salvado fui"
+      ],
+      "why": "Salvation is Christ's undeserved work.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pues por él salvado fui",
+        "Su gloria contemplaré"
+      ],
+      "why": "Speaks confidently of being saved and seeing glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cuando al final con los santos",
+        "Por siempre le alabaré"
+      ],
+      "why": "Expects to praise Christ for ever with the saints.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

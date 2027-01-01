@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "8ae0eedba65013815cc516a66eaf2736",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A guilty sinner confesses, looks to the cross, and finds God a merciful hiding place and guide.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "There is nothing hidden from Your eyes",
+        "For Your hand was heavy on my soul",
+        "Lord have mercy on my soul"
+      ],
+      "why": "God knows all, weighs on sin and shows mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Where the Son of God was slain"
+      ],
+      "why": "The Son of God truly died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pierced for all my sins, yes all my sins",
+        "Such a price divine"
+      ],
+      "why": "Christ was pierced for sins and paid a price.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For You know my sin and shame"
+      ],
+      "why": "The singer admits sin and the need for pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My lips shall sing of Your salvation",
+        "Surround me with Your grace"
+      ],
+      "why": "Salvation and grace belong to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Come and pardon this weary soul",
+        "Now on bended knee I cry to You"
+      ],
+      "why": "Confesses sin and asks God for pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "You are my hiding place, O God",
+        "My anchor, my hope, my delight"
+      ],
+      "why": "Rests confidently in God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Teach me Your wisdom",
+        "Stir my heart to delight in You"
+      ],
+      "why": "Asks God for wisdom and a changed heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "My shelter from all trouble"
+      ],
+      "why": "God shelters in trouble.",
+      "otherReading": "Could be read as being spared all trouble."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "f102aca185748d71e7c817578ce73abe",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God made, numbers and names every creature, and knows and loves each child.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Kennt auch dich und hat dich lieb",
+        "Gott, der Herr, hat sie gezählet"
+      ],
+      "why": "God knows all and loves each child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gott, der Herr, rief sie mit Namen, Dass sie all ins Leben kamen"
+      ],
+      "why": "God called the creatures into life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/image",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Gott im Himmel hat an allen Seine Lust, sein Wohlgefallen"
+      ],
+      "why": "Every child delights God; His image is not mentioned.",
+      "otherReading": "Could suggest people please God without needing forgiveness."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

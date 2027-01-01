@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "textHash": "d0c14c1126c315833e0e4884a1eb35df",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the gracious rock saves, cleanses and protects a sinner who could not keep the law.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Благодатная скала Мне спасение дает",
+        "Я сокрыт в скале любви"
+      ],
+      "why": "God is gracious and loving",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Я пришел к Тебе, мой Бог!",
+        "Ты омыл меня в крови"
+      ],
+      "why": "The one whose blood cleanses is called God",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ты омыл меня в крови"
+      ],
+      "why": "Washed in His blood",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Из скалы Христа струей Льется ток воды живой"
+      ],
+      "why": "Living water from Christ may picture the Spirit",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "И я мог найти покой Лишь в скале Христа святой"
+      ],
+      "why": "Rest found only in Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Я не мог соблюсть закон И был к смерти осужден",
+        "Грех преследовал меня"
+      ],
+      "why": "Singer was a condemned lawbreaker",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Я не мог соблюсть закон"
+      ],
+      "why": "Inability to keep the law",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Благодатная скала Мне спасение дает",
+        "Я не мог соблюсть закон",
+        "Я был наг, и Ты одел"
+      ],
+      "why": "Salvation is given, not achieved by law",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Я был беден, Ты в удел Дал мне дивный Твой чертог"
+      ],
+      "why": "Given an inheritance in God's house",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Я пришел к Тебе, мой Бог!",
+        "Ты омыл меня в крови"
+      ],
+      "why": "Sinner comes to God and is cleansed",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ввек со мной скала—Иисус!",
+        "Никого я не страшусь"
+      ],
+      "why": "Confident Jesus is with him for ever",
+      "otherReading": "Could mean salvation can never be lost"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Среди горя и невзгод Он мне силу подает"
+      ],
+      "why": "God strengthens amid grief",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Дал мне дивный Твой чертог"
+      ],
+      "why": "Given a place in God's mansion",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

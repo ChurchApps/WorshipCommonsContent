@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "8285b3b7c036eb018a1e5ca3ea7deb53",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for the Holy Spirit to enter, purify and fill the soul with humble love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come down, O love divine",
+        "O Comforter, draw near"
+      ],
+      "why": "The Spirit is prayed to as personal and divine.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Comforter, draw near, within my heart appear",
+        "Wherein the Holy Spirit makes His dwelling"
+      ],
+      "why": "The Spirit comforts, illumines and dwells within.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And o'er its own shortcomings weeps with loathing"
+      ],
+      "why": "The soul admits failings needing God's work.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And o'er its own shortcomings weeps with loathing"
+      ],
+      "why": "Grief over one's own sins, though forgiveness is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "O let it freely burn, til earthly passions",
+        "And lowliness become mine inner clothing",
+        "Let holy charity mine outward vesture"
+      ],
+      "why": "Seeks purified desires, love and humility by the Spirit.",
+      "otherReading": "Passions burnt to ashes could suggest complete freedom from sin now."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Let holy charity mine outward vesture"
+      ],
+      "why": "Outward charity suggests love shown to others.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

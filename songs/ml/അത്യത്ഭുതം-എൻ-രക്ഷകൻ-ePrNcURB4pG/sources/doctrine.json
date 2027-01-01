@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "textHash": "3c9114d198d436da9fd9cdfb118ea261",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ died on the cross for sinners, bearing God's wrath, so the singer gives himself wholly to Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ദൈവ-ത്തിൻ കോപ ചൂടിനാൽ",
+        "തൻ കൃ-പയുടെ ആഴമോ"
+      ],
+      "why": "Speaks of God's wrath and the depth of grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "തൻ സൃഷ്ടിതാവിൻ നോവിനാൽ"
+      ],
+      "why": "The sun darkens at the suffering of its Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "തൻ സൃഷ്ടിതാവിൻ നോവിനാൽ",
+        "അറു-ക്കപ്പെട്ട നിൻ മേനി"
+      ],
+      "why": "The crucified Christ, with a slain body, is the sun's Creator.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "എന്നേ പോലുള്ളോർ പാ-പിക്കായ്",
+        "മർത്യ-നിൻ പാപം മൂലമായ്",
+        "എൻ പാപം മൂല-മല്ലയോ"
+      ],
+      "why": "Christ died because of and for sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ദൈവ-ത്തിൻ കോപ ചൂടിനാൽ"
+      ],
+      "why": "In the heat of God's wrath His soul grieved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "എന്നേ പോലുള്ളോർ പാ-പിക്കായ്",
+        "മർത്യ-നിൻ പാപം മൂലമായ്"
+      ],
+      "why": "Singer is a sinner; mortal man's sin required the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "വിശ്വാസ-ത്താൽ കിട്ടി കാഴ്ചയു-മപ്പോൾ",
+        "തൻ കൃ-പയുടെ ആഴമോ",
+        "കണ്ണീ-രാൽ തീർത്തിടാ"
+      ],
+      "why": "Sight came by faith; tears cannot repay the debt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ-ന്ത-തം ഞാൻ ഭാഗ്യവാൻ തന്നെ",
+        "എൻ മനോ-ഭാരവും നീങ്ങിപ്പോയ്"
+      ],
+      "why": "Burden is gone and the singer is always blessed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നിന്റേതായ് തീർക്ക രക്ഷകാ",
+        "തന്നീ-ടുന്നെന്നെ പൂർ-ണ്ണമായ്"
+      ],
+      "why": "Gives self fully and asks to be made faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർഗ്ഗേ നിന്നെ വണങ്ങുമ്പോൾ"
+      ],
+      "why": "Looks to worshipping Christ in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "textHash": "f5b83f521cb57c3cfa1eeaba73b8784d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The cross of Jesus is the sinner's shelter, where love meets justice and opens the way to heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O vend ku dashuria",
+        "Me të drejtën u takua"
+      ],
+      "why": "Love and justice meet at the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Me sy të zemrës at’ njeri",
+        "Që aq për mua pësoi"
+      ],
+      "why": "Jesus is a man who really suffered; divinity only suggested.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Që aq për mua pësoi",
+        "Dashurinë e tij t’shpërblyeshme",
+        "Për mua, një mëkatar"
+      ],
+      "why": "He suffered for the sinner with redeeming love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "O vend ku dashuria",
+        "Me të drejtën u takua"
+      ],
+      "why": "Love meeting justice may suggest justice satisfied there.",
+      "otherReading": "Says only that love and justice meet, not that punishment was borne."
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "E nga varri i përjetëshëm",
+        "Të na shpëtojë kërkon"
+      ],
+      "why": "The cross rescues from the eternal grave.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "S’më duhet asnjë tjetër dritë",
+        "Një shkallë që çon në qiell"
+      ],
+      "why": "The cross leads to heaven; no other light is needed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Për mua, një mëkatar",
+        "Mëkati im për mua ësht’ turp"
+      ],
+      "why": "The singer confesses being a sinner needing redeeming love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E pranoj unë, duke qarë",
+        "Dashurinë e tij t’shpërblyeshme",
+        "Në kryq ësht’ lavdi im"
+      ],
+      "why": "Redeeming love is accepted; glory is only in the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E pranoj unë, duke qarë",
+        "Mëkati im për mua ësht’ turp"
+      ],
+      "why": "The singer weeps and owns sin as shame.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Që mbron nga çdo mjerim",
+        "Shpeshherë e provuar"
+      ],
+      "why": "The cross is a tested, protecting shelter.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Shkëlqimin e k’saj bote unë",
+        "S’e mbaj më si fitim"
+      ],
+      "why": "The singer no longer counts worldly splendour as gain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Porsi strehim në shkretëtirë",
+        "Në pisk të vapës Zoti im"
+      ],
+      "why": "The Lord shelters the singer in life's desert heat.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Një shkallë që çon në qiell"
+      ],
+      "why": "The cross is a ladder leading to heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Një humnerë me terr të plotë",
+        "E nga varri i përjetëshëm"
+      ],
+      "why": "A dark abyss and eternal grave threaten the lost.",
+      "otherReading": "The eternal grave could simply mean death."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

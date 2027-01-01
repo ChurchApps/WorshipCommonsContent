@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "textHash": "6600790fc3ab9eb39c0d264ae1fecf88",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's mercy is far wider than we imagine, so sinners should come to the Savior.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "There's a wideness in God's mercy, Like the wideness of the sea",
+        "There's a kindness in His justice",
+        "the heart of the Eternal Is most wonderfully kind"
+      ],
+      "why": "God is merciful, just and kind.",
+      "otherReading": "Stress on kindness could be heard as God overlooking sin."
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "It is God: His love looks mighty",
+        "There is healing in His blood"
+      ],
+      "why": "The Savior is called God and shed blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "There is plentiful redemption In Christ's blood that has been shed",
+        "There is healing in His blood"
+      ],
+      "why": "Redemption comes through Christ's blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "why will ye scatter Like a crowd of frightened sheep",
+        "There is welcome for the sinner"
+      ],
+      "why": "People wander and sinners need welcome.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Larger mercy through the fall"
+      ],
+      "why": "Mentions the fall without explaining its effect.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "There is welcome for the sinner, Grace poured out as in a flood"
+      ],
+      "why": "Grace is freely poured out on sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "'Tis our Father: and His fondness",
+        "joy for all the members In the sorrows of the Head"
+      ],
+      "why": "God is Father; believers are joined to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Foolish hearts! why will ye wander",
+        "would have us Come and gather round His feet"
+      ],
+      "why": "Wanderers are called back to a merciful Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "why will ye wander From a love so true and deep",
+        "the Savior who would have us Come"
+      ],
+      "why": "Christ's love invites while people can wander.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "There is grace enough for thousands Of new worlds as great as this"
+      ],
+      "why": "Grace is enough for far more than everyone.",
+      "otherReading": "Sufficiency of grace need not say for whom Christ died."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There is joy for all the members In the sorrows of the Head"
+      ],
+      "why": "Believers are members of Christ the Head.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "There is no place where earth's sorrows Are more felt than up in Heav'n"
+      ],
+      "why": "God feels the sorrows people suffer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In that upper home of bliss"
+      ],
+      "why": "Heaven is a home with room for more.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Greater good because of evil, Larger mercy through the fall",
+      "note": "God brings greater good out of the fall."
+    }
+  ]
+}

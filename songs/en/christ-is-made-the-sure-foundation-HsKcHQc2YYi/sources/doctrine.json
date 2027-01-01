@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "textHash": "ad834494c0d4cef29fc3478583ea74e4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ is the foundation binding the Church, which praises the Triune God and hopes to reign with Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ever Three and ever One",
+        "Consubstantial, co-eternal",
+        "God the One in Three adoring"
+      ],
+      "why": "Names one God, three co-eternal and consubstantial.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "With Thy wonted lovingkindness",
+        "Dearly loved of God on high"
+      ],
+      "why": "God is loving and kind.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Laud and honor to the Son",
+        "Consubstantial, co-eternal"
+      ],
+      "why": "The Son shares one eternal divine being.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Christ is made the sure foundation",
+        "And her confidence alone"
+      ],
+      "why": "Christ alone is the Church's confidence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Christ the head and cornerstone",
+        "Binding all the Church in one"
+      ],
+      "why": "Christ heads and unites the Church.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And hereafter in Thy glory",
+        "Evermore with Thee to reign"
+      ],
+      "why": "God's servants will reign with Him for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

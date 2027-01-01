@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "f5af8607f572c49744dd193d3abc9399",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The lowly infant in the manger is the divine Lord and King, announced to shepherds as good news of salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "താഴ്മപൂണ്ടു ദൈവ ശിശു, തൻ കിടക്ക പുൽതൊട്ടിൽ!",
+        "നാഥനാം ഈ പൈതലേ"
+      ],
+      "why": "The humble manger child is called divine child and Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ക്രിസ്തു പൈതൽ രാജാവാം"
+      ],
+      "why": "Calls the Christ child King, though not speaking of ascension.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

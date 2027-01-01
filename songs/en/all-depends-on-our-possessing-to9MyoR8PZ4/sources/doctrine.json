@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "textHash": "6aead2ebfda4b56416ab7b5471ae54aa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Trust in God's grace, wisdom and care is better than earthly wealth in both joy and sorrow.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God's abundant grace and blessing",
+        "To His loving-kindness tender",
+        "I shall doubt His wisdom never"
+      ],
+      "why": "God is gracious, kind, wise and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All depends on our possessing God's abundant grace and blessing",
+        "For in Him alone I build"
+      ],
+      "why": "Everything rests on grace and trust, though salvation is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Is and ever shall be mine",
+        "Will remain my Help divine"
+      ],
+      "why": "Singer is confident God is theirs always.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Soul and body I surrender",
+        "He who still doth guide and rule me"
+      ],
+      "why": "Life is surrendered to God's guidance and rule.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When with sorrow I am stricken, Hope my heart anew will quicken",
+        "In His God is not forsaken"
+      ],
+      "why": "Sorrow comes and God sustains.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Though all earthly wealth depart",
+        "Joy and sorrow, have their day"
+      ],
+      "why": "Faith holds even when wealth is lost.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

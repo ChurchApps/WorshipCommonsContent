@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "80560cf9ff97b1a41af6f2d46f07dd53",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A quiet prayer to worship the unchanging Mighty God, know His truth and share His love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mighty God, always the same",
+        "and thank you Lord for loving me"
+      ],
+      "why": "God is mighty, unchanging and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "In all our thoughts, the purest dove"
+      ],
+      "why": "The dove may allude to the Holy Spirit.",
+      "otherReading": "May be only a poetic image of purity."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Teach me how to love You fully",
+        "Lord I pray that I may worship"
+      ],
+      "why": "Asks God's help to love and worship Him better.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "and give Your love"
+      ],
+      "why": "Prays to pass God's love on, presumably to others.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

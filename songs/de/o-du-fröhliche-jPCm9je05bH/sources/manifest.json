@@ -23,6 +23,16 @@
       "obtainedVia": "generated"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "43c04823bc88c11f70dc61dfefe4701a85b83b5549bc25887d2fd0a3fdd34797",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "hymnary.json",
       "url": null,
       "acquired": null,
@@ -30,7 +40,7 @@
       "licenseBasis": "hymnary",
       "original": false,
       "submittedBy": null,
-      "note": "Harvested hymnal counts and churchCount snapshot \u2014 merged at catalog build"
+      "note": "Harvested hymnal counts and churchCount snapshot — merged at catalog build"
     },
     {
       "file": "lyrics.chordpro",

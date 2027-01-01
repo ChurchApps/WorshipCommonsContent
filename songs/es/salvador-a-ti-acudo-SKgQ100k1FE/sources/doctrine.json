@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "textHash": "5578f226dbafd572f486c03b0cd9d48d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sinner comes to Jesus for salvation, trusting only his death, merits and blood.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Príncipe de amor"
+      ],
+      "why": "Christ is the Prince of love who gives grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "¡Salvador, tu gracia dame",
+        "Alzo a ti mi voz"
+      ],
+      "why": "Prays to Christ for saving grace as to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "En tu sangre yo encuentro\nVida y perdón",
+        "En tu muerte esperando"
+      ],
+      "why": "Christ's blood and death bring pardon.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sólo en ti hay paz y vida\nPara el pecador"
+      ],
+      "why": "Only in Christ is there life for sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Para el pecador",
+        "¡Sálvame, Jesús!"
+      ],
+      "why": "The singer comes as a sinner needing rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Son tus méritos la fuente\nDe mi salvación",
+        "tu gracia dame"
+      ],
+      "why": "Salvation comes from Christ's merits and grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Son tus méritos la fuente\nDe mi salvación"
+      ],
+      "why": "Christ's merits, not the singer's, are the source.",
+      "otherReading": "Merits as source need not exclude works in response."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "En tu sangre yo encuentro\nVida y perdón"
+      ],
+      "why": "Finds life in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Salvador, a ti acudo",
+        "Vengo a tu cruz"
+      ],
+      "why": "The sinner comes to Christ seeking pardon.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

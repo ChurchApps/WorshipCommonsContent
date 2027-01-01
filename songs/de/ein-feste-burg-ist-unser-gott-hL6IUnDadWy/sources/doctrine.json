@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "f0d86a7639d279c284d3291d4379c3a1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is a strong fortress who helps His people against a powerful and cunning enemy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ein feste Burg ist unser Gott"
+      ],
+      "why": "Fortress image shows God's might and reliability.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der alt böse Feind, mit Ernst er's jetzt meint",
+        "groß Macht und viel List sein grausam Rüstung ist"
+      ],
+      "why": "The old evil foe opposes people; God defends.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "er hilft uns frei aus aller Not, die uns jetzt hat betroffen"
+      ],
+      "why": "God helps in present distress.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

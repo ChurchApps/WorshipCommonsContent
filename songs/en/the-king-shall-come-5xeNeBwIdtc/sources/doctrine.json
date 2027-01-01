@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "textHash": "48b12198f4ca89d237279e1ab7ed5893",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the risen King will return in glory, and his people will see his face in endless day.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The King shall come when morning dawns",
+        "When Christ, our King, in beauty comes"
+      ],
+      "why": "States that Christ will come again.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When He, victorious, rose",
+        "And left the lonesome place of death"
+      ],
+      "why": "Christ rose and left the tomb.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "When He, victorious, rose",
+        "To bear, and fight, and die"
+      ],
+      "why": "His death and rising are a fight won.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Not as of old a little child",
+        "But crowned with glory like the sun"
+      ],
+      "why": "The glorious King once came as a child.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And we His face shall see",
+        "The day that aye shall last"
+      ],
+      "why": "Believers see Christ in everlasting day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "But crowned with glory like the sun",
+        "When Christ, our King, in beauty comes"
+      ],
+      "why": "Christ is the crowned King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Despite the rage of foes"
+      ],
+      "why": "Foes opposed his rising and lost.",
+      "otherReading": "Foes may be only human enemies."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "b1673a5962574472859138cc393771a3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Worldly riches are not worth losing one's soul, for eternal life is found in Jesus.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus vár, hangja még hangzik itt!"
+      ],
+      "why": "Jesus patiently waits and calls.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Élet és békesség így lehet csak tiéd",
+        "Jézusban lesz örök életed!"
+      ],
+      "why": "Life comes only this way, in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Kérjed hát Istened, adjon Ő életet!"
+      ],
+      "why": "Hearers lack life unless God gives it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Kérjed hát Istened, adjon Ő életet!"
+      ],
+      "why": "Life is asked for and given by God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jézus vár, hangja még hangzik itt!",
+        "Feladod ennyiért üdvödet?"
+      ],
+      "why": "Jesus calls, and hearers may accept or throw it away.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Feladod ennyiért üdvödet?",
+        "Fel ne add lelkedet ennyiért!"
+      ],
+      "why": "Warns against giving up one's salvation.",
+      "otherReading": "Addresses unbelievers forfeiting an offer, not believers losing salvation."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "E világ csillogó kincseit kedveled"
+      ],
+      "why": "Warns against loving the world's treasures.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sírtól ott szabadulsz, és az életre jutsz, Jézusban lesz örök életed!"
+      ],
+      "why": "Promises freedom from the grave and eternal life in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A varázs kifakul, lelked a mélybe hull",
+        "És mit így vesztenél, az a menny!"
+      ],
+      "why": "The soul can fall to the depths and lose heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

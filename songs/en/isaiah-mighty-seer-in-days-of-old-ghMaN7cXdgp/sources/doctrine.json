@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "textHash": "e858ad1d3eae3dff039e36dd869e429e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Retells Isaiah's vision of the enthroned Lord, whom seraphim praise as holy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy is God, the Lord of Sabaoth!",
+        "High on a lofty throne, in splendor bright",
+        "His glory filleth all the earth!"
+      ],
+      "why": "Close paraphrase of Isaiah 6 declaring God's holiness and majesty.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

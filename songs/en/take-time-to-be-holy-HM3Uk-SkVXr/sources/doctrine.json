@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "687b95ee871e35f0262d796834d39aea",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Holiness grows through time with God, His word, His people and helping the weak.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Make friends of God's children",
+        "abide in him always"
+      ],
+      "why": "Believers are God's children who abide in Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Take time to be holy, speak oft with thy Lord",
+        "forgetting in nothing his blessing to seek"
+      ],
+      "why": "Calls believers to pursue holiness with God's blessing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "feed on his word"
+      ],
+      "why": "Scripture is God's word and nourishes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Make friends of God's children"
+      ],
+      "why": "Fellowship with God's people is urged.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "help those who are weak"
+      ],
+      "why": "Helping the weak is commanded.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

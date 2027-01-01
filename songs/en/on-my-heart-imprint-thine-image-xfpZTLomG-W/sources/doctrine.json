@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "textHash": "e1cfb5f9d3384427b37ca49aa00883e6",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks Jesus to stamp His image on the heart, resting hope and salvation on His crucifixion.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Blessed Jesus, King of Grace"
+      ],
+      "why": "Jesus is blessed and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Blessed Jesus, King of Grace",
+        "my hope's foundation, And my glory and salvation"
+      ],
+      "why": "Jesus is prayed to as King and salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus crucified for me"
+      ],
+      "why": "The crucifixion was for the singer and is salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Blessed Jesus, King of Grace"
+      ],
+      "why": "Jesus is addressed as King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Is my life, my hope's foundation, And my glory and salvation"
+      ],
+      "why": "Christ crucified is the foundation of hope.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Blessed Jesus, King of Grace",
+        "Is my life, my hope's foundation, And my glory and salvation"
+      ],
+      "why": "Salvation rests on Christ's gracious work.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Is my life, my hope's foundation, And my glory and salvation"
+      ],
+      "why": "Speaks of salvation as already possessed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "On my heart imprint Thine image",
+        "Have no pow'r to Thee efface"
+      ],
+      "why": "Asks Christ to shape the heart against worldly pull.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

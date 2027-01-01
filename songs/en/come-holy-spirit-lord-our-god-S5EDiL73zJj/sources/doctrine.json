@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "textHash": "438c29eb09241e25ac3146b20587ab84",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Prays the Holy Spirit, who is God, to gather, teach, guard and strengthen the faithful.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Come, Holy Spirit, Lord our God",
+        "That they on Christ alone attend",
+        "To God Himself our spirits leading"
+      ],
+      "why": "The Spirit is God, alongside Christ and God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O, holiest Light",
+        "O Rock adored"
+      ],
+      "why": "God is holy, strong and generous.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "That they on Christ alone attend"
+      ],
+      "why": "Trust is directed to Christ alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "in faith unite",
+        "To our weak nature strength impart",
+        "To God Himself our spirits leading"
+      ],
+      "why": "The Spirit unites, leads and strengthens.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "To our weak nature strength impart"
+      ],
+      "why": "Human nature is weak.",
+      "otherReading": "Weakness need not mean inherited corruption."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In Him with faith unfeigned abiding",
+        "gifts of grace abroad"
+      ],
+      "why": "Grace given, Christ trusted by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "With Him as children pleading"
+      ],
+      "why": "Believers pray to God as children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dost gather and in faith unite"
+      ],
+      "why": "The Spirit gathers people into faith.",
+      "otherReading": "Compatible with grace that people may refuse."
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "in Thy service kept forever, Naught us from Thee may sever"
+      ],
+      "why": "Kept forever, nothing severing.",
+      "otherReading": "A prayer for perseverance, not a guarantee."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Onward to press, our foes defying"
+      ],
+      "why": "Believers face foes with God's strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "in Thy service kept",
+        "may Thy pow'r prepare each heart"
+      ],
+      "why": "Service and growth by God's power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To Thee, through living and through dying"
+      ],
+      "why": "Strength through life and death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thy living Word",
+        "From error, Lord, our souls defend"
+      ],
+      "why": "God's living Word is light against error.",
+      "otherReading": "Living Word could mean Christ."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dost gather and in faith unite",
+        "a holy nation To sing"
+      ],
+      "why": "The Spirit gathers the church.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Naught us from Thee may sever",
+        "through living and through dying"
+      ],
+      "why": "Union with God lasts through death.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "textHash": "6ca1b0c812baf55f3349f227e7229b1d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Christian pilgrim follows the Master steadfastly against opposition, defended by God's Spirit until life is inherited.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Since, Lord, Thou dost defend us"
+      ],
+      "why": "God is a faithful, powerful defender.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thou dost defend us with Thy Spirit"
+      ],
+      "why": "The Spirit defends believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We know we at the end, shall life inherit"
+      ],
+      "why": "Believers know they will inherit life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "No foes shall stay his might"
+      ],
+      "why": "Foes oppose the pilgrim but are not named as spiritual.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Let him in constancy follow the Master",
+        "I'll labor night and day to be a pilgrim"
+      ],
+      "why": "Calls for constant, obedient discipleship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "He who would valiant be 'gainst all disaster",
+        "Since, Lord, Thou dost defend us"
+      ],
+      "why": "Disaster comes and God sustains.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "We know we at the end, shall life inherit"
+      ],
+      "why": "Life is inherited at the end.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

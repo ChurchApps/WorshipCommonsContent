@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "textHash": "0c278d707c3ff8b31254f25ed380f528",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The soul praises God the reigning Maker for forgiveness, fatherly pity, healing and lasting grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "His love beyond all measure",
+        "Of judgment, truth, and righteousness",
+        "His rule is over all"
+      ],
+      "why": "God is loving, just and sovereign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My soul, now praise thy maker",
+        "Who but from dust are made"
+      ],
+      "why": "God is Maker of people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "In Heav'n is fixed His dwelling, His rule is over all"
+      ],
+      "why": "God reigns from heaven.",
+      "otherReading": "Speaks of God generally, not the ascended Christ."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Still bears with all thy sin",
+        "Nor treats us as we merit"
+      ],
+      "why": "People sin and deserve worse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "mercies more than thou dar'st claim",
+        "Nor treats us as we merit, But lays His anger by"
+      ],
+      "why": "Mercy is unearned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Renews thy life within",
+        "For as a tender father Hath pity on his children here"
+      ],
+      "why": "Inner renewal and fatherly care.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The humble, contrite spirit Finds His compassion nigh",
+        "He puts our sins away"
+      ],
+      "why": "The contrite are forgiven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "God's grace alone endureth",
+        "And saved thee through the past"
+      ],
+      "why": "Enduring grace gives confidence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All who are His in childlike fear"
+      ],
+      "why": "God's people live in reverent fear.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who leaves no suff'rer friendless",
+        "His yearning pity o'er distress"
+      ],
+      "why": "God cares for sufferers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who healeth all thy weakness"
+      ],
+      "why": "God heals weakness.",
+      "otherReading": "May be spiritual rather than bodily healing."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "But rights the wronged at last"
+      ],
+      "why": "God does justice for the wronged.",
+      "otherReading": "Describes God's justice, not a duty on people."
+    },
+    {
+      "claim": "attributes/never-judges",
+      "stance": "denies",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "judgment, truth, and righteousness",
+        "But lays His anger by"
+      ],
+      "why": "God has anger and judgment toward sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He in His arms will gather All who are His"
+      ],
+      "why": "God gathers those who are His.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

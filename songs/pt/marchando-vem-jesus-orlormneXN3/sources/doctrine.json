@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "textHash": "8ea7856f726e430dbc961f740f3a0c34",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, born in Bethlehem and crucified to save, will soon return in power to judge and bring justice.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Com muito poder e honra",
+        "pra Sua justiça aplicar"
+      ],
+      "why": "The Lord is powerful and just",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Em Belém o Rei nasceu e lá em Nazaré cresceu",
+        "Descendo da Sua glória para nos abençoar"
+      ],
+      "why": "He descended from glory and grew up human",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ele expirou numa cruz e veio para nos salvar"
+      ],
+      "why": "He died on the cross to save",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Com muito poder e honra todos vão se humilhar"
+      ],
+      "why": "The King will have all humbled before Him",
+      "otherReading": "Refers to His return"
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Em breve Ele vai voltar pra Sua justiça aplicar",
+        "Com Sua espada capaz a todo Ele há de julgar"
+      ],
+      "why": "Jesus will return and judge all",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "livrando a todo pecador",
+        "E neste perdido mundo"
+      ],
+      "why": "Sinners and a lost world need deliverance",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Quem a Cristo receber pela Sua Graça vai viver"
+      ],
+      "why": "Receiving Christ gives life by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "pela Sua Graça vai viver",
+        "Os que já se converteram"
+      ],
+      "why": "Converts receive life by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Os que já se converteram"
+      ],
+      "why": "Conversion implies turning to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Quem a Cristo receber pela Sua Graça vai viver"
+      ],
+      "why": "Whoever receives Christ lives by grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ao Senhor obedeceu livrando a todo pecador"
+      ],
+      "why": "Christ's obedience delivers every sinner",
+      "otherReading": "Could suggest all are actually saved"
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Indo à frente na batalha com os crentes a lutar"
+      ],
+      "why": "Believers are in a battle led by Christ",
+      "otherReading": "Enemy is not named"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ele vem limpando os homens antes de aqui chegar"
+      ],
+      "why": "He cleanses people before His coming",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Eu li no Seu Evangelho a mensagem prometer"
+      ],
+      "why": "Gospel's promise is trusted as Christ's message",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Já soou o Seu clarim e vai à frente nos guiar"
+      ],
+      "why": "Christ leads His people",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "vão com Ele ao céu morar"
+      ],
+      "why": "Converts will live with Him in heaven",
+      "otherReading": ""
+    },
+    {
+      "claim": "end-times/thousand-years",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "E neste perdido mundo haverá justiça e luz"
+      ],
+      "why": "Justice comes on earth after His return",
+      "otherReading": "May mean the new creation; no thousand years mentioned"
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Quando a Bíblia não nos diz: mas Ele vai aqui voltar",
+      "note": "The time of Christ's return is not revealed"
+    }
+  ]
+}

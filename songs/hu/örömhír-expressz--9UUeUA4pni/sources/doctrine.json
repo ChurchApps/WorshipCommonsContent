@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "textHash": "d93e83f7046535a6d0cb76e402fb6d19",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Salvation is pictured as a free train to heaven, boarded only by faith in Jesus, who paid the fare.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mert a hajtóereje szeretet!"
+      ],
+      "why": "Love powers the journey to heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Vérével fizetett, mert az értékes kincs!",
+        "A beszállás a keresztnél megjelölve!",
+        "Az Úr Jézus régen váltott neked!"
+      ],
+      "why": "Jesus paid the passage with his blood at the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Isten Lelke vezet, és Ő vigyáz rád itt!"
+      ],
+      "why": "The Spirit leads and watches over believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Beszállás csak itt: Úr Jézusban a hit",
+        "Kárhozattól védve csak így lehetsz!",
+        "Ha Jézusban hiszel, szabad a beszállás!",
+        "Másként a mennyből majd kimaradsz!"
+      ],
+      "why": "Faith in Jesus is the only way aboard.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/conscious-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ha Jézusban hiszel, szabad a beszállás! Másként a mennyből majd kimaradsz!"
+      ],
+      "why": "Without believing in Jesus one misses heaven.",
+      "otherReading": "Addresses hearers of the gospel, not those who never heard."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Innen, ahol minden kátyúba fúl",
+        "Kárhozattól védve csak így lehetsz!"
+      ],
+      "why": "Everyone needs rescue from damnation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gyorsvonat indul ingyen és bérmentve",
+        "Ha Jézusban hiszel, szabad a beszállás!",
+        "Benne higgy, s Te is kaphatsz egyet!"
+      ],
+      "why": "Salvation is free and received by believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Szállj be hát Te is, ne legyen kifogás!",
+        "Még ma szállj be, hogy mennybe indulj!",
+        "Az Úr Jézus régen váltott neked!"
+      ],
+      "why": "Hearers are urged to accept the paid-for offer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jöhetsz ám Te is!",
+        "Az Úr Jézus régen váltott neked!"
+      ],
+      "why": "Every hearer is told Jesus already bought their ticket.",
+      "otherReading": "General invitation, not a statement about the cross's extent."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mennyben vár boldog fogadtatás!",
+        "Látod, ez örök biztonság, olyan áldás",
+        "Kárhozattól védve csak így lehetsz!"
+      ],
+      "why": "Believers can expect a glad welcome.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Látod, ez örök biztonság, olyan áldás"
+      ],
+      "why": "Boarding by faith is called eternal security.",
+      "otherReading": "May mean heaven's safety, not that faith cannot be lost."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Útikalauzunk szól a Bibliából, Ott merít minden utas hitet."
+      ],
+      "why": "The Bible guides and gives faith to travellers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Még ma szállj be, hogy mennybe indulj!",
+        "Mennyben vár boldog fogadtatás!",
+        "Felhangzik a boldogító \"Isten hozott!\""
+      ],
+      "why": "Heaven is the destination for believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Kárhozattól védve csak így lehetsz!",
+        "Másként a mennyből majd kimaradsz!"
+      ],
+      "why": "Unbelievers face damnation and exclusion from heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Beszállás csak itt: Úr Jézusban a hit",
+        "Az Úr Jézus régen váltott neked!"
+      ],
+      "why": "Jesus is called Lord and is the object of faith.",
+      "otherReading": "\"Lord\" may be only a title of honour."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

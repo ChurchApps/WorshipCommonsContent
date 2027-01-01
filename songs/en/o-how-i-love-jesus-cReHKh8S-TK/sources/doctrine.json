@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "39bb5fee09e7454ec4b8bfe3f730abe8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The name of Jesus is loved because He first loved us, died for sinners, comforts in sorrow and brings us to God.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Because He first loved me",
+        "It tells me of a Savior’s love"
+      ],
+      "why": "God's love comes first",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "It tells of One whose loving heart",
+        "Can feel my deepest woe"
+      ],
+      "why": "Savior shares human sorrow beyond any human friend",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who died to set me free",
+        "It tells me of His precious blood"
+      ],
+      "why": "Christ's blood and death free sinners",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The sinner’s perfect plea"
+      ],
+      "why": "Sinner needs Christ's blood as plea",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The sinner’s perfect plea",
+        "Because He first loved me"
+      ],
+      "why": "Christ's blood, not merit, is the plea",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "It tells me of a Father’s smile",
+        "Beaming upon His child"
+      ],
+      "why": "Believer is God's child",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "It bids my trembling heart rejoice",
+        "To trust and never fear"
+      ],
+      "why": "Believer may be confident rather than afraid",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who in my sorrow bears a part",
+        "And though I tread a darksome path"
+      ],
+      "why": "Jesus shares the believer's sorrow",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And there, with all the blood-bought throng",
+        "I’ll sing the new eternal song"
+      ],
+      "why": "Redeemed sing with God for ever",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -23,6 +23,16 @@
       "obtainedVia": "generated"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "a784a4af20fcac7c2c78c76205ff752a3a779d13e530c626b93547b13d72454c",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "ellacombe.ly",
       "url": "https://www.mutopiaproject.org/ftp/Anonymous/ellacombe/ellacombe.ly",
       "acquired": "2026-09-08",
@@ -62,6 +72,16 @@
       "original": false,
       "submittedBy": null,
       "note": "Existing catalog copy"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "7a602446ed75a91dcb888828f0aa8cc0ef0fa91aea050b1c3c2bfb8f36ddabda",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "timing.json",

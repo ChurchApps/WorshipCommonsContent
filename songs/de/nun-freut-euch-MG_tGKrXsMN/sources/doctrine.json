@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "textHash": "d441721ed27166b9d0de6933de94c127",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Helpless in sin and under the devil, the singer is saved by God's mercy through the Son's incarnation, death and gift of the Spirit.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Er sprach zu seinem lieben Sohn",
+        "Gen Himmel zu dem Vater mein",
+        "Den Geist will ich dir geben"
+      ],
+      "why": "Father, Son and Spirit act as distinct persons.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Er dacht’ an sein’ Barmherzigkeit",
+        "Er wandt’ zu mir das Vaterherz"
+      ],
+      "why": "God is merciful and fatherly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Von einer Jungfrau rein und zart",
+        "Er ging in meiner armen G’stalt",
+        "Gar heimlich fuehrt er sein’ Gewalt",
+        "Er kam zu mir auf Erden",
+        "Er sprach zu seinem lieben Sohn"
+      ],
+      "why": "The Father's Son came to earth, virgin-born, hiding His power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mein’ Unschuld traegt die Sünde dein",
+        "Das leid’ ich alles dir zu gut",
+        "Vergiessen wird er mir mein Blut"
+      ],
+      "why": "The innocent Christ bears sin and suffers for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Den Tod vorschlingt das Leben mein",
+        "Den Teufel wollt’ er fangen"
+      ],
+      "why": "Christ's life swallows death and captures the devil.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Den Tod vorschlingt das Leben mein"
+      ],
+      "why": "Christ's life overcomes His death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gen Himmel zu dem Vater mein",
+        "Da will ich sein der Meister dein"
+      ],
+      "why": "Christ goes to the Father and is Master there.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der dich in Trübniss troesten soll",
+        "Und in der Wahrheit leiten",
+        "Den Geist will ich dir geben"
+      ],
+      "why": "The Spirit comforts, teaches and guides.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Im Tod war ich verloren",
+        "Die Sünd’ hat mich besessen"
+      ],
+      "why": "The sinner is lost and needs rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Darin war ich geboren",
+        "Es war kein gut’s am Leben mein"
+      ],
+      "why": "Born in sin, with nothing good in life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Das halt’ mit festem Glauben",
+        "Da bist du selig worden",
+        "Mein’ gute Werk’ die galten nicht"
+      ],
+      "why": "Salvation is Christ's work held by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mein’ gute Werk’ die galten nicht",
+        "Das halt’ mit festem Glauben"
+      ],
+      "why": "Good works counted for nothing; faith receives Christ.",
+      "otherReading": "May only reject works done before grace."
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der frei Will’ hasset Gottes G’richt",
+        "Er war zum Gut’n erstorben"
+      ],
+      "why": "Free will is dead to good; God acts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Denn ich bin dein und du bist mein",
+        "Er sollt’ mein Bruder werden"
+      ],
+      "why": "Believer and Christ belong to each other.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Uns soll der Feind nicht scheiden",
+        "Da bist du selig worden",
+        "Denn ich bin dein und du bist mein",
+        "Dass wir getrost und all in ein"
+      ],
+      "why": "Christ promises the believer present, unbroken belonging.",
+      "otherReading": "Could be read as promising final perseverance."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dem Teufel ich gefangen lag",
+        "Den Teufel wollt’ er fangen"
+      ],
+      "why": "The devil holds captives; Christ defeats him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Zur Hölle musst ich sinken"
+      ],
+      "why": "Hell was the sinner's destiny without rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Was ich gethan hab’ und gelehrt",
+        "Das sollst du thun und lehren"
+      ],
+      "why": "Believers are to do what Christ did.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Das sollst du thun und lehren",
+        "Damit das Reich Gott’s werd’ gemehrt"
+      ],
+      "why": "Teach Christ's message so God's kingdom grows.",
+      "otherReading": ""
+    },
+    {
+      "claim": "authority/scripture-final",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und huet’ dich vor der Menschen G’sats",
+        "Davon verdirbt der edle Schatz"
+      ],
+      "why": "Human rules must not corrupt Christ's teaching.",
+      "otherReading": "Warns against human laws without naming Scripture or church tradition."
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Von einer Jungfrau rein und zart"
+      ],
+      "why": "Jesus' mother is a pure, tender virgin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Und wo ich bleib’, da sollst du sein",
+        "Und lass’ ihn mit dir leben"
+      ],
+      "why": "The believer will live where Christ is.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mein’ Unschuld traegt die Sünde dein",
+        "Erwuerg’ für ihn den bittern Tod"
+      ],
+      "why": "The innocent one bears the sinner's sin and death.",
+      "otherReading": "Substitution and victory without mention of punishment or wrath."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Der dich in Trübniss troesten soll"
+      ],
+      "why": "The Spirit comforts in affliction.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

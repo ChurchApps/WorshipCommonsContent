@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "textHash": "6ac0a014d8729b754da5aebe59a1de56",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The wise men follow the star with gifts and ask it to guide them to perfect light.",
+  "warnings": [
+    "Unclear who this is about. The refrain addresses the star; God is not named."
+  ],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "star with royal beauty bright",
+        "guide us to thy perfect light"
+      ],
+      "why": "Royal star and gifts lean toward a divine king, unnamed here.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

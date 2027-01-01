@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "750cceb5699d8eba34811721a82f3627",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises Christ, King of Israel and Redeemer, as the Palm Sunday crowd did, and asks to live with Him in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സർവ്വ നന്മയിൻ നാഥാ കൃപാലോ രാജാവേ"
+      ],
+      "why": "Lord of all good and gracious King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "മർത്യരും സൃഷ്ടി സർവ്വം കീർത്തിക്കുന്നെങ്ങുമേ"
+      ],
+      "why": "All creation praises Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "യിശ്ശായി വംശജൻ കർത്താവിൻ ക്രിസ്തോ! വാഴ്ക",
+        "അത്യുന്നതനാം നിന്നെ വാഴ്ത്തുന്നിന്നെങ്ങളും"
+      ],
+      "why": "Jesse's descendant is also praised as Most High.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നിൻ ഖേദം ജയം സർവ്വം ഏകുകേ ഞങ്ങൾക്കും",
+        "ശത്രുമേൽ വൻ ജയം"
+      ],
+      "why": "Christ's sorrow and triumph are shared with His people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "മാലാഖ വൃന്ദം നിന്നെ മേലോകേ വാഴ്ത്തുന്നു",
+        "കൃപാലോ രാജാവേ"
+      ],
+      "why": "Christ is King, praised by angels above.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ശത്രുമേൽ വൻ ജയം"
+      ],
+      "why": "Speaks of triumph over the enemy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "യിസ്രായേൽ രാജൻ നീയേ യിശ്ശായി വംശജൻ",
+        "നിൻ കഷ്ടനാൾ മുൻ യൂദർ പുകഴ്ത്തി പാട്ടിനാൽ"
+      ],
+      "why": "Christ is Israel's King from Jesse's line.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മേൽ സ്വർഗ്ഗ ഗേഹേ വാഴാൻ ക്രിസ്തോ നിൻ കൂടെന്നും"
+      ],
+      "why": "Asks to live in heaven with Christ always.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

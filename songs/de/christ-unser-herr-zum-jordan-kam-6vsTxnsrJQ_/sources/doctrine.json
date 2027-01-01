@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "textHash": "73e305196af7c5de969244e08ca32832",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Teaches that baptism, instituted by Christ and joined to God's Word and Spirit, washes away sin through His blood by faith.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "All’ drei Person getaufet han",
+        "Auch Gottes Sohn hie selber steht",
+        "Der heilig’ Geist hernieder fährt",
+        "Des Vaters Stimm man offenbar"
+      ],
+      "why": "Three persons act together at the Jordan",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Wer nicht glaubt dieser grossen G’nad"
+      ],
+      "why": "God's grace is called great",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Auch Gottes Sohn hie selber steht In seiner zarten Menschheit",
+        "das ist mein lieber Sohn",
+        "Christ, unser Herr, zum Jordan kam"
+      ],
+      "why": "God's Son stands in true humanity",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Zu waschen uns von Sünden",
+        "Durch sein selbst Blut und Wunden",
+        "Des Blutes Jesu Christi",
+        "Von Christus Blut gefärbet"
+      ],
+      "why": "Christ's blood washes and heals sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ersäufen auch den bittern Tod Durch sein selbst Blut und Wunden"
+      ],
+      "why": "Christ's blood and wounds drown death",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mit reichem Geist ohn’ Massen",
+        "Der ist allhie der Täufer",
+        "Zu wohnen sich ergeben"
+      ],
+      "why": "The Spirit is given richly and does the baptizing",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Wer nicht glaubt dieser grossen G’nad, Der bleibt in seinen Sünden"
+      ],
+      "why": "No rescue from sin apart from this grace in Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/conscious-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Wer nicht glaubt dieser grossen G’nad",
+        "Und ist verdammt zum ew’gen Tod"
+      ],
+      "why": "Unbelievers are condemned without exception stated",
+      "otherReading": "May concern those who hear and refuse, not the unreached"
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dass sie verlor’n in Sünden ist"
+      ],
+      "why": "The whole world is lost in sins",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Die Erbsünd’ macht’s zur Nichtigkeit, Darin er ist geboren",
+        "Von Adam her geerbet"
+      ],
+      "why": "Names original sin inherited from Adam from birth",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-guilty",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Und ist verdammt zum ew’gen Tod",
+        "Die Erbsünd’ macht’s zur Nichtigkeit, Darin er ist geboren"
+      ],
+      "why": "Inborn sin stands within a statement about condemnation",
+      "otherReading": "May mean only inherited corruption, with condemnation for unbelief"
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wer glaubet und sich taufen lässt",
+        "Der Glaub’ im Geist die Kraft versteht",
+        "Wer nicht glaubt dieser grossen G’nad"
+      ],
+      "why": "Salvation is grace received by believing",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nichts hilst sein’ eigen’ Heiligkeit, All’ sein Thun ist verloren",
+        "Der Glaub’ im Geist die Kraft versteht",
+        "Vermag ihm selbst nichts helfen"
+      ],
+      "why": "Own holiness and deeds contribute nothing",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vermag ihm selbst nichts helfen",
+        "All’ sein Thun ist verloren",
+        "Die Erbsünd’ macht’s zur Nichtigkeit"
+      ],
+      "why": "The sinner cannot help himself at all",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ein neugeborner Mensch er heisst",
+        "Es galt ein neues Leben"
+      ],
+      "why": "The baptized believer is called newborn",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sich soll zur Busse kehren"
+      ],
+      "why": "The world is told to turn in repentance",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dass ihr ihn höret alle Und folget seinen Lehren"
+      ],
+      "why": "Hearers must follow the Son's teachings",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Sein heilig’s Wort ist auch dabei",
+        "Was Gott heisst selbst die Taufe",
+        "Mit Bildern und mit Worten"
+      ],
+      "why": "God's holy Word gives baptism its meaning and power",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Geht hin all’ Welt zu lehren"
+      ],
+      "why": "Christ sends disciples to teach all the world",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/commanded",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Was Gott heisst selbst die Taufe",
+        "Da wollt’ er stiften uns ein Bad"
+      ],
+      "why": "Christ instituted baptism and God commands it",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/gives-new-birth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Da wollt’ er stiften uns ein Bad, Zu waschen uns von Sünden",
+        "Soll dadurch selig werden",
+        "Die allen Schaden heilen thut",
+        "Doch nicht allein schlecht Wasser"
+      ],
+      "why": "Baptism washes sins and is a means of salvation",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/symbol-only",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Gott spricht und will, das Wasser sei Doch nicht allein schlecht Wasser",
+        "Das Aug’ allein das Wasser seiht"
+      ],
+      "why": "Denies that baptism is merely plain water",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-how/any-mode",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Wie Menschen Wasser giessen"
+      ],
+      "why": "Describes baptizing as pouring water",
+      "otherReading": "Simply describes the outward act without ruling on mode"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der nicht mehr konne sterben, Das Himmelreich soll erben"
+      ],
+      "why": "The newborn person will inherit heaven and not die",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Und ist verdammt zum ew’gen Tod Tief in der Höllen Grunde"
+      ],
+      "why": "Unbelievers are condemned to eternal death in hell",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "All’ sein Thun ist verloren",
+        "Vermag ihm selbst nichts helfen"
+      ],
+      "why": "Own holiness and deeds cannot save.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

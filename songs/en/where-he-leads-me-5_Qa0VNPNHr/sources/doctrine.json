@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "6c186c7b41f766a9e4c7795abc916524",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer answers the Savior's call to take up the cross and follow him all the way.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He will give me grace and glory"
+      ],
+      "why": "The Savior is gracious and generous.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I'll go with Him through the judgment"
+      ],
+      "why": "Mentions judgment; may mean Christ's trial or the last day.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He will give me grace and glory",
+        "And go with me, with me all the way"
+      ],
+      "why": "Singer is confident of Christ's grace and presence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Take thy cross and follow, follow Me",
+        "Where He leads me I will follow"
+      ],
+      "why": "Calls for obedient discipleship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I'll go with Him through the garden",
+        "And go with me, with me all the way"
+      ],
+      "why": "Following is costly and Christ accompanies.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He will give me grace and glory"
+      ],
+      "why": "Promised glory leans toward heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

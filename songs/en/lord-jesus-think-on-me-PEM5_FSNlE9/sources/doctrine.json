@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "textHash": "54e2e40823c899bdfba14a06c8b92c17",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks Jesus for cleansing from sin, purity, guidance and protection in trouble.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "O Savior, be Thou nigh!",
+        "Lord Jesus, think on me"
+      ],
+      "why": "Jesus is prayed to as Lord and Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And purge away my sin"
+      ],
+      "why": "Jesus cleanses sin, though the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And purge away my sin"
+      ],
+      "why": "The singer needs cleansing from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "From earthborn passions set me free"
+      ],
+      "why": "Passions belonging to earthly nature enslave.",
+      "otherReading": "May mean sinful desires without teaching inherited corruption."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Lord Jesus, think on me And purge away my sin"
+      ],
+      "why": "Admits sin and asks for cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nor let me go astray"
+      ],
+      "why": "Prays not to wander, implying real danger.",
+      "otherReading": "May mean ordinary wandering, not loss of salvation."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When on doth rush the enemy, O Savior, be Thou nigh!",
+        "Amid the battle's strife"
+      ],
+      "why": "An enemy attacks and the Savior protects.",
+      "otherReading": "The enemy may be trouble in general."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And make me pure within",
+        "Let me Thy loving servant be"
+      ],
+      "why": "Seeks purity and loving service by Christ's help.",
+      "otherReading": "\"Pure within\" could be read as entire sanctification."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In all my pain and misery Be Thou my Health and Life",
+        "With many'a care oppressed"
+      ],
+      "why": "The sufferer looks to Jesus for strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "In all my pain and misery Be Thou my Health and Life"
+      ],
+      "why": "Asks Jesus to be health in pain.",
+      "otherReading": "\"Health\" may be spiritual only."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Point Thou the heav'nly way",
+        "And taste Thy promised rest"
+      ],
+      "why": "Looks for the way to heaven and promised rest.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

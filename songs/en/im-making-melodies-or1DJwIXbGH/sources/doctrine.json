@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "textHash": "d3ff16aaacbf65f2f1b009416a44b062",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer praises Jesus, whose love and blood redeem from sin, and calls for faith to be born again.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "I sing of Hope because His love has won",
+        "I shout for joy in what God has done"
+      ],
+      "why": "God's love wins and deserves joyful praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus Christ has set me free",
+        "He redeems from all our sin"
+      ],
+      "why": "Christ does God's redeeming work and is worshipped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I bow in awe at the crimson blood",
+        "He redeems from all our sin"
+      ],
+      "why": "Christ's blood and redemption from sin are linked.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I sing of Hope because His love has won",
+        "Jesus Christ has set me free"
+      ],
+      "why": "Love has won and brought freedom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Let streams of living waters rise and flow"
+      ],
+      "why": "Living waters is a biblical image of the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "He redeems from all our sin"
+      ],
+      "why": "We all have sin needing redemption.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Believe in Him--to be born again",
+        "Jesus Christ has set me free"
+      ],
+      "why": "New birth comes by believing; Christ sets free.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Believe in Him--to be born again"
+      ],
+      "why": "New birth is named as the result of believing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Believe in Him--to be born again"
+      ],
+      "why": "Believing is urged before new birth.",
+      "otherReading": "Could simply link faith and new birth without ordering them."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He radiates when life grows dim"
+      ],
+      "why": "Christ shines in dark times.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The Words of Life"
+      ],
+      "why": "May refer to Scripture as life-giving.",
+      "otherReading": "May mean Christ's message or Christ Himself."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

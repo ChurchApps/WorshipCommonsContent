@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "f510cd81c15c6259108eeeec8113f28d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Calls Christians, as soldiers of the cross, to stand up boldly for Jesus the King.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lift high his royal banner"
+      ],
+      "why": "Jesus has a royal banner.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ye soldiers of the cross"
+      ],
+      "why": "Soldier imagery suggests spiritual conflict.",
+      "otherReading": "No enemy is named."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Stand up, stand up for Jesus, ye soldiers of the cross"
+      ],
+      "why": "Calls for loyal, active discipleship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lift high his royal banner — it must not suffer loss"
+      ],
+      "why": "Publicly raising Christ's banner suggests witness.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

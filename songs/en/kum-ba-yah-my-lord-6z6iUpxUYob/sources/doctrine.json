@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "textHash": "b52a5de590068b157d30f3f76e69cf33",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A simple prayer asking the Lord to come near to those who cry and pray.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "someone's crying, Lord, kum ba yah"
+      ],
+      "why": "Asks the Lord to come to the sorrowing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saints/god-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "someone's praying, Lord, kum ba yah"
+      ],
+      "why": "Prayer goes to the Lord; nothing excludes the saints.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

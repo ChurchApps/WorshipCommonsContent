@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "textHash": "b552537ddbf91b8a006c17a8e3b774a9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The church belongs to Christ, who bought her with His blood and will keep her through conflict to final victory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "is Jesus Christ her Lord",
+        "From heaven he came and sought her"
+      ],
+      "why": "Christ is Lord, came from heaven, and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "with his own blood he bought her, and for her life he died"
+      ],
+      "why": "Christ's blood is the price that redeems the church.",
+      "otherReading": "Could suggest Christ died only for the church, though no limit is stated."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "She waits the consummation",
+        "Till, with the vision glorious, Her longing eyes are blest"
+      ],
+      "why": "Awaits a final consummation; the return itself is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The church's one foundation is Jesus Christ her Lord",
+        "Her charter of salvation, One Lord, one faith, one birth"
+      ],
+      "why": "Salvation rests on one Lord and one foundation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "she is his new creation by water and the word",
+        "One Lord, one faith, one birth"
+      ],
+      "why": "The church is Christ's new creation with one birth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The Church shall never perish",
+        "Is with her to the end"
+      ],
+      "why": "Preservation is promised to the church, not each believer.",
+      "otherReading": "May say nothing about whether an individual can fall away."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "To guide, sustain, and cherish",
+        "'Mid toil and tribulation, And tumult of her war"
+      ],
+      "why": "The Lord sustains His oppressed church.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The church's one foundation is Jesus Christ her Lord",
+        "to be his holy bride",
+        "She is from every nation, Yet one o'er all the earth"
+      ],
+      "why": "The church is Christ's own bride, founded on Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "baptism-meaning/commanded",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "she is his new creation by water and the word"
+      ],
+      "why": "Water marks the church as Christ's new creation.",
+      "otherReading": "Could mean baptism itself gives new birth."
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Partakes one holy food"
+      ],
+      "why": "Alludes to the shared Supper without explaining it.",
+      "otherReading": "\"Holy food\" could suggest Christ is received in communion."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Of peace forevermore",
+        "Shall be the Church at rest"
+      ],
+      "why": "The church's end is everlasting peace and rest.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "By schisms rent asunder, By heresies distressed",
+      "note": "Schism and false teaching wound the church."
+    }
+  ]
+}

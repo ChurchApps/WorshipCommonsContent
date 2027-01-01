@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "textHash": "d889a95fd7c5a8947e8594149196b47b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Bible says Jesus loves me: He died to open heaven, washes sin, stays near and brings me home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ശിശുക്കൾ തന്റെ സ്വന്തം ക്ഷീണർ അവർ താൻ ശക്തൻ",
+        "യേശു സ്നേഹിക്കുന്നെന്നെ ഭദ്രമായെങ്ങും കാക്കും"
+      ],
+      "why": "Jesus is loving, strong and keeps His own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ആശക്തൻ ഞാൻ എന്നാലും ഭദ്രാസനത്തിൽ നിന്നു",
+        "ക്രൂശേറി തുറന്നല്ലോ"
+      ],
+      "why": "The crucified Jesus keeps people from His throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മഹത്വത്തിൻ വാതിൽ താൻ ക്രൂശേറി തുറന്നല്ലോ",
+        "താൻ കഴുകും എൻ പാപം"
+      ],
+      "why": "By the cross He opened glory; He washes sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ആശക്തൻ ഞാൻ എന്നാലും ഭദ്രാസനത്തിൽ നിന്നു"
+      ],
+      "why": "Jesus watches over the weak from the throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "താൻ കഴുകും എൻ പാപം"
+      ],
+      "why": "My sin needs His washing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ക്ഷീണർ അവർ താൻ ശക്തൻ",
+        "ക്രൂശേറി തുറന്നല്ലോ ഹാ! ഹാ! മാം പ്രതി"
+      ],
+      "why": "The weak are saved by what He does for them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ശിശുവാം എന്നെ ആക്കും തൻ മഹത്വ-ത്തിന്നായി",
+        "ശിശുക്കൾ തന്റെ സ്വന്തം"
+      ],
+      "why": "Little ones are His own, made fit for His glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "താൻ കഴുകും എൻ പാപം"
+      ],
+      "why": "Forgiveness is stated, turning from sin is not.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ഭദ്രമായെങ്ങും കാക്കും",
+        "അന്ത്യത്തോളം താൻ കൂടെ"
+      ],
+      "why": "Confident Jesus loves, keeps and stays to the end.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ക്ലേശിക്കേണ്ട കഷ്ടത വേഗം തീരും ഈ ഭൂമൗ",
+        "അന്തികെ നിൽക്കും താങ്ങാൻ"
+      ],
+      "why": "Trouble is real but brief, and Jesus supports.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "യേശു സ്നേഹിക്കുന്നെന്നെ ചൊല്ലുന്നിദം വേദത്തിൽ"
+      ],
+      "why": "Scripture is the ground for knowing Jesus' love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വേഗം ചേർക്കും തൻ ഗൃഹേ"
+      ],
+      "why": "He will soon bring me to His home.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "textHash": "a7e4f81fbd092a9cc2abfdbbd3e855b9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The church marches as Christ's one body behind its King, routing Satan and enduring for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "മഹത്വം സ്തുതിയും മാനം എന്നിവ",
+        "യേശു രാജനെന്നും ആയിരിക്കട്ടെ"
+      ],
+      "why": "Gives Jesus everlasting glory, praise and honour",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ക്രിസ്തു രാജനിപ്പോള്‍ വൈരികള്‍ക്കെതിര്‍",
+        "യേശു രാജനെന്നും ആയിരിക്കട്ടെ"
+      ],
+      "why": "Christ is King now, leading against foes",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സാത്താന്‍ സേന എല്ലാം പാഞ്ഞോടുന്നു കാണ്‍",
+        "പാതാളം ഇളകി ജയ ഭേരിയാല്‍"
+      ],
+      "why": "Satan's host flees and hell shakes",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നാം ഏവരും ഏകം ഏക ശരീരം",
+        "ക്രിസ്തു സഭ എന്നും, എന്നും ഇരിക്കും"
+      ],
+      "why": "Church is one body, belongs to Christ and endures",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "എന്നു ചൊന്ന വാക്ക് മാറ്റമില്ലാതാം"
+      ],
+      "why": "The Lord's promise never changes",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "പിന്തുടരും ഞാനും ശുദ്ധര്‍ തന്‍ പാത"
+      ],
+      "why": "Singer commits to follow the saints' path",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ഹേ ജനമേ മുമ്പോ-ട്ടോടി വന്നീടിന്‍",
+        "ഈ കൂട്ടത്തോടൊന്നിച്ചാനന്ദിച്ചീടിന്‍"
+      ],
+      "why": "Invites people to join the throng",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "നരകത്തിന്‍ വാതില്‍ എതിരായ് വരാ",
+      "note": "The gates of hell cannot prevail against the church"
+    }
+  ]
+}

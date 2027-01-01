@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "844d70f7345af8de0c19a1fe2ab408fb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Heaven rejoices because a lost, sin-dead wanderer has returned to the Father, redeemed by Christ's blood.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Прославляйте там любовь Христа",
+        "В вечные объятья заключен"
+      ],
+      "why": "Christ's love praised; the Father embraces",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Искупленных кровию Христа"
+      ],
+      "why": "Captives of sin redeemed by Christ's blood",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Странник удаленный, мертвый во грехах",
+        "Не умолкнут хоры пленников греха"
+      ],
+      "why": "People are captives of sin, dead in sins",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Странник удаленный, мертвый во грехах"
+      ],
+      "why": "Death in sins suggests deep corruption",
+      "otherReading": "May describe personal sins only"
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Найдена пропавшая овца",
+        "Искупленных кровию Христа"
+      ],
+      "why": "The lost are found and redeemed by God",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Жив теперь в обители Отца"
+      ],
+      "why": "Once dead, now alive in the Father's house",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Блудный сын навеки возвращен",
+        "С Богом примиренный, в радостных слезах"
+      ],
+      "why": "Prodigal returns and is reconciled",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Странник удаленный, мертвый во грехах",
+        "Найдена пропавшая овца"
+      ],
+      "why": "The dead sinner is found rather than finding",
+      "otherReading": "Prodigal's return also suggests response"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "В вечные объятья заключен",
+        "Блудный сын навеки возвращен"
+      ],
+      "why": "Returned sinner belongs to God forever",
+      "otherReading": "Forever could mean he cannot be lost"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

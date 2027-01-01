@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "2ecded0d148ed4fbce759ddfb1192b5d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to Christ to calm the storm, finding peace and lifelong trust in the Saviour.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Parle, Seigneur et l’arrête;",
+        "Maître l’onde est apaisée,"
+      ],
+      "why": "The Lord has power to still the storm.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Parle, Seigneur et l’arrête;",
+        "Il dort et nous périssons."
+      ],
+      "why": "The sleeping Master is prayed to as Lord over nature.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "En Toi seul je me confie,"
+      ],
+      "why": "Trust is placed in Christ alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "En Toi seul je me confie,",
+        "Sauve-nous, nous T’en prions."
+      ],
+      "why": "Rescue is asked for and received by trust.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tu me conduira au port.",
+        "A retrouvé son Sauveur."
+      ],
+      "why": "Singer is confident Christ will bring them home.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Et l’orage à ma nacelle",
+        "Et mon âme consolée,",
+        "C’est à Toi que j’ai recours."
+      ],
+      "why": "Believer suffers storms and is consoled by the Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jusques au jour de ma mort;",
+        "Tu me conduira au port."
+      ],
+      "why": "The harbour after death suggests heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

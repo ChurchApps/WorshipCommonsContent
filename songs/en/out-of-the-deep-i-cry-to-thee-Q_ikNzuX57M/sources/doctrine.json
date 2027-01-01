@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "textHash": "8215d8c834f15283f80d8bd46a2c3609",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sinner cries to God, trusting only His mercy and word, not personal merit, for forgiveness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "But love and grace with Thee prevail",
+        "Thy judgment fear, And live on Thy compassion",
+        "Supreme His mercy reigneth",
+        "His goodness stays my spirit"
+      ],
+      "why": "God judges sin yet is merciful and gracious.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Born of His Spirit, Israel In the right Way"
+      ],
+      "why": "The Spirit gives birth to God's people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "iniquity, Who, Lord, can stand before Thee?",
+        "Before Thee none can boast him clear"
+      ],
+      "why": "No one is clear of sin before God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "But love and grace with Thee prevail, O God, our sins forgiving",
+        "For this, my hope in God shall rest, Naught building on my merit",
+        "And live on Thy compassion",
+        "The holiest deeds can naught avail Of all before Thee living"
+      ],
+      "why": "Forgiveness rests on grace, not merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The holiest deeds can naught avail Of all before Thee living",
+        "Naught building on my merit"
+      ],
+      "why": "Even the holiest deeds count for nothing before God.",
+      "otherReading": "May say only that salvation cannot be earned."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Born of His Spirit, Israel In the right Way"
+      ],
+      "why": "God's people are born of the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Out of the deep I cry to Thee",
+        "O God, our sins forgiving",
+        "redeem and own, Forgiving all transgression",
+        "What though our sins are manifold"
+      ],
+      "why": "The sinner admits sin and God forgives.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "His precious word assureth me",
+        "My heart undoubting trusts His might"
+      ],
+      "why": "The believer rests confidently on God's word.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Out of the deep I cry to Thee",
+        "His goodness stays my spirit",
+        "And though I wait the livelong night"
+      ],
+      "why": "God upholds the believer in distress.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "His precious word assureth me"
+      ],
+      "why": "God's word is a trustworthy ground of assurance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He the good Shepherd is alone, Who Israel will",
+        "redeem and own, Forgiving all transgression"
+      ],
+      "why": "Israel is the flock God redeems and owns.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

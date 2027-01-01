@@ -23,6 +23,16 @@
       "obtainedVia": "generated"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "19ddaec38cf2fc59b371454a7522da3aebbf519afde13edf9780b2cfdc6d47d1",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "hymnary.json",
       "url": null,
       "acquired": null,
@@ -43,6 +53,16 @@
       "note": "The words. Nothing in this repo rebuilds them",
       "layer": "text",
       "chords": "derived from output/composition/score.mid"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "dc53a874a3404519dc885f117ef650a96bf2bbf9674487a9e942dfc83944dbf6",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     },
     {
       "file": "timing.json",

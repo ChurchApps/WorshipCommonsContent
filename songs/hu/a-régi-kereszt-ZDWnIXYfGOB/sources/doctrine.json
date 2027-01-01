@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "textHash": "fe336aa2e5a19ea2ff7a1c7931766300",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer cherishes the cross where the holy Lamb died for sinners, awaiting a crown in heaven.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "hol a tiszta és szent"
+      ],
+      "why": "Christ is called pure and holy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mert az égi Bárány, mennyhonát elhagyván"
+      ],
+      "why": "He came from heaven and died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Minden bűnösért megöletett",
+        "Ott halt Jézus értem, üdvöt tőle nyertem"
+      ],
+      "why": "Jesus died for sinners as sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "régi átokfáról"
+      ],
+      "why": "The cross is a tree of curse, echoing Galatians 3:13.",
+      "otherReading": "Curse-tree may be only a poetic name."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "hazaszólít Uram"
+      ],
+      "why": "The Lord will call the singer home.",
+      "otherReading": "More likely refers to death."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Minden bűnösért megöletett"
+      ],
+      "why": "Sinners needed Christ's death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "üdvöt tőle nyertem"
+      ],
+      "why": "Salvation was received from Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vele életem megváltozott"
+      ],
+      "why": "Life was changed with Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Minden bűnösért megöletett"
+      ],
+      "why": "Says He was killed for every sinner.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "üdvöt tőle nyertem",
+        "A jutalmat ott fönn megkapom"
+      ],
+      "why": "Knows the heavenly reward will come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ehhez a kereszthez mindig hű maradok"
+      ],
+      "why": "Pledges lifelong faithfulness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Szégyenét örömmel hordozom"
+      ],
+      "why": "Bears the shame of the cross gladly.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Koronát ott, fönt míg nem nyerek",
+        "A jutalmat ott fönn megkapom"
+      ],
+      "why": "Expects a crown and reward above.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

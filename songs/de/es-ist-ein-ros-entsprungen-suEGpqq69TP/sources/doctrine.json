@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "f4d8847cd8b696edec5bbb303546088d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, foretold by Isaiah and born of the virgin Mary, is true man and true God who saves from sin and death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Aus Gottes ew’gen Rat"
+      ],
+      "why": "Birth follows God's eternal, sovereign counsel.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wahr’ Mensch und wahrer Gott"
+      ],
+      "why": "Directly confesses Christ true man and true God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Rettet von Sünd’ und Tod",
+        "Mit seinem hellen Scheine vertreibt’s die Finsternis"
+      ],
+      "why": "Christ saves from sin and death; cross not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Rettet von Sünd’ und Tod"
+      ],
+      "why": "We need rescue from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "hilft uns aus allen Leiden",
+        "bis zum Scheiden aus diesem Jammertal"
+      ],
+      "why": "Christ helps through life's vale of tears.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "davon Jesaias sagt"
+      ],
+      "why": "Treats Isaiah as truly foretelling Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ist Maria die Reine uns das Blümlein bracht",
+        "hat sie ein Kind geboren Und blieb ein’ reine Magd"
+      ],
+      "why": "Honours Mary as pure virgin mother.",
+      "otherReading": "Calling her pure could suggest sinlessness."
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "von Jesse kam die Art"
+      ],
+      "why": "Christ came from Jesse's line.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In Deines Vaters Reich, da wir Dich ewig loben"
+      ],
+      "why": "Hopes to praise Christ forever in the Father's kingdom.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Und blieb ein’ reine Magd",
+      "note": "Mary remained a virgin, possibly her perpetual virginity."
+    }
+  ]
+}

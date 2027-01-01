@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "aa087728101559c7943165913806857d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer asks the unchanging Christ to stay near through weakness, change and temptation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Toi qui ne changes point, reste avec moi!",
+        "Plein de douceur, de tendresse et de grâce"
+      ],
+      "why": "Unchanging, tender and gracious",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Force du faible, ô Christ, reste avec moi!",
+        "Toi qui ne changes point"
+      ],
+      "why": "Christ is Lord and unchanging, like God",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Le tentateur ne redoute que toi"
+      ],
+      "why": "Tempter is real and fears Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Tous les appuis manquent à ma faiblesse",
+        "Dans l’ombre ou la clarté, reste avec moi!"
+      ],
+      "why": "Christ's presence sustains in weakness",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Et pour toujours, Seigneur, reste avec moi!"
+      ],
+      "why": "Asks for the Lord's presence for ever",
+      "otherReading": "May mean lifelong presence only"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

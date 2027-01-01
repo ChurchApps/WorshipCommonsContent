@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "scorer": "singability 2",
+  "melodySha256": "e5da42c36d61b865b7fbc794a9c82f4a325560cf79773a1dc55c7db043613c1f",
+  "score": 97.5,
+  "label": "easy",
+  "hardestPart": null,
+  "percentiles": {
+    "range": 59,
+    "movement": 29,
+    "melodySurprise": 18,
+    "rhythmSurprise": 36
+  },
+  "lowest": "Db4",
+  "highest": "D5",
+  "rangeSemitones": 13,
+  "key": "G",
+  "suggestedKey": "F",
+  "reliability": "normal"
+}

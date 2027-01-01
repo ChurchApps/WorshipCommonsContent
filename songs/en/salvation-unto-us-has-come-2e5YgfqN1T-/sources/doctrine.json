@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "textHash": "79174877a12625ff80b532526ec207cb",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Salvation is God's free gift through faith in Christ alone, since corrupt sinners cannot keep the Law.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "By God's free grace and favor",
+        "Caused wrath and woe on every hand",
+        "What God did in His law demand"
+      ],
+      "why": "God is gracious and opposes lawbreaking",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "world atone; He is our one Redeemer"
+      ],
+      "why": "Christ atoned for the world",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Faith looks to Jesus Christ alone",
+        "He is our one Redeemer"
+      ],
+      "why": "Christ is the one Redeemer",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And none to Him could render",
+        "And lost is our condition",
+        "From sin our flesh could not abstain"
+      ],
+      "why": "No one meets God's demand",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "sin to light That lurks within our nature",
+        "So deep is our corruption"
+      ],
+      "why": "Sin is inbred in human nature",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Salvation unto us has come By God's free grace and favor",
+        "Faith looks to Jesus Christ alone"
+      ],
+      "why": "Salvation comes by free grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Good works cannot avert our doom, They help and save us never",
+        "Faith looks to Jesus Christ alone"
+      ],
+      "why": "Works never help in saving",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "It was a false, misleading dream",
+        "And by their works gain Heaven"
+      ],
+      "why": "Calls earning heaven a false dream",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The task was useless and in vain",
+        "None can remove sin's poisoned dart",
+        "From sin our flesh could not abstain"
+      ],
+      "why": "Sinners are helpless; decision itself not discussed",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who did for all the",
+        "world atone; He is our one Redeemer"
+      ],
+      "why": "Atonement is for all the world",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "The Law is but a mirror bright",
+      "note": "The Law's purpose is to expose sin"
+    }
+  ]
+}

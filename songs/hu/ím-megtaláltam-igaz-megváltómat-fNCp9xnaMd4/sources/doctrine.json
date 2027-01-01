@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "textHash": "74cd2c3d315fa232fcb2af46a14889b2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ bore the singer's sins on the cross, so God accepts them and heaven awaits.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ő Istentől jött, vétkemért bűnhődött"
+      ],
+      "why": "He came from God and suffered.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Vére által megállhatok Isten előtt!",
+        "A Bárány által Isten elfogadott"
+      ],
+      "why": "The Lamb's blood makes one acceptable to God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "vétkemért bűnhődött",
+        "Ott a kereszten lefizette vétkem",
+        "És így nem szól már vádirat énellenem!"
+      ],
+      "why": "He bore punishment and paid; the charge is gone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ím, megtaláltam igaz Megváltómat"
+      ],
+      "why": "Calls him the true Redeemer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "vétkemért bűnhődött",
+        "Ott a kereszten lefizette vétkem"
+      ],
+      "why": "Singer's own sin needed payment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Kiben hittem és bíztam",
+        "A Bárány által Isten elfogadott"
+      ],
+      "why": "Accepted through the Lamb, trusted in faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "A Bárány által Isten elfogadott"
+      ],
+      "why": "Accepted by God in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Örök idők előtt Benne kiválasztott!"
+      ],
+      "why": "Chosen in Christ before eternal ages; no condition named.",
+      "otherReading": "Could mean election of those in Christ by faith."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "És így nem szól már vádirat énellenem!",
+        "Vére által megállhatok Isten előtt!"
+      ],
+      "why": "No charge remains; can stand before God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Míg itt lenn vagyok, körülvesznek bajok",
+        "Kiben áldás, vígasz, öröm, élet fakad!"
+      ],
+      "why": "Troubles now, comfort in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De ott fönn a hazám",
+        "ott meglátom Őt!"
+      ],
+      "why": "Home is above, where he will be seen.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

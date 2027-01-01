@@ -28,6 +28,7 @@ import * as path from "node:path";
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
+import { addSourceRow, SCORE_RELS } from "./lib.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const STATE = path.join(ROOT, "tools", "publish-approved.json");
@@ -131,8 +132,10 @@ async function main() {
     // --exact-timestamps: without it sync skips a same-size file, so a re-approve that changes one word for another
     // of the same length ("For" -> "How") kept the old chart. A clean checkout's mtimes differ from S3's, so this
     // re-downloads an unchanged file too: only for the packages being published.
-    aws(["s3", "sync", `${BUCKET}/${d}/sources`, path.join(local, "sources"), "--delete", "--exact-timestamps", "--only-show-errors"]);
+    aws(["s3", "sync", `${BUCKET}/${d}/sources`, path.join(local, "sources"), "--delete", "--exact-timestamps", "--only-show-errors", ...SCORE_RELS.flatMap(f => ["--exclude", f])]);
     pulled[d] = sourceHashes(d);
+    // the score files are kept from this checkout, so the bucket's manifest may not list them: add the rows and push both
+    for (const f of SCORE_RELS.filter(f => fs.existsSync(path.join(local, "sources", f)))) { addSourceRow(local, f); delete pulled[d][`sources/${f}`]; }
   }
   for (const d of dirs) {
     run("node", ["tools/generate.mjs", d]);

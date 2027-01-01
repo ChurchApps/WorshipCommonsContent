@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "8f8f2a73261009656cd2dfb28e1b1cbe",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus calls everyone to bring the lost to Him by whatever witness, giving, prayer and teaching they can offer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You can tell the love of Jesus"
+      ],
+      "why": "Jesus is loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You can say He died for all"
+      ],
+      "why": "Christ died for others; sin not named here.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "With the judgment's dread alarms"
+      ],
+      "why": "Assumes a fearful judgment to come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You can find the lost around you",
+        "If you cannot rouse the wicked"
+      ],
+      "why": "People are lost or wicked and need Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Rich reward He offers free"
+      ],
+      "why": "Christ's reward is offered freely.",
+      "otherReading": "Reward could be read as earned by work."
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Off'ring life and peace to all"
+      ],
+      "why": "Life is offered to all, suggesting a response.",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You can say He died for all"
+      ],
+      "why": "Directly says He died for all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who will go and work today",
+        "Here am I, send me, send me"
+      ],
+      "why": "Calls believers to willing service.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "You can find the lost around you",
+        "You can tell the love of Jesus",
+        "And the distant lands explore"
+      ],
+      "why": "Calls all Christians to witness near and far.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You can help them at your door",
+        "you can give the widow's mite"
+      ],
+      "why": "Encourages help and generous giving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pointing out the path to heaven",
+        "When you reach the better land"
+      ],
+      "why": "Believers will reach heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

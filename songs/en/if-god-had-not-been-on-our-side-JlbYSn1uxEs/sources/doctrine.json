@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "7fa21573205a31849b108be95a4fe04c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Without God's help His people would have been destroyed, but the Maker of all delivered them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Blest be the Lord, who foiled their threat",
+        "Their furious wrath, did God permit, Would surely have consumed us"
+      ],
+      "why": "God is sovereign over enemies and faithful to help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who madest earth and heaven"
+      ],
+      "why": "God made earth and heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "If God had not been on our side And had not come to aid us",
+        "The snare is broken we are free! Our help is ever"
+      ],
+      "why": "God's people face real threats, and He sustains them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "For we, His flock, would have to fear"
+      ],
+      "why": "The singers are God's own flock.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

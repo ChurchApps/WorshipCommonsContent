@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "textHash": "7e66c36f69275fa524fdcc8bec77a107",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers and all the earth are called to worship Jesus, God and King, born of a virgin.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/unequal-gods",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "രാജാധിരാജന്‍ സൃഷ്ടിയല്ല ജാതന്‍"
+      ],
+      "why": "States the Son is not a creature",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "മഹോന്നതത്തില്‍ ദൈവത്തിനു സ്തോത്രം"
+      ],
+      "why": "Praise to God in the highest",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ദേവാധി ദേവന്‍ ശ്രീയേശു കര്‍ത്താവ്",
+        "ഈ ലോകേ വന്നുദിച്ചു കന്യകയില്‍"
+      ],
+      "why": "Jesus is God of gods, born of a virgin",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "വാ, വന്നു വാഴ്ത്തിന്‍ ത്രിവിഷ്ടപരാജന്‍!"
+      ],
+      "why": "Jesus is called King of heaven",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "പാരിലുള്ളോരെ വന്ദനം കരേറ്റിന്‍"
+      ],
+      "why": "Calls everyone on earth to worship Him",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഈ ലോകേ വന്നുദിച്ചു കന്യകയില്‍"
+      ],
+      "why": "Jesus came into the world from a virgin",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

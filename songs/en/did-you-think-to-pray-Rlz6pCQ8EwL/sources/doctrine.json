@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "b0405dec8c0b85f1afb7b3f738de5e11",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Urges daily prayer as a source of protection, rest and light in dark times.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "did you sue for loving favor as a shield today?"
+      ],
+      "why": "Assumes the one prayed to gives loving favor.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O how praying rests the weary!",
+        "when life seems dark and dreary, don't forget to pray"
+      ],
+      "why": "Prayer sustains the weary through dark times.",
+      "otherReading": "\"Change the night to day\" could suggest prayer always removes trouble."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

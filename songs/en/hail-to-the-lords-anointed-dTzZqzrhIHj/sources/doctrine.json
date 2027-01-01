@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "textHash": "0e1e52a5cddcd5bc8e7069997ab5daae",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ, David's anointed Son, comes to end oppression, take away sin and reign over all nations for ever.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "With justice, mercy, truth",
+        "His name to us is—Love"
+      ],
+      "why": "The Lord's rule is just, merciful and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Great David’s greater Son",
+        "All nations shall adore Him"
+      ],
+      "why": "A human descendant of David receives worship from all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To take away transgression"
+      ],
+      "why": "He comes to remove sin, though the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "O’er every foe victorious",
+        "To set the captive free"
+      ],
+      "why": "Christ defeats every foe, without naming cross or resurrection.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He on His throne shall rest",
+        "His reign on earth begun!",
+        "A kingdom without end"
+      ],
+      "why": "Christ reigns as King for ever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He shall come down, like showers",
+        "For He shall judge the poor"
+      ],
+      "why": "Future coming and judging lean toward final return.",
+      "otherReading": "May describe His first coming and present rule."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Whose souls, condemned and dying",
+        "To take away transgression"
+      ],
+      "why": "Souls are condemned and need rescue from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "His praise all people sing",
+        "Whose fruit shall spread and flourish"
+      ],
+      "why": "Christ's worship spreads to every people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He comes to break oppression",
+        "To help the poor and needy"
+      ],
+      "why": "Christ's kingdom brings justice and aid to the poor.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Hail to the Lord’s anointed!",
+        "Great David’s greater Son"
+      ],
+      "why": "Christ fulfils Israel's Davidic promise.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

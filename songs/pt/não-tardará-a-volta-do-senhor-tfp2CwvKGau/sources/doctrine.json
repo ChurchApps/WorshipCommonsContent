@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "textHash": "2a0950bf58746d7a102b999496333f13",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers march on in truth and holiness because Jesus died to free them and will soon return to reward and judge.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O fiel Salvador, vos dará do céu a proteção"
+      ],
+      "why": "The Saviour is faithful and protective.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ao Senhor, vosso Deus, entregai o coração",
+        "no amor do Rei dos reis"
+      ],
+      "why": "Jesus is Saviour and King of kings.",
+      "otherReading": "\"Lord your God\" may mean the Father."
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus morreu sobre a cruz, para dar-vos liberdade"
+      ],
+      "why": "His death gives freedom; sin is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jesus morreu sobre a cruz, para dar-vos liberdade"
+      ],
+      "why": "Freedom won by the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Na fé, na paz, no amor do Rei dos reis"
+      ],
+      "why": "Christ is King of kings.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Não tardará a volta do Senhor Jesus!",
+        "Condenação eterna encontrarão"
+      ],
+      "why": "Jesus returns soon to reward and judge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pelo dom que nos deu nosso Rei celestial",
+        "Por este dom divinal de amor, receberemos"
+      ],
+      "why": "Glory is received through a divine gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-and-works",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Virá, irmãos—Premiar os Seus—Com galardão"
+      ],
+      "why": "Christ rewards His faithful people.",
+      "otherReading": "Reward can follow salvation rather than contribute to it."
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mas, os que rejeitarem Sua luz"
+      ],
+      "why": "Christ's light can be rejected.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Por este dom divinal de amor, receberemos",
+        "No céu, nosso lar, a glória eternal"
+      ],
+      "why": "Confident expectation of heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De andar e O servir em santificação",
+        "Fervor e valor e também a santidade"
+      ],
+      "why": "Called to holy service with Christ's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Irmãos, em amor, bem unidos caminhemos"
+      ],
+      "why": "Believers walk united as brothers with Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Irmãos, em amor, bem unidos caminhemos"
+      ],
+      "why": "Love and unity among believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "No céu, nosso lar, a glória eternal"
+      ],
+      "why": "Heaven is home with eternal glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mas, os que rejeitarem Sua luz",
+        "Condenação eterna encontrarão"
+      ],
+      "why": "Rejecters find eternal condemnation.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

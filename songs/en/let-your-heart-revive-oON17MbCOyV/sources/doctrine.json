@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "textHash": "3751c42ca27a589e97ecf2a1c4259e5e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God hears the needy and saves Zion, so those who seek Him should praise Jesus.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For You have heard the needy, You have heard our cry"
+      ],
+      "why": "God is merciful and hears",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And praise the name of Jesus with song"
+      ],
+      "why": "Jesus is praised where the psalm praises God",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And those who love Your name will dwell in it"
+      ],
+      "why": "God's people dwell where He dwells",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For You have heard the needy, You have heard our cry",
+        "You who seek the Lord, let your heart revive"
+      ],
+      "why": "God revives and protects the needy",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For God will save Zion and build the cities of Judah",
+        "This is my resting place forever"
+      ],
+      "why": "God chooses Zion and Judah",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And those who love Your name will dwell in it"
+      ],
+      "why": "Dwelling in God's city may picture heaven",
+      "otherReading": "Refers first to restored Judah"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "textHash": "3a7d25e6397b5d36bfa43b5ac3f5d500",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians should urgently rescue perishing sinners by lovingly telling them the Saviour died.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "തന്നെ നിന്ദിക്കിലും താൻ കാക്കുന്നല്ലോ"
+      ],
+      "why": "The Lord waits patiently though people scorn Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷകൻ മൃത്യു ഏറ്റെന്നു ചൊൽക"
+      ],
+      "why": "The Saviour's death is the message that rescues sinners.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "നാശ പാപികളെ രക്ഷിപ്പാൻ കൈയെ"
+      ],
+      "why": "Sinners are perishing and need rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ചെയ്കിൽ വിമോചിക്കും ചെല്ലുന്നോരെ",
+        "കൃപയിൻ വീര്യം കൊണ്ടു ജ്വലിക്കും"
+      ],
+      "why": "He frees those who come, and grace rekindles hearts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "താപികളെ ചേർത്തു രക്ഷ ചെയ്‍വാൻ"
+      ],
+      "why": "The Saviour waits to receive and save the penitent.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "തന്നെ നിന്ദിക്കിലും താൻ കാക്കുന്നല്ലോ",
+        "കൃപയിൻ വീര്യം കൊണ്ടു ജ്വലിക്കും",
+        "ചെയ്കിൽ വിമോചിക്കും ചെല്ലുന്നോരെ"
+      ],
+      "why": "Grace stirs hearts; people may scorn Him or come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "രക്ഷകൻ നൽകും പ്രയത്നബലം"
+      ],
+      "why": "The Saviour supplies strength for duty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "വേലിയരികത്തും ദൂതറിയിച്ചു\nരക്ഷകൻ മൃത്യു ഏറ്റെന്നു ചൊൽക",
+        "രക്ഷണ്യ വേലപോൽ ധർമ്മം മറ്റില്ല"
+      ],
+      "why": "Take the message to the hedges and tell of Christ's death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ആർദ്രമാം സ്നേഹത്തിൻ കൈ തൊട്ടീടുമ്പോൾ",
+        "നീട്ടി ഉദ്ധാരണം ചെയ്ക വേഗം"
+      ],
+      "why": "Reach broken people with a tender, loving hand.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "നാശ പാപികളെ രക്ഷിപ്പാൻ കൈയെ"
+      ],
+      "why": "Sinners are perishing; duration is unstated.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

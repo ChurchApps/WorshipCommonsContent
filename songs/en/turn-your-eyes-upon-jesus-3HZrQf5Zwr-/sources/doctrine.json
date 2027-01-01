@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "7e2710c092b63ed0bd555689942ef27e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Weary people are invited to look to Jesus the Savior for light, grace and abundant life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "in the light of his glory and grace"
+      ],
+      "why": "Jesus is Savior with divine-sounding glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "There's light for a look at the Savior",
+        "and life more abundant and free"
+      ],
+      "why": "Life is free and received simply by looking to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "and life more abundant and free"
+      ],
+      "why": "Looking to the Savior brings new life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "and the things of earth will grow strangely dim"
+      ],
+      "why": "Focus on Jesus loosens attachment to earthly things.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O soul, are you weary and troubled?",
+        "There's light for a look at the Savior"
+      ],
+      "why": "The troubled find help in Christ.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "textHash": "df09abc2e804ddc87e9b2a8324453896",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises Father, Son and Spirit, one Trinity, for pardon through the cross and the Spirit's joy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A la gran Trinidad",
+        "Pues en Cristo tu Hijo",
+        "Santo Consolador"
+      ],
+      "why": "Praises Father, Son and Spirit as the Trinity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¡Oh, cuán grande es tu amor!",
+        "Que es la fuente de gracia"
+      ],
+      "why": "God is loving, gracious, powerful and true.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pues en Cristo tu Hijo",
+        "Pues tu trono de luz",
+        "Tú dejaste por darnos"
+      ],
+      "why": "The Son left His heavenly throne for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nos diste perdón",
+        "Salud en la cruz"
+      ],
+      "why": "Pardon and salvation come through the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que nos llenas de gozo",
+        "Y santo valor"
+      ],
+      "why": "The Comforter fills believers with joy and courage.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Nos diste perdón"
+      ],
+      "why": "Being given pardon assumes guilt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nos diste perdón",
+        "Tú dejaste por darnos"
+      ],
+      "why": "Pardon and salvation are given by God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "34af02dfd871e7eeb4f19a41524f24e7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels, shepherds, wise men and saints are called to adore the newborn Messiah, the Lord and Saviour.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ai që mbretëron në qiell ka",
+        "Shpëtimtari, Zoti, sot",
+        "Zotin, shpëtimtarin sot!"
+      ],
+      "why": "The Lord who reigns in heaven is born and worshipped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ai që mbretëron në qiell ka"
+      ],
+      "why": "Christ reigns in heaven.",
+      "otherReading": "Speaks of His reign before birth, not after ascension."
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dhe të shenjtë para fronit"
+      ],
+      "why": "Saints are pictured before the throne.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

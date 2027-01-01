@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "textHash": "91540264952d9b3d8375c2dff2ee1184",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is a lasting treasure worth more than the world's pleasure, praise, wealth and honour.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My Jesus doth abide, Though all things fade and flee",
+        "My everlasting Rock, What is the world to me!"
+      ],
+      "why": "Jesus is unchanging and dependable.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When Thou, and Thou alone, Lord Jesus, art my Treasure!",
+        "My everlasting Rock, What is the world to me!"
+      ],
+      "why": "Jesus is Lord and everlasting Rock.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "But what I truly prize Above all things is He",
+        "What is the world to me With all its vaunted pleasure"
+      ],
+      "why": "Believer turns from worldly desires to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Christ, Thy reproach I bear Long as it pleaseth Thee"
+      ],
+      "why": "Believers bear reproach while Christ is their peace.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "My Jesus is my Wealth, What is the world to me!",
+      "note": "Christ himself, not riches, is the believer's wealth."
+    }
+  ]
+}

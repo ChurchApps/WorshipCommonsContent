@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "5bcba32235be94a599fb78c6c84396d1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer looks forward to heaven and hopes for a starry crown for the souls led to Christ.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "De la fuerza de Dios esperando el poder"
+      ],
+      "why": "God is strong and gives strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "por gracia con Cristo el Señor"
+      ],
+      "why": "Calls Christ Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "por gracia con Cristo el Señor"
+      ],
+      "why": "Being with Christ is by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Por las almas que a Cristo llevé"
+      ],
+      "why": "A heavenly crown depends on souls won.",
+      "otherReading": "The crown is a reward for service; heaven itself is by grace."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Do al ponerse mi sol llegaré"
+      ],
+      "why": "The singer is confident of reaching heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Trabajar quiero siempre y orar"
+      ],
+      "why": "Wants to work and pray in God's strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Por las almas que a Cristo llevé",
+        "Trabajar quiero siempre y orar\nPor las almas"
+      ],
+      "why": "Aims to bring souls to Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cuando llegue al hogar de la dicha sin par",
+        "¡Oh! Qué gozo en los cielos será para mi"
+      ],
+      "why": "Expects joy with Christ in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Do al ponerse mi sol llegaré"
+      ],
+      "why": "Arrival in the better land comes at life's sunset.",
+      "otherReading": "May be general hope of heaven without fixing the timing."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "¿La corona de estrellas tendré?",
+      "note": "Hopes for a heavenly reward for winning souls."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "textHash": "441db2f6e34f500ef5bb8a78b5e25111",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Trust only in the Lord, not in oneself, because the heart is deceitful and God, who is love, also judges.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ele nos ama é o Deus de amor",
+        "Ele é amor, também juiz"
+      ],
+      "why": "God is both love and judge.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/never-judges",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ele é amor, também juiz",
+        "E vai julgar tudo que fiz"
+      ],
+      "why": "Love does not cancel God's judgment.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Só Jesus Cristo e Jeová"
+      ],
+      "why": "Jesus shares Jehovah's knowledge of the heart.",
+      "otherReading": "Could sound like Jesus and Jehovah are two separate beings."
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E vai julgar tudo que fiz"
+      ],
+      "why": "God will judge everything done.",
+      "otherReading": "Could suggest acceptance depends on deeds."
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Espere só no Salvador"
+      ],
+      "why": "Hope only in the Saviour.",
+      "otherReading": "May concern daily trust, not exclusive salvation."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Enganoso é o coração",
+        "Cruel; Quem o Conhecerá?"
+      ],
+      "why": "The human heart is deceitful and cruel.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Enganoso é o coração",
+        "Mais que outra coisa aqui no chão!"
+      ],
+      "why": "Corruption lies in the heart itself.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/basically-good",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Quem em si crê é infeliz"
+      ],
+      "why": "Believing in oneself brings misery.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Confia sempre no Senhor",
+        "Espere só no Salvador"
+      ],
+      "why": "Calls for trust in the Saviour alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "E o fruto sempre ela vai dar"
+      ],
+      "why": "Those who trust always bear fruit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Não teme nem o calor, não!",
+        "Com folhas verdes vai estar"
+      ],
+      "why": "The trusting person withstands the heat.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "abb08c754be6cac4be3a1df650e2c0c9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus lay in the grave but rose victorious over death and lives for ever to reign with His saints.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Low in the grave He lay Jesus my Savior",
+        "Jesus my Lord"
+      ],
+      "why": "Jesus truly died and is called Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "With a mighty triumph o'er His",
+        "He arose a Victor from the dark domain",
+        "Death cannot keep his prey"
+      ],
+      "why": "Rising conquers death and His foes.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Up from the grave He arose",
+        "He tore the bars away"
+      ],
+      "why": "The buried Jesus rose from the grave.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And He lives forever with His",
+        "saints to reign"
+      ],
+      "why": "The risen Christ lives and reigns.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He arose a Victor from the dark domain"
+      ],
+      "why": "Dark domain and foes suggest evil powers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And He lives forever with His",
+        "saints to reign"
+      ],
+      "why": "Saints reign with Christ for ever.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

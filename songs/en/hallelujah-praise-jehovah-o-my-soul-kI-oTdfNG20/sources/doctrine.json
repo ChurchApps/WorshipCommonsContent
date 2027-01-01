@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "3d30580e764a9f86a75f9504f2c22d9d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A Psalm 146 paraphrase praising the Creator King who helps the needy and deserves trust above human rulers.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He delivers from oppression, Righteousness He will maintain",
+        "Judgment on the wicked sends",
+        "Over all God reigns forever, Through all ages He is King"
+      ],
+      "why": "God is just, caring and sovereign",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Heav'n and earth the Lord created, Seas and all that they contain"
+      ],
+      "why": "God made everything",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Raises those bowed down with anguish",
+        "Sets the mourning pris'ner free"
+      ],
+      "why": "God sustains those who suffer",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Makes the sightless eye to see"
+      ],
+      "why": "God gives sight to the blind",
+      "otherReading": "May be figurative or general praise"
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And the stranger He befriends",
+        "Helps the fatherless and widow",
+        "He delivers from oppression"
+      ],
+      "why": "God cares for the needy and oppressed",
+      "otherReading": "Describes God's action, not a command to people"
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Israel's God to be his aid",
+        "Unto Him, your God, O Zion"
+      ],
+      "why": "God is named as Israel's God",
+      "otherReading": "Zion may be sung as the church"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

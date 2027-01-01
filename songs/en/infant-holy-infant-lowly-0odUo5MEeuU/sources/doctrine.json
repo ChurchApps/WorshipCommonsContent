@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "d8d143bd1467bca1a8e6366e0262347b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The lowly baby in the cattle stall is Christ, Lord of all.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Infant holy, infant lowly, for his bed a cattle stall",
+        "Christ the babe is Lord of all"
+      ],
+      "why": "A real infant is Lord of all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Christ the babe is Lord of all"
+      ],
+      "why": "Lordship over all is stated; ascension is not.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "noels ringing, tidings bringing"
+      ],
+      "why": "Angels announce the news of Christ.",
+      "otherReading": "Describes angels, not a command to Christians."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "textHash": "562c6e0ac88b95f082f627d84cfad442",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A weary pilgrim passes through a sorrowful world toward a heavenly home with no sickness or toil.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "I'm going there to see my Father"
+      ],
+      "why": "May call God Father, implying being His child",
+      "otherReading": "Father may be an earthly parent"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "in that bright land to which I go"
+      ],
+      "why": "Speaks of arriving there without doubt",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "traveling through this world of woe"
+      ],
+      "why": "Life includes woe; God's help is not stated",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "yet there's no sickness, toil, nor danger",
+        "I'm going there to see my Father"
+      ],
+      "why": "Hopes for a painless home with the Father",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "a34abd0770abc11c131aac3a93fd7add",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Saviour guides believers through life with mercy, so they can trust him in everything.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Can I doubt his tender mercy",
+        "Jesus doeth all things well"
+      ],
+      "why": "Jesus is merciful and does everything well.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All the way my Savior leads me",
+        "Jesus doeth all things well"
+      ],
+      "why": "Jesus is the trusted Saviour who rules events well.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "here by faith in him to dwell"
+      ],
+      "why": "Peace comes from dwelling in Christ by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Can I doubt his tender mercy",
+        "I know whate'er befall me"
+      ],
+      "why": "Speaks with settled confidence in the Saviour's care.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "whate'er befall me, Jesus doeth all things well",
+        "who through life has been my guide"
+      ],
+      "why": "Christ guides and comforts whatever happens.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

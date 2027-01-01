@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "142a30358f032278935b6bb71ddc4e09",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus will reign for ever over every land, and all peoples will bring Him praise.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നാനാ ദേശക്കാരെല്ലാരും തൻ സ്നേഹത്തിൻ സ്തുതിപാടും"
+      ],
+      "why": "All nations praise His love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "നാനാ ജനം വണങ്ങീടും രാജാധിരാജൻ കർത്തനെ"
+      ],
+      "why": "Jesus is worshipped as King of kings and Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "അന്തമില്ലാത്തോരു രാജ്യം സ്ഥാപിച്ചു വാഴും എന്നേയ്ക്കും",
+        "തെക്കു വട-ക്കു രാജാക്കൾ തൻ പാദത്തിൽ വണങ്ങട്ടെ"
+      ],
+      "why": "Jesus reigns for ever over an endless kingdom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പൈതങ്ങൾ കൂടെ ഘോഷിക്കും വിശേഷമാം തൻ നാമത്തെ",
+        "ലോകർ വരട്ടെ തൻ മുൻപിൽ സ്തുതി സ്തോത്രത്തോടുകൂടെ"
+      ],
+      "why": "His name is proclaimed and all the world invited.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "വേദന, ക്ലേശം, പാപവും പോകും അശേഷം എന്നേയ്ക്കും",
+        "സ്വാതന്ത്ര്യം, ഭാഗ്യം, പൂർണ്ണത എല്ലാവർക്കും ലഭിച്ചീടും"
+      ],
+      "why": "Pain and sin vanish for ever in His kingdom.",
+      "otherReading": "Freedom and perfection \"for everyone\" could suggest that all are finally saved."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

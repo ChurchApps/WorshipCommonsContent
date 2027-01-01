@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "textHash": "2e14a3b0ff53cabbd443ee0731ec92dd",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ the Lamb is the only hope and refuge from guilt for a weak and needy soul.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Love's fire Thou"
+      ],
+      "why": "The Lord is burning love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lord, Thou art life, though I be dead"
+      ],
+      "why": "The Lamb is Lord and life itself",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "None other Lamb, none other name",
+        "place from guilt and shame"
+      ],
+      "why": "The Lamb shelters from guilt",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "None other Lamb, none other name",
+        "None beside Thee!"
+      ],
+      "why": "No other name, hope or refuge exists",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "place from guilt and shame",
+        "though I be dead"
+      ],
+      "why": "The singer is guilty and spiritually dead",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lord, Thou art life, though I be dead"
+      ],
+      "why": "Life comes wholly from the Lord",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lord, Thou art life, though I be dead"
+      ],
+      "why": "Dead sinner depends on the Lord's life",
+      "otherReading": "May describe a believer's spiritual dryness"
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My faith burns low, my hope burns low"
+      ],
+      "why": "Weak believers can still cry to Christ",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

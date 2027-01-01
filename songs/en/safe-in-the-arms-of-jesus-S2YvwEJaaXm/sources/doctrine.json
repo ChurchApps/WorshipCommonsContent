@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "54b0db163798125e583cd1311fba9e1f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer is safe and at rest in the love of Jesus.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "there by his love o'ershaded"
+      ],
+      "why": "Jesus' love covers the believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Safe in the arms of Jesus, safe on his gentle breast"
+      ],
+      "why": "Confident of safety with Jesus.",
+      "otherReading": "Could be heard as promising salvation can never be lost."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "sweetly my soul shall rest"
+      ],
+      "why": "Future rest of the soul with Jesus.",
+      "otherReading": "May describe peace now, or rest immediately after death."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

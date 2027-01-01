@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "6656df0f68db6cdc0d59dbd9cf166fb1",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God, the Creator, is faithful and wise, so the heart should trust Him and rejoice.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Did not His love and truth and pow'r Watch o'er thy childhood day",
+        "His wisdom never plans in vain, Ne'er falters or mistakes"
+      ],
+      "why": "God is loving, powerful and unfailingly wise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For God, the Source of everything",
+        "On thy Creator cast thy care"
+      ],
+      "why": "God is Creator and source of all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "For God, the Source of everything, Thy Portion shall remain"
+      ],
+      "why": "God will remain the believer's portion.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "On thy Creator cast thy care; He makes thy burdens light",
+        "Thy Counselor when doubts annoy"
+      ],
+      "why": "God carries those with doubts and burdens.",
+      "otherReading": "The happy ending and ills turned away could suggest a trouble-free life."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

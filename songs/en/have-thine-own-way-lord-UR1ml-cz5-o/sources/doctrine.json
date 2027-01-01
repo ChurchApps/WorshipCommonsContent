@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "6bce7194d801d8c56250ae0bc9849916",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer of surrender asking the Lord to shape the singer as a potter shapes clay.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "thou art the potter, I am the clay"
+      ],
+      "why": "God is sovereign over the singer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "thou art the potter, I am the clay"
+      ],
+      "why": "Potter image suggests Maker and made.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mold me and make me after thy will",
+        "while I am waiting, yielded and still"
+      ],
+      "why": "Asks to be changed according to God's will.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

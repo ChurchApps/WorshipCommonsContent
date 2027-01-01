@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "textHash": "020ef2550f77c503d26dbead45472445",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is a wonderful Savior who shelters the believer's soul in his love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "he hideth my life in the depths of his love"
+      ],
+      "why": "States the depth of his protecting love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "A wonderful Savior is Jesus my Lord"
+      ],
+      "why": "Calls Jesus Lord, in God's role to Moses.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "a wonderful Savior to me",
+        "He hideth my soul in the cleft of the rock"
+      ],
+      "why": "Personal confidence of present safety in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "and covers me there with his hand"
+      ],
+      "why": "Protection image leans toward being kept.",
+      "otherReading": "Simply present care and comfort."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "that shadows a dry, thirsty land",
+        "and covers me there with his hand"
+      ],
+      "why": "Christ shelters in a harsh land.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "textHash": "5fa4826e61ebc1b0b0617dad6ea7d5cf",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The all-seeing God knows everything, yet the believer redeemed by Jesus comes to him without fear.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dieu fort et grand! Tu vois toute ma vie",
+        "ô Dieu toujours fidèle"
+      ],
+      "why": "God is mighty, all-knowing and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Dans son amour, Jésus m’a racheté",
+        "Purifié de toute iniquité"
+      ],
+      "why": "Redemption and cleansing through Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Purifié de toute iniquité"
+      ],
+      "why": "Singer needed cleansing from iniquity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Mais par la foi, je viens à toi sans crainte"
+      ],
+      "why": "Access to God is by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Je suis reçu dans ta présence sainte",
+        "je viens à toi sans crainte"
+      ],
+      "why": "Confident present acceptance.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Éprouve-moi, ô Dieu toujours fidèle,\nSonde mon cœur"
+      ],
+      "why": "Opens the heart to God's testing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sonde mon cœur pour le sanctifier"
+      ],
+      "why": "Asks God to sanctify the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Et conduis-moi dans la voie éternelle"
+      ],
+      "why": "Everlasting way, from Psalm 139.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

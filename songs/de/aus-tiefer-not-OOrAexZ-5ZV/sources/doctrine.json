@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "textHash": "6a868b1168fe1b10c2efd43132df7c50",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Out of deep need the sinner trusts only God's grace and word, not merit, for forgiveness and redemption.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bei Gott ist viel mehr Gnaden",
+        "Des muss dich fürchten Jedermann",
+        "Und seiner Güte trauen",
+        "Er ist allein der gute Hirt",
+        "Bei dir gilt nichts denn Gnad’ und Gunst"
+      ],
+      "why": "God is merciful, good, mighty and to be feared.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wer kann, Herr, vor dir bleiben",
+        "Ob bei uns ist der Sünden viel",
+        "Vor dir Niemand sich rühmen kann"
+      ],
+      "why": "No one can stand before God on their own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bei dir gilt nichts denn Gnad’ und Gunst",
+        "Auf mein Verdienst nicht bauen",
+        "Es ist doch unser Tun umsonst"
+      ],
+      "why": "Only God's grace counts, received in trust.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Es ist doch unser Tun umsonst",
+        "Auf mein Verdienst nicht bauen",
+        "Vor dir Niemand sich rühmen kann",
+        "Auch in dem besten Leben"
+      ],
+      "why": "Works avail nothing before God, even in the best life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Auf mein Verdienst nicht bauen",
+        "Vor dir Niemand sich rühmen kann",
+        "Es ist doch unser Tun umsonst"
+      ],
+      "why": "Rejects relying on merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Aus tiefer Not schrei’ ich zu dir",
+        "Was Sünd’ und Unrecht ist getan",
+        "Ob bei uns ist der Sünden viel"
+      ],
+      "why": "Cries to God admitting sin and seeking mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Der aus dem Geist erzeuget ward"
+      ],
+      "why": "True Israel is begotten of the Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Der aus dem Geist erzeuget ward"
+      ],
+      "why": "The Spirit gives new life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Das ist mein Trost und treuer Hort",
+        "Die mir zusagt sein wertes Wort",
+        "Verzweifeln nicht noch sorgen"
+      ],
+      "why": "God's promise gives the singer present confidence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Und ob es währt bis in die Nacht",
+        "Verzweifeln nicht noch sorgen",
+        "Doch soll mein Herz an Gottes Macht",
+        "Sein’ Hand zu helfen hat kein Ziel"
+      ],
+      "why": "Trusting God through prolonged distress.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Die mir zusagt sein wertes Wort",
+        "Das ist mein Trost und treuer Hort"
+      ],
+      "why": "God's word is a trustworthy promise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "So tu’ Israel rechter Art",
+        "Der Israel erlösen wird"
+      ],
+      "why": "True Israel is God's Spirit-born people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Der Israel erlösen wird"
+      ],
+      "why": "God redeems Israel; may mean all believers.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

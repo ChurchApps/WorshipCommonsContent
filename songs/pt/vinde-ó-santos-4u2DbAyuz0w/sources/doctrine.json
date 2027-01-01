@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "0091b750b87d4f0c8d9fa967787402e0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers journey through hardship cheerfully with faith, trusting that all is well in life and in death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Rude é o caminho ao triste viajor",
+        "Se tendes Deus para vos amar"
+      ],
+      "why": "Hard road endured with God's love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Se tendes Deus para vos amar"
+      ],
+      "why": "God loves His people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Chegando a morte, tudo irá bem",
+        "Livres das lutas e dores também",
+        "Com os justos viver"
+      ],
+      "why": "Death leads to painless life with the righteous.",
+      "otherReading": "Could describe rest right after death."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Por que pensais em grande galardão",
+        "Se a luta evitais?"
+      ],
+      "why": "Urges perseverance in struggle for reward.",
+      "otherReading": "Could suggest reward is earned by effort."
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Chegando a morte, tudo irá bem"
+      ],
+      "why": "Calm confidence facing death.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

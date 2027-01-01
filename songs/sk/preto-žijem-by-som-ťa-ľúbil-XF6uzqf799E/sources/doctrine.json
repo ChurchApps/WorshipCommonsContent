@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "textHash": "e2a5ba2c3a9cd57d298120c95bc94816",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer lives to love and serve God, who bought and saved them freely by grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Len Ty si nad všetkým",
+        "Ty si môj Boh vyvýšený",
+        "a obklopený ja Tvojou láskou som"
+      ],
+      "why": "God is exalted over all and loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "si ma kúpil a preto ľúbim Ťa"
+      ],
+      "why": "Being bought is ransom language; the cross is unnamed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Slúžiť hriechu už viac nemusím",
+        "zachránený som len z milosti"
+      ],
+      "why": "The singer once served sin and needed saving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Zdarma prijal som život večný",
+        "zachránený som len z milosti"
+      ],
+      "why": "Eternal life received free, saved only by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Môj Záchranca a Otče nebeský"
+      ],
+      "why": "The singer calls God their heavenly Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Zdarma prijal som život večný",
+        "po všetky dni som v Tvojej náruči"
+      ],
+      "why": "Confident of present salvation and God's embrace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Slúžiť hriechu už viac nemusím",
+        "ale Tebe žiť a Teba tešiť"
+      ],
+      "why": "No longer serving sin but living to please God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Zdarma prijal som život večný"
+      ],
+      "why": "Eternal life has been received.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "textHash": "18a2026ebdb35a9eee4e4ecbef659f4e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer to Father, Son and Spirit to keep the church in God's Word, defend it and bring it to life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Die Jesum Christum deinen Sohn",
+        "Beweis’ dein Macht, Herr Jesu Christ",
+        "Gott heil’ger Geist, du Tröster werth"
+      ],
+      "why": "Prays in turn to Father, Son and God the Spirit",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Beweis’ dein Macht, Herr Jesu Christ",
+        "Erhalt’ uns, Herr, bei deinem Wort"
+      ],
+      "why": "God is powerful and able to preserve",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Die Jesum Christum deinen Sohn",
+        "Der du Herr allen Herren bist"
+      ],
+      "why": "Jesus is God's Son and Lord of lords",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wollen stürzen von deinem Thron",
+        "Der du Herr allen Herren bist"
+      ],
+      "why": "Christ is enthroned as Lord of lords",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Gott heil’ger Geist, du Tröster werth",
+        "Steh bei uns in der letzten Noth"
+      ],
+      "why": "The Spirit comforts, unites and accompanies",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Beschirm’ dein’ arme Christenheit",
+        "Steh bei uns in der letzten Noth"
+      ],
+      "why": "God asked to sustain the threatened church",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Erhalt’ uns, Herr, bei deinem Wort"
+      ],
+      "why": "God's Word is what the church must hold to",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Beschirm’ dein’ arme Christenheit",
+        "Gieb’ dei’m Volk ein’rlei Sinn’ auf Erd’"
+      ],
+      "why": "The church is Christ's own people",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "G’leit uns ins Leben aus dem Tod",
+        "Dass sie dich lob’ in Ewigkeit"
+      ],
+      "why": "Life after death and eternal praise",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

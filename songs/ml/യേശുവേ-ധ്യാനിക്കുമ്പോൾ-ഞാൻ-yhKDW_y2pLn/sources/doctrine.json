@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "textHash": "28982e2dae3a07355bf57a49e71b16b5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Delights in the sweetness of Jesus, the redeeming King whose presence brings comfort, truth and joy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ഭൂലോക മായ മാഞ്ഞിടും, ദിവ്യ സ്നേഹം വരും"
+      ],
+      "why": "Divine love comes when Jesus enters the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "യേശുവേ കന്യാസൂനുവേ, നീ തന്നെ ആനന്ദം",
+        "യേശുവേ നിൻ തങ്ക നാമമേ എന്നും ആരാധ്യമേ"
+      ],
+      "why": "Son of the virgin, whose name is ever to be worshipped.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "സ്വന്ത രക്തം അതാലെന്നെ വീണ്ടരുമ നാഥൻ"
+      ],
+      "why": "He redeemed the singer by His own blood.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "കീർത്തിമാനായ രാജനേ, വാഴുന്നവൻ നീയേ"
+      ],
+      "why": "Jesus is the glorious reigning King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "കഷ്ടതയിൽ വിളിക്കുമ്പോൾ നീ മാത്രം ശരണം"
+      ],
+      "why": "Jesus alone is refuge, though in trouble, not expressly salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നീ എൻ ഹൃത്തിൽ വ-ന്നീടുമ്പോൾ, സത്യം പ്രകാശിക്കും",
+        "തന്നോടുള്ള സംസർഗ്ഗം പോൽ"
+      ],
+      "why": "Christ enters the heart and gives fellowship with Himself.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ജീവിക്കും സാക്ഷിയാകുവാൻ നീ തുണ ചെയ്കെന്നിൽ"
+      ],
+      "why": "Asks Christ's help to live as His witness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ആശ്വാസമേകുന്ന നാമം വിശ്വാസിക്കെപ്പോഴും",
+        "കഷ്ടപ്പെടുന്ന ഞങ്ങളിൻ യാചന കേൾക്കുകേ"
+      ],
+      "why": "Jesus' name comforts believers amid sorrows.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ജീവിക്കും സാക്ഷിയാകുവാൻ നീ തുണ ചെയ്കെന്നിൽ"
+      ],
+      "why": "Wants to be a living witness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "യേശുവേ കന്യാസൂനുവേ, നീ തന്നെ ആനന്ദം"
+      ],
+      "why": "Names Jesus the virgin's son.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "മായമില്ലാത്ത മാധുര്യം, നിന്നെ ഭക്ഷിപ്പോർക്കു",
+      "note": "Believers feed on Christ; no clear mention of communion."
+    }
+  ]
+}

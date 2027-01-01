@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "87d8a782947a8ac3fa8b6b9a3cce9af7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sinner hears Jesus' loving call from the cross and comes confessing, asking for mercy and forgiveness.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu dulce voz de amor",
+        "Que acude a tu piedad"
+      ],
+      "why": "Jesus is loving and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Que, desde el árbol de la cruz",
+        "Tú ofreces el perdón"
+      ],
+      "why": "Forgiveness is offered from the cross.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Tú ofreces el perdón"
+      ],
+      "why": "Jesus gives pardon, without an exclusive statement.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yo soy pecador",
+        "Ten de mi piedad",
+        "Y borra mi maldad"
+      ],
+      "why": "The singer confesses sin and need of mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nada hay bueno en mí"
+      ],
+      "why": "Nothing good within suggests a corrupted nature.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/basically-good",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nada hay bueno en mí"
+      ],
+      "why": "Flatly denies being good enough.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tú ofreces el perdón",
+        "Nada hay bueno en mí"
+      ],
+      "why": "Pardon is offered to one with nothing to bring.",
+      "otherReading": "Tears could be read as a condition earning pardon."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Si el llanto inunda el corazón",
+        "Dame llanto de dolor",
+        "Y borra mi maldad"
+      ],
+      "why": "Sorrow for sin and confession meet forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Invita al pecador",
+        "Deseo, y vengo a ti"
+      ],
+      "why": "Christ invites first and the sinner responds.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

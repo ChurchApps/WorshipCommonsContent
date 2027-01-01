@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "1ac063c7d3d1775de78497a5e095d5f4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Trust God for each day's bread, surrender plans to Jesus and live free of worry.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Rendelje ki kegyelem",
+        "Manna, Istentől hulló"
+      ],
+      "why": "God's grace provides daily bread.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Jézus, Néked átadom"
+      ],
+      "why": "Life and plans are surrendered to Jesus in prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Napról napra Néki élj!",
+        "Áldott, aki szót fogad"
+      ],
+      "why": "Live for Him daily and obey.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Vesd az Úrra gondjaid!",
+        "Áldást, erőt Tőle kérj!"
+      ],
+      "why": "Cast cares on the Lord and seek His strength.",
+      "otherReading": "\"He will bless your years\" could promise a trouble-free life."
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Számolj az ígérettel!"
+      ],
+      "why": "Tells hearers to count on the promise.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

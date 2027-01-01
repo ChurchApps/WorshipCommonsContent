@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "textHash": "de7a084e9cd8ac84c5525b9f40433790",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The compassionate Lord who fed the crowd provides for every need, so Christians pray against hunger and trust Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The Lord is just in all his words: compassionate in all his deeds",
+        "The Lord's almighty hand supports the fainting heart"
+      ],
+      "why": "God is just, compassionate and almighty.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The eyes of all hope in the Lord",
+        "Five loaves of bread, some fish, provide"
+      ],
+      "why": "The providing Lord is the one who fed the crowd.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "our Sacrament, our Life, our Priest"
+      ],
+      "why": "Priest hints at Christ's ongoing ministry for us.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And may our hearts be purified in this great Eucharistic feast"
+      ],
+      "why": "Asks for purified, trusting hearts.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "supports the fainting heart, the trembling knee"
+      ],
+      "why": "God sustains the weak and needy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The one who knows their every need will not refuse to give them all"
+      ],
+      "why": "Promises every need will be met.",
+      "otherReading": "Fair reading: confidence in God's generous care, not guaranteed prosperity."
+    },
+    {
+      "claim": "communion/truly-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "in this great Eucharistic feast",
+        "our Sacrament, our Life, our Priest"
+      ],
+      "why": "Christ Himself is called our Sacrament.",
+      "otherReading": "Christ received spiritually, or simply Eucharistic devotion."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And so let faithful Christians plead an end to hungers, great and small"
+      ],
+      "why": "Christians should seek an end to hunger.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "five thousand people satisfied",
+      "note": "Christ's feeding miracle treated as a real event."
+    },
+    {
+      "quote": "And may our hearts be purified in this great Eucharistic feast",
+      "note": "The Eucharist is an occasion of inward purifying."
+    }
+  ]
+}

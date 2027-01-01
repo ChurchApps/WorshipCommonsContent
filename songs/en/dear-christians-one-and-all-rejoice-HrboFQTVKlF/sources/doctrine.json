@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "textHash": "f84fceceed54a8cd7109a38f620c209b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Bound by sin from birth and unable to help ourselves, we are saved by God sending his Son.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He spake to his beloved Son"
+      ],
+      "why": "Father and Son are distinct persons before the incarnation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God saw, in his eternal grace",
+        "He thought upon his tenderness To save was his good pleasure"
+      ],
+      "why": "God is gracious, tender and willing to save.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "He spake to his beloved Son",
+        "Then go, bright jewel of my crown, And bring to man salvation"
+      ],
+      "why": "The pre-existent Son is sent from the Father to humanity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Right dearly it hath cost him",
+        "He gave his best and dearest",
+        "From sin and sorrow set him free"
+      ],
+      "why": "God's costly gift of his Son frees from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Slay bitter death for",
+        "How his right arm the"
+      ],
+      "why": "The Son is sent to slay death and win victory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "My good works could avail me naught",
+        "And bring to man salvation"
+      ],
+      "why": "Nothing else helped; the Son brings salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Sin was my torment night and day",
+        "So firmly sin possessed me"
+      ],
+      "why": "The sinner is captive and needs rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Therein my mother bore me"
+      ],
+      "why": "The singer was born in sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My good works could avail me naught, For they with sin were stainéd",
+        "God saw, in his eternal grace"
+      ],
+      "why": "Works cannot save; God's grace does.",
+      "otherReading": "May go further and teach faith alone, though faith is unmentioned."
+    },
+    {
+      "claim": "saved-how/earned",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My good works could avail me naught"
+      ],
+      "why": "Rejects good works as a way to salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Freewill against God's judgment fought, And dead to good remainéd"
+      ],
+      "why": "The will is dead to good; God acts alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/unaided",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Freewill against God's judgment fought, And dead to good remainéd"
+      ],
+      "why": "Free will resists God and cannot turn itself.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Fast bound in Satan's chains I lay"
+      ],
+      "why": "Satan holds sinners captive until God frees them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Proclaim the wonders God hath done"
+      ],
+      "why": "Calls Christians to proclaim God's saving work.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "May live with thee forever"
+      ],
+      "why": "Salvation means living with the Son forever.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To hell I fast was sinking"
+      ],
+      "why": "Hell is a real destiny without rescue.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

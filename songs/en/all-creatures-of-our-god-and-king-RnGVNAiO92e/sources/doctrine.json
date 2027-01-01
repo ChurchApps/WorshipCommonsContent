@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "textHash": "f542e7671654c2f0408a3460417bd740",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Calls all creatures, the elements and people to praise God, the Lord and Maker of all.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "All creatures of our God and King",
+        "pain and sorrow Him cast your care"
+      ],
+      "why": "God is King and cares for sufferers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "All creatures of our God and King",
+        "Make music for thy Lord"
+      ],
+      "why": "Everything is God's creature.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/pantheism",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dear mother earth, who day by Unfoldest blessings"
+      ],
+      "why": "Earth is addressed as mother.",
+      "otherReading": "Poetic; the earth is a creature praising God."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Forgiving others, take your"
+      ],
+      "why": "Mentions forgiving others, not God's forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And all ye men of tender Forgiving others"
+      ],
+      "why": "Commends tender, forgiving people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ye who long pain and sorrow Him cast your care"
+      ],
+      "why": "Sufferers cast their care on God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And all ye men of tender Forgiving others"
+      ],
+      "why": "Commends forgiveness of others.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

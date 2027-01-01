@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "textHash": "b9d468e01d67b0037e599fee976c6e7f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In response to Jesus' boundless love and bloodshed, the singer asks for that love to fill and rule them wholly.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus, Thy boundless love to me No thought can reach"
+      ],
+      "why": "Jesus' love is without limit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Myself to Thee, dear Lord, I give",
+        "Thou pourest forth Thy guiltless blood"
+      ],
+      "why": "Jesus is worshipped as Lord and truly bleeds.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "For me, on the accursed tree",
+        "pourest forth Thy guiltless blood"
+      ],
+      "why": "The Saviour's innocent blood is shed for me.",
+      "otherReading": "\"Accursed tree\" could point to bearing the curse in our place."
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Unite my thankful heart with Thee"
+      ],
+      "why": "Prays for union with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My every act, word, thought, be love",
+        "All coldness from my heart remove"
+      ],
+      "why": "Asks Christ to change the whole life into love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "grant that nothing in my soul May dwell but Thy pure love alone",
+        "may Thy love possess me whole"
+      ],
+      "why": "Prays for a heart filled only with love.",
+      "otherReading": "May be ordinary longing, not a claim of perfection in this life."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "All pain before thy presence flies",
+        "Care, anguish, sorrow, melt away"
+      ],
+      "why": "Christ's loving presence comforts in sorrow.",
+      "otherReading": "Could suggest that Christ's love removes all suffering."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

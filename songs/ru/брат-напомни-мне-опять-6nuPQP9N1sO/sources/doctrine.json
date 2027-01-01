@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "textHash": "9f6505c555de039b38b5e210329d9e39",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Saviour's words of love bring comfort, forgiveness for sinners and new life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "славьте любовь Христа",
+        "Грешных Бог прощает"
+      ],
+      "why": "God forgives and Christ is loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Сам Спаситель в мир принес"
+      ],
+      "why": "The Saviour came into the world and is praised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Грешных Бог прощает"
+      ],
+      "why": "Sinners receive God's forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Грешных Бог прощает"
+      ],
+      "why": "Forgiveness is God's loving act; faith is not stated.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Будит к жизни новой"
+      ],
+      "why": "Christ's love awakens to new life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Грешных Бог прощает"
+      ],
+      "why": "God forgives sinners; repentance is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "И гласят в утеху слез"
+      ],
+      "why": "Christ's words comfort those in tears.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Сам Спаситель в мир принес",
+        "Звуки слов любви"
+      ],
+      "why": "The words come from the Saviour; Scripture is not named.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

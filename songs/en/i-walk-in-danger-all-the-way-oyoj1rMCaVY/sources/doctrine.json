@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "textHash": "ec057c771035cecf9329f12af987a6a2",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers face Satan, trials and death daily, but angels guard them and Jesus walks with them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "His guidance never fails me"
+      ],
+      "why": "Jesus is unfailingly faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Within His wounds I find a stay"
+      ],
+      "why": "Christ's wounds are refuge, suggesting His saving death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "With sin and ills contending"
+      ],
+      "why": "The believer still struggles with sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My path I safely tread",
+        "I walk with Jesus all the way"
+      ],
+      "why": "Confident of Jesus' company and safety now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "May seize me unawares If e'er I fail to watch and pray"
+      ],
+      "why": "Satan may seize the unwatchful believer.",
+      "otherReading": "May mean falling into temptation, not losing salvation."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That Satan, who has marked his prey, Is plotting to deceive me",
+        "All Satan's pow'r is held at bay"
+      ],
+      "why": "Satan is real, active and restrained.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "If e'er I fail to watch and pray",
+        "And by His footsteps led"
+      ],
+      "why": "Calls for watchful prayer and following Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I pass through trials all the way",
+        "In spite of ills that threaten may, I walk with Jesus all the way"
+      ],
+      "why": "Trials are constant, and Jesus accompanies.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "They shield me and befriend me",
+      "note": "Angels guard believers."
+    },
+    {
+      "quote": "The cross of God's own sending",
+      "note": "God Himself sends believers' trials."
+    }
+  ]
+}

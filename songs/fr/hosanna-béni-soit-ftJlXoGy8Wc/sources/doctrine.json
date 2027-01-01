@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "textHash": "a23ea8a8a6085e53bdbb56e4ff18ff9b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The divine Saviour came in human flesh and died as a sacrifice for sinners, winning His church.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Qui vers nous, plein d’amour, descend",
+        "Ce Seigneur tout-puissant"
+      ],
+      "why": "Loving and almighty",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Humble et sans apparat, sous notre humanité",
+        "Il a voilé l’éclat de sa divinité",
+        "descend du sein du Père!"
+      ],
+      "why": "Deity veiled under humanity",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Pour nous, pour nos péchés, il s’offre en sacrifice",
+        "vient mourir sur la croix"
+      ],
+      "why": "Sacrifice for our sins",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ce Roi de tous les rois"
+      ],
+      "why": "King of kings; ascension not mentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Pour nous, pauvres pécheurs",
+        "pour nos péchés, il s’offre"
+      ],
+      "why": "We are sinners needing sacrifice",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Que le plus grand pécheur va trouver favorable!",
+        "Hosanna! Béni soit Jésus notre justice!",
+        "c’est le chant de la foi"
+      ],
+      "why": "Favour for the worst sinner; Jesus our righteousness",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Que tout enfant de Dieu tressaille devant lui"
+      ],
+      "why": "Believers are God's children",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Apporter aux humains un salut glorieux"
+      ],
+      "why": "Salvation brought to humans generally",
+      "otherReading": "May mean humanity without claiming every person"
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Hosanna! Hosanna dans son heureuse Église!",
+        "Jésus se l’est acquise"
+      ],
+      "why": "Jesus acquired the church",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

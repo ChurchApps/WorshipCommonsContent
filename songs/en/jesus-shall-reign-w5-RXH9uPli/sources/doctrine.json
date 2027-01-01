@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "textHash": "afb8e21dde5d61ca5c1fa36283fad63c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus will reign over all peoples for ever, bringing freedom, rest and blessings beyond what Adam lost.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dwell on His love",
+        "Blessings abound where'er He reigns"
+      ],
+      "why": "Celebrates his love and generous rule.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For Him shall endless prayer be made"
+      ],
+      "why": "Jesus receives endless prayer and praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Death and the curse are known no more"
+      ],
+      "why": "Christ ends death and curse, though the cross is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus shall reign where'er the sun",
+        "his kingdom stretch from shore to shore"
+      ],
+      "why": "Declares Jesus' universal reign.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "the tribes of Adam boast More blessings than their father lost"
+      ],
+      "why": "Adam's loss affected his descendants.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "People and realms of every tongue Dwell on His love",
+        "his kingdom stretch from shore to shore"
+      ],
+      "why": "Envisions all peoples praising Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Where He displays His healing power"
+      ],
+      "why": "Ascribes healing power to Christ.",
+      "otherReading": "May mean only healing from death and the curse."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The weary find eternal rest",
+        "Death and the curse are known no more"
+      ],
+      "why": "Promises eternal rest where death is gone.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

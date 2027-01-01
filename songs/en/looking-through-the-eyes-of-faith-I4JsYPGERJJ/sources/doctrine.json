@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "textHash": "40bc597a06be3e7ba8fb150fe40bd872",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Faith sees Christ the Lamb enthroned, the battle won, and joins all creation in worship.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He's the One Eternal Word",
+        "Of Messiah, God's own Son"
+      ],
+      "why": "Jesus is eternal Word and God's Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "We see as our Father sees",
+        "Of Messiah, God's own Son"
+      ],
+      "why": "Names Father and eternal Son; no Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He is Holy He is Lord",
+        "All glory, honor, majesty"
+      ],
+      "why": "The Lord is holy and majestic.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And all creation cries"
+      ],
+      "why": "Creation worships its Lord.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Worthy is the Lamb of God"
+      ],
+      "why": "Lamb is a sacrificial title.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For the battle has been won"
+      ],
+      "why": "Christ's victory is complete.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For there upon the throne",
+        "Our Savior reigns on high"
+      ],
+      "why": "Saviour reigns from the throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "gather 'round the throne of grace",
+        "Looking through the eyes of faith"
+      ],
+      "why": "Faith approaches the throne of grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "We share our Father's heart"
+      ],
+      "why": "Believers call God our Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And we need not fear tomorrow"
+      ],
+      "why": "Confidence because the battle is won.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "together now What once was torn apart"
+      ],
+      "why": "God reunites what was divided.",
+      "otherReading": "Could mean reconciliation generally."
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "We now proclaim the holy Name"
+      ],
+      "why": "Worshippers proclaim Messiah.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

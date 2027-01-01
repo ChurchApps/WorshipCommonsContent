@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "textHash": "5832a5956252ef92989b6f46e6d59646",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ sends His united people to tell every land that He died to save and give eternal life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jezusi vdiq që t’na shpëtojë nga gropa",
+        "Jemi shpërblyer dhe t’veshur me të bardha"
+      ],
+      "why": "Jesus died to save from the pit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Më është dhënë çdo pushtet",
+        "Njer’zit si mbret Jezusin ta lart’sojnë"
+      ],
+      "why": "Christ's claim to all authority, from Matthew 28.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Mij’ra nuk kanë mund’si që të shpëtojnë",
+        "Jezusi vdiq që t’na shpëtojë nga gropa",
+        "Lajmin e mirë që duhet ta dëgjojnë"
+      ],
+      "why": "Without the gospel of Jesus, thousands cannot be saved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/conscious-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mij’ra nuk kanë mund’si që të shpëtojnë",
+        "Lajmin e mirë që duhet ta dëgjojnë"
+      ],
+      "why": "Those who have not heard have no chance of salvation.",
+      "otherReading": "May only stress urgency, without ruling on the unreached."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "T’i zgjidhim nga zinxhir’t që faji shkakton"
+      ],
+      "why": "People are bound in chains caused by guilt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Pse doni ju të vdisni, Zoti thotë"
+      ],
+      "why": "Echoes God's call to turn and live.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Pse doni ju të vdisni, Zoti thotë",
+        "Pse doni ju të vdisni, ne kumtojmë"
+      ],
+      "why": "God's appeal suggests hearers can respond or refuse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Si një ushtri, t’bashkuar le të shkojmë"
+      ],
+      "why": "Believers go as one united army under Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Shkoni, pra, në botën mbarë dhe predikoni",
+        "Lajmin e mirë që duhet ta dëgjojnë"
+      ],
+      "why": "Commands preaching the good news to the whole world.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Që jetën e përjetshme ta fitojmë"
+      ],
+      "why": "Jesus died so people gain eternal life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jezusi vdiq që t’na shpëtojë nga gropa",
+        "Pse doni ju të vdisni, ne kumtojmë"
+      ],
+      "why": "People face death and the pit without salvation.",
+      "otherReading": "The pit could mean death or ruin, not endless loss."
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pse doni ju të vdisni, Zoti thotë",
+        "Zotit i qoftë lavdi!"
+      ],
+      "why": "God pleads with people not to die.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dhe unë jam me ju gjithmonë"
+      ],
+      "why": "Christ promises to be with His people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

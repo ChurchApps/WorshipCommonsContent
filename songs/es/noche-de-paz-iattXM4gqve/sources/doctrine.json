@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "textHash": "bbb772c79c4fd004e440fc80ede5bd4e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "On a quiet night a star of peace announces the child Jesus.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "bella, anunciando al niñito Jesús"
+      ],
+      "why": "Heaven's star announces Jesus, born a real child.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "6232d77defaba314b3e837c1c25d2b01",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The eternal God, who outlasts nations and time, is His people's help, shelter and everlasting home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഇന്നെയോളം തുണച്ചോനെ ഇനിയും തുണക്ക",
+        "നിന്‍ ഭുജം മതിയവര്‍ക്കു",
+        "പരനെ നീ അനാധിയായ്"
+      ],
+      "why": "God is without beginning, sufficient and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പര്‍വ്വതങ്ങള്‍ നടും മുമ്പേ പണ്ടു ഭൂമിയെക്കാള്‍ പരനെ നീ അനാധിയായ്"
+      ],
+      "why": "God exists before and apart from the earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നിന്‍ ആജ്ഞയാല്‍ മൃത്യു വരും ഉയര്‍പ്പിക്കും വീണ്ടും"
+      ],
+      "why": "God commands death and will raise again; Christ's return unstated.",
+      "otherReading": "May only mean God renews generations."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "നിന്‍ സിംഹാസന നിഴലില്‍ നിന്‍ ശുദ്ധര്‍ പാര്‍ക്കുന്നു"
+      ],
+      "why": "God's saints dwell under His throne.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "ഇഹ ദുഃഖേ രക്ഷയും നീ",
+        "നിന്‍ ഭുജം മതിയവര്‍ക്കു നിര്‍ഭയം വസിപ്പാന്‍"
+      ],
+      "why": "God is rescue in earthly sorrow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "ഇഹം വിട്ടു പിരിയുമ്പോള്‍ ഈ എന്‍ നിത്യ ഗ്രഹം",
+        "നിത്യത്വം പൂകിപ്പിക്കുന്ന നിദ്ര പോലെ അത്രേ"
+      ],
+      "why": "God is the eternal home after leaving this world.",
+      "otherReading": "'Like a sleep' could suggest the dead are unconscious."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "textHash": "5d7c68f838576845f240d7fbd6a8c9df",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "At the Lord's table believers adore the risen Lamb who bore judgment to save them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Rien n’arrêta son ineffable amour",
+        "aux coups de la justice"
+      ],
+      "why": "Christ's love and divine justice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nous t’adorons, Victime expiatoire"
+      ],
+      "why": "Christ is adored and truly suffers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Il s’est livré pour nous en sacrifice",
+        "Nous t’adorons, Victime expiatoire"
+      ],
+      "why": "Christ's death is an atoning sacrifice.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Il vint s’offrir aux coups de la justice",
+        "Froissé, maudit: tel fut alors le Christ"
+      ],
+      "why": "Christ bears justice's blows and the curse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Il est vainqueur, il est ressuscité"
+      ],
+      "why": "Risen Christ is victor.",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "il est ressuscité"
+      ],
+      "why": "States he is risen.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nous attendons le jour où, dans la gloire"
+      ],
+      "why": "Awaits the day of appearing in glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Pour nous sauver du ténébreux séjour"
+      ],
+      "why": "We needed saving from darkness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "le bonheur ineffable\nQue tu payas si chèrement"
+      ],
+      "why": "Blessing is paid for by Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Par toi nos cœurs, abrités dans le port"
+      ],
+      "why": "Hearts are safe and at peace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Nous paraîtrons comme Épouse de Christ"
+      ],
+      "why": "The church is Christ's bride.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "En rappelant ta mort et tes douleurs",
+        "Nous célébrons ensemble à cette table"
+      ],
+      "why": "The table recalls Christ's death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "dans la gloire,\nNous paraîtrons comme Épouse de Christ"
+      ],
+      "why": "Future glory with Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Pour nous sauver du ténébreux séjour"
+      ],
+      "why": "\"Dark abode\" suggests hell.",
+      "otherReading": "Could mean death or spiritual darkness."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

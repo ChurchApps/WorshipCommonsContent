@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "textHash": "148b23370b17f77ae50f2eda55a90a58",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "King Wenceslas's care for a poor man teaches Christians to bless the poor.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ye who now will bless the poor shall yourselves find blessing",
+        "Thou and I will see him dine"
+      ],
+      "why": "Christians are urged to help the poor",
+      "otherReading": "Could make blessing a reward earned by giving"
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Heat was in the very sod which the saint had printed",
+      "note": "A saint's footsteps miraculously give warmth"
+    }
+  ]
+}

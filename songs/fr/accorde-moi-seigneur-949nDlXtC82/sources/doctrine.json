@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "textHash": "1c57d8562d090f10055d17a5de44329d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sinner marvels at God's eternal grace, which sent the only Son to unite humanity with divine life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Fils unique du Père",
+        "Devant toi, Jésus-Christ!"
+      ],
+      "why": "Christ is divine and distinct from the Father.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Les trésors de ta grâce!",
+        "Cet amour ineffable!",
+        "Adorant ta clémence"
+      ],
+      "why": "Praises God's grace, love and mercy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Fils unique du Père",
+        "Lui-même, il est venu",
+        "Et qui viens sur la terre!"
+      ],
+      "why": "God himself came to earth in the only Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Moi mortel, moi pécheur",
+        "Mais je suis un pécheur!",
+        "Qui des pécheurs sauvés"
+      ],
+      "why": "The singer confesses being a sinner needing grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Dans cette nuit de mort",
+        "A des enfants d’Adam"
+      ],
+      "why": "Adam's children lie in a night of death.",
+      "otherReading": "May describe the world's darkness, not inherited nature."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Les trésors de ta grâce!",
+        "Je suis vivant par lui"
+      ],
+      "why": "Sinners are saved and live through God's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Et l’invisible vie",
+        "A des enfants d’Adam",
+        "Je suis vivant par lui"
+      ],
+      "why": "Divine life is joined to Adam's children.",
+      "otherReading": "May describe the incarnation rather than believers' union with Christ."
+    },
+    {
+      "claim": "election/unconditional",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Avant que le temps fût",
+        "Oui, dès l’éternité",
+        "Prépara l’héritage"
+      ],
+      "why": "God prepared sinners' inheritance from eternity.",
+      "otherReading": "May mean only that God planned salvation eternally."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Prépara l’héritage",
+        "Pour toujours est unie!"
+      ],
+      "why": "Saved sinners receive an inheritance prepared by God.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

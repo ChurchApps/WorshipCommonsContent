@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "textHash": "3a2062b89528f014fb586182fa3cead9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A wedding prayer asking Father, Savior and Spirit to bless, guide and keep a couple's union.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "O Father, all creating, Whose wisdom, love, and pow'r",
+        "O Savior, Guest most bounteous Of old in Galilee",
+        "O Spirit of the Father, Breathe on them from above"
+      ],
+      "why": "Prays in turn to Father, Savior and Spirit",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Whose wisdom, love, and pow'r",
+        "So mighty in Thy pureness, So tender in Thy love"
+      ],
+      "why": "God is wise, loving, powerful and pure",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Father, all creating"
+      ],
+      "why": "Father created all",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Savior, Guest most bounteous Of old in Galilee",
+        "Vouchsafe today Thy presence With these who call on Thee"
+      ],
+      "why": "Galilee guest is now present and prayed to",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That, guarded by Thy presence, From sin and strife kept free",
+        "Their lives may own Thy guidance, Their hearts be rul'd by Thee"
+      ],
+      "why": "Spirit guards and guides the couple",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Today to these Thy children Thy earliest gifts renew"
+      ],
+      "why": "Couple are called God's children",
+      "otherReading": "May mean children by creation"
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "From sin and strife kept free",
+        "Their hearts be rul'd by Thee"
+      ],
+      "why": "Prays for lives kept from sin by God",
+      "otherReading": ""
+    },
+    {
+      "claim": "marriage/man-woman",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "First bound two lives together In Eden's primal hour"
+      ],
+      "why": "Roots marriage in Adam and Eve's union",
+      "otherReading": "Text never says marriage is only man and woman"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And love Thy Spirit hallow'd Is endless love begun"
+      ],
+      "why": "Hallowed love is endless",
+      "otherReading": "Could mean only lasting married love"
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "But naught can break the union Of hearts in Thee made one",
+      "note": "Marriage made in God is unbreakable"
+    }
+  ]
+}

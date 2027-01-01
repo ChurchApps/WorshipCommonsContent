@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "textHash": "f12a2f88ebcdf08cce9d8f31df1a7846",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is the believer's all-sufficient friend who cleanses, comforts, protects and brings safely to glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "He's the fairest of ten thousand to my soul",
+        "He'll never, never leave me, nor yet forsake me here"
+      ],
+      "why": "Christ is beautiful and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "the Bright and Morning Star",
+        "in Him alone I see All I need"
+      ],
+      "why": "Biblical titles and sole sufficiency given to Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "All I need to cleanse and make me fully whole",
+        "He all my grief has taken, and all my sorrows borne"
+      ],
+      "why": "Jesus cleanses and bears griefs, echoing Isaiah 53.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "in Him alone I see All I need to cleanse and make me fully whole"
+      ],
+      "why": "Cleansing is found in Him alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "All I need to cleanse and make me fully whole"
+      ],
+      "why": "The singer needs cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "So I live by faith and do His blessed will",
+        "in Him alone I see All I need to cleanse"
+      ],
+      "why": "Cleansing is in Christ; life is by faith.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "I'll all my idols tear From my heart"
+      ],
+      "why": "Turns from idols.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Through Jesus I shall safely reach the goal",
+        "for now He keeps me by His pow'r"
+      ],
+      "why": "Confident of arriving safely.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Through Jesus I shall safely reach the goal",
+        "He'll never, never leave me, nor yet forsake me here"
+      ],
+      "why": "Expects to be kept to the end.",
+      "otherReading": "May express personal trust, not a doctrine of perseverance."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "and Satan tempt me sore, Through Jesus I shall safely reach the goal"
+      ],
+      "why": "Satan tempts but Jesus prevails.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "So I live by faith and do His blessed will",
+        "In temptation He's my strong and mighty tow'r"
+      ],
+      "why": "Obedient life with Christ's strength.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All I need to cleanse and make me fully whole"
+      ],
+      "why": "'Fully whole' may hint at full cleansing.",
+      "otherReading": "More likely general salvation."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "In sorrow He's my comfort, in trouble He's my stay",
+        "Though all the world forsake me"
+      ],
+      "why": "Christ sustains in sorrow and trouble.",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All I need to cleanse and make me fully whole"
+      ],
+      "why": "Wholeness may include healing.",
+      "otherReading": "Likely spiritual wholeness."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "When crown'd at last in glory, I'll see His blessed face"
+      ],
+      "why": "Hopes to see Christ in glory.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "textHash": "89bc6346e00377f4f457474e0bbb0a8c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God's grace rescues the lost, keeps them through trouble and brings them to endless glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Gnade Gottes, wunderbar",
+        "Die Ehre Gott gebührt"
+      ],
+      "why": "God is gracious and worthy of honour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ich war verloren ganz und gar",
+        "War blind, jetzt sehe ich"
+      ],
+      "why": "The singer was wholly lost and needed rescue.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O Gnade Gottes, wunderbar",
+        "Hast du errettet mich"
+      ],
+      "why": "Rescue is credited to God's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "War blind, jetzt sehe ich"
+      ],
+      "why": "Describes a decisive change from blindness to sight.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Seitdem ich mich zu Gott bekehrt"
+      ],
+      "why": "The singer turned to God in conversion.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Doch hat die Gnade mich bewahrt",
+        "Wenn wir zehntausend Jahre sind"
+      ],
+      "why": "The singer confidently expects to share God's glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Durch Schwierigkeiten mancher Art",
+        "Doch hat die Gnade mich bewahrt"
+      ],
+      "why": "Grace keeps the believer through many difficulties.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wenn wir zehntausend Jahre sind",
+        "In seiner Herrlichkeit"
+      ],
+      "why": "Believers will live in God's glory without end.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

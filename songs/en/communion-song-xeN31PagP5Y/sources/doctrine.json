@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "d05a0199149423eb40b77ceb7cbe91d4",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "In Communion believers remember that the Son of God gave His life in their place to cleanse them by grace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He is the lord of all",
+        "He is the son of God"
+      ],
+      "why": "Names Jesus Lord and Son of God.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "His blood poured out so that we'd be white as snow",
+        "No more sin no more guilt washed away"
+      ],
+      "why": "Christ's blood cleanses sin.",
+      "otherReading": "Being made whole could suggest guaranteed physical healing."
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "He took our curse so that we'd be blessed",
+        "Jesus' life in place of ours in one great exchange"
+      ],
+      "why": "Christ substitutes Himself under the curse.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "He is the lord of all",
+        "All praises to our King"
+      ],
+      "why": "Jesus is Lord and King.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And He’s the only way to the Father's arms"
+      ],
+      "why": "States Christ is the only way.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "No more sin no more guilt washed away"
+      ],
+      "why": "People had sin and guilt needing removal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "It's all by grace And It's all for love",
+        "It's all in Him our righteousness"
+      ],
+      "why": "Righteousness is in Christ, by grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And as we eat remember Him",
+        "And as we drink we think on him"
+      ],
+      "why": "Eating and drinking remember Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/truly-present",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Take eat this is my body given for you",
+        "Take drink this is my blood"
+      ],
+      "why": "Quotes Jesus' words without interpreting them.",
+      "otherReading": "Fits symbolic or spiritual views equally."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

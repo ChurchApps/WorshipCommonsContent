@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "textHash": "96c84667e11040a1eef3e68ba14e4b0e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The believer is sure of salvation through Jesus' blood and the Spirit's regeneration, and awaits His return.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Je suis comblé, sûr de ton amour"
+      ],
+      "why": "Sure of the Lord's love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Par la présence du Seigneur Jésus"
+      ],
+      "why": "Jesus is called Lord, without elaboration",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Son sang du péché m’a racheté"
+      ],
+      "why": "Blood redeems from sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Je veille en attendant ton retour"
+      ],
+      "why": "Waits for the Lord's return",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Son Saint-Esprit m’a régénéré"
+      ],
+      "why": "Spirit gives new life",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Son Saint-Esprit m’a régénéré"
+      ],
+      "why": "Regeneration is new birth",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "J’ai l’assurance de mon salut"
+      ],
+      "why": "States present assurance of salvation",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "ff34fd1183b6d8a5c97e7a86f3a6147a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer of surrender asking the Lord to fill, guide and take the singer's life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Lord, I come and worship at Your feet"
+      ],
+      "why": "Worships the Lord, though Jesus is not named.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Fill me with all of You"
+      ],
+      "why": "Being filled with God leans toward the Spirit's indwelling.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Here I am, show me what to do",
+        "Take my life here I am"
+      ],
+      "why": "Offers self to God for guidance and obedience.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "textHash": "c69b29c25b4ce15d8b98990638d5a087",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The natural world belongs to the Father, whose hand made it, and this gives rest.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I rest me in the thought"
+      ],
+      "why": "God's ownership of the world brings trust",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "This is my Father's world",
+        "his hand the wonders wrought"
+      ],
+      "why": "God made nature's wonders",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "This is my Father's world"
+      ],
+      "why": "God called my Father",
+      "otherReading": "May refer to God as Father of creation"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

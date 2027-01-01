@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "textHash": "8d5a3e7af4203d55e46f735b38fcf9ae",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer trusts God alone as refuge and deliverer, and will praise Him and tell of His deeds.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For you have been my refuge all my days",
+        "Your power and righteousness and Yours alone"
+      ],
+      "why": "God is faithful, powerful and righteous.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "And even though the Enemy will come",
+        "You rescue me and comfort me always"
+      ],
+      "why": "The capitalised Enemy comes but God rescues.",
+      "otherReading": "Enemy may mean human opponents, as in the Psalms."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Though I've seen troubles, many and bitter",
+        "In all my struggles, You have delivered",
+        "You will restore my life again"
+      ],
+      "why": "Troubles are real and God delivers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "My lips will tell Your deeds so marvelous",
+        "Your mighty works I'll share with those to come"
+      ],
+      "why": "Will tell God's works to later generations.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

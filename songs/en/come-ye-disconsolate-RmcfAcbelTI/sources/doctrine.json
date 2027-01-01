@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "textHash": "388480bf4839f01f553b43a1a92b7345",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The sorrowful and penitent are invited to bring their grief to God, whose heaven can heal every sorrow.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "come to the mercy seat, fervently kneel",
+        "Hope of the penitent, fadeless"
+      ],
+      "why": "God is merciful to the sorrowing",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Here speaks the Comforter, tenderly saying"
+      ],
+      "why": "The Comforter speaks consolation",
+      "otherReading": "Comforter could refer to God generally"
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hope of the penitent, fadeless"
+      ],
+      "why": "Penitent people find hope in God",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Here bring your wounded hearts, here tell your anguish",
+        "earth has no sorrow that heaven cannot heal"
+      ],
+      "why": "God comforts those who suffer",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Here see the Bread of Life; see",
+        "Come to the feast of love"
+      ],
+      "why": "Bread and feast language suggests the Lord's table",
+      "otherReading": "Feast may be only an image of Christ's welcome"
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Earth has no sorrow but Heav'n can remove"
+      ],
+      "why": "Heaven finally removes sorrow",
+      "otherReading": "May mean present comfort from God"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

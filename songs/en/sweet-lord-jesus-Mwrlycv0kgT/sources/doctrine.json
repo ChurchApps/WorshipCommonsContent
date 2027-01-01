@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "9b1859c78d3da131e075efc3bde8a323",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Loving thanks to Jesus for dying for me and giving life, with desire to please Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Sweet Lord Jesus, my sweet Lord",
+        "The way You died for me"
+      ],
+      "why": "Jesus praised as Lord who died",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "The way You died for me"
+      ],
+      "why": "Jesus died on the singer's behalf; sin not named",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The life You've given me"
+      ],
+      "why": "Jesus gives life, possibly new life",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "When You say my name"
+      ],
+      "why": "Personal belonging to Jesus",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "I want to live a life That causes You no pain"
+      ],
+      "why": "Desires a life pleasing to Jesus",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "textHash": "5cb4ff6fa624551ca1425d28dccab358",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A guilty believer finds relief in the blood of Christ, God become man, who bore sins and paid the debt.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The mighty God stoops from on high"
+      ],
+      "why": "God is mighty yet stoops in love",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The mighty God stoops from on high",
+        "And deigns as man to die"
+      ],
+      "why": "Almighty God becomes man and dies",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Remind me that Thy blood was spilt",
+        "To take away my guilt"
+      ],
+      "why": "Christ's blood takes away guilt",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Since then on Him my sins were laid",
+        "that ransom Which paid my endless debt"
+      ],
+      "why": "Sins laid on Christ free sinners from torment",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "My sins rise up to heaven",
+        "guilt oppress my soul"
+      ],
+      "why": "The singer confesses countless sins and guilt",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/born-bent",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "All sinful, low desire",
+        "For me, lost, ruined"
+      ],
+      "why": "Ruin and sinful desire suggest a corrupted nature",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "To faith's enlightened eye!",
+        "But Christ Himself hath given, And paid the mighty cost"
+      ],
+      "why": "Christ pays for the unworthy, seen by faith",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "To flee with indignation All sinful, low desire",
+        "My sins rise up to heaven"
+      ],
+      "why": "Admits sin and seeks to flee it",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "For me, lost, ruined"
+      ],
+      "why": "Lost and ruined leans toward helplessness",
+      "otherReading": "May only express unworthiness"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "I am no more afraid"
+      ],
+      "why": "No longer fears hell because of Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "let Thy bitter passion My soul with strength inspire",
+        "To flee with indignation All sinful, low desire"
+      ],
+      "why": "Christ's passion gives strength to reject sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The rising storm control"
+      ],
+      "why": "Asks for help in inner distress",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Till I am called to Thee"
+      ],
+      "why": "Expects to be called to Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Till I am called to Thee"
+      ],
+      "why": "Death is being called to Christ",
+      "otherReading": "Timing after death is not stated"
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Of hell and all",
+        "that ransom Which paid my endless debt"
+      ],
+      "why": "Hell's torments are real and the debt endless",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

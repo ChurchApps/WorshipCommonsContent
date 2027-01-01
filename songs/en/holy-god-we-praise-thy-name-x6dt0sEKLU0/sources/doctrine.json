@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "ecd744608bc07e13a0d55d9c28f3bf24",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Heaven, earth and the Church praise the eternal, holy God, one in essence and three in name.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy Father, Holy Son, Holy Spirit, Three we name Thee",
+        "Undivided God we claim Thee"
+      ],
+      "why": "Three named, one in undivided essence.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy God, we praise thy name; Lord of all, we bow before thee!",
+        "infinite thy vast domain, everlasting is thy reign"
+      ],
+      "why": "God is holy, sovereign and everlasting.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Holy Father, Holy Son, Holy Spirit"
+      ],
+      "why": "The Son is worshipped as God; humanity is unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "the apostolic train Join the sacred Name to hallow",
+        "Through the Church the song goes on"
+      ],
+      "why": "Apostles, prophets and Church share one song of praise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lo! the apostolic train Join the sacred Name to hallow"
+      ],
+      "why": "Departed apostles appear to be praising God now.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

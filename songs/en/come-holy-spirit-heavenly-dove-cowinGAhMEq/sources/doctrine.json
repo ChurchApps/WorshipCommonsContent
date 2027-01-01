@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "textHash": "91ad528d5243df82395e200d7f7b3a66",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer for the Holy Spirit to revive cold hearts with the Savior's love.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Our love so faint, so cold to Thee",
+        "And Thine to us so great?"
+      ],
+      "why": "God's love is great despite ours.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Come, Holy Spirit, heav’nly Dove",
+        "With all Thy quick’ning powers",
+        "Kindle a flame of sacred love"
+      ],
+      "why": "The Spirit gives life and kindles love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "In these cold hearts of ours",
+        "Look how we grovel here below"
+      ],
+      "why": "Worshippers are spiritually cold and need help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come, shed abroad the Savior’s love",
+        "And that shall kindle ours"
+      ],
+      "why": "God's love comes first and awakens ours.",
+      "otherReading": "Could suggest the heart is wholly helpless until God acts."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Kindle a flame of sacred love",
+        "Dear Lord! and shall we ever live"
+      ],
+      "why": "Seeks warmer love and devotion by God's help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To reach eternal joys"
+      ],
+      "why": "Eternal joys are the soul's goal.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

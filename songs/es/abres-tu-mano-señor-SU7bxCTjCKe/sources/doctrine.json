@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "textHash": "b93f1f9f2bfdb8d45ca1055ebb37c547",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises the Lord who heals hearts, meets needs, welcomes children and fills creation with His glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Justo eres tú, y estoy maravillado hoy",
+        "Das alivio al afligido"
+      ],
+      "why": "God is just, compassionate and generous.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Y la creación me habla de ti",
+        "tú cuentas las estrellas y"
+      ],
+      "why": "Creation speaks of God, who numbers the stars.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "me haces recapacitar",
+        "cuando doy un paso atrás"
+      ],
+      "why": "God makes the singer reconsider after stepping back.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "de tu mano a caminar",
+        "me haces recapacitar"
+      ],
+      "why": "God calls and guides the believer's walk.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Das alivio al afligido",
+        "Suples toda necesidad"
+      ],
+      "why": "God relieves the afflicted and supplies need.",
+      "otherReading": "Could suggest constant focus on God guarantees every need is met."
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Tú cierras las heridas",
+        "sanas todo corazón"
+      ],
+      "why": "God heals wounds, chiefly those of the heart.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Y les hablas de Tu hogar"
+      ],
+      "why": "God's home may refer to heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

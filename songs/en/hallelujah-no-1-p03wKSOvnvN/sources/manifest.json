@@ -11,6 +11,16 @@
       "note": "Catalog audit notes and judgments; not a citable source"
     },
     {
+      "file": "doctrine.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "80402204b2b76c4fa357abe750f010bdfed05e969cd9684ff2df28c243d3d8fc",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "AI reading of the words, with quotes; doctrine scores are computed from it"
+    },
+    {
       "file": "lyrics.chordpro",
       "url": "https://drfeezell.com/hallelujah-1-2003-choir/",
       "acquired": "2026-09-14",
@@ -51,6 +61,16 @@
       "license": "PD",
       "licenseVersion": "CC0",
       "layer": "arrangement"
+    },
+    {
+      "file": "singability.json",
+      "url": null,
+      "acquired": null,
+      "sha256": "876bba7337bf78aed6a0c00edbf4940cce8d85d8f37b10d1919aebfdf20c6e8d",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Computed from the written melody; the scorer does not live in this repo"
     }
   ]
 }

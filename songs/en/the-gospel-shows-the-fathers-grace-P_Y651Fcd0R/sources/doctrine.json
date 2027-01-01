@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "textHash": "99ffb6860a67d2810c5ec13f0a3733c8",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The gospel proclaims justification through Christ's atoning sacrifice and righteousness, and itself creates the faith that receives it.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The Gospel shows the Father's grace"
+      ],
+      "why": "Father is gracious in sending the Son",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who sent his Son to save our race",
+        "how Jesus lived and died"
+      ],
+      "why": "Son sent by the Father, lived and died",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who made th'atoning sacrifice",
+        "how Jesus lived and died That man might thus be justified"
+      ],
+      "why": "Christ's death is an atoning sacrifice",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "to save From sin and Satan and the grave"
+      ],
+      "why": "Gospel delivers from sin, Satan and death",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who sent his Son to save our race",
+        "calls the souls with guilt oppressed"
+      ],
+      "why": "Humanity is guilty and needs saving",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The Gospel shows the Father's grace",
+        "It works the faith, which firmly clings To all the treasures which it brings"
+      ],
+      "why": "Salvation is grace received by clinging faith",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "It brings the Savior's righteousness Our souls to robe in royal dress"
+      ],
+      "why": "Christ's righteousness clothes us; works not explicitly excluded",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "From all our guilt it brings release",
+        "calls the souls with guilt oppressed To come"
+      ],
+      "why": "Guilty are called to come and be forgiven",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "It works the faith, which firmly clings"
+      ],
+      "why": "Faith itself is produced by the gospel",
+      "otherReading": "Gospel prompts faith that hearers may still refuse"
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who sent his Son to save our race",
+        "It bears to all the tidings glad"
+      ],
+      "why": "Son sent for the human race; news for all",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "gives the troubled conscience peace",
+        "And banishes their guilty fears"
+      ],
+      "why": "Gospel gives present peace about guilt",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "It is the pow'r of God to save From sin and Satan and the grave"
+      ],
+      "why": "God's power saves from Satan",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "It bears to all the tidings glad"
+      ],
+      "why": "Gospel is meant for everyone",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "To come and find eternal rest"
+      ],
+      "why": "Promises eternal rest",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "It brings the Savior's righteousness Our souls to robe in royal dress",
+      "note": "Christ's righteousness is given to cover believers"
+    }
+  ]
+}

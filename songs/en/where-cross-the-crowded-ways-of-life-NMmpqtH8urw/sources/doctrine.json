@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "textHash": "559bc9b128026deaf66818662d369326",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Affirms that Christ's voice is heard amid the crowding, division and selfish strife of human life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "above the noise of selfish strife, we hear thy voice"
+      ],
+      "why": "Christ stays present and speaks amid human need",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "we hear thy voice, O Son of man"
+      ],
+      "why": "Addresses living Jesus by His title Son of man",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "above the noise of selfish strife"
+      ],
+      "why": "Notes human selfishness without stating need of rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "where sound the cries of race and clan"
+      ],
+      "why": "Draws attention to human need and division",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "textHash": "f4242b304937cf0a33cdd30bc74c8834",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer wants Jesus above everything the world offers.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "you may have all this world — give me Jesus"
+      ],
+      "why": "Jesus is valued above all else.",
+      "otherReading": "Devotion, not a statement about salvation."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "In the morning when I rise",
+        "you may have all this world — give me Jesus"
+      ],
+      "why": "Daily devotion to Jesus over the world.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

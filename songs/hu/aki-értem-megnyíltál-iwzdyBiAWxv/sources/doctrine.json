@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "textHash": "f1e0f6d58201c47219afcedab2e65c1c",
+  "model": "claude-opus-5-6",
+  "runs": 3,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Helpless to satisfy God's law, the sinner clings to Christ's cross for cleansing and refuge.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Törvényednek eleget",
+        "Árván, bízva, hogy megszánsz"
+      ],
+      "why": "God's law demands satisfaction; He takes pity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Az a víz, s a drága vér",
+        "Melyet ontál bűnömér",
+        "Bűntől, vádtól mentsen meg"
+      ],
+      "why": "Blood poured out for my sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Csak Te válthatsz meg magad"
+      ],
+      "why": "Christ alone can redeem.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bűnös ember nem tehet",
+        "Bűnöm nem hagy pihenést"
+      ],
+      "why": "Sinners cannot satisfy God's law.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jövök, semmit nem hozva",
+        "Keresztedbe fogódzva",
+        "Csak Te válthatsz meg magad"
+      ],
+      "why": "Brings nothing; trusts the cross alone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/faith-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Buzgóságom égne bár",
+        "Elégtételt az nem ad",
+        "Jövök, semmit nem hozva"
+      ],
+      "why": "Zeal and tears contribute no satisfaction.",
+      "otherReading": "May simply deny earning salvation."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Bűnöm nem hagy pihenést",
+        "Mosd le ó, mert megemészt"
+      ],
+      "why": "Confesses sin and asks for cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/god-alone",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jövök, semmit nem hozva",
+        "Csak Te válthatsz meg magad"
+      ],
+      "why": "The sinner is helpless and brings nothing.",
+      "otherReading": "Speaker still comes; choice is not addressed."
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Lelkem hozzád mennybe jut"
+      ],
+      "why": "The soul reaches Christ in heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ha bevégzem életem",
+        "Lelkem hozzád mennybe jut",
+        "És lezárul már szemem"
+      ],
+      "why": "At death the soul goes to Him in heaven.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

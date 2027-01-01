@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "textHash": "e651c5305705041c6bfebb38cc2977c7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus may come at any hour in glory to receive His own, who will be caught up without dying.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O Lord Jesus, how long, how long",
+        "That Jesus will come in the fullness of glory"
+      ],
+      "why": "Jesus is addressed as Lord and comes in divine glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "While hosts cry Hosanna, from heaven descending"
+      ],
+      "why": "Jesus now in heaven will descend from there.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "That Jesus will come in the fullness of glory",
+        "Ere we shout the glad song, Christ returneth!"
+      ],
+      "why": "Christ's return is the whole theme.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "To receive from the world \"His own.\""
+      ],
+      "why": "Believers belong to Christ as His own.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "No sickness, no sadness, no dread and no crying",
+        "Caught up through the clouds with our Lord into glory"
+      ],
+      "why": "Believers enter glory with the Lord, free of sorrow.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "With glorified saints and the angels attending"
+      ],
+      "why": "Saints come with Jesus from heaven, suggesting they are already with Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "end-times/rapture",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "should we go without dying",
+        "Caught up through the clouds with our Lord into glory"
+      ],
+      "why": "Living believers are caught up at any moment; no tribulation mentioned.",
+      "otherReading": "Believers meet Christ at His single visible return, as in 1 Thessalonians 4."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

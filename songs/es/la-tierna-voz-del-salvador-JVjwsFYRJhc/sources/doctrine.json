@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "textHash": "6dbb3227906b80876c2947de51307c78",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Praises the sweet name of Jesus, the Lamb who drank the cup of suffering and gives sinners life.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Oíd al Médico de amor",
+        "Arrebatados en su amor"
+      ],
+      "why": "The Saviour is loving.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Cordero manso, ¡gloria a ti!",
+        "Su gloria cantaremos"
+      ],
+      "why": "Jesus receives glory and worship.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "La amarga copa de dolor",
+        "Cordero manso, ¡gloria a ti!",
+        "En cambio das al pecador"
+      ],
+      "why": "The Lamb suffers and sinners receive life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "En cambio das al pecador",
+        "Que da a los muertos vida"
+      ],
+      "why": "People are sinners needing life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "En cambio das al pecador",
+        "El agua de la vida"
+      ],
+      "why": "The water of life is given.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Que da a los muertos vida"
+      ],
+      "why": "Christ gives life to the dead.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Y cuando al cielo del Señor"
+      ],
+      "why": "Says when, not if, we reach heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Y cuando al cielo del Señor",
+        "Con él nos elevemos"
+      ],
+      "why": "Believers will rise to heaven with Him.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

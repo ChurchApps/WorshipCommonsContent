@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "textHash": "c1f50a0d2558c2026bc8f2920683edf7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus suffered in Gethsemane and shed His blood to redeem the world from sin.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "will, but Thine, O Father!"
+      ],
+      "why": "Son prays to Father as distinct person",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Agonies untold assail Him",
+        "at the Savior solely"
+      ],
+      "why": "Savior truly suffers in body and soul",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "For the shame and sin of mortals",
+        "World's redemption thus fulfilling!"
+      ],
+      "why": "His death and blood redeem from sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And the cup of doom may go"
+      ],
+      "why": "Cup of doom suggests judgment borne",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Battling with the evil pow'r"
+      ],
+      "why": "Passion pictured as battle with evil",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "For the shame and sin of mortals"
+      ],
+      "why": "Mortals have sin needing redemption",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "blood, thus freely given, Makes my soul the heir of heaven"
+      ],
+      "why": "Heaven comes through blood freely given",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Makes my soul the heir of heaven"
+      ],
+      "why": "Believer becomes an heir",
+      "otherReading": ""
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "To His passion for us all",
+        "World's redemption thus fulfilling!"
+      ],
+      "why": "Passion is for us all and the world",
+      "otherReading": "'Us all' could mean all believers"
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Makes my soul the heir of heaven"
+      ],
+      "why": "Speaks confidently of present heirship",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Battling with the evil pow'r"
+      ],
+      "why": "An evil power assails Jesus",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Makes my soul the heir of heaven"
+      ],
+      "why": "Soul will inherit heaven",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

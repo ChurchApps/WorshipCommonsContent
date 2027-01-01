@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "textHash": "098004cbf1e2611af5636d549fb7d6f7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A sung creed confessing one God: the Father who creates and cares, the Son who died and rose, and the Spirit who comforts the church.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wir glauben All’ an einen Gott",
+        "Gleicher Gott von Macht und Ehren",
+        "Gott mit Vater und dem Sohne"
+      ],
+      "why": "One God; Son and Spirit equally God",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Er sorget für uns, hüt’t und wacht",
+        "Es steht Alles in seiner Macht"
+      ],
+      "why": "God is caring and almighty",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Schöpfer Himmels und der Erden"
+      ],
+      "why": "God made heaven and earth",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der ewig bei dem Vater ist",
+        "Gleicher Gott von Macht und Ehren",
+        "Ist ein wahrer Mensch geboren"
+      ],
+      "why": "Eternal, equal God, born truly human",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Für uns, die wir war’n verloren",
+        "Am Kreuz gestorben, und vom Tod"
+      ],
+      "why": "He died on the cross for the lost",
+      "otherReading": ""
+    },
+    {
+      "claim": "resurrection/bodily",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Wieder auferstanden durch Gott"
+      ],
+      "why": "Jesus rose again from death",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Das Fleisch soll auch wieder leben"
+      ],
+      "why": "Affirms the dead will be raised; return not stated",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der aller Blöden Troester heisst",
+        "Und mit Gaben zieret schöne"
+      ],
+      "why": "The Spirit comforts and gifts believers",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Für uns, die wir war’n verloren"
+      ],
+      "why": "We were lost and needed rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Dass wir seine Kinder werden"
+      ],
+      "why": "God became Father so we become His children",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hie all’ Suend’ vergeben werden"
+      ],
+      "why": "All sins are forgiven; turning is not mentioned",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Allem Unfall will er wehren",
+        "Kein Leid soll uns widerfahren",
+        "Nach diesem Elend ist bereit"
+      ],
+      "why": "God guards His people through this misery",
+      "otherReading": "Could sound like a promise that no harm ever comes"
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Die ganz’ Christenheit auf Erden",
+        "Hält in einem Sinn gar eben"
+      ],
+      "why": "The Spirit keeps the whole church united",
+      "otherReading": ""
+    },
+    {
+      "claim": "spirit/continue",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Und mit Gaben zieret schöne"
+      ],
+      "why": "Spirit gives gifts to the church; none named",
+      "otherReading": "Gifts in general, not tongues or prophecy"
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Von Maria der Jungfrauen"
+      ],
+      "why": "Mary named as the virgin mother",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Das Fleisch soll auch wieder leben",
+        "Nach diesem Elend ist bereit"
+      ],
+      "why": "Life prepared after present misery; final line seems cut off",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

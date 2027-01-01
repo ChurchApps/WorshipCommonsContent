@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "textHash": "94e861df9945bd07e30ec9474c2c3e5e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The baby on Mary's lap is Christ the King, who brings salvation and deserves worship.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "The silent Word is pleading",
+        "the babe, the son of Mary",
+        "This, this is Christ the King"
+      ],
+      "why": "The divine Word is a human baby.",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "The King of kings salvation brings",
+        "The silent Word is pleading"
+      ],
+      "why": "Christ is King and pleads for sinners.",
+      "otherReading": "Refers to the newborn, not his ascended reign."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "fear, for sinners here"
+      ],
+      "why": "Sinners need the Word's pleading.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The King of kings salvation brings",
+        "Let loving hearts enthrone Him"
+      ],
+      "why": "Salvation is brought by Christ and received.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come peasant, king to own Him"
+      ],
+      "why": "All ranks are invited to acknowledge Christ.",
+      "otherReading": "An invitation to worship, not a missionary command."
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "on Mary's lap is sleeping",
+        "the babe, the son of Mary"
+      ],
+      "why": "Mary is named as Jesus' mother.",
+      "otherReading": "Virginity is not stated."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

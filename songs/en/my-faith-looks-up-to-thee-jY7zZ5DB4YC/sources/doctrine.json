@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "textHash": "3f7b006f9e7aa8bae19e71d3829589bb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer of faith asking the crucified Saviour for forgiveness, strength, guidance and safe passage through death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "thou Lamb of Calvary, Savior divine"
+      ],
+      "why": "Calls the crucified Saviour divine.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "thou Lamb of Calvary, Savior divine",
+        "take all my guilt away",
+        "O bear me safe above, a ransomed soul"
+      ],
+      "why": "The Lamb's death ransoms and removes guilt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "May Thy rich grace impart",
+        "Blest Savior, then in love"
+      ],
+      "why": "Saviour is rich in grace and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "take all my guilt away"
+      ],
+      "why": "Singer confesses guilt needing removal.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "My faith looks up to thee",
+        "May Thy rich grace impart"
+      ],
+      "why": "Faith looks to Christ for pardon and grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "hear me while I pray, take all my guilt away",
+        "let me from this day be wholly thine"
+      ],
+      "why": "Prays for pardon and a turned life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "fear and distrust remove"
+      ],
+      "why": "Asks for confidence at death.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nor let me ever stray from Thee aside"
+      ],
+      "why": "Prays not to stray.",
+      "otherReading": "May only mean daily wandering, not losing salvation."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O let me from this day be wholly thine",
+        "Pure warm, and changeless be, a living fire"
+      ],
+      "why": "Seeks a devoted life by Christ's grace.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "And griefs around me spread, be Thou my Guide",
+        "wipe sorrow's tears away"
+      ],
+      "why": "Christ guides through grief.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O bear me safe above, a ransomed soul"
+      ],
+      "why": "Hopes to be carried to heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "When death's cold sullen stream over me roll",
+        "O bear me safe above, a ransomed soul"
+      ],
+      "why": "Carried above at death.",
+      "otherReading": "General hope of heaven without timing."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

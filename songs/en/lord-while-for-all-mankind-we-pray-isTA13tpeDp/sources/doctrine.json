@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "textHash": "27606be0438ec9c363ac253b1a90131a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer asking God to protect, unite, prosper and morally bless the nation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Be Thou her Refuge and her Trust, Her everlasting Friend.",
+        "Lord of the nations,"
+      ],
+      "why": "God is sovereign over nations and dependable",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And piety and virtue bless The home of us and ours."
+      ],
+      "why": "Desires piety and virtue at home",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Be Thou her Refuge and her Trust,"
+      ],
+      "why": "God sought as refuge for the country",
+      "otherReading": "Prayer for prosperity could suggest success is owed"
+    },
+    {
+      "claim": "day/sunday",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Smile on our Sabbath hours;"
+      ],
+      "why": "Assumes a weekly day of worship",
+      "otherReading": "Sabbath could mean the seventh day"
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Lord, while for all mankind we pray, Of every clime and coast,",
+        "Unite us in the sacred love"
+      ],
+      "why": "Prays for all mankind, peace and unity",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Lord of the nations, Thus to Thee Our country we commend;",
+      "note": "God rules nations; Christians pray for their country"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "textHash": "fd5b31f5f3ea2f471766bb4979fdc9fe",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer adores the triune God for His care and gifts and looks forward to seeing Him in His home with eternal peace.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¡Oh Trino, Santo Dios!"
+      ],
+      "why": "Addresses God as triune",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¡Oh Trino, Santo Dios!",
+        "Que por tu compasión"
+      ],
+      "why": "God is holy and compassionate",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "En tu mansión yo te veré"
+      ],
+      "why": "Confident of seeing God",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Mis pasos, cada cual",
+        "Velados son por ti"
+      ],
+      "why": "God watches over every step",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Mil lenguas tu amor",
+        "Cantando siempre estén"
+      ],
+      "why": "Wishes many tongues to sing God's love",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "En tu mansión yo te veré",
+        "Y paz eterna gozaré"
+      ],
+      "why": "Will see God and enjoy eternal peace",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

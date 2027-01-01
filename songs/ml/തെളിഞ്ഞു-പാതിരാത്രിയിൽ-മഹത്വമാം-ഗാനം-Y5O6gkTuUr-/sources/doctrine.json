@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "textHash": "d4914480dd25177adb9dddb8f3abe494",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels sang God's peace over a weary, sinful, warring earth, and that peace will one day reign.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സ്വർഗ്ഗത്തിൻ രാജൻ കല്പിച്ചു ഭൂമിയിൽ ശാന്തിയെ"
+      ],
+      "why": "Heaven's King sovereignly decrees peace on earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "സമാധാനം ഈ ഭൂമിയിൽ പണ്ടേ പോൽ വാണീടും"
+      ],
+      "why": "Prophesied future reign of peace, without naming Christ's coming.",
+      "otherReading": "Peace arrives through history's progress rather than Christ's return."
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "പാപം, പരീക്ഷ, ഭൂമിയിൽ വാണേറെ നാളുകൾ"
+      ],
+      "why": "Sin has long reigned on earth.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "അദ്ധ്വാനിക്കും മനുജരെ, ഭാരം ചുമപ്പോരേ",
+        "വഴിവക്കിൽ വിശ്രമിപ്പിൻ ആ ഗാനം കേട്ടിടാം"
+      ],
+      "why": "The burdened are offered rest in the angels' song.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "മേലിൽ കേൾക്കില്ല യുദ്ധങ്ങൾ ശാന്തി ധ്വനിച്ചീടും"
+      ],
+      "why": "Peace is to replace war.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "കഷ്ടപ്പാടിൻ കാലം പോയി സ്വതന്ത്ര കാലമായ്",
+      "note": "Prophesied age of freedom replaces the age of suffering."
+    }
+  ]
+}

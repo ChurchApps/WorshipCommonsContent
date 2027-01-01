@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "textHash": "821dc9d1354c03f4f782169108901e6e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Only Jesus, by the blood He shed, has power to save from sin, give victory over temptation and make holy.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "¿Quieres servir a tu Rey y Señor?",
+        "En Jesús quien murió"
+      ],
+      "why": "Jesus is Lord and King, and truly died.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "En la sangre que él vertió",
+        "Quieres ser salvo de toda maldad?"
+      ],
+      "why": "His shed blood has power to save from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tan sólo hay poder en Jesús",
+        "Ven, y ser salvo podrás en su amor"
+      ],
+      "why": "Saving power is found only in Jesus.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Quieres ser salvo de toda maldad?",
+        "¿Quieres ser libre de orgullo y pasión?"
+      ],
+      "why": "Hearers need rescue from sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ven, y ser salvo podrás en su amor"
+      ],
+      "why": "Salvation is received by coming to Jesus' love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Ven, y ser salvo podrás en su amor",
+        "Quieres ser salvo de toda maldad?"
+      ],
+      "why": "An open invitation asks the hearer to respond.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "¿Quieres vivir y gozar santidad?",
+        "¿Quieres vencer toda cruel tentación?",
+        "¿Quieres servir a tu Rey y Señor?"
+      ],
+      "why": "Jesus' power enables holiness, victory and service.",
+      "otherReading": "Victory over all temptation could suggest entire sanctification."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

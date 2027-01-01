@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "textHash": "37e2d3e6af5091eb6fcac8bbe614e980",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A prayer from Psalm 51 asking God to cleanse the heart and renew His Spirit within.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O God, you will not de-spise"
+      ],
+      "why": "God mercifully receives the contrite",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "And renew your Spirit with-in me"
+      ],
+      "why": "Asks for God's Spirit to renew the person within",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Puri-fy me and I will be clean",
+        "Wash me whiter than snow"
+      ],
+      "why": "Singer needs God's cleansing",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "A broken heart, a contrite heart",
+        "Wash me whiter than snow",
+        "O Lord, are a broken spirit"
+      ],
+      "why": "Contrite prayer for cleansing that God accepts",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Create in me a clean heart, O God"
+      ],
+      "why": "Asks God to change the heart",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

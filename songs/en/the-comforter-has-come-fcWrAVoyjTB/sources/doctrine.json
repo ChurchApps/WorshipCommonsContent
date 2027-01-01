@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "textHash": "bd3070835c2451819115946b9c946e16",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Holy Spirit, promised by the Father, has come, and this news should be spread everywhere.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The Holy Ghost from",
+        "The Father's promise giv'n"
+      ],
+      "why": "Names Spirit and Father together, with the King",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O boundless love divine!"
+      ],
+      "why": "Praises God's boundless love",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Lo, the great King of kings, with healing in His wings"
+      ],
+      "why": "Christ pictured as supreme King",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "The Comforter has come! The Holy Ghost from",
+        "The Comforter has come!"
+      ],
+      "why": "Spirit has come as Comforter",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ev'ry captive soul a full deliv'rance brings",
+        "That I, a child of"
+      ],
+      "why": "Souls are captive and need deliverance",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "tell the matchless grace divine"
+      ],
+      "why": "Credits the singer's change to grace",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "hell, should in His image shine!"
+      ],
+      "why": "Child of hell now shines in His image",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "O spread the tidings 'round, wherever man is found",
+        "tongue proclaim the joyful sound"
+      ],
+      "why": "Every Christian is to proclaim the news",
+      "otherReading": ""
+    },
+    {
+      "claim": "healing/god-heals",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "with healing in His wings"
+      ],
+      "why": "Healing image, probably spiritual deliverance",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "all the saints above to all below reply"
+      ],
+      "why": "Saints above sing unending praise",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "all the saints above to all below reply"
+      ],
+      "why": "Saints above are pictured as singing now",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

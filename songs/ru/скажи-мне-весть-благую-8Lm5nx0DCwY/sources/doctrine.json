@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "textHash": "63fd9983351190216b9c36715624ff00",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A weary believer asks the Saviour to tell again of His life, death, love and gift of salvation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "И про Твою любовь!"
+      ],
+      "why": "Repeatedly asks to hear of the Saviour's love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Про смерть и жизнь святую",
+        "Открыл Ты вечный рай"
+      ],
+      "why": "The Saviour lived, died and opens paradise.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Про смерть и жизнь святую",
+        "Скажи мне весть спасенья"
+      ],
+      "why": "His death belongs to the message of salvation.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Что людям в тьме несчастной",
+        "Проникли суеты"
+      ],
+      "why": "People are in darkness and the soul is sick.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "И дар спасенья Твой"
+      ],
+      "why": "Salvation is called Christ's gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Устал я от хожденья"
+      ],
+      "why": "Weary of walking in vain paths.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Что Ты - Спаситель мой"
+      ],
+      "why": "Wants the living assurance of a personal Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Скажи в минуту трудную"
+      ],
+      "why": "Christ's love is sought in hard moments.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Открыл Ты вечный рай",
+        "Предстанет мир иной"
+      ],
+      "why": "Christ opened eternal paradise to people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

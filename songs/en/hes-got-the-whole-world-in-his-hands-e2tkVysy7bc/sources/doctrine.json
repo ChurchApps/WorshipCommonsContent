@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "textHash": "f7c77529a712fc602d8e2a60f7f542fa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God holds the whole world, nature and every person in his hands.",
+  "warnings": [
+    "Unclear who this is about. \"He\" is never named, though God is the natural reading."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "He's got the whole world in his hands",
+        "he's got you and me, sister, in his hands"
+      ],
+      "why": "Pictures sovereign care over everything and everyone.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "He's got the wind and the rain in his hands"
+      ],
+      "why": "Rule over nature leans toward a Creator distinct from it.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

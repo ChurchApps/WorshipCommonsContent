@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "textHash": "ce69d196034ee417cea54b01cb8816d3",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The one who rules wind and water is asked to stand by His people in life's storms.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "thou who rulest wind and water"
+      ],
+      "why": "The Lord is sovereign over nature.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "when the storms of life are raging, stand by me"
+      ],
+      "why": "Seeks God's presence in suffering.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

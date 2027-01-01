@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "textHash": "9dc51a6bd4072c6c49baf8a7d51f7910",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, who bore the penalty of sins on the cross, will return and gather His people to the Father's house.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ô profondeurs de l’amour insondable",
+        "Qui joint la grâce avec la vérité!"
+      ],
+      "why": "Unfathomable love, grace and truth",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Abandonnant ta splendeur infinie",
+        "Tu descendis dans le sein de la mort"
+      ],
+      "why": "Left infinite glory and truly died",
+      "otherReading": "Abandoning splendour could suggest giving up deity"
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Et sur la croix, ô Prince de la vie",
+        "De nos péchés tu subis l’affreux sort"
+      ],
+      "why": "Cross deals with our sins",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "De nos péchés tu subis l’affreux sort"
+      ],
+      "why": "Christ suffered the fate sins deserved",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Nous t’attendons du ciel comme Sauveur",
+        "Tu le remplis, Jésus, de ta présence"
+      ],
+      "why": "Jesus is now in heaven",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Quand tu viendras, Jésus, par ta puissance",
+        "Les morts en toi seront ressuscités",
+        "le Seigneur va venir!"
+      ],
+      "why": "Christ comes and raises the dead",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Tu visitas l’homme esclave et coupable",
+        "Un monde impur contre Dieu révolté"
+      ],
+      "why": "Humanity is guilty and in revolt",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Enfants de Dieu, peuple d’adorateurs"
+      ],
+      "why": "Believers are God's children",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "c’est là notre avenir!",
+        "Nous serons rois et sacrificateurs"
+      ],
+      "why": "Speaks confidently of believers' future",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Enfants de Dieu, peuple d’adorateurs",
+        "Frères, l’Époux, le Seigneur va venir!"
+      ],
+      "why": "God's people await Christ the Bridegroom",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Pendant la nuit, veillant avec prière"
+      ],
+      "why": "Believers watch prayerfully",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Là, recueillis dans la maison du Père",
+        "Il nous convie à l’éternelle fête"
+      ],
+      "why": "Eternal rest in the Father's house",
+      "otherReading": ""
+    },
+    {
+      "claim": "end-times/rapture",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "En un clin d’œil ravis en ta présence",
+        "Nous, les vivants qui restons sur la terre"
+      ],
+      "why": "Believers caught up; no tribulation mentioned",
+      "otherReading": "May simply echo Paul on the resurrection at Christ's coming"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

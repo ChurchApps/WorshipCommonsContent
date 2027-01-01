@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "textHash": "4d213d2eb30ccc54dc935e913558058e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God has brought his people from sadness into joy, so the faithful should sing.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "God hath brought his Israel into joy from sadness"
+      ],
+      "why": "God acts to save his people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "jewish-people/chosen",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "God hath brought his Israel into joy from sadness"
+      ],
+      "why": "Israel is God's own rescued people.",
+      "otherReading": "Israel may here stand for the church."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Come, ye faithful, raise the strain",
+        "God hath brought his Israel into joy"
+      ],
+      "why": "The faithful sing as God's rescued people.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

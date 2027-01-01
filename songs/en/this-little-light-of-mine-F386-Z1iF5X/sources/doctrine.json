@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "textHash": "6ebcae59ae15e5b2605f3eaa4c09ef05",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer resolves to let their light shine everywhere and not hide it.",
+  "warnings": [
+    "Unclear who this is about. God is never mentioned."
+  ],
+  "claims": [
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "This little light of mine, I'm gonna let it shine"
+      ],
+      "why": "Shining light suggests visible good living.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Hide it under a bushel? No! I'm gonna let it shine",
+        "All around the neighborhood, I'm gonna let it shine"
+      ],
+      "why": "Echoes Jesus' call to let light be seen.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

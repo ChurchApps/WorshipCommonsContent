@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "textHash": "1148bbe2c12c7f32e25925d2eb930d6b",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christians must tell the nations the story of truth and mercy, and Christ's kingdom will come on earth.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "a story of truth and mercy, a story of peace and light"
+      ],
+      "why": "The message shows God's mercy and truth",
+      "otherReading": ""
+    },
+    {
+      "claim": "reign/ascended",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Christ's great kingdom shall come on earth"
+      ],
+      "why": "Christ is a King with a kingdom",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Christ's great kingdom shall come on earth"
+      ],
+      "why": "Looks to a future coming of Christ's kingdom",
+      "otherReading": "Kingdom may come gradually through mission, without Christ's return"
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "shall turn their hearts to the right"
+      ],
+      "why": "The nations' hearts will turn",
+      "otherReading": "Could mean only moral improvement"
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "We've a story to tell to the nations"
+      ],
+      "why": "Christians have a message for all nations",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

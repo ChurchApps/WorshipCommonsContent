@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "textHash": "43cc864622f599d9ead695413d9553ed",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The Saviour invites everyone to His table to find forgiveness, new hearts and an eternal home.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Abundant mercy, His forgiveness find",
+        "Hear His loving call"
+      ],
+      "why": "The Saviour is loving and merciful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "He shows The Way, He is The Door"
+      ],
+      "why": "Christ is the Door, echoing John.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "leave your past behind",
+        "His forgiveness find"
+      ],
+      "why": "All invited come needing forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Abundant mercy, His forgiveness find",
+        "None turned away"
+      ],
+      "why": "Mercy freely offered to those who come.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Who makes each heart brand new"
+      ],
+      "why": "Christ makes hearts new.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "leave your past behind",
+        "His forgiveness find"
+      ],
+      "why": "Leave the past and find forgiveness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "We are invited now So let us enter in",
+        "Plead with them all to come inside"
+      ],
+      "why": "Christ invites first; people respond.",
+      "otherReading": "An outward invitation, silent on the will."
+    },
+    {
+      "claim": "died-for-whom/for-all",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "There is room for all",
+        "No one denied"
+      ],
+      "why": "The invitation is for everyone.",
+      "otherReading": "Speaks of welcome, not the extent of atonement."
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "We are invited now"
+      ],
+      "why": "Christ gathers people to His table.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Bring your neighbors, too",
+        "Plead with them all to come inside"
+      ],
+      "why": "Calls people to invite neighbours.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/remembrance",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The bread is served, The wine is poured",
+        "Behold our Savior"
+      ],
+      "why": "A communion meal focused on the Saviour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "communion/spiritually-present",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Behold our Savior",
+        "In whom our souls are satisfied"
+      ],
+      "why": "Souls meet and are satisfied in Christ.",
+      "otherReading": "Satisfaction may be general, or another view of presence."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Bring your neighbors, too"
+      ],
+      "why": "Welcome extends to neighbours.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Rejoice in your eternal home",
+        "Enter the everlasting day"
+      ],
+      "why": "Promises an eternal home.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "No one denied, None turned away",
+      "note": "Seems to open the table to all, without mentioning baptism or self-examination."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "textHash": "17a3d4d587ec5cb2935348a3e0b033c0",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The singer longs to praise the Savior's matchless worth and glory.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "O could I speak the matchless worth",
+        "O could I sound the glories forth"
+      ],
+      "why": "Praises matchless worth and glory of the Savior.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "the matchless worth",
+        "which in my Savior shine"
+      ],
+      "why": "Savior receives worship beyond what angels can express.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "textHash": "9296c5fa7ca11e1c5c902991436e5f19",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Christ's blood has power to overcome sin, cleanse completely and enable faithful service.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Сила Божья чудотворная"
+      ],
+      "why": "God's power works wonders",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Кровь Иисуса все может омыть",
+        "Может Христос весь твой грех удалить"
+      ],
+      "why": "Christ's blood washes away all sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/victory",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Грех победить, о, желаешь ли ты",
+        "Есть сила в крови, в крови Христа"
+      ],
+      "why": "Blood gives power to conquer sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Может Христос весь твой грех удалить"
+      ],
+      "why": "Hearer's sin needs removal by Christ",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Может Христос весь твой грех удалить"
+      ],
+      "why": "Christ, not the hearer, removes sin",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Хочешь ли гордость и страсть умертвить",
+        "Грех победить, о, желаешь ли ты"
+      ],
+      "why": "Invites hearers to leave sin and be cleansed",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Сердцем в свободу Христову войти",
+        "Грех победить, о, желаешь ли ты"
+      ],
+      "why": "Hearer is asked whether they desire freedom Christ provides",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Господу хочешь ли верно служить",
+        "Хочешь ли гордость и страсть умертвить"
+      ],
+      "why": "Blood's power enables service and killing pride",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/entire",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Может Христос весь твой грех удалить",
+        "Жаждешь ли снега белее ты быть"
+      ],
+      "why": "All sin removed, whiter than snow",
+      "otherReading": "More naturally means full forgiveness"
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

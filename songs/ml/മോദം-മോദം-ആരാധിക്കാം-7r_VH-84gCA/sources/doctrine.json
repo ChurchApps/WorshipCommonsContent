@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "textHash": "4d005eb03550be940f7db4e04ede42fa",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A joyful call to worship God, giver of forgiveness, eternal life and joy, and to live in brotherhood.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "ക്രിസ്തു എന്റെ സോദരനും",
+        "ദൈവം എന്റെ താതനും"
+      ],
+      "why": "Father and Christ are distinct yet dwell together; Spirit absent.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "മഹത്വത്തിൻ നാ-ഥനെ",
+        "താതൻ സ്നേഹം വർഷിക്കുന്നു",
+        "സർവ്വം നൽകുന്നോൻ നീയേ"
+      ],
+      "why": "God is glorious, loving and the giver of all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "കാർമേഘം പോൽ പാപം നീങ്ങും"
+      ],
+      "why": "Sin is a dark cloud that must be removed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "സർവ്വം നൽകുന്നോൻ നീയേ",
+        "നൽകും നിത്യ വി-ശ്രമം"
+      ],
+      "why": "Forgiveness and rest are God's gifts; faith unmentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ദൈവം എന്റെ താതനും",
+        "ക്രിസ്തു എന്റെ സോദരനും",
+        "ഒന്നിച്ചെന്നിൽ വസിക്കുന്നു"
+      ],
+      "why": "God is Father, Christ brother, and they dwell within.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "പാപക്ഷമ, അനുഗ്രഹം"
+      ],
+      "why": "God gives forgiveness; turning or confession is not mentioned.",
+      "otherReading": ""
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സാഹോദര്യം വാഴട്ടെ",
+        "മർത്യരെ! നാം ഒത്തുകൂടിൻ"
+      ],
+      "why": "Calls for brotherhood to prevail among people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "നിത്യജീവന്നുറവ നീ",
+        "നൽകും നിത്യ വി-ശ്രമം"
+      ],
+      "why": "God is the source of eternal life and rest.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "മോദഗാനം നയിച്ചീടും",
+      "note": "Next line says eternal life is given, possibly by the joyful song."
+    }
+  ]
+}

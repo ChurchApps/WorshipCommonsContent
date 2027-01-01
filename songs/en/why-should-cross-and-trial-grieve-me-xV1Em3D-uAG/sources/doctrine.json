@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "textHash": "d7a73481ef1ef8b252d50ebea6ac62c5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Believers need not despair in trial, because God is good and Christ never leaves them.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God is good, and tempers ever All my ill,",
+        "He doth know All my woe And how best to end it."
+      ],
+      "why": "God is good, wise and faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who can rob me of the heaven That God's Son,",
+        "Still shall I adore Him."
+      ],
+      "why": "Christ is God's Son, always near.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Christ will here Then appear Strike their hearts with fearing."
+      ],
+      "why": "Christ will appear and terrify mockers.",
+      "otherReading": "May mean Christ's present help against enemies."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Who can rob me of the heaven That God's Son, For my own, To my faith hath given?"
+      ],
+      "why": "Heaven is given to faith by God's Son.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Who can rob me of the heaven",
+        "Never will He leave me."
+      ],
+      "why": "The believer is confident of heaven now.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who can rob me of the heaven",
+        "And He will Wholly leave me never."
+      ],
+      "why": "No one can take heaven from the believer.",
+      "otherReading": "Trust in God's faithfulness need not exclude falling away."
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Though united world and devil, All their pow'r Can no more Do but mock and quibble."
+      ],
+      "why": "The devil opposes but is powerless before Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Why should cross and trial grieve me? Christ is near",
+        "Though a heavy cross I'm bearing,",
+        "God can help me, who doth send it,"
+      ],
+      "why": "Believers suffer and God sustains them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/guaranteed",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "God oft gives me days of gladness, Shall I grieve If He give Seasons too of sadness?"
+      ],
+      "why": "God gives believers sad seasons too.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Who can rob me of the heaven"
+      ],
+      "why": "Heaven is the believer's own possession.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Though bereft Of my flesh Still shall I adore Him."
+      ],
+      "why": "Adoration continues after losing the body.",
+      "otherReading": "Could mean bodily loss or later heavenly life, without timing."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "God can help me, who doth send it,",
+      "note": "God Himself sends the believer's trials."
+    }
+  ]
+}

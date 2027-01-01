@@ -44,6 +44,7 @@ licenses/                      full text of each song license
 sources.json                   where content came from, and any attribution we owe
 themes.json                    allowed theme tags
 catalog.json                   generated index of the whole library
+doctrine-key.json              generated: what each doctrine claim means and which denominations hold it
 tools/                         Node scripts (no npm install); tools/pack/ is python
 ```
 
@@ -135,6 +136,8 @@ does not exist as far as the tools are concerned.
 | `hymnary.json` | Harvested hymnal counts — used at catalog build, not copied into `song.json` |
 | `video.json` | A YouTube id. A link, not our recording |
 | `analytics.json` | Catalog audit notes (verse gaps, MIDI drift, label confidence, extra scripture). Not public catalog fields |
+| `doctrine.json` | What a model found in the words: each doctrinal claim with the lines behind it. Names no denomination; `tools/scores.mjs` works out the scores. Internal for now: the site does not show it |
+| `singability.json` | How easy the written melody is to sing, 0 to 100. Only songs with a melody in `tune.abc` or `score.musicxml`; no file means not scored. It measures difficulty, not quality. Internal for now |
 | `manifest.json` | One row per file in this folder, subfolders included |
 
 Harvested facts stay here. Do not paste hymnal counts or YouTube ids into `song.json`.
@@ -292,6 +295,7 @@ Run from the repo root. Run `validate` before every commit. There is no `require
 | `node tools/generate-scores.mjs [folder]` | Score step only: `output/composition/score.musicxml` from this package's `sources/tune.abc` | Same Python and vendored abc2xml as `generate.mjs` |
 | `python tools/check-abc-midi.py <folder> [--track N]` | Proofread a hand-transcribed `tune.abc` against the melody track of `sources/tune.mid`: prints every pitch stretch where they differ. Unfolds `:\|` repeats, not D.C./D.S. | Python 3 with `mido` and `music21` |
 | `node tools/build-catalog.mjs` | Regenerate `catalog.json` from the folders. Follows a translation's `parent` link | Node.js 18+ |
+| `node tools/scores.mjs <command>` | Doctrine and singability scores: `export` and `import` a doctrine reading, `show <folder>` one song with reasons, `key` to rebuild `doctrine-key.json`, `push` to load the API's tables. Songs whose words or melody changed since they were scored are left out | Node.js 18+. `push` needs `COMMONS_TOKEN`, a server-admin token. New doctrine readings need the doctrinal-fidelity tool and a Claude API key |
 | `node tools/scheduled-publish.mjs` | Unattended publish: finishes the songs reviewers approved (`tools/publish-approved.mjs`), pushes the commit and runs the site deploy again. Set it up in the scheduler of the machine that builds packs | Everything `publish-approved.mjs` and `pack/build.py` need, the AWS CLI with bucket credentials, `git push` rights, and `gh` signed in with Actions write access to the site repo |
 | `node tools/find-duplicates.mjs` | Report the same hymn under variant titles (`--apply` links them) | Node.js 18+ |
 | `python tools/pack/build.py [folder]` | Multitracks for every package with one granted file in `sources/master/`. Run `generate.mjs` first; the pack stops without `output/composition/LICENSE.txt`. Ends by re-running `generate.mjs` on the package so `composition.zip` picks up the sketch score. Idempotent | Python 3.13, ffmpeg and ffprobe, CUDA PyTorch, `audio-separator`, `music21`, `pillow`, `soundfile`, `scipy`, `numpy`. Transcription also needs `librosa`, `pretty_midi`, `basic-pitch`, `mir_eval`, and an ONNX runtime. Section callouts use Windows SAPI. `lead-sheet.pdf` is written when MuseScore 3 or 4 is on PATH (`MuseScore4`, `mscore`, or `C:\Program Files\MuseScore 4\bin\MuseScore4.exe`). Full list and the fresh-machine caveat: [tools/pack/README.md](tools/pack/README.md#requirements) and [tools/pack/MIDI.md](tools/pack/MIDI.md#environment-and-normal-rebuild) |

@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "textHash": "e08411d75b168eb91e22c2b96def69a7",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus, who redeemed believers by grace, will never abandon them through sin, trial or death.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Szereteted végtelen!",
+        "Hűségét ott elfelejtjük?"
+      ],
+      "why": "His love is endless and He is faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ó, Úr Jézus, megváltottál"
+      ],
+      "why": "Jesus is addressed as Lord in prayer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ó, Úr Jézus, megváltottál"
+      ],
+      "why": "Redemption is named; the cross is not.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Elvet Isten, ha még vétünk?",
+        "Új éltünk tán érdemeltük?"
+      ],
+      "why": "Even believers sin and nothing was deserved.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Új éltünk tán érdemeltük?",
+        "A megváltás kegyelem!"
+      ],
+      "why": "Redemption is grace, not merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Minket Isten Krisztusban lát",
+        "Benne rejtve életem"
+      ],
+      "why": "Believers are hidden in Christ with new life.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Megtörténhet, hogy elhagynál?",
+        "Soha nem, ó, sohasem!"
+      ],
+      "why": "Confident Jesus will never leave.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/secure",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Elvet Isten, ha még vétünk?",
+        "Soha nem, ó, sohasem!",
+        "Tőle el nem rejti arcát"
+      ],
+      "why": "God never rejects believers, even when they sin.",
+      "otherReading": "May only affirm God's faithfulness, not impossibility of falling away."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Cserben hagysz, ha sújt az ínség?",
+        "Ha rám törne gond és próba"
+      ],
+      "why": "Christ stays through want and trial.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Majd ha mennyben révbe értünk",
+        "S könnyünk nem hull többé!"
+      ],
+      "why": "Believers arrive in heaven without tears.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Minket Isten Krisztusban lát",
+      "note": "God views believers in Christ, suggesting imputed standing."
+    }
+  ]
+}

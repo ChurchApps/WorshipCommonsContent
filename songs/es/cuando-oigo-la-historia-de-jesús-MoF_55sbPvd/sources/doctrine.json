@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "textHash": "b2af42611f659776973c7bd2b01e12cb",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "A child longs to be held by Jesus, who blessed children, and awaits the day when children of every nation are with Him.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Que bendice a los niños con amor",
+        "En los brazos del tierno Salvador"
+      ],
+      "why": "Jesus is tender and loving to children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ver quisiera sus manos sobre mí reposar",
+        "En los brazos se encuentren del Señor"
+      ],
+      "why": "Jesus is Lord and physically embraced children.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "En los brazos del tierno Salvador"
+      ],
+      "why": "Jesus is called Saviour, without an exclusive statement.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Cuando, de cualquier nación",
+        "Niños mil, sin distinción"
+      ],
+      "why": "Christ gathers children of every nation to Himself.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Yo ansío aquel tiempo venturoso sin fin",
+        "En los brazos se encuentren del Señor"
+      ],
+      "why": "Longs for an endless time in the Lord's arms.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

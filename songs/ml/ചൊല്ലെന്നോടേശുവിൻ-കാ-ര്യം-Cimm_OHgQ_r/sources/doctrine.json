@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "textHash": "bd92fb43f92af1166d0657aca29a0967",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Asks to hear the stories of Jesus: His kindness, power over the storm, and His cross.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "സൃ-ഷ്ടാവിൻ വാ-ക്കിൻ ശ-ക്തിയതും",
+        "ഗദസമെനയിൻ നോ-വു, നീ കാ-ണിക്ക"
+      ],
+      "why": "Jesus stills the sea with the Creator's word, and suffers pain.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "സൃ-ഷ്ടാവിൻ വാ-ക്കിൻ ശ-ക്തിയതും"
+      ],
+      "why": "Names the Creator whose word commands wind and wave.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "യേശു വർണ്ണിച്ചു, \"താതൻ സ്നേഹം\"!",
+        "അൻ-പേറും വാ-ക്കും, തൻ സ്നേ-ഹവും"
+      ],
+      "why": "Jesus described the Father's love; His own love is praised.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "ദൂ-തു വാഹി-യായ് ഞാൻ പോ-യിടും-നൽ"
+      ],
+      "why": "Singer will go as a bearer of the message.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

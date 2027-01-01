@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "textHash": "84f471bc30fba996f48d53c584a19654",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Retelling the ten virgins, it warns hearers to be ready for the Bridegroom and come to Jesus to drink.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Halld, \"Imhol jő a Vőlegény!\"",
+        "Hogy pont mikor jő, nem tudod."
+      ],
+      "why": "The Bridegroom is coming at an unknown hour.",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ha Ő nem ismer tégedet,",
+        "Mennybe soha be nem enged."
+      ],
+      "why": "The unready are never admitted to heaven.",
+      "otherReading": ""
+    },
+    {
+      "claim": "only-way/christ-only",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Ha Ő nem ismer tégedet,",
+        "Mennybe soha be nem enged."
+      ],
+      "why": "Entry to heaven depends on being known by Him.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Érzed-e, hogy míly szomjas vagy?",
+        "Jézus hív: \"Hozzám jöjj, igyál!\""
+      ],
+      "why": "Thirsty people are invited to come and receive.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Ígém, s Lelkemmel jól lakjál!"
+      ],
+      "why": "Jesus satisfies the thirsty with His Spirit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Ígém, s Lelkemmel jól lakjál!"
+      ],
+      "why": "Christ's word feeds people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Korsódba ma olajat tölts!",
+        "Jézus hív: \"Hozzám jöjj, igyál!\""
+      ],
+      "why": "Jesus calls; hearers must come and fill the jar.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Gondolj Te erre szüntelen,",
+        "Korsódba ma olajat tölts!"
+      ],
+      "why": "Urges constant readiness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/can-fall",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Balga elkésők, halljátok,",
+        "Ha lámpád üres, kócos a kanóc,"
+      ],
+      "why": "Some who waited are finally shut out.",
+      "otherReading": "The foolish were never truly His."
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "textHash": "6b626e1369213ed46185b6d4b152244c",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "An expanded Lord's Prayer asking the Father for holy living, sound teaching, protection, forgiveness and a blessed end.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Vater unser im Himmelreich",
+        "Geheiligt werd’ der Name dein"
+      ],
+      "why": "God is holy heavenly Father with power to help.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holy-spirit/helper",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Der Heil’ge Geist uns wohne bei",
+        "Und durch des Heil’gen Geistes Trost"
+      ],
+      "why": "The Spirit dwells with, comforts and strengthens believers.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Es komm’ dein Reich zu dieser Zeit",
+        "Und dort hernach in Ewigkeit"
+      ],
+      "why": "Prays for the kingdom now and in eternity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "All unsre Schuld vergib uns, Herr"
+      ],
+      "why": "All ask forgiveness for their guilt.",
+      "otherReading": ""
+    },
+    {
+      "claim": "new-birth/made-new",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Der du uns alle heißest gleich",
+        "Vater unser im Himmelreich"
+      ],
+      "why": "Believers are brothers under one Father.",
+      "otherReading": "Could suggest everyone is God's child by nature."
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "All unsre Schuld vergib uns, Herr",
+        "Das arm’ verführte Volk bekehr"
+      ],
+      "why": "Asks God's forgiveness and conversion of the misled.",
+      "otherReading": ""
+    },
+    {
+      "claim": "evil/real-enemy",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Des Satans Zorn und groß’ Gewalt",
+        "Wenn uns der böse Geist anficht"
+      ],
+      "why": "Satan attacks; God can break his power.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Daß auch wir leben heiliglich",
+        "Gehorsam sein in Lieb’ und Leid",
+        "Hilf uns tun starken Widerstand"
+      ],
+      "why": "Asks God's help to live holy and obedient.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Gib uns Geduld in Leidenszeit",
+        "Und tröst uns in der letzten Not"
+      ],
+      "why": "Asks patience and comfort in suffering.",
+      "otherReading": ""
+    },
+    {
+      "claim": "bible/inspired",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Dein Wort bei uns hilf halten rein",
+        "Auf dein Wort in dem Namen dein"
+      ],
+      "why": "God's word must be kept pure and is relied on.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "vor ihm dein’ Kirch’ erhalt"
+      ],
+      "why": "The church belongs to God, who preserves it.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Das arm’ verführte Volk bekehr"
+      ],
+      "why": "Prays for conversion of misled people.",
+      "otherReading": ""
+    },
+    {
+      "claim": "spirit/continue",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Mit seinen Gaben mancherlei"
+      ],
+      "why": "Asks for the Spirit's many gifts.",
+      "otherReading": "Gifts may be general graces, not tongues or prophecy."
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "medium",
+      "quotes": [
+        "Zu dienen mach uns all’ bereit",
+        "In rechter Lieb’ und Einigkeit"
+      ],
+      "why": "Asks readiness to serve in love and unity.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Erlös uns von dem ew’gen Tod",
+        "Bescher uns auch ein selig End"
+      ],
+      "why": "Hope of rescue from eternal death and a blessed end.",
+      "otherReading": ""
+    },
+    {
+      "claim": "after-death/with-christ",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Nimm unsre Seel’ in deine Händ"
+      ],
+      "why": "Soul is received into God's hands at death.",
+      "otherReading": "Simply entrusts the soul to God without describing its state."
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Erlös uns von dem ew’gen Tod"
+      ],
+      "why": "Eternal death is a real danger.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Behüt uns, Herr, vor falscher Lehr",
+      "note": "Prays for protection from false teaching."
+    }
+  ]
+}

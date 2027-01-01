@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "textHash": "bb0edceb1f27770e9680fe5ee4385f5a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Angels and shepherds celebrate the real birth of the divine King, whom all should come and adore.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "scripture",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "മഹത്വം ഉന്നതത്തില്‍ എന്നും"
+      ],
+      "why": "Angels' song gives God glory in the highest",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "കെട്ടുകഥയല്ലഹോ,\nദൈവരാജവതാരം",
+        "മുട്ടുകുത്തി വാഴ്ത്തിടാം",
+        "ദൂതര്‍ വാഴ്ത്തും നാഥനെ"
+      ],
+      "why": "God the King's incarnation is no myth",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "ബേതലേമില്‍ വന്നു കാണ്‍",
+        "സദ്വാര്‍ത്തയെ കേട്ടുവോ"
+      ],
+      "why": "Invites hearers to come and hear good news",
+      "otherReading": ""
+    },
+    {
+      "claim": "mary/honoured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "യോസേഫും മറിയയും,\nതാലോലിക്കും പൈതലേ"
+      ],
+      "why": "Mary tenderly cradles the child; virginity unstated",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

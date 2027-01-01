@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "textHash": "f7d1e3ebcc255b99563ec2a1bfe78631",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "The holy, almighty and merciful God is one God in three persons, praised by all creation.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "trinity/three-in-one",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "God in three persons, blessed Trinity!"
+      ],
+      "why": "Names one God in three persons.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Holy, holy, holy! Merciful and mighty!",
+        "Perfect in pow'r, in love, and purity"
+      ],
+      "why": "States God's holiness, mercy, power and love.",
+      "otherReading": ""
+    },
+    {
+      "claim": "creation/creator",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Thy works shall praise Name, in earth, and sky, and sea"
+      ],
+      "why": "Earth, sky and sea are God's works.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Though the eye of sinman Thy glory may not see"
+      ],
+      "why": "Sinful humanity cannot see God's glory.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All saints adore Thee"
+      ],
+      "why": "Saints worship around the heavenly sea.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

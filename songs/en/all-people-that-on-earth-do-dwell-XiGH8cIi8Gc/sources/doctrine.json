@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "textHash": "a972f4e442cfbb275de5bc244340eb2e",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "All people on earth are called to sing, serve and rejoice before the Lord.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "All people that on earth do dwell, sing to the Lord",
+        "his praise forth tell"
+      ],
+      "why": "All people are summoned, and His praise is to be told.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

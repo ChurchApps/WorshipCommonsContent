@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "textHash": "3c92c2dfd615fe15b885abcb2d8f4ee5",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus is a faithful friend, and believers should bring every trouble to the Lord in prayer.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Ai të është mik besnik",
+        "Me të falur të madhit Zot"
+      ],
+      "why": "The Lord is great and a faithful friend.",
+      "otherReading": ""
+    },
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Tjetër Mik si Zotin Krisht",
+        "Ç’mik na është Jezus Krishti"
+      ],
+      "why": "Christ is called Lord and is prayed to.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Kemi ngasje dhe mundime",
+        "Na dhuron Ai paqëtim",
+        "Nëse je rëndë i ngarkuar"
+      ],
+      "why": "Believers suffer, and Christ gives peace.",
+      "otherReading": "Could suggest all suffering comes from failing to pray."
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "Ç’provilegj t’i shpiem Zotit",
+      "note": "Prayer is a privilege: every need may be brought to God."
+    }
+  ]
+}

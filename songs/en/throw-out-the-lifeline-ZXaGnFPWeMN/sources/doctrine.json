@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "textHash": "5bfe94fcc94aa235a9293d3e2074d7b9",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Urges people to rescue a drifting, sinking brother by throwing out the lifeline.",
+  "warnings": [
+    "Unclear who this is about. Nothing names God or Christ; it urges people to rescue others."
+  ],
+  "claims": [
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Someone is sinking today",
+        "Someone is drifting away"
+      ],
+      "why": "Sinking person pictures someone needing rescue",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "there is a brother whom someone should save",
+        "throw out the lifeline! Throw out the lifeline!"
+      ],
+      "why": "Rescue image urges reaching the lost",
+      "otherReading": "Could suggest that people, not Christ, do the saving"
+    },
+    {
+      "claim": "neighbour/love-and-justice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "throw out the lifeline, his peril to share"
+      ],
+      "why": "Calls for risky help to someone in danger",
+      "otherReading": ""
+    },
+    {
+      "claim": "hell/eternal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Someone is sinking today"
+      ],
+      "why": "Urgent peril leans toward being finally lost",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [
+    {
+      "what": "Christ as the one who saves",
+      "why": "The rescue call never says what or who the lifeline is"
+    }
+  ],
+  "unlisted": []
+}

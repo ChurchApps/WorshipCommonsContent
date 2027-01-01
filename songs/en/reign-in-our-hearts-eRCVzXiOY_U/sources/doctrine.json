@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "textHash": "d8d66cd20d88200cc29ef8bf7075c6ca",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "God is majestic, and His people offer their lives for His kingdom to come.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Oh Lord our Lord how majestic is Your name in all the earth"
+      ],
+      "why": "God is praised as majestic.",
+      "otherReading": ""
+    },
+    {
+      "claim": "return/will-return",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "And we will give our very lives To see You come"
+      ],
+      "why": "May voice longing for Christ's return.",
+      "otherReading": "May mean God's present reign coming in hearts."
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Your kingdom come, Your will be done, in us as it is in",
+        "Reign in our hearts, reign in our hearts"
+      ],
+      "why": "Singers ask that God's will be done in them.",
+      "otherReading": ""
+    },
+    {
+      "claim": "church/gods-people",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "You brought us together in this place",
+        "To be Your kingdom in the earth"
+      ],
+      "why": "God gathers His people as His kingdom.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "And we will give our very lives To see it come"
+      ],
+      "why": "Believers give themselves to the kingdom's spread.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "There’s just one reason we draw breath To be Your kingdom in the earth",
+      "note": "Human purpose is being God's kingdom on earth."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "textHash": "45725efd08cc3477042311edd73eea18",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus calls weary souls home through the gospel to a heaven where sin and sorrow end.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Of that new life when sin shall be no more",
+        "And Heav'n, the heart's true home will come at last"
+      ],
+      "why": "Heaven is the final home of the faithful.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Faith's journeys end in welcome to the weary",
+        "Till morning's joy shall end the night of weeping"
+      ],
+      "why": "Weariness and weeping are real but give way to joy.",
+      "otherReading": ""
+    },
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Kind Shepherd, turn their weary steps to Thee",
+        "life's long shadows break in cloudless love"
+      ],
+      "why": "Calls the Lord kind and his love cloudless.",
+      "otherReading": ""
+    },
+    {
+      "claim": "mission/make-known",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "The voice of Jesus sounds o'er land and sea",
+        "The music of the Gospel leads us home"
+      ],
+      "why": "Gospel call goes out everywhere, without a direct command.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/enabled-choice",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come, weary souls, for Jesus bids you come",
+        "Kind Shepherd, turn their weary steps to Thee"
+      ],
+      "why": "Jesus invites first and souls respond.",
+      "otherReading": "Asking the Shepherd to turn them could stress God's action alone."
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Come, weary souls, for Jesus bids you come",
+        "Faith's journeys end in welcome to the weary"
+      ],
+      "why": "Welcome comes by invitation and faith, not merit.",
+      "otherReading": ""
+    },
+    {
+      "claim": "repentance/turn-and-confess",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "low",
+      "quotes": [
+        "Kind Shepherd, turn their weary steps to Thee"
+      ],
+      "why": "Asks that burdened souls be turned to the Lord.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "How sweet the truth those blessèd strains are telling",
+      "note": "Angels sing gospel truth to people on earth."
+    }
+  ]
+}

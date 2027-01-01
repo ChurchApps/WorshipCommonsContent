@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "textHash": "fe8a4c5f6b1bd1b65834926d1188bc6a",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "We are weak and stained by sin, but Jesus paid everything and made us clean.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "christ/god-and-man",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I hear the Savior say",
+        "find in me thine all in all"
+      ],
+      "why": "Jesus is Savior and the believer's all in all.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/died-for-sins",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "Jesus paid it all, all to him I owe",
+        "he washed it white as snow"
+      ],
+      "why": "Jesus' payment cleanses sin.",
+      "otherReading": ""
+    },
+    {
+      "claim": "cross/penal",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Jesus paid it all, all to him I owe"
+      ],
+      "why": "Paying leans toward bearing what sinners owed.",
+      "otherReading": ""
+    },
+    {
+      "claim": "sin/all-need-grace",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "explicit",
+      "confidence": "high",
+      "quotes": [
+        "sin had left a crimson stain"
+      ],
+      "why": "Sin stained the singer, who needed cleansing.",
+      "otherReading": ""
+    },
+    {
+      "claim": "saved-how/grace-through-faith",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "Jesus paid it all, all to him I owe"
+      ],
+      "why": "Salvation is wholly Christ's gift.",
+      "otherReading": ""
+    },
+    {
+      "claim": "who-acts/unaided",
+      "stance": "denies",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Thy strength indeed is small"
+      ],
+      "why": "Human strength is not enough; find all in Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "he washed it white as snow"
+      ],
+      "why": "Cleansing is spoken of as already done.",
+      "otherReading": ""
+    },
+    {
+      "claim": "holiness/growth",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "child of weakness, watch and pray"
+      ],
+      "why": "Calls for watchful prayer, relying on Christ.",
+      "otherReading": ""
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "child of weakness, watch and pray, find in me thine all in all"
+      ],
+      "why": "Christ is sufficient for the weak.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

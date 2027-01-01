@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "textHash": "d909fb4e05acb3588e4a63d5b6c35b2f",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Confidence of a home in heaven removes fear and wipes away tears.",
+  "warnings": [
+    "This is very short, so the result rests on only a few words."
+  ],
+  "claims": [
+    {
+      "claim": "security/assured",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "When I can read my title clear to mansions in the skies"
+      ],
+      "why": "A clear title pictures assurance of heaven.",
+      "otherReading": "'When' may mean assurance is hoped for, not yet held."
+    },
+    {
+      "claim": "blessing/with-us",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "I bid farewell to every fear, and wipe my weeping eyes"
+      ],
+      "why": "Hope of heaven comforts a weeping believer.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "high",
+      "quotes": [
+        "mansions in the skies"
+      ],
+      "why": "Heavenly mansions are the believer's hope.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": []
+}

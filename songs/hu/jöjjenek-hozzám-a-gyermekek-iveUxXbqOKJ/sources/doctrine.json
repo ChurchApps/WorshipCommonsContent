@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "textHash": "a6b3056fc767dc3ead1038b67f867c3d",
+  "model": "claude-opus-5-6",
+  "runs": 1,
+  "readAt": "2027-01-01T22:57:20Z",
+  "summary": "Jesus warmly calls children to himself and holds up a child's heart as an example.",
+  "warnings": [],
+  "claims": [
+    {
+      "claim": "attributes/holy-loving",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "implied",
+      "confidence": "medium",
+      "quotes": [
+        "Egy hívás szól, kedves és szíves!",
+        "Ilyen meghívást csak Ő adott!"
+      ],
+      "why": "Jesus' welcome to children shows divine kindness.",
+      "otherReading": ""
+    },
+    {
+      "claim": "eternal-life/with-god-forever",
+      "stance": "affirms",
+      "voice": "asserted",
+      "directness": "hinted",
+      "confidence": "medium",
+      "quotes": [
+        "Mennybe úgy soha be nem jutnék."
+      ],
+      "why": "Assumes heaven is the hoped-for end of Jesus' call.",
+      "otherReading": ""
+    }
+  ],
+  "gaps": [],
+  "unlisted": [
+    {
+      "quote": "A gyermekektől tanuljatok!",
+      "note": "Adults should learn from the childlike heart."
+    }
+  ]
+}
