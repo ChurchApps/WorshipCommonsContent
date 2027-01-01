@@ -17,7 +17,7 @@
   "submittedBy": "KqotwFvRL5r",
   "proAnswer": null,
   "certified": true,
-  "confidence": "lyrics-only",
+  "confidence": "chart-only",
   "rights": {
     "text": {
       "holder": "Josiah Poh",
@@ -45,35 +45,40 @@
     "status": "draft",
     "sections": [
       {
-        "label": "Verse 1",
+        "label": "Intro",
         "lyric": 1
       },
       {
-        "label": "Refrain",
+        "label": "Verse 1",
         "lyric": 2
       },
       {
-        "label": "Verse 2",
+        "label": "Refrain",
         "lyric": 3
       },
       {
-        "label": "Refrain",
+        "label": "Verse 2",
         "lyric": 4
       },
       {
-        "label": "Bridge",
+        "label": "Refrain",
         "lyric": 5
       },
       {
-        "label": "Refrain",
+        "label": "Bridge",
         "lyric": 6
       },
       {
-        "label": "Outro",
+        "label": "Refrain",
         "lyric": 7
+      },
+      {
+        "label": "Outro",
+        "lyric": 8
       }
     ],
     "defaultOrder": [
+      "Intro",
       "Verse 1",
       "Refrain",
       "Verse 2",

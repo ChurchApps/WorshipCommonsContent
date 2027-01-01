@@ -54,6 +54,19 @@
       "note": "Word timings aligned to the writer recording (faster-whisper)",
       "layer": "text",
       "obtainedVia": "generated"
+    },
+    {
+      "file": "lyrics.chordpro",
+      "url": null,
+      "acquired": "2026-10-06",
+      "sha256": null,
+      "licenseBasis": "contributor",
+      "original": false,
+      "submittedBy": "KqotwFvRL5r",
+      "note": "The writer's words. Chords copied from the writer's own lead sheet, sheetPdf.pdf",
+      "layer": "text",
+      "obtainedVia": "upload-form",
+      "chords": "copied from sources/sheetPdf.pdf"
     }
   ]
 }
