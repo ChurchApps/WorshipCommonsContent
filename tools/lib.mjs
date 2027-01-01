@@ -86,6 +86,10 @@ const firstExisting = (dir, ...rels) => {
 };
 export const lyricsPath = dir => firstExisting(dir, "sources/lyrics.chordpro", "output/composition/lyrics.chordpro");
 export const scorePath = dir => firstExisting(dir, "sources/score.musicxml", "output/composition/score.musicxml");
+// The MusicXML a writer uploaded, whatever box it came through: the Score box names it score.*, the Sheet music box
+// used to name it sheetPdf.*. Best name first. MuseScore (.mscz) and LilyPond (.ly) files are kept but not read.
+export const UPLOADED_SCORES = ["score.musicxml", "score.xml", "score.mxl", "sheetPdf.musicxml", "sheetPdf.xml", "sheetPdf.mxl"];
+export const uploadedScore = dir => UPLOADED_SCORES.map(f => path.join(dir, "sources", f)).find(p => fs.existsSync(p)) ?? null;
 // files that may legitimately live in either folder, checked by validate
 export const EITHER_RELS = ["lyrics.chordpro", "score.musicxml"];
 

@@ -16,7 +16,7 @@
   "submittedBy": "uWEJgVA4NYN",
   "proAnswer": null,
   "certified": true,
-  "confidence": "lyrics-only",
+  "confidence": "chart-only",
   "rights": {
     "text": {
       "license": "WC",
@@ -44,39 +44,44 @@
     "status": "draft",
     "sections": [
       {
-        "label": "Verse 1",
+        "label": "Intro",
         "lyric": 1
       },
       {
-        "label": "Verse 2",
+        "label": "Verse 1",
         "lyric": 2
       },
       {
-        "label": "Chorus",
+        "label": "Verse 2",
         "lyric": 3
       },
       {
-        "label": "Verse 3",
+        "label": "Chorus",
         "lyric": 4
       },
       {
-        "label": "Chorus",
+        "label": "Verse 3",
         "lyric": 5
       },
       {
-        "label": "Bridge",
+        "label": "Chorus",
         "lyric": 6
       },
       {
-        "label": "Verse 4",
+        "label": "Bridge",
         "lyric": 7
       },
       {
-        "label": "Chorus",
+        "label": "Verse 4",
         "lyric": 8
+      },
+      {
+        "label": "Chorus",
+        "lyric": 9
       }
     ],
     "defaultOrder": [
+      "Intro",
       "Verse 1",
       "Verse 2",
       "Chorus",

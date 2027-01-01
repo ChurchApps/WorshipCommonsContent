@@ -8,7 +8,7 @@ import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   idFor, splitChordpro, songDirs, readJson, writeJson,
-  readSong, readHarvested, lyricsPath, resolveShared, readManifest, parentOf
+  readSong, readHarvested, lyricsPath, resolveShared, readManifest, parentOf, UPLOADED_SCORES
 } from "./lib.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -28,17 +28,20 @@ for (const { langDir, folder, dir } of songDirs(ROOT)) {
   const harvested = readHarvested(dir);
   // own file first, then the parent's for a translation (song.json noInherit opts out per path)
   const shared = (rel, opts) => resolveShared(rootRel, dir, parent, rel, { noInherit: song.noInherit ?? [], ...opts });
-  const abc = shared("sources/tune.abc");
+  // sources/tune.abc, else the one generate.mjs drew from an uploaded MusicXML score
+  const writtenAbc = shared("sources/tune.abc");
+  const abc = writtenAbc.path ? writtenAbc : shared("output/composition/tune.abc");
   // tools/draft_score.py drafted it from the MIDI and no musician has checked it yet
-  const abcDraft = !!abc.path && readManifest(path.dirname(path.dirname(abc.path))).some(r => r.file === "tune.abc" && r.obtainedVia === "generated");
+  const abcDraft = !!writtenAbc.path && readManifest(path.dirname(path.dirname(writtenAbc.path))).some(r => r.file === "tune.abc" && r.obtainedVia === "generated");
   // Stem sketch is the recording-timed MIDI. ABC hymns keep the harvested tune.mid.
   const sketchMidi = shared("output/composition/score.mid");
   const midi = (!abc.path && sketchMidi.path) ? sketchMidi : shared("sources/tune.mid");
   const art = shared("sources/cover.webp");
   const timing = shared("sources/timing.json", { inherit: false });
-  const scoreSource = shared("sources/score.musicxml");
+  const scoreSource = UPLOADED_SCORES.map(f => shared(`sources/${f}`)).find(f => f.path);
   const scoreBuilt = shared("output/composition/score.musicxml");
-  const sheetName = song.uploads?.sheetPdf ?? "sheetPdf.pdf";
+  // a MusicXML file uploaded as sheet music is a score, not a PDF the page can show
+  const sheetName = /\.pdf$/i.test(song.uploads?.sheetPdf ?? "") ? song.uploads.sheetPdf : "sheetPdf.pdf";
   const sheet = shared(`sources/${sheetName}`, { inherit: false });
   // the recording and everything built from it belong to whoever holds the master (the parent, for a translation)
   const audio = shared("output/audio");
@@ -67,7 +70,7 @@ for (const { langDir, folder, dir } of songDirs(ROOT)) {
     // ABC is typeset SATB (Open Hymnal) — same tier as an uploaded MusicXML master.
     // Key off sources/tune.abc, not gitignored output/composition/score.musicxml.
     // MIDI transcription, or a tune.abc drafted from the MIDI, is the sketch that still needs a check.
-    confidence: scoreSource.path || (abc.path && !abcDraft) ? "score"
+    confidence: scoreSource || (abc.path && !abcDraft) ? "score"
       : abcDraft || scoreBuilt.path ? "generated-from-midi"
       : /\[[A-G][#b]?/.test(body) ? "chart-only"
       : "lyrics-only",
