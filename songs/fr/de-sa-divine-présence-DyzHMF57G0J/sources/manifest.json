@@ -50,7 +50,7 @@
       "file": "lyrics.chordpro",
       "url": "http://web.archive.org/web/20190328013213/http://www.hymntime.com:80/tch/non/fr/s/a/d/i/sadivinp.htm",
       "acquired": null,
-      "sha256": "bd5c1724b934892f41acfc5cc332cc2d89b2b3cc11d3d5b72cea7600f4906e3e",
+      "sha256": "943fc980c5999ee6bbab0780e97e030dc7bbcaf4f057ef3c5b7772273644e4e9",
       "licenseBasis": "cyber-hymnal",
       "original": false,
       "submittedBy": null,
@@ -59,6 +59,18 @@
       "license": "PD",
       "obtainedVia": "harvest",
       "evidence": "grants/cyber-hymnal-dedication.txt"
+    },
+    {
+      "file": "tune.abc",
+      "url": null,
+      "acquired": null,
+      "sha256": "e73a54498d6ef90887db2820029d6b876b0e4613b239cafd775ddc8399a5f7e0",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Software draft from tune.mid and the lyrics (tools/draft_score.py); not yet checked by a musician",
+      "layer": "tune",
+      "obtainedVia": "generated"
     },
     {
       "file": "tune.mid",
