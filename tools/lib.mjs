@@ -399,7 +399,9 @@ const MANIFEST_BASIS = {
   "ccli.json": () => "songselect",
   "lyrics.chordpro": rowProv => rowProv.text,
   "cover.webp": () => "worshipcommons",
-  "timing.json": () => "worshipcommons"
+  "timing.json": () => "worshipcommons",
+  "doctrine.json": () => "worshipcommons",
+  "singability.json": () => "worshipcommons"
 };
 
 const MANIFEST_NOTE = {
@@ -413,8 +415,21 @@ const MANIFEST_NOTE = {
   "ccli.json": "Harvested CCLI song id; presence does not require reporting",
   "lyrics.chordpro": "The words. Nothing in this repo rebuilds them",
   "cover.webp": "Generated once by WorshipCommons tooling; kept, never regenerated",
-  "timing.json": "Lyric timings; the generator does not live in this repo"
+  "timing.json": "Lyric timings; the generator does not live in this repo",
+  "doctrine.json": "AI reading of the words, with quotes; doctrine scores are computed from it",
+  "singability.json": "Computed from the written melody; the scorer does not live in this repo"
 };
+// The score files (tools/scores.mjs). This repo is their master: the bucket may not have them.
+export const SCORE_RELS = ["doctrine.json", "singability.json"];
+
+// Adds or refreshes the manifest row of one file we made, leaving every other row as it is.
+export function addSourceRow(dir, file) {
+  const files = readManifest(dir), sha256 = sha256File(path.join(dir, "sources", file)), at = files.findIndex(r => r.file === file);
+  const row = { file, url: null, acquired: null, sha256, licenseBasis: MANIFEST_BASIS[file]({}), original: false, submittedBy: null, note: MANIFEST_NOTE[file] };
+  const next = files.findIndex(r => r.file > file); // rows are in file-name order
+  if (at >= 0) files[at] = row; else files.splice(next < 0 ? files.length : next, 0, row);
+  writeJson(manifestPath(dir), { files });
+}
 
 // Every file under sources/, as a posix path relative to sources/ ("tune.mid",
 // "master/song.wav"). Subfolders are the grant-era layout: grants/, master/, extra/.
@@ -528,7 +543,7 @@ const SOURCE_FILE_LABELS = {
 };
 
 // internal bookkeeping, not a citable source
-const NOT_CITED = new Set(["harvested.json", "hymnary.json", "video.json", "timing.json", "analytics.json", "ccli.json"]);
+const NOT_CITED = new Set(["harvested.json", "hymnary.json", "video.json", "timing.json", "analytics.json", "ccli.json", "doctrine.json", "singability.json"]);
 
 // sources.txt is generated from the package + sources.json — never hand-edited.
 const manifestHas = (dir, file) => readManifest(dir).some(r => r.file === file);
