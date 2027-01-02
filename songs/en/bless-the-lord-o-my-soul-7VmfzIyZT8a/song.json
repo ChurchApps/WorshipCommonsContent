@@ -1,0 +1,89 @@
+{
+  "id": "7VmfzIyZT8a",
+  "title": "Bless the Lord O My Soul",
+  "writer": "Gilberto Barreto and Elton Smith",
+  "year": 1996,
+  "themes": "Praise, Adoration",
+  "key": "G",
+  "bpm": null,
+  "timeSignature": "4/4",
+  "meter": null,
+  "language": "English",
+  "scripture": "Psalms 103 and 104",
+  "license": "larry-holder",
+  "licenseVersion": "permissions",
+  "licenseUrl": "https://larryholdermusic.org/copyright.html",
+  "ccli": "2444020",
+  "status": "approved",
+  "submittedBy": "squlbh74qTW",
+  "proAnswer": null,
+  "certified": true,
+  "confidence": "chart-only",
+  "rights": {
+    "text": {
+      "license": "larry-holder",
+      "holder": "Gilberto Barreto and Elton Smith"
+    },
+    "translation": null,
+    "tune": {
+      "license": "larry-holder",
+      "holder": "Gilberto Barreto and Elton Smith"
+    },
+    "arrangement": {
+      "license": "larry-holder",
+      "holder": "Gilberto Barreto and Elton Smith"
+    },
+    "recording": {
+      "license": "larry-holder",
+      "holder": "Gilberto Barreto and Elton Smith"
+    },
+    "artwork": {
+      "license": "larry-holder",
+      "holder": "Gilberto Barreto and Elton Smith"
+    }
+  },
+  "form": {
+    "status": "draft",
+    "sections": [
+      {
+        "label": "Chorus",
+        "lyric": 1
+      },
+      {
+        "label": "Verse 1",
+        "lyric": 2
+      },
+      {
+        "label": "Chorus",
+        "lyric": 3
+      },
+      {
+        "label": "Verse 2",
+        "lyric": 4
+      },
+      {
+        "label": "Chorus",
+        "lyric": 5
+      },
+      {
+        "label": "Verse 3",
+        "lyric": 6
+      }
+    ],
+    "defaultOrder": [
+      "Chorus",
+      "Verse 1",
+      "Chorus",
+      "Verse 2",
+      "Chorus",
+      "Verse 3"
+    ]
+  },
+  "publishedKeys": [
+    "G"
+  ],
+  "uploads": {
+    "demoAudio": "demoAudio.mp3",
+    "sheetPdf": "sheetPdf.pdf"
+  }
+}

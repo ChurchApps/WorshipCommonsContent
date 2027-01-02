@@ -1,0 +1,38 @@
+{
+  "files": [
+    {
+      "file": "demoAudio.mp3",
+      "url": null,
+      "acquired": "2027-01-02",
+      "sha256": null,
+      "licenseBasis": "contributor",
+      "original": true,
+      "submittedBy": "B2WxtvpeToZ",
+      "submission": "pCMP51pukRV",
+      "note": "Submitted by Micheal for Lenny from their albums. To be moved to Lenny's account after approval."
+    },
+    {
+      "file": "sheetPdf.pdf",
+      "url": null,
+      "acquired": "2027-01-02",
+      "sha256": null,
+      "licenseBasis": "contributor",
+      "original": true,
+      "submittedBy": "B2WxtvpeToZ",
+      "submission": "pCMP51pukRV",
+      "note": "Submitted by Micheal for Lenny from their albums. To be moved to Lenny's account after approval."
+    },
+    {
+      "file": "timing.json",
+      "url": null,
+      "acquired": "2027-01-02",
+      "sha256": "14c05e5baffc4a480cc9e74108cd7ed89cf2667586a317ab01a835b3a5efe4d3",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Word timings aligned to the writer recording (faster-whisper)",
+      "layer": "text",
+      "obtainedVia": "generated"
+    }
+  ]
+}
