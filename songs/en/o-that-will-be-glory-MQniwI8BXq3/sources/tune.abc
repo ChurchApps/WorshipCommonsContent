@@ -1,0 +1,25 @@
+X: 1
+T: O That Will Be Glory
+T: Software draft from a MIDI file, not yet checked by a musician
+C: Charles Gabriel
+S: tune.mid, The Cyber Hymnal (hymntime.com)
+% Melody from the MIDI file. Bar lines worked out by tools/draft_score.py.
+M: 3/4
+L: 1/16
+Q: 1/4=96
+K: Ab
+E4 A4 G4 | F4 E4 D4 | C4 E4 A4 | c12 |
+c4 B4 =A4 | c4 B4 G4 | B4 A4 F4 | E12 |
+E4 =D4 E4 | F4 G4 A4 | G4 G4 A4 | B12 |
+B4 =d4 c4 | B4 A4 G4 | A4 G4 F4 | E4 E4 E4 |
+c4 c4 c4 | c12 | c4 B4 c4 | d12 |
+d4 d4 d4 | d12 | d4 e4 B4 | c12 |
+e4 c4 B4 | A4 B4 c4 | d4 F4 A4 | c12 |
+B4 A4 F4 | E4 e4 f4 | e4 c4 d4 | c12 |]
+W: Verse 1:
+W: When all my labors and trials are o'er, and I am safe on that beautiful shore,
+W: just to be near the dear Lord I adore will through the ages be glory for me.
+W:
+W: Chorus:
+W: O that will be glory for me, glory for me, glory for me:
+W: when by his grace I shall look on his face, that will be glory, be glory for me.

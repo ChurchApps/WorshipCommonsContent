@@ -71,6 +71,18 @@
       "evidence": "grants/cyber-hymnal-dedication.txt"
     },
     {
+      "file": "tune.abc",
+      "url": null,
+      "acquired": null,
+      "sha256": "d03d0ab6f0e8f30cee8dcf3a8a9f4f6693641ad8e092aa7a8f656cfff39baf8a",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Software draft from tune.mid and the lyrics (tools/draft_score.py); not yet checked by a musician",
+      "layer": "tune",
+      "obtainedVia": "generated"
+    },
+    {
       "file": "tune.mid",
       "url": null,
       "acquired": null,

@@ -31,6 +31,8 @@ for (const { langDir, folder, dir } of songDirs(ROOT)) {
   // sources/tune.abc, else the one generate.mjs drew from an uploaded MusicXML score
   const writtenAbc = shared("sources/tune.abc");
   const abc = writtenAbc.path ? writtenAbc : shared("output/composition/tune.abc");
+  // tools/draft_score.py drafted it from the MIDI and no musician has checked it yet
+  const abcDraft = !!writtenAbc.path && readManifest(path.dirname(path.dirname(writtenAbc.path))).some(r => r.file === "tune.abc" && r.obtainedVia === "generated");
   // Stem sketch is the recording-timed MIDI. ABC hymns keep the harvested tune.mid.
   const sketchMidi = shared("output/composition/score.mid");
   const midi = (!abc.path && sketchMidi.path) ? sketchMidi : shared("sources/tune.mid");
@@ -67,9 +69,9 @@ for (const { langDir, folder, dir } of songDirs(ROOT)) {
     // counts for the translation. The translation's words stay in its own chart.
     // ABC is typeset SATB (Open Hymnal) — same tier as an uploaded MusicXML master.
     // Key off sources/tune.abc, not gitignored output/composition/score.musicxml.
-    // MIDI transcription is the sketch that still needs a check.
-    confidence: scoreSource || abc.path ? "score"
-      : scoreBuilt.path ? "generated-from-midi"
+    // MIDI transcription, or a tune.abc drafted from the MIDI, is the sketch that still needs a check.
+    confidence: scoreSource || (abc.path && !abcDraft) ? "score"
+      : abcDraft || scoreBuilt.path ? "generated-from-midi"
       : /\[[A-G][#b]?/.test(body) ? "chart-only"
       : "lyrics-only",
     churchCount: harvested.churchCount ?? song.churchCount ?? 0,

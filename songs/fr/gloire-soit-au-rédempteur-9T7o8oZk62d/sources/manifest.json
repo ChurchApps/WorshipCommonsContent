@@ -46,12 +46,24 @@
       "file": "lyrics.chordpro",
       "url": null,
       "acquired": null,
-      "sha256": "9ac937c8767e1d14e460c148942eb396045206b95a088fe20e15f241b57b3512",
+      "sha256": "eb62b540863b6306b4112591692fecf3a296a59becc1a7b2b5d324dfcf0df28b",
       "licenseBasis": "cyber-hymnal",
       "original": false,
       "submittedBy": null,
       "note": "The words. Nothing in this repo rebuilds them",
       "layer": "text"
+    },
+    {
+      "file": "tune.abc",
+      "url": null,
+      "acquired": null,
+      "sha256": "badcee00674ab62ec604c36fea31a3e7da427674fd9ed20d0040f760d98673ee",
+      "licenseBasis": "worshipcommons",
+      "original": false,
+      "submittedBy": null,
+      "note": "Software draft from tune.mid and the lyrics (tools/draft_score.py); not yet checked by a musician",
+      "layer": "tune",
+      "obtainedVia": "generated"
     },
     {
       "file": "tune.mid",

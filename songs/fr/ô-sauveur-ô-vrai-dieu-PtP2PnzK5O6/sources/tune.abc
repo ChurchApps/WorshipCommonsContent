@@ -1,0 +1,31 @@
+X: 1
+T: Ô Sauveur, Ô Vrai Dieu
+T: Software draft from a MIDI file, not yet checked by a musician
+C: Henri Rossier
+S: tune.mid, The Cyber Hymnal (hymntime.com)
+% Melody from the MIDI file. Bar lines worked out by tools/draft_score.py.
+M: 4/4
+L: 1/16
+K: Gm
+D4 | G4 A4 B4 c4 | d12 B4 | c4 d4 e4 f4 |
+d4 d4 z4 A4 | B4 c4 d4 e4 | f4 A4 B4 e4 | d8 c8 |
+B4 B4 z4 B2c2 | d4 d4 d4 d4 | c12 B2A2 | G2A2 B2c2 d4 G4 |
+^F12 D4 | G4 A4 B4 c4 | d4 c2d2 e4 d2c2 | B8 A8 |
+G12 |]
+W: Verse 1:
+W: Ô Sauveur, ô vrai Dieu, toi la vie éternelle,
+W: Fontaine qui jaillis toujours fraîche et nouvelle,
+W: Profonde et pure source où vient puiser la foi,
+W: Tout pécheur a la vie en s’approchant de toi.
+W:
+W: Verse 2:
+W: Que le souffle brûlant du désert nous consume,
+W: Que le ciel embrasé chaque jour se rallume,
+W: Si nos forces déjà commencent à fléchir,
+W: L’eau coule du Rocher et vient nous rafraîchir.
+W:
+W: Verse 3:
+W: Mais bientôt, aux accents de ta voix souveraine,
+W: S’ouvrira devant nous le céleste domaine.
+W: L’aube en rougit déjà les radieux sommets,
+W: Et du fleuve éternel nous boirons à jamais!

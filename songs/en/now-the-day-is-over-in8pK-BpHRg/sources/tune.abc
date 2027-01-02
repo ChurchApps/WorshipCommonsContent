@@ -1,0 +1,15 @@
+X: 1
+T: Now the Day Is Over
+T: Software draft from a MIDI file, not yet checked by a musician
+C: Sabine Baring-Gould & Joseph Barnby
+S: tune.mid, The Cyber Hymnal (hymntime.com)
+% Melody from the MIDI file. Bar lines worked out by tools/draft_score.py.
+M: 4/4
+L: 1/16
+Q: 1/4=66
+K: A
+E4 E4 E4 E4 | E8 E8 | F4 F4 ^E4 F2G2 | F8 A8 |
+A6 A2 G4 F4 | E8 E8 | E6 E2 E4 E4 | E16 |]
+W: Verse 1:
+W: Now the day is over, night is drawing nigh;
+W: shadows of the evening steal across the sky.

@@ -53,5 +53,8 @@
   "parent": {
     "id": "bV4J-230VsE"
   },
-  "relationLabel": "Malayalam translation · tr. സൈമണ്‍ സഖറിയ, 2000"
+  "relationLabel": "Malayalam translation · tr. സൈമണ്‍ സഖറിയ, 2000",
+  "noInherit": [
+    "sources/tune.abc"
+  ]
 }
